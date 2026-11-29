@@ -1,0 +1,26 @@
+name: Build branding assets
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/build-branding.py'
+      - '.github/workflows/branding.yml'
+      - 'assets/brand-mark.svg'
+      - 'assets/social-cover.svg'
+permissions:
+  contents: write
+jobs:
+  branding:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install cairosvg pillow
+      - run: python scripts/build-branding.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/branding
+          git diff --cached --quiet || (git commit -m "Build PNG branding assets" && git push)
