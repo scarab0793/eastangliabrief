@@ -1,0 +1,70 @@
+name: Refresh weather warnings and rail
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/service-refresh.yml'
+      - 'scripts/update-services.py'
+      - 'scripts/fetch_rail.py'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: service-data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh independent official feeds
+        run: python scripts/update-services.py
+      - name: Save the source status and data
+        id: save
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/services.json
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m 'Refresh official weather warnings and rail notices'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Publish the refreshed snapshot with GitHub Pages
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+      - name: Record feed health
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          path = Path('data/services.json')
+          if not path.exists():
+              raise SystemExit('No service snapshot was created')
+          data = json.loads(path.read_text())
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as report:
+              report.write('## Official service feeds\n\n')
+              for key, source in data['sources'].items():
+                  report.write(f"- {source['name']}: **{source['status']}**, {len(source['items'])} items; last success {source['last_success_at']}\n")
+                  if source['status'] != 'ok':
+                      print(f'::warning title={key} unavailable::The failed state was saved; no all-clear status will be shown.')
+          PY

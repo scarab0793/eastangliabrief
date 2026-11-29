@@ -8,17 +8,41 @@ source (local papers via NewsNow, and official council releases).
 
 ## How it works
 
-- `index.html` is a single self-contained page (no build step).
-- The stories live in the JSON block `<script type="application/json" id="news-data">`
-  near the top of the file. To update the news, replace the contents of that block
-  (`updated`, `note`, and each town's `items`).
+- `index.html`, `assets/site.css` and `assets/site.js` form a static site with no build step.
+- Stories live in `data/news.json`. Update `updated`, `note`, and each town's
+  `items` without replacing the presentation code. Preserve every existing
+  article `id`; permanent article URLs are `#article/{town}/{id}`.
 - Tabs use the URL hash: `#all`, `#norwich`, `#great-yarmouth`, `#kings-lynn`,
   `#lowestoft`, `#ipswich`, `#bury`.
+
+## Weather and travel
+
+- `#weather`: current conditions, 48 hourly forecast periods for each of the six
+  towns, five-day outlooks and official Met Office warnings for East of England.
+- `#travel`: the supported Waze live traffic map, Greater Anglia JourneyCheck
+  notices, six official station departure links, other rail operators and a
+  town-filterable bus information directory.
+- `assets/services.js` and `assets/travel.js` render the services. The public
+  snapshot `data/services.json` is separate from news and presentation code.
+- `.github/workflows/service-refresh.yml` checks the official warning and rail
+  feeds every 15 minutes, saves their genuine success/failure state, and requests
+  a GitHub Pages build. GitHub schedules can be delayed. The UI hides any
+  unverified or more-than-45-minute-old feed behind an explicit status and an
+  official-source link.
+- Forecasts use Open-Meteo directly, with a 10-minute browser cache and bounded
+  requests. Waze refreshes its own map. These services use no AI calls or secret
+  API keys.
+
+Provider permissions, coverage, maintenance and test commands are documented in
+[docs/SERVICES.md](docs/SERVICES.md).
 
 ## Hosting
 
 Works on any static host. For GitHub Pages: Settings → Pages → deploy from the
 `main` branch, root folder.
+
+The existing custom domain is **https://eastangliabrief.co.uk/**. Keep `CNAME`
+and the current GitHub Pages configuration when publishing.
 
 ## Notes
 

@@ -1,0 +1,53 @@
+name: Services verification
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, 'phase03/**']
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'data/transport-links.json'
+      - 'scripts/*services*'
+      - 'scripts/*rail*'
+      - '.github/workflows/services-verification.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Syntax and data behaviour
+        run: |
+          node --check assets/site.js
+          node --check assets/services.js
+          node --check assets/travel.js
+          node --test scripts/services-unit.cjs
+          python scripts/test-services.py
+          python scripts/test-rail.py
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Browser regression checks
+        run: |
+          python3 -m http.server 8000 > /tmp/eab-services-server.log 2>&1 &
+          for attempt in {1..20}; do
+            if curl --silent --fail http://127.0.0.1:8000/ > /dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/services-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: services-verification
+          path: audit-results/services/
+          retention-days: 14

@@ -1,0 +1,68 @@
+.services-view {max-width:100%;min-width:0}
+.services-view h2 {font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.14;margin:8px 0 12px}
+.services-view h3 {font-family:var(--font-display);font-size:1.5rem;line-height:1.25;margin:0 0 12px}
+.service-kicker {color:var(--accent);font-size:.875rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+.service-intro {max-width:74ch;color:var(--muted);font-size:1.06rem;margin:0 0 24px}
+.service-detail,.service-status {font-size:.9375rem;color:var(--muted);line-height:1.6}
+.service-credit {font-size:.875rem;color:var(--muted);line-height:1.6;overflow-wrap:anywhere}
+.services-view a {color:var(--accent);text-underline-offset:3px}
+.services-view :is(a,button,select,[tabindex]):focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+.services-view button {min-height:44px;border-radius:3px;font-weight:600}
+.services-view button:disabled {cursor:wait;opacity:.65}
+.warnings-section {background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px;margin:24px 0}
+.warnings-section .service-detail {margin:0 0 12px}
+.service-status-attention {color:var(--fg);background:var(--signal-bg);border-left:3px solid var(--signal);padding:12px 16px}
+.feed-empty {font-size:1rem;margin:12px 0}
+.service-feed-items {display:grid;gap:12px}
+.service-notice {border:1px solid var(--line);padding:16px;background:var(--surface);min-width:0}
+.service-notice h4 {font-size:1rem;line-height:1.5;margin:0}
+.service-notice .service-credit {margin:8px 0 0}
+.service-badge {display:inline-block;font-size:.875rem;font-weight:600;color:var(--accent);border:1px solid var(--line);padding:2px 8px;margin:0 0 8px}
+.warning-copy {font-size:1rem;line-height:1.65;white-space:pre-line;margin-bottom:0}
+.service-controls {display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:24px 0 12px}
+.service-controls label {font-weight:600;font-size:.9375rem}
+.service-select {font:inherit;font-size:1rem;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:3px;padding:10px 36px 10px 12px;min-height:44px;max-width:100%;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--fg) 50%),linear-gradient(135deg,var(--fg) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.hourly-section {margin-top:24px}
+.hourly-scroll {overflow:auto;max-height:530px;max-width:100%;border:1px solid var(--line);background:var(--surface);overscroll-behavior:contain}
+.hourly-table {border-collapse:separate;border-spacing:0;width:100%;font-size:.9375rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hourly-table caption {text-align:left;font-weight:600;padding:14px 16px}
+.hourly-table th,.hourly-table td {padding:12px 16px;border-bottom:1px solid var(--line);text-align:left}
+.hourly-table thead th {position:sticky;top:0;z-index:1;background:var(--surface);color:var(--fg);border-bottom:2px solid var(--line)}
+.hourly-table tbody th {font-weight:500}
+.hourly-table tbody tr:nth-child(even) {background:var(--bg)}
+.service-section-title {margin-top:32px!important}
+.services-view .weather-grid {grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}
+.services-view .weather-days {font-size:.875rem;gap:3px}
+.services-view .day-rain {font-size:.875rem;color:var(--muted)}
+.services-view .weather-detail {font-size:.9375rem}
+.travel-section {margin:30px 0;border-top:1px solid var(--line);padding-top:22px}
+.travel-section-head {display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.travel-section-head h3 {margin:0}
+.service-note,.travel-coverage,.travel-directory-status {font-size:.9375rem;line-height:1.6;color:var(--muted)}
+.service-toolbar {display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.service-toolbar label {font-weight:600}
+.travel-select {font:inherit;color:var(--fg);background-color:var(--surface);border:1px solid var(--line);border-radius:3px;min-height:44px;max-width:100%;padding:10px 36px 10px 12px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--fg) 50%),linear-gradient(135deg,var(--fg) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.service-button {font:inherit;background:var(--surface);color:var(--fg);border:1px solid var(--line);padding:8px 14px;cursor:pointer}
+.services-view .travel-map {display:block;width:100%;height:520px;border:1px solid var(--line);background:var(--surface);border-radius:3px}
+.services-view .travel-card {min-width:0;overflow-wrap:anywhere}
+.services-view .travel-card h4 {font-family:var(--font-display);font-size:1.3rem;line-height:1.35;margin:0 0 12px}
+.services-view .travel-card :is(p,a) {font-size:.9375rem;line-height:1.6}
+.services-view .travel-card a {padding:5px 0}
+.services-view .live-links {display:flex;flex-wrap:wrap;gap:10px 20px;margin:16px 0;font-size:.9375rem}
+.station-code {display:inline-block;font-family:var(--font-mono);font-size:.875rem;letter-spacing:.06em;color:var(--muted)}
+.travel-rail-feed .service-feed-items {grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr))}
+@media(max-width:520px) {
+  .warnings-section {padding:16px}
+  .service-controls {align-items:stretch}
+  .service-controls label {width:100%}
+  .service-controls select {flex:1;min-width:0}
+  .service-controls button {width:100%}
+  .hourly-scroll {max-height:450px}
+  .hourly-table th,.hourly-table td {padding:10px 12px}
+  .services-view .weather-card {padding:16px}
+  .service-toolbar label {width:100%}
+  .travel-select {width:100%}
+  .services-view .travel-map {height:420px}
+  .travel-section-head {align-items:stretch}
+  .travel-section-head button {width:100%}
+}

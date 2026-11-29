@@ -1,0 +1,150 @@
+{
+  "checked_at": "2026-11-29T21:42:04Z",
+  "stations": [
+    {
+      "id": "norwich",
+      "name": "Norwich",
+      "crs": "NRW",
+      "departures_url": "https://www.nationalrail.co.uk/live-trains/departures/norwich/",
+      "operators": ["greater-anglia", "emr"]
+    },
+    {
+      "id": "great-yarmouth",
+      "name": "Great Yarmouth",
+      "crs": "GYM",
+      "departures_url": "https://www.nationalrail.co.uk/live-trains/departures/great-yarmouth/",
+      "operators": ["greater-anglia"]
+    },
+    {
+      "id": "kings-lynn",
+      "name": "King's Lynn",
+      "crs": "KLN",
+      "departures_url": "https://www.nationalrail.co.uk/live-trains/departures/kings-lynn/",
+      "operators": ["great-northern"]
+    },
+    {
+      "id": "lowestoft",
+      "name": "Lowestoft",
+      "crs": "LWT",
+      "departures_url": "https://www.nationalrail.co.uk/live-trains/departures/lowestoft/",
+      "operators": ["greater-anglia"]
+    },
+    {
+      "id": "ipswich",
+      "name": "Ipswich",
+      "crs": "IPS",
+      "departures_url": "https://www.nationalrail.co.uk/live-trains/departures/ipswich/",
+      "operators": ["greater-anglia"]
+    },
+    {
+      "id": "bury",
+      "name": "Bury St Edmunds",
+      "crs": "BSE",
+      "departures_url": "https://www.nationalrail.co.uk/live-trains/departures/bury-st-edmunds/",
+      "operators": ["greater-anglia"]
+    }
+  ],
+  "rail_operators": [
+    {
+      "id": "greater-anglia",
+      "name": "Greater Anglia",
+      "coverage": ["norwich", "great-yarmouth", "lowestoft", "ipswich", "bury"],
+      "updates_url": "https://www.journeycheck.com/greateranglia/",
+      "timetables_url": "https://www.greateranglia.co.uk/timetables"
+    },
+    {
+      "id": "great-northern",
+      "name": "Great Northern",
+      "coverage": ["kings-lynn"],
+      "updates_url": "https://www.greatnorthernrail.com/service-updates/service-updates",
+      "timetables_url": "https://www.greatnorthernrail.com/service-updates/timetables"
+    },
+    {
+      "id": "emr",
+      "name": "East Midlands Railway",
+      "coverage": ["norwich"],
+      "updates_url": "https://www.eastmidlandsrailway.co.uk/plan-your-journey/live-service-updates",
+      "timetables_url": "https://www.eastmidlandsrailway.co.uk/timetables"
+    }
+  ],
+  "bus_operators": [
+    {
+      "id": "first-bus",
+      "name": "First Bus Norfolk & Suffolk",
+      "coverage": ["norwich", "great-yarmouth", "kings-lynn", "lowestoft", "ipswich"],
+      "coverage_note": "Norwich, Great Yarmouth, Lowestoft and Ipswich local services; Excel links Norwich and King's Lynn.",
+      "links": [
+        {"label": "Service alerts", "url": "https://www.firstbus.co.uk/norfolk-suffolk/service-updates"},
+        {"label": "Timetables", "url": "https://www.firstbus.co.uk/norfolk-suffolk/plan-journey/timetables"},
+        {"label": "Live tracking in the First Bus app", "url": "https://www.firstbus.co.uk/norfolk-suffolk/plan-journey/first-bus-app"}
+      ]
+    },
+    {
+      "id": "lynx",
+      "name": "Lynx",
+      "coverage": ["kings-lynn"],
+      "coverage_note": "King's Lynn and west Norfolk, including Hunstanton and coastal connections.",
+      "links": [
+        {"label": "Service alerts", "url": "https://www.lynxbus.co.uk/service-updates"},
+        {"label": "Timetables and maps", "url": "https://www.lynxbus.co.uk/services"}
+      ]
+    },
+    {
+      "id": "central-connect",
+      "name": "Central Connect",
+      "coverage": ["norwich", "ipswich", "bury"],
+      "coverage_note": "Norwich and Norfolk, including former Konectbus services, plus routes in Ipswich and Bury St Edmunds.",
+      "links": [
+        {"label": "Service alerts", "url": "https://www.central-connect.co.uk/service-updates"},
+        {"label": "Timetables and maps", "url": "https://www.central-connect.co.uk/services"}
+      ]
+    },
+    {
+      "id": "sanders",
+      "name": "Sanders Coaches",
+      "coverage": ["norwich", "great-yarmouth"],
+      "coverage_note": "Norwich, north Norfolk and Great Yarmouth connections.",
+      "links": [
+        {"label": "Service alerts", "url": "https://www.sanderscoaches.com/service-updates"},
+        {"label": "Timetables and maps", "url": "https://www.sanderscoaches.com/services"}
+      ]
+    },
+    {
+      "id": "ipswich-buses",
+      "name": "Ipswich Buses",
+      "coverage": ["ipswich"],
+      "coverage_note": "Ipswich local routes and surrounding Suffolk communities.",
+      "links": [
+        {"label": "Operator news and service changes", "url": "https://ipswichbuses.co.uk/news/"},
+        {"label": "Timetables and routes", "url": "https://ipswichbuses.co.uk/bus-timetables/"}
+      ]
+    },
+    {
+      "id": "borderbus",
+      "name": "Borderbus",
+      "coverage": ["norwich", "great-yarmouth", "lowestoft"],
+      "coverage_note": "Beccles, Bungay and Southwold, with Norwich, Great Yarmouth and the Lowestoft area served by selected routes.",
+      "links": [
+        {"label": "Timetables and service notices", "url": "https://www.border-bus.co.uk/"},
+        {"label": "Operator bus tracker", "url": "https://www.border-bus.co.uk/bus-tracker/"}
+      ]
+    },
+    {
+      "id": "stephensons",
+      "name": "Stephensons of Essex",
+      "coverage": ["bury"],
+      "coverage_note": "Bury St Edmunds, Newmarket and Haverhill connections in west Suffolk.",
+      "links": [
+        {"label": "Service alerts", "url": "https://stephensonsofessex.com/service-updates/"},
+        {"label": "Timetables and maps", "url": "https://stephensonsofessex.com/timetables/"},
+        {"label": "Operator live times", "url": "https://stephensonsofessex.com/live-times/"}
+      ]
+    }
+  ],
+  "journey_planners": [
+    {"label": "National Rail disruptions and engineering work", "url": "https://www.nationalrail.co.uk/disruptions/"},
+    {"label": "Travel Norfolk journey planner", "url": "https://www.travelnorfolk.co.uk/journey-planner/"},
+    {"label": "Suffolk on Board journey planner", "url": "https://www.suffolkonboard.com/ways-to-travel/bus/journey-planner/"},
+    {"label": "Suffolk bus timetable directory", "url": "https://www.suffolkonboard.com/ways-to-travel/bus/bus-timetables/"}
+  ]
+}
