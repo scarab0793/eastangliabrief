@@ -35,7 +35,7 @@
     row.appendChild(el('div', 'when' + (item.when === 'today' || item.when === 'tonight' ? ' today' : ''), item.when));
     var body = el('div');
     if(item._city) { var town=data.cities.find(function(c){return c.id===item._city;}); if(town) body.appendChild(el('div','region-label',town.name)); }
-    if(item.image && item.imageLicence && item.imageCredit){var im=el('img');im.src=item.image;im.alt=item.imageAlt||'';im.loading='lazy';body.appendChild(im);}
+    if(item.image && item.imageLicence && item.imageCredit){var im=el('img');im.src=item.image;im.alt=item.imageAlt||'';im.loading='lazy';body.appendChild(im);body.appendChild(el('div','image-credit',item.imageCredit+' · '+item.imageLicence));}
     var h = el('h4'); var a = el('a', null, item.title);
     a.href = '#article/' + encodeURIComponent(item._city || '') + '/' + encodeURIComponent(stableId(item)); h.appendChild(a);
     body.appendChild(h);
@@ -167,7 +167,7 @@
 
   var foot = document.getElementById('foot');
 
-  foot.appendChild(el('span',null,'© '+new Date().getFullYear()+' East Anglia Brief'));
+  var footerBrand=el('div','site-footer-brand');var footerLogo=el('img');footerLogo.src='assets/brand-mark.svg';footerLogo.alt='';footerLogo.width=40;footerLogo.height=40;footerBrand.appendChild(footerLogo);var footerText=el('div');footerText.appendChild(el('strong',null,'East Anglia Brief'));footerText.appendChild(el('div',null,'© '+new Date().getFullYear()+' · Norfolk & Suffolk'));footerBrand.appendChild(footerText);foot.appendChild(footerBrand);
   var sourceNav=el('a',null,'Our sources');sourceNav.href='#sources';foot.appendChild(sourceNav);
   var search=document.getElementById('search');search.addEventListener('input',function(){if(search.value.trim())listing(search.value.trim());else route();});
   var theme=document.getElementById('theme');try{var saved=localStorage.getItem('eab-theme');if(saved)document.documentElement.dataset.theme=saved;}catch(e){}
