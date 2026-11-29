@@ -1,5 +1,5 @@
-(function () {
-  var data = JSON.parse(document.getElementById('news-data').textContent);
+(async function () {
+  var data; try { var response=await fetch('data/news.json',{cache:'no-cache'}); if(!response.ok)throw Error('News data unavailable'); data=await response.json(); if(!Array.isArray(data.cities))throw Error('Invalid news data'); } catch(e) { var fallback=document.getElementById('news-data'); if(fallback){data=JSON.parse(fallback.textContent);}else{document.getElementById('panel').textContent='News temporarily unavailable. Please reload.';return;} }
   var tabsEl = document.getElementById('tabs');
   var panel = document.getElementById('panel');
 
