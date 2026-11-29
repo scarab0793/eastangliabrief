@@ -1,0 +1,8 @@
+# Town photography
+
+- norwich: [Norwich Skyline.jpg](https://commons.wikimedia.org/wiki/File:Norwich_Skyline.jpg) — Andrew Hurley, CC BY-SA 2.0. Display resized/cropped; original license applies.
+- great-yarmouth: [Marine Parade and Great Yarmouth Pier - geograph.org.uk - 8420759.jpg](https://commons.wikimedia.org/wiki/File:Marine_Parade_and_Great_Yarmouth_Pier_-_geograph.org.uk_-_8420759.jpg) — DS Pugh, CC BY-SA 2.0. Display resized/cropped; original license applies.
+- kings-lynn: [King's Lynn ^ Custom House as seen from West Lynn - geograph.org.uk - 6682938.jpg](https://commons.wikimedia.org/wiki/File:King's_Lynn_%5E_Custom_House_as_seen_from_West_Lynn_-_geograph.org.uk_-_6682938.jpg) — Colin Park, CC BY-SA 2.0. Display resized/cropped; original license applies.
+- lowestoft: [Lowestoft Beach from the promenade - geograph.org.uk - 8425889.jpg](https://commons.wikimedia.org/wiki/File:Lowestoft_Beach_from_the_promenade_-_geograph.org.uk_-_8425889.jpg) — DS Pugh, CC BY-SA 2.0. Display resized/cropped; original license applies.
+- ipswich: [Ipswich Marina Suffolk.jpg](https://commons.wikimedia.org/wiki/File:Ipswich_Marina_Suffolk.jpg) — Jim Linwood, CC BY 2.0. Display resized/cropped; original license applies.
+- bury: [StEdmundsburyAbbeyPanorama.jpg](https://commons.wikimedia.org/wiki/File:StEdmundsburyAbbeyPanorama.jpg) — JohnArmagh, Public domain. Display resized/cropped; original license applies.
