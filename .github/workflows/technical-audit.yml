@@ -1,0 +1,27 @@
+name: Technical audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/technical-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/site.js
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: python3 -m http.server 8000 > /tmp/eab-server.log 2>&1 &
+      - name: Browser and link audit
+        run: node scripts/technical-audit.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: technical-audit
+          path: audit-results/
