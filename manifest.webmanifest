@@ -1,0 +1,16 @@
+{
+  "name": "East Anglia Brief",
+  "short_name": "EAB",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#142d46",
+  "theme_color": "#142d46",
+  "icons": [
+    {
+      "src": "assets/brand-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
