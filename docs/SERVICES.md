@@ -166,6 +166,12 @@ Screenshots and the test report are uploaded as the `services-verification`
 Actions artifact. Real Open-Meteo, Met Office, JourneyCheck and Waze access are
 also checked separately during release, since fixtures cannot prove availability.
 
+The general technical audit captures each frame's origin and error details.
+Exceptions in the site or its own frames fail the check. Cross-origin provider
+frame errors remain visible in `report.externalErrors` and the run summary;
+they are not attributed to unrelated article routes or hidden by message filters.
+External news-link HTTP results are recorded separately from application checks.
+
 ## Restore point
 
 `backup/pre-services-2026-11-29` preserves commit
