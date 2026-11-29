@@ -4,6 +4,10 @@ on:
   push:
     paths:
       - '.github/workflows/technical-audit.yml'
+      - 'index.html'
+      - 'assets/**'
+      - 'data/news.json'
+      - 'scripts/technical-audit.cjs'
 permissions:
   contents: read
 jobs:
