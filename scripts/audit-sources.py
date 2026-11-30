@@ -173,7 +173,7 @@ def audit_url(url,kind="page"):
             m=Metadata();m.feed(body.decode("utf-8",errors="replace"))
             title=" ".join("".join(m.title).split())[:200]
             result["title"]=title or m.site_name or None
-            if re.search(r"(?i)(access denied|just a moment|forbidden|captcha|verify you are human|attention required|domain for sale|page not found|404 not found)",title):
+            if re.search(r"(?i)(access denied|just a moment|forbidden|captcha|verify you are human|attention required|domain for sale|casino|gamstop|betting|page not found|404 not found)",title):
                 result["status"]="restricted_or_error_page";return result
             for key,values in (("discovered_rss",m.feed_links),("discovered_terms",m.terms_links)):
                 result[key]=list(dict.fromkeys(x for v in values if valid_url(x:=urljoin(url,v))))[:10]
