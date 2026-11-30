@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition": "2026-11-30-r3",
+  "edition": "2026-11-30-r5",
   "scope": "Norfolk and Suffolk; 28 planned towns. Existing six site routes unchanged.",
   "policy": {
-    "news_collection_enabled": false,
-    "automatic_publication": false,
+    "news_collection_enabled": true,
+    "automatic_publication": true,
     "unknown_terms": "manual review only",
     "excluded_topics": [
       "adult content",
@@ -5299,12 +5299,24 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "open_licence_with_exceptions",
+        "url": "https://www.england.nhs.uk/terms-and-conditions-2/",
+        "checked_on": "2026-11-30",
+        "note": "OGL for eligible NHS England website information; separate RSS attribution required. Third-party information and case studies excluded. Feed endpoint must be tested before enabling."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.england.nhs.uk/east-of-england/feed/",
+          "documentation_url": "https://www.england.nhs.uk/east-of-england/news/",
+          "permission": "open_government_licence",
+          "scope": "East of England news, subject to actual feed verification and attribution",
+          "status": "unverified",
+          "terms_url": "https://www.england.nhs.uk/terms-and-conditions-2/",
+          "reviewed_on": "2026-11-30",
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -8358,6 +8370,102 @@
         "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.burytownfc.co.uk/",
         "note": "Audited destination title manually compared with source identity: Bury Town FC | Founded 1872 · Ram Meadow, Bury St Edmunds. This verifies identity, not article access or reuse rights."
+      }
+    },
+    {
+      "id": "govuk-news",
+      "name": "GOV.UK official news and communications",
+      "group": "environment",
+      "homepage": "https://www.gov.uk/",
+      "news_url": "https://www.gov.uk/search/news-and-communications",
+      "source_type": "official_data",
+      "coverage": {
+        "counties": [
+          "norfolk",
+          "suffolk"
+        ],
+        "towns": [
+          "norwich",
+          "great-yarmouth",
+          "kings-lynn",
+          "cromer",
+          "sheringham",
+          "thetford",
+          "dereham",
+          "fakenham",
+          "swaffham",
+          "diss",
+          "hunstanton",
+          "wymondham",
+          "north-walsham",
+          "downham-market",
+          "lowestoft",
+          "ipswich",
+          "bury",
+          "felixstowe",
+          "beccles",
+          "bungay",
+          "southwold",
+          "newmarket",
+          "haverhill",
+          "sudbury",
+          "stowmarket",
+          "woodbridge",
+          "aldeburgh",
+          "leiston"
+        ],
+        "scope": "Candidate geographical coverage; every item must independently match a local area."
+      },
+      "categories": [
+        "latest",
+        "politics",
+        "business",
+        "crime-safety",
+        "health",
+        "education",
+        "sport",
+        "property",
+        "environment",
+        "jobs",
+        "community",
+        "events",
+        "travel"
+      ],
+      "paywall": {
+        "status": "unknown",
+        "note": "Check individual items; never bypass login, subscription or access restrictions."
+      },
+      "terms": {
+        "status": "open_licence_with_exceptions",
+        "url": "https://www.gov.uk/help/terms-conditions",
+        "checked_on": "2026-11-30",
+        "note": "Eligible Crown copyright information under OGL; third-party content excluded. Factual templates and attribution only."
+      },
+      "endpoints": [
+        {
+          "kind": "api",
+          "url": "https://www.gov.uk/api/search.json",
+          "documentation_url": "https://content-api.publishing.service.gov.uk/",
+          "permission": "open_government_licence",
+          "scope": "Official news discovery with Content API verification",
+          "status": "documented",
+          "terms_url": "https://www.gov.uk/help/terms-conditions",
+          "reviewed_on": "2026-11-30",
+          "news_enabled": true
+        }
+      ],
+      "collection": {
+        "mode": "manual_review",
+        "news_enabled": true,
+        "priority": 1,
+        "min_interval_minutes": 30
+      },
+      "review": {
+        "status": "identity_confirmed",
+        "last_reviewed_on": "2026-11-30",
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.gov.uk/help/terms-conditions",
+        "note": "Official GOV.UK service; live endpoint validation required before publishing."
       }
     }
   ]

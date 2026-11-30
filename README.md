@@ -57,3 +57,7 @@ publisher's paywall.
 - [`docs/SOURCES.md`](docs/SOURCES.md): registry contract and safe Phase 05 integration.
 - `#sources` provides filters and source details. Held or invalid destinations are not linked.
 - `python scripts/test-source-registry.py` validates registry invariants; `python scripts/audit-sources.py` runs a bounded metadata-only audit. Weekly audit on main, no AI calls.
+
+## Autonomous news collector (Phase 05)
+
+See [docs/COLLECTOR.md](docs/COLLECTOR.md). Scheduled every 30 minutes (UTC minutes 13 and 43; GitHub delays are possible). Only individually authorised official endpoints may be enabled. The collector verifies first-publication dates and original source links, extracts narrowly scoped facts and preserves all existing stories. Uncertain material is not published. No AI API or paid service is required. Failure reports are in GitHub Actions artifacts and run summaries.

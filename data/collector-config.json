@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "lookback_days": 7,
+  "initial_lookback_days": 14,
+  "interval_minutes": 30,
+  "max_candidates": 80,
+  "max_new_per_run": 24,
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "regions": {
+    "norwich": [
+      "Norwich"
+    ],
+    "great-yarmouth": [
+      "Great Yarmouth",
+      "Gorleston"
+    ],
+    "kings-lynn": [
+      "King's Lynn",
+      "Kings Lynn",
+      "West Lynn"
+    ],
+    "lowestoft": [
+      "Lowestoft",
+      "Oulton Broad",
+      "Pakefield"
+    ],
+    "ipswich": [
+      "Ipswich"
+    ],
+    "bury": [
+      "Bury St Edmunds",
+      "Bury St. Edmunds"
+    ]
+  },
+  "providers": [
+    {
+      "id": "govuk-news",
+      "kind": "govuk_search",
+      "enabled": true,
+      "endpoint": "https://www.gov.uk/api/search.json",
+      "licence": "OGL-3.0",
+      "terms_url": "https://www.gov.uk/help/reuse-govuk-content",
+      "documentation_url": "https://content-api.publishing.service.gov.uk/",
+      "reviewed_on": "2026-11-30",
+      "approved_organisations": [
+        "environment-agency",
+        "natural-england",
+        "department-for-environment-food-rural-affairs",
+        "department-for-transport",
+        "ministry-of-housing-communities-and-local-government",
+        "department-for-education",
+        "department-for-science-innovation-and-technology",
+        "department-for-business-and-trade",
+        "department-for-culture-media-and-sport",
+        "department-of-health-and-social-care",
+        "historic-england",
+        "active-travel-england",
+        "homes-england",
+        "national-highways"
+      ]
+    },
+    {
+      "id": "nhs-england-east",
+      "kind": "rss",
+      "enabled": false,
+      "probe": true,
+      "endpoint": "https://www.england.nhs.uk/east-of-england/feed/",
+      "licence": "OGL-3.0",
+      "terms_url": "https://www.england.nhs.uk/terms-and-conditions-2/",
+      "documentation_url": "https://www.england.nhs.uk/east-of-england/news/",
+      "reviewed_on": "2026-11-30",
+      "allowed_host": "www.england.nhs.uk",
+      "article_prefix": "/east-of-england/",
+      "publisher": "NHS England — East of England",
+      "attribution": "NHS England RSS feeds"
+    }
+  ],
+  "policy": {
+    "auto_publish": "strict_fact_templates_only",
+    "ai_enabled": false,
+    "unmatched": "review_queue",
+    "sensitive_topics": "hold_or_exclude",
+    "partial_source_failure": "do_not_publish",
+    "retain_existing_articles": true
+  }
+}

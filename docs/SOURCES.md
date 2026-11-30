@@ -14,7 +14,7 @@ Review states:
 The technical report separately records HTTP status, destination, page title, discovered feed and terms links, and time of the attempt. Successful HTTP is not permission, freshness or proof of editorial trust. Robots restrictions are respected. Missing/unavailable metadata remains unknown. A newly discovered feed is not authorised by discovery. Do not use a mismatched or superseded audit.
 
 ### Phase 05 integration gate
-All news collection flags are false. No news source may be enabled until its specific licence/terms, robots rules, access model, actual feed contents, date and local relevance are verified. Manual review, discovery-only, service-only and hold are not automatic article collection authorisations. Do not bypass a paywall, copy publisher articles/photos, use an unverified domain, or publish prohibited topics. The existing weather/travel services are separate. No AI API is used by this audit.
+Phase 05 may enable individually reviewed endpoints. See docs/COLLECTOR.md for the authoritative allowlist and publication gates. No news source may be enabled until its specific licence/terms, robots rules, access model, actual feed contents, date and local relevance are verified. Manual review, discovery-only, service-only and hold are not automatic article collection authorisations. Do not bypass a paywall, copy publisher articles/photos, use an unverified domain, or publish prohibited topics. The existing weather/travel services are separate. No AI API is used by this audit.
 
 Examples of conditions:
 - Newsquest group terms restrict copying, storage and reuse; title-specific permission must be established (https://www.newsquest.co.uk/legal/terms-conditions/).

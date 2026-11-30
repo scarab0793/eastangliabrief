@@ -39,8 +39,9 @@ def valid_url(value):
 
 def validate(data):
     assert data["schema_version"]==1
-    assert data["policy"]["news_collection_enabled"] is False
-    assert data["policy"]["automatic_publication"] is False
+    assert isinstance(data["policy"]["news_collection_enabled"],bool)
+    assert isinstance(data["policy"]["automatic_publication"],bool)
+    assert not data["policy"]["automatic_publication"] or data["policy"]["news_collection_enabled"]
     ids=[s["id"] for s in data["sources"]]
     assert len(ids)==len(set(ids)) and all(re.fullmatch(r"[a-z0-9-]+",x) for x in ids)
     towns={t["id"]:t for t in data["towns"]}
@@ -58,7 +59,11 @@ def validate(data):
         assert s["paywall"]["status"] in ("public_listing","unknown","possible_subscription")
         assert s["terms"]["status"] and s["terms"]["note"]
         assert s["terms"]["url"] is None or valid_url(s["terms"]["url"])
-        assert s["collection"]["news_enabled"] is False
+        assert isinstance(s["collection"]["news_enabled"],bool)
+        if s["collection"]["news_enabled"]:
+            assert data["policy"]["news_collection_enabled"] and s["collection"]["mode"]!="hold" and s["review"]["status"]!="needs_review"
+            assert s["terms"]["status"]=="open_licence_with_exceptions" and s["terms"]["checked_on"]
+            assert any(e["news_enabled"] for e in s["endpoints"])
         assert s["collection"]["mode"] in ("manual_review","discovery_only","service_only","hold")
         assert s["review"]["status"] in ("page_reviewed","identity_confirmed","needs_review")
         assert s["review"]["last_reviewed_on"]
@@ -68,7 +73,8 @@ def validate(data):
             assert e["kind"] in ("rss","atom","api","embed")
             assert e["url"] is None or valid_url(e["url"])
             assert e["documentation_url"] is None or valid_url(e["documentation_url"])
-            assert e["news_enabled"] is False and e["permission"]
+            assert isinstance(e["news_enabled"],bool) and e["permission"]
+            if e["news_enabled"]: assert s["collection"]["news_enabled"] and e["permission"]=="open_government_licence" and e["reviewed_on"]
     assert all(any(t in s["coverage"]["towns"] and s["group"]=="council"  for s in data["sources"]) for t in towns)
     return {"sources":len(ids),"towns":len(towns),"groups":dict(Counter(s["group"] for s in data["sources"]))}
 
