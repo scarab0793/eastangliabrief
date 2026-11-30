@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "edition": "2026-11-30-r2",
+  "edition": "2026-11-30-r3",
   "scope": "Norfolk and Suffolk; 28 planned towns. Existing six site routes unchanged.",
   "policy": {
     "news_collection_enabled": false,
@@ -1704,7 +1704,7 @@
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": null,
         "evidence_url": null,
-        "note": "Public web retrieval blocked by robots.txt. Do not automatically fetch pending permission review."
+        "note": "Direct website access denied by robots.txt. Publisher and current URL not independently verified here; quarantined."
       }
     },
     {
@@ -1897,7 +1897,7 @@
       "name": "Broadland Radio",
       "group": "media",
       "homepage": "https://www.broadlandradio.co.uk/",
-      "news_url": "https://www.broadlandradio.co.uk/news/broadland-news/",
+      "news_url": "https://www.broadlandradio.co.uk/",
       "source_type": "publisher",
       "coverage": {
         "counties": [
@@ -1927,8 +1927,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -1938,17 +1938,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.broadlandradio.co.uk/",
+        "note": "Official radio site inspected; local news for Norfolk and North Suffolk."
       }
     },
     {
@@ -2069,17 +2069,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "discovery_only",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://norwichtimes.co.uk/about/",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Self-described independent site; use only as a lead pending corroboration."
       }
     },
     {
@@ -2733,8 +2733,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "review_required",
@@ -2744,17 +2744,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.north-norfolk.gov.uk/news/",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Official dated news list inspected."
       }
     },
     {
@@ -3294,11 +3294,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.parishcouncils.uk/directory-parish_counc/council/thetford-parish-council-2/",
+        "note": "External council directory corroborates address; direct fetch denied. Keep on hold."
       }
     },
     {
@@ -3736,8 +3736,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3747,17 +3747,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.burystedmunds-tc.gov.uk/",
+        "note": "Council identity and menu verified in cached page; current news freshness not verified."
       }
     },
     {
@@ -4056,7 +4056,7 @@
       "name": "Haverhill Town Council",
       "group": "council",
       "homepage": "https://haverhill-tc.gov.uk/",
-      "news_url": "https://haverhill-tc.gov.uk/latest-news/",
+      "news_url": "https://haverhill-tc.gov.uk/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -4079,7 +4079,7 @@
       ],
       "paywall": {
         "status": "public_listing",
-        "note": "Public organisation news or homepage inspected; individual access may vary."
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -4098,8 +4098,8 @@
         "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": "2026-11-30",
-        "evidence_url": "https://haverhill-tc.gov.uk/latest-news/",
-        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
+        "evidence_url": "https://haverhill-tc.gov.uk/",
+        "note": "Official homepage with news section confirmed; previous latest-news path not proven."
       }
     },
     {
@@ -4130,7 +4130,7 @@
       ],
       "paywall": {
         "status": "public_listing",
-        "note": "Public organisation news or homepage inspected; individual access may vary."
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -4150,7 +4150,7 @@
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.sudbury-tc.gov.uk/",
-        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
+        "note": "Official council homepage verified. Former domain now unrelated gambling website; do not link."
       }
     },
     {
@@ -4299,11 +4299,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://aldeburgh.parish.uk/parish-council/",
+        "note": "External parish directory corroborates website; direct fetch unsuccessful. Keep on hold."
       }
     },
     {
@@ -4935,8 +4935,8 @@
         "community"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -4946,17 +4946,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.wsh.nhs.uk/news/newsroom",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Official trust newsroom inspected."
       }
     },
     {
@@ -5389,7 +5389,7 @@
       ],
       "paywall": {
         "status": "public_listing",
-        "note": "Public organisation news or homepage inspected; individual access may vary."
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -5409,15 +5409,15 @@
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.uos.ac.uk/about/news/",
-        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
+        "note": "Official current news list confirmed."
       }
     },
     {
       "id": "norwich-arts",
       "name": "Norwich University of the Arts",
       "group": "education",
-      "homepage": "https://www.nua.ac.uk/",
-      "news_url": "https://www.nua.ac.uk/",
+      "homepage": "https://norwichuni.ac.uk/",
+      "news_url": "https://norwichuni.ac.uk/all-news/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -5434,8 +5434,8 @@
         "community"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -5445,17 +5445,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://norwichuni.ac.uk/all-news/",
+        "note": "Official current news and blogs list; new domain verified."
       }
     },
     {
@@ -6055,8 +6055,8 @@
         "business"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -6066,17 +6066,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.greatnorthernrail.com/service-updates/service-updates?uq=639101664001780000",
+        "note": "Official service updates including Fen line inspected."
       }
     },
     {
@@ -6084,7 +6084,7 @@
       "name": "East Midlands Railway",
       "group": "transport",
       "homepage": "https://www.eastmidlandsrailway.co.uk/",
-      "news_url": "https://www.eastmidlandsrailway.co.uk/plan-your-journey/live-service-updates",
+      "news_url": "https://www.eastmidlandsrailway.co.uk/timetables-updates/live-train-search",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -6101,8 +6101,8 @@
         "business"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -6112,17 +6112,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "service_only",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.eastmidlandsrailway.co.uk/timetables-updates/live-train-search",
+        "note": "Official live train search page verified; service only, not a news feed."
       }
     },
     {
@@ -6197,8 +6197,8 @@
         "business"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -6208,17 +6208,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.lynxbus.co.uk/service-updates",
+        "note": "Official current disruptions page inspected."
       }
     },
     {
@@ -6226,7 +6226,7 @@
       "name": "Central Connect",
       "group": "transport",
       "homepage": "https://www.central-connect.co.uk/",
-      "news_url": "https://www.central-connect.co.uk/service-updates",
+      "news_url": "https://www.central-connect.co.uk/services",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -6247,8 +6247,8 @@
         "business"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -6258,17 +6258,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.central-connect.co.uk/services",
+        "note": "Operator route list and current service updates verified."
       }
     },
     {
@@ -6296,8 +6296,8 @@
         "business"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -6307,17 +6307,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.sanderscoaches.com/service-updates",
+        "note": "Official service updates page inspected."
       }
     },
     {
@@ -6341,8 +6341,8 @@
         "business"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -6352,17 +6352,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://ipswichbuses.co.uk/news/",
+        "note": "Official news listing inspected; cached, no guarantee of current notices."
       }
     },
     {
@@ -6392,8 +6392,8 @@
         "business"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -6415,17 +6415,17 @@
         }
       ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.border-bus.co.uk/",
+        "note": "Official routes, tracker and news inspected."
       }
     },
     {
@@ -6468,11 +6468,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.suffolkonboard.com/ways-to-travel/bus/bus-timetable-updates/",
+        "note": "Regional transport directory confirms operator serves Suffolk; specific destination not verified. Hold."
       }
     },
     {
@@ -6711,11 +6711,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://developers.google.com/waze/iframe",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Provider developer documentation confirms supported embed; direct map access restricted to browser. Existing service only."
       }
     },
     {
@@ -6870,11 +6870,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.ipswich.gov.uk/leisure/arts-and-entertainment/ipswich-regent-theatre-and-corn-exchange",
+        "note": "Council confirms venues and dedicated website; direct fetch denied."
       }
     },
     {
@@ -6983,8 +6983,8 @@
       "id": "st-georges-theatre",
       "name": "St George's Theatre",
       "group": "culture",
-      "homepage": "https://www.stgeorgestheatre.com/",
-      "news_url": "https://www.stgeorgestheatre.com/",
+      "homepage": "https://stgeorgestheatre.com/",
+      "news_url": "https://stgeorgestheatre.com/",
       "source_type": "organisation",
       "coverage": {
         "counties": [
@@ -7000,8 +7000,8 @@
         "community"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -7011,17 +7011,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://stgeorgestheatre.com/",
+        "note": "Official current programme inspected; exclude adult events per editorial policy."
       }
     },
     {
@@ -7882,8 +7882,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -7893,17 +7893,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.broads-authority.gov.uk/",
+        "note": "Official organisation website inspected including news navigation."
       }
     },
     {
@@ -8278,8 +8278,8 @@
         "community"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public listing inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -8289,17 +8289,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.lowestofttownfc.co.uk/",
+        "note": "Official club site and news navigation inspected."
       }
     },
     {
