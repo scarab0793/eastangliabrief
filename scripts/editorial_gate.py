@@ -98,7 +98,7 @@ EVENTS={
 }
 EXCLUDE=re.compile(r"\b(?:porn\w*|sex(?:ual|ually)?\s+(?:offen\w*|abus\w*|assault\w*|exploit\w*|content|act\w*)|sexual\w*|rape\w*|paedophil\w*|pedophil\w*|grooming|indecent|obscene|adult\s+(?:content|entertainment)|child\s+(?:abus\w*|cruelty|exploit\w*|neglect|traffick\w*)|dismember\w*|torture\w*|behead\w*|mutilat\w*|graphic\s+violence|casino|gambling|gamstop)\b",re.I)
 HIGH_RISK=re.compile(r"\b(?:arrest\w*|charged|charges|prosecut\w*|convict\w*|sentenc(?:e|ed|ing)|magistrat\w*|court|inquest|alleg\w*|suspect\w*|assault\w*|victim\w*|fatal\w*|death\w*|died|injur\w*|murder\w*|manslaughter|attack\w*|crime\w*|criminal\w*|fraud\w*|abuse|missing person|fined|fine of|penalty|police investigation|safeguarding|kidnap\w*|traffick\w*|bully\w*|weapon\w*|terror\w*|explos\w*|clinical|vaccin\w*|medication|diagnos\w*|patient\w*|outbreak|election\w*|referendum|manifesto\w*|political party|party political|campaign slogan|party conference|vote for|vote against|conservative party|labour party|reform uk|liberal democrats|green party|third.party copyright|copyright holder|all rights reserved|not covered by the open government licence)\b",re.I)
-AMBIGUOUS=re.compile(r"\b(?:cancelled|canceled|withdrawn|postponed|halted|rejected|refused|misleading|correction|incorrect|not (?:started|begun|opened|completed|approved|launched|delivered)|no longer|false claim|unconfirmed|disputed)\b",re.I)
+AMBIGUOUS=re.compile(r"\b(?:cancelled|canceled|withdrawn|postponed|halted|rejected|refused|misleading|correction|incorrect|not (?:started|begun|opened|completed|approved|launched|delivered|arrived)|no longer|false claim|unconfirmed|disputed)\b",re.I)
 UNCERTAIN_LEAD=re.compile(r"\b(?:not|never|no|could|may|might|would|expected|proposed|planned|subject to|if approved|set to|due to|aims? to|hopes? to|plans? to|seeks? to|scheduled to)\b",re.I)
 FOREIGN=collector.FOREIGN
 
@@ -131,12 +131,39 @@ def claim(title,paragraphs,full,config,names):
     event,subject,town=found[0]
     category,topic,topic_pattern=TOPICS[subject]
     heading,verb,event_pattern=EVENTS[event]
+    # Match the same closed claim in the lead, allowing tense variants and
+    # ordinary modifiers. This avoids unrelated events in the same sentence.
+    subject_words={
+        "flood defences":r"flood defences?", "flood defence scheme":r"flood defence scheme",
+        "tidal flood barrier":r"tidal flood (?:defence )?barrier",
+        "tidal flood barrier gate":r"(?:tidal (?:flood barrier )?gate|flood barrier gate)",
+        "road improvements":r"road improvements?", "cycle routes":r"cycl(?:e|ing) routes?",
+        "community centre":r"community centre", "community facilities":r"community facilities",
+        "heritage restoration":r"heritage restoration", "nature restoration":r"nature restoration",
+        "affordable homes":r"affordable (?:homes|housing)", "school facilities":r"school facilities",
+        "broadband infrastructure":r"broadband infrastructure"}
+    loc="(?:"+"|".join(re.escape(normalize(a)) for a in config["regions"][town])+")"
+    obj="(?:(?:the|a|new|existing|local) )*"+subject_words[subject]
+    loc_after=r" (?:in|at|near|for) "+loc+r"(?![\w-])"
+    lead_patterns={
+       "start":r"\b(?:work|construction) (?:has |have )?(?:begun|started|commenced|begins|starts) on "+obj+loc_after,
+       "complete":r"\b(?:work|construction) (?:has |have )?(?:been )?(?:completed|finished) on "+obj+loc_after,
+       "open":r"\b"+obj+r" (?:has been |was )?(?:officially )?(?:opened|opens|reopened)"+loc_after,
+       "consult":r"\b(?:public )?consultation (?:has been |was )?(?:opened|launched|opens) (?:on|for) "+obj+loc_after,
+       "arrive":r"\b(?:\d[\d,.]* (?:tonne|ton) )?"+obj+r" (?:has |have )?(?:arrived|arrives|been delivered)"+loc_after,
+    }
     evidence=False
     for paragraph in paragraphs[:4]:
         for sentence in re.split(r"(?<=[.!?])\s+",normalize(paragraph)):
             if not sentence or len(sentence)>500 or UNCERTAIN_LEAD.search(sentence):continue
             if collector.find_towns(sentence,config)!=[town]:continue
-            if not re.search(topic_pattern,sentence,re.I) or not re.search(event_pattern,sentence,re.I):continue
+            direct=re.search(lead_patterns[event],sentence,re.I)
+            # A delivery to the county with an explicitly named local installation
+            # is also supported; never infer an installation has been completed.
+            if event=="arrive" and subject=="tidal flood barrier gate":
+                county="Suffolk" if town in {"ipswich","bury","lowestoft"} else "Norfolk"
+                direct=direct or re.search(r"\b(?:\d[\d,.]* (?:tonne|ton) )?tidal gate has arrived in "+county+r", ready to be installed at "+loc+r"'s (?:new )?flood barrier\b",sentence,re.I)
+            if not direct:continue
             # No lists of places or nationwide outcomes masquerading as local news.
             if re.search(r"\b(?:nationwide|across England|across the UK|including|among|one of)\b",sentence,re.I):continue
             evidence=True;break
@@ -170,7 +197,7 @@ def source_evidence(net,url,p,config,names,now,control=False):
     body=x.get("details",{}).get("body")
     hold(not title or not isinstance(body,str) or not body,"source_body_missing")
     parsed=parse_html(body)
-    full=normalize(" ".join(parsed.all))
+    full=normalize("".join(parsed.all))
     hold(not full or not parsed.paragraphs,"source_lead_missing")
     # Policy screening includes quotes and description even though they are never published.
     facts=claim(title,parsed.paragraphs,description+" "+full,config,names)
@@ -179,6 +206,9 @@ def source_evidence(net,url,p,config,names,now,control=False):
     hold("html" not in headers.get("Content-Type","").lower(),"original_not_html")
     h=parse_html(html.decode("utf-8","replace"))
     hold(normalize("".join(h.h1)).casefold()!=title.casefold(),"original_headline_mismatch")
+    # The public page must also contain the independently checked factual lead.
+    web_text=normalize("".join(h.all)).casefold()
+    hold(not any(len(normalize(q))>=25 and normalize(q).casefold() in web_text for q in parsed.paragraphs[:4]),"original_body_mismatch")
     return {"url":url,"publisher":publisher,"date":dt,"content_id":cid,"facts":facts,
             "evidence_sha256":digest(encode({"title":title,"description":description,"body":body,"date":x["first_published_at"],"publisher":publisher,"id":cid}))}
 
@@ -209,6 +239,7 @@ def additions(old,new):
 
 def editorial_batch(old,staged,report,config,registry,net,now):
     require(report.get("status")=="ok","collector_failed")
+    collector.validate_config(config,registry)
     proposed=additions(old,staged)
     require(len(proposed)==report.get("new_count") and len(proposed)<=config["max_new_per_run"],"collector_report_count_mismatch")
     listed={(p["town"],p["id"],p["url"]) for p in report.get("published",[])}
@@ -275,6 +306,14 @@ def verify_ready(old_bytes,ready_bytes,report,config_bytes,registry_bytes):
     manifest={(x["town"],x["id"],x.get("url"),x.get("evidence_sha256")) for x in report["reviews"] if x["decision"]=="approved"}
     require(manifest=={(t,i["id"],i["url"],i.get("editorial",{}).get("evidence_sha256")) for t,i in new},"editorial_manifest_mismatch")
     require(all(i.get("editorial",{}).get("decision")=="approved" and i["editorial"].get("policy")==VERSION for _,i in new),"unapproved_article")
+    config=json.loads(config_bytes);registry=json.loads(registry_bytes)
+    collector.validate_config(config,registry)
+    for town,i in new:
+        p=approved_provider(config,registry,i["collector"]["provider_id"])
+        dt=collector.parse_date(i["published_at"]);verified=collector.parse_date(i["editorial"]["verified_at"])
+        require(dt is not None and verified is not None and town in config["regions"],"invalid_verified_article")
+        collector.validate_new(i,dt,verified,p,config)
+        policy_check(i["title"]+" "+i["summary"]+" "+i["body"])
     return len(new)
 
 def main():
