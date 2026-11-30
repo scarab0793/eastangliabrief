@@ -88,7 +88,8 @@
   function validateForecast(rows, now) {
     now = now === undefined ? Date.now() : now;
     if (!Array.isArray(rows) || rows.length !== places.length) throw Error('Incomplete weather locations');
-    rows.forEach(function (r) {
+    rows.forEach(function (r, i) {
+      if (!r || !Number.isFinite(r.latitude) || !Number.isFinite(r.longitude) || Math.abs(r.latitude-places[i][1])>0.2 || Math.abs(r.longitude-places[i][2])>0.2) throw Error('Forecast location mismatch');
       if (!r || r.timezone !== 'Europe/London' || !r.current || !Number.isFinite(r.current.time)) throw Error('Invalid current forecast');
       if (![0, 3600].includes(r.utc_offset_seconds) || r.current.time * 1000 < now - MAX_FORECAST_AGE || r.current.time * 1000 > now + 1800000) throw Error('Weather provider timestamp is out of date');
       [['hourly', 48, ['temperature_2m', 'apparent_temperature', 'weather_code', 'precipitation_probability', 'wind_speed_10m', 'wind_gusts_10m', 'is_day']],
@@ -117,7 +118,7 @@
   function readForecastCache() {
     if (forecastCache) return;
     try {
-      var cached = JSON.parse(sessionStorage.getItem('eab-weather-v4') || 'null');
+      var cached = JSON.parse(sessionStorage.getItem('eab-weather-v5') || 'null');
       if (cached && Number.isFinite(cached.at) && cached.at <= Date.now() && Date.now() - cached.at < MAX_FORECAST_AGE) {
         validateForecast(cached.rows); forecastCache = cached;
       }
@@ -129,7 +130,7 @@
     if (!force && forecastCache && Date.now() - forecastCache.at < FORECAST_TTL) return Promise.resolve(Object.assign({}, forecastCache, {cached: false}));
     forecastPending = fetchJson(forecastUrl()).then(function (rows) {
       forecastCache = {at: Date.now(), rows: validateForecast(rows)};
-      try { sessionStorage.setItem('eab-weather-v4', JSON.stringify(forecastCache)); } catch (_) {}
+      try { sessionStorage.setItem('eab-weather-v5', JSON.stringify(forecastCache)); } catch (_) {}
       return Object.assign({}, forecastCache, {cached: false});
     }).catch(function (error) {
       if (forecastCache && Date.now() - forecastCache.at < MAX_FORECAST_AGE) return Object.assign({}, forecastCache, {cached: true});
