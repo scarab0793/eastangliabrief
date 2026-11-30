@@ -210,18 +210,39 @@ def get_topic(text):
     found=[(cat,label) for cat,label,pat in TOPICS if re.search(pat,text,re.I)]
     return found[0] if len(found)==1 else None
 
+def corporate_environmental_fine(title,body,publisher,config,city_names):
+    if publisher.lower()!="environment agency":return None
+    match=re.fullmatch(r"(Anglian Water(?: Services(?: Ltd| Limited)?)?) (?:has been )?fined (£[\d,]+) for (?:[A-Za-z -]{0,45} )?pollution",normal(title).strip(),re.I)
+    if not match:return None
+    company,amount=match.groups()
+    lead=normal(body)[:1600]
+    if not re.search(re.escape(company)+r"\s+(?:has been|was)\s+fined\s+"+re.escape(amount)+r"(?![\d,])",lead,re.I):return None
+    if re.search(r"\b(?:appeal(?:ed|s|ing)?|alleged|pending|child|children|sexual|fatal|human death|injur\w*)\b",lead,re.I):return None
+    if not re.search(r"\b(?:pollution|sewage|discharge)\b",lead,re.I):return None
+    towns=find_towns(lead,config)
+    if len(towns)!=1:return None
+    town=towns[0]
+    if not any(re.search(r"\b(?:in|near|outside|on the outskirts of|close to)\s+(?:the\s+)?"+re.escape(normal(alias))+r"(?!\w)",lead,re.I) for alias in config["regions"][town]):return None
+    name=city_names[town]
+    return {"town":town,"title":f"{name}: {amount} pollution fine for Anglian Water","summary":f"The Environment Agency reports that Anglian Water has been fined {amount} over water pollution in the {name} area.","category":"environment","event":"corporate_environmental_fine","topic":"water pollution"}
+
 def fact_template(title,description,body,config,publisher,city_names):
     # Locality, event and subject must coexist in a single short factual clause
     # in the title or description. Body is used for safety/rights checks only.
     all_text=normal(" ".join([title,description,body]))
     if EXCLUDED.search(all_text):return None,"excluded_topic"
     if re.search(r"\b(?:not approved|not awarded|no funding|no plans|cancelled|canceled|withdrawn|delayed|rejected|refused|postponed|closed permanently|not going ahead)\b",all_text,re.I):return None,"negated_or_changed_event"
-    if REVIEW.search(all_text):return None,"sensitive_or_complex"
     if FOREIGN.search(all_text):return None,"ambiguous_geography"
+    fine=corporate_environmental_fine(title,body,publisher,config,city_names)
+    if fine:return fine,None
+    if REVIEW.search(all_text):return None,"sensitive_or_complex"
     primary=find_towns(title,config)
     if len(primary)>1:return None,"multi_town_review"
     # If a national release simply mentions a town elsewhere, do not assign it.
-    for clause in [normal(title)]+re.split(r"(?<=[.!?])\s+",normal(description)):
+    clauses=[normal(title)]+re.split(r"(?<=[.!?])\s+",normal(description))
+    if primary or re.search(r"\b(?:Norfolk|Suffolk|East Anglia)\b",title,re.I):
+        clauses+=re.split(r"(?<=[.!?])\s+",normal(body)[:1600])[:4]
+    for clause in clauses:
         if len(clause)>450:continue
         towns=find_towns(clause,config)
         if len(towns)!=1 or (primary and primary!=towns):continue
@@ -251,9 +272,9 @@ def govuk_candidates(net,p,config,since):
     out={}
     # Query each town separately. First-publication dates are checked using the
     # Content API, never the search index's last-update timestamp alone.
-    for town,aliases in config["regions"].items():
+    for town,aliases in list(config["regions"].items())+[("norfolk",["Norfolk"]),("suffolk",["Suffolk"])]:
         for term in aliases[:1]:
-            q=urlencode({"q":term,"count":35,"order":"-public_timestamp","filter_content_store_document_type":["news_story","press_release"],"filter_public_timestamp":"from:"+since.date().isoformat(),"fields":["title","description","link","public_timestamp","content_store_document_type"]},doseq=True)
+            q=urlencode({"q":term,"count":20,"filter_organisations":p["approved_organisations"],"order":"-public_timestamp","filter_content_store_document_type":["news_story","press_release"],"filter_public_timestamp":"from:"+since.date().isoformat(),"fields":["title","description","link","public_timestamp","content_store_document_type"]},doseq=True)
             result=net.json(p["endpoint"]+"?"+q)
             if not isinstance(result,dict) or not isinstance(result.get("results"),list):raise CollectorError("search response schema changed")
             for item in result["results"]:
@@ -371,7 +392,7 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
     if report["status"]=="failed":return old,report
     # Only consider URLs with credible regional metadata first; unlocalised items
     # are reviewed rather than fetching every national announcement repeatedly.
-    candidates.sort(key=lambda x:str(x[0].get("index_date") or x[0].get("date") or ""),reverse=True)
+    candidates.sort(key=lambda x:(bool(find_towns(x[0]["title"]+" "+x[0].get("description",""),config) or re.search(r"\b(?:Norfolk|Suffolk|East Anglia)\b",x[0]["title"]+" "+x[0].get("description",""),re.I)),str(x[0].get("index_date") or x[0].get("date") or "")),reverse=True)
     seen_candidates=set()
     for c,p in candidates:
         url=c["url"]
@@ -379,7 +400,8 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
         seen_candidates.add(url)
         if len(seen_candidates)>config["max_candidates"]:reasons["candidate_limit"]+=1;continue
         if len(report["published"])>=config["max_new_per_run"]:reasons["publication_limit"]+=1;continue
-        if not find_towns(c["title"]+" "+c.get("description",""),config):
+        # GOV.UK search matches full documents, not just title and description.
+        if p["kind"]!="govuk_search" and not find_towns(c["title"]+" "+c.get("description",""),config):
             reasons["no_local_metadata"]+=1;continue
         try:
             if p["kind"]=="govuk_search":detail,reason=govuk_detail(net,c,p)
@@ -392,6 +414,8 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
             if detail.get("content_id") and detail["content_id"] in content_ids:reasons["duplicate_content_id"]+=1;continue
             facts,reason=fact_template(detail["title"],detail["description"],detail["body"],config,detail["publisher"],city_names)
             if not facts:
+                if not find_towns(detail["title"]+" "+detail["description"]+" "+detail["body"],config):
+                    reasons["no_local_relevance"]+=1;continue
                 reasons[reason]+=1
                 if reason not in {"excluded_topic","sensitive_or_complex"} and len(report["review_queue"])<100:report["review_queue"].append({"url":url,"source":p["id"],"published_at":iso(dt),"reason":reason})
                 continue
@@ -425,10 +449,10 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
     validate_merge(old,result,added)
     return result,report
 
-def verify_live_control(net,p):
+def verify_live_control(net,p,config,registry,old):
     # A known real historical release proves the search and content adapters
     # return actual documents. Never pass this control to the publisher.
-    path="/government/news/193-million-for-new-flood-defences-in-eastern-england"
+    path="/government/news/674-million-ipswich-tidal-flood-barrier-officially-opened"
     url="https://www.gov.uk"+path
     query=urlencode({"filter_link":path,"filter_content_store_document_type":["news_story","press_release"],"count":1,"fields":["link","title","content_store_document_type"]},doseq=True)
     response=net.json(p["endpoint"]+"?"+query)
@@ -438,7 +462,12 @@ def verify_live_control(net,p):
     if not detail or not parse_date(detail.get("date")) or not detail.get("body"):
         raise CollectorError("live control: known article details unavailable: "+str(reason))
     net.article(url)
-    return {"status":"ok","url":url,"first_published_at":detail["date"],"publication":"test only"}
+    dt=parse_date(detail["date"])
+    facts,why=fact_template(detail["title"],detail["description"],detail["body"],config,detail["publisher"],{x["id"]:x["name"] for x in old["cities"]})
+    if not facts or facts["town"]!="ipswich":raise CollectorError("live control: locality/template mismatch "+str(why))
+    item=new_item(facts,detail,p,dt,dt+timedelta(minutes=1))
+    validate_new(item,dt,dt+timedelta(minutes=1),p,config)
+    return {"status":"ok","url":url,"first_published_at":detail["date"],"town":facts["town"],"category":facts["category"],"publication":"historical test only; never published"}
     
 def main():
     ap=argparse.ArgumentParser()
@@ -447,18 +476,20 @@ def main():
     ap.add_argument("--probe",action="store_true")
     ap.add_argument("--live-control",action="store_true")
     args=ap.parse_args();args.out.mkdir(parents=True,exist_ok=True)
-    old=json.loads((ROOT/"data/news.json").read_text())
+    old_bytes=(ROOT/"data/news.json").read_bytes()
+    old=json.loads(old_bytes)
     now=datetime.now(UTC)
     try:
         config=json.loads((ROOT/"data/collector-config.json").read_text())
         registry=json.loads((ROOT/"data/sources.json").read_text())
         net=Network()
-        control_result=verify_live_control(net,next(p for p in validate_config(config,registry) if p["kind"]=="govuk_search")) if args.live_control else None
+        control_result=verify_live_control(net,next(p for p in validate_config(config,registry) if p["kind"]=="govuk_search"),config,registry,old) if args.live_control else None
         new,report=collect(config,registry,old,net,now,args.initial,args.probe)
         if control_result:report["live_control"]=control_result
         report["requests"]=net.requests
     except Exception as e:
         new=old;report={"schema_version":1,"checked_at":iso(now),"status":"failed","new_count":0,"ai_calls":0,"failure":{"reason":str(e)[:300]}}
+    report["base_news_sha256"]=hashlib.sha256(old_bytes).hexdigest()
     # Stage only: the workflow separately validates then atomically commits news.
     (args.out/"report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
     if report["status"]!="ok":
