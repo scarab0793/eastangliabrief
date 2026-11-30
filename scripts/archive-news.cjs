@@ -71,7 +71,7 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
   }
   for(const [s,obj] of sh){if(Object.keys(obj).length){putJson("data/archive/identity/"+s+".json",obj);if(!catalog.shards.includes(s))catalog.shards.push(s);}}
   catalog.shards.sort();
-  if(catalog.render_version!==4){
+  if(catalog.render_version!==5){
     for(const m of Object.keys(catalog.months)){
       for(const entry of month(m)){
         const rec=json(recordPath(entry.id));ensure(rec,"missing archive record during template migration");
@@ -79,7 +79,7 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
       }
       changed.add(m);
     }
-    catalog.render_version=4;
+    catalog.render_version=5;
   }
   for(const m of changed){
     const entries=months.get(m).sort(cmp);ensure(new Set(entries.map(e=>e.id)).size===entries.length,"duplicate monthly record");
