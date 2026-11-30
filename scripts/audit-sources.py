@@ -70,7 +70,7 @@ def validate(data):
         if s["review"]["status"]=="needs_review": assert s["review"]["last_verified_on"] is None
         else: assert s["review"]["last_verified_on"] and valid_url(s["review"]["evidence_url"])
         for e in s["endpoints"]:
-            assert e["kind"] in ("rss","atom","api","embed")
+            assert e["kind"] in ("rss","atom","api","embed","html")
             assert e["url"] is None or valid_url(e["url"])
             assert e["documentation_url"] is None or valid_url(e["documentation_url"])
             assert isinstance(e["news_enabled"],bool) and e["permission"]

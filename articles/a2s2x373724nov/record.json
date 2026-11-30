@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "town": "diss",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795478400000,
+    "label": "Recorded date: 24 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "id": "a2s2x373724nov",
+    "when": "24 Nov",
+    "title": "Diss prepares for December Christmas celebrations",
+    "summary": "The district council says the town's festive event will run from 4.30pm to 7pm on 5 December, with the lights due to be switched on at 6pm.",
+    "source": "South Norfolk Council",
+    "url": "https://www.southnorfolkandbroadland.gov.uk/news/south-norfolk-gets-set-for-a-love-local-christmas",
+    "official": true,
+    "paywall": false,
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  },
+  "legacy_import": {
+    "commit": "614fc0580a7dc9f4aec30ce5da343a1ab080b99a",
+    "verification": "Existing published snapshot preserved; not retrospectively editorially certified."
+  }
+}

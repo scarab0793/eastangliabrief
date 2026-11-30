@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "town": "cromer",
+  "date": {
+    "month": "2026-10",
+    "sort": 1792972800000,
+    "label": "Recorded date: 26 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "id": "a2r3633312t3626oct",
+    "when": "26 Oct",
+    "title": "Plans to revive Cromer Station House move forward",
+    "summary": "The Norfolk Railway Foundation proposes restoring the former station building for community and visitor use. Town councillors backed a possible office relocation in principle, subject to funding and approvals.",
+    "source": "North Norfolk District Council",
+    "url": "https://www.north-norfolk.gov.uk/news/2026/october/all-aboard-major-new-cromer-restoration-project-unveiled/",
+    "official": true,
+    "paywall": false,
+    "category": "property",
+    "categories": [
+      "property"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  },
+  "legacy_import": {
+    "commit": "614fc0580a7dc9f4aec30ce5da343a1ab080b99a",
+    "verification": "Existing published snapshot preserved; not retrospectively editorially certified."
+  }
+}

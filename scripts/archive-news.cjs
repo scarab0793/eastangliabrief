@@ -17,7 +17,8 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
   const cmp=(a,b)=>b.sort-a.sort||a.id.localeCompare(b.id);
   const labels=Object.fromEntries(taxonomy.sections.map(s=>[s.id,s.title])),cities=new Map(snapshot.cities.map(c=>[c.id,c]));
   const oldCatalog=json("data/archive/catalog.json"),initial=!oldCatalog;
-  ensure(initial?!snapshot.archive_version:snapshot.archive_version===VERSION&&snapshot.archive_total===oldCatalog.total,"archive catalog and current snapshot mismatch");
+  const legacy=opts.legacyImport;
+  ensure(initial?!snapshot.archive_version:snapshot.archive_version===VERSION&&(snapshot.archive_total===oldCatalog.total||legacy&&snapshot.archive_total===legacy.snapshotTotal),"archive catalog and current snapshot mismatch");
   const catalog=oldCatalog||{schema_version:VERSION,total:0,months:{},shards:[]};
   ensure(catalog.schema_version===VERSION&&catalog.total===Object.values(catalog.months).reduce((n,m)=>n+m.count,0),"invalid archive catalog");
   const ref=Date.parse(snapshot.updated),refYear=Number(String(snapshot.updated).match(/\b20\d{2}\b/)?.[0]);
@@ -36,12 +37,16 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
   }
   function article(rec){
     const i=rec.item,c=cities.get(rec.town),path=articlePath(i.id);
+    const county=i.coverage?.scope==='county'&&i.coverage.counties?.length===1?i.coverage.counties[0]:null;
+    const place=county?county[0].toUpperCase()+county.slice(1):c.name,back=county||rec.town;
     const category=i.categories.map(k=>'<a class="section-tag" href="/#'+esc(k)+'">'+esc(labels[k])+'</a>').join(" ");
     const src=(i.sources?.length?i.sources:[{label:i.source,url:i.url}]).filter(s=>url(s.url)).map(s=>'<p><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label||"Original source")+'</a></p>').join("");
     const dt=rec.date.verified?'<time datetime="'+esc(i.published_at)+'">'+esc(rec.date.label)+'</time>':esc(rec.date.label);
     const image=i.image&&i.imageLicence&&i.imageCredit&&url(i.image)?'<figure class="article-figure"><img src="'+esc(i.image)+'" alt="'+esc(i.imageAlt||"")+'"><figcaption>'+esc(i.imageCredit+" · "+i.imageLicence)+'</figcaption></figure>':'';
     const share=[["Facebook","https://www.facebook.com/sharer/sharer.php?u="],["WhatsApp","https://wa.me/?text="],["X","https://twitter.com/intent/tweet?url="]].map(([name,u])=>'<a href="'+esc(u+encodeURIComponent(DOMAIN+path))+'" target="_blank" rel="noopener noreferrer">Share on '+name+'</a>').join("");
-    return shell(i.title,path,'<article class="article-view"><a class="back-link" href="/#'+esc(rec.town)+'">← '+esc(c.name)+'</a> · <a href="'+monthPath(rec.date.month)+'">Archive</a><div class="stamp">'+esc(c.name+" / "+c.county)+'</div><h1 class="permanent-title">'+esc(i.title)+'</h1><div class="article-meta">'+dt+(i.official?' · official release':'')+(i.paywall?' · subscription source':'')+'</div><div class="article-tags">'+category+'</div>'+image+(i.summary?'<p class="article-lead">'+esc(i.summary)+'</p>':'')+(i.body?'<div class="article-copy">'+esc(i.body)+'</div>':'')+'<div class="article-sources"><h2>Sources</h2>'+src+(i.attribution?'<p>'+esc(i.attribution)+'</p>':'')+'</div><div class="share">'+share+'</div></article>',i.summary||i.title,i.url);
+    const related=(i.related_articles||[]).filter(validId).map(id=>{const other=current.find(x=>x.id===id)?.item||json(recordPath(id))?.item||snapshot.cities.flatMap(c=>c.items).find(x=>x.id===id);return other?'<p><a href="'+articlePath(id)+'">'+esc(other.title)+'</a></p>':'';}).join('');
+    const paragraphs=i.body?i.body.split(/\n\s*\n/).map(p=>'<p>'+esc(p)+'</p>').join(''):'';
+    return shell(i.title,path,'<article class="article-view"><a class="back-link" href="/#'+esc(back)+'">← '+esc(place)+'</a> · <a href="'+monthPath(rec.date.month)+'">Archive</a><div class="stamp">'+esc(place+(county?' / County-wide':" / "+c.county))+'</div><h1 class="permanent-title">'+esc(i.title)+'</h1><div class="article-meta">'+dt+(i.official?' · official release':'')+(i.paywall?' · subscription source':'')+'</div><div class="article-tags">'+category+'</div>'+image+(i.summary?'<p class="article-lead">'+esc(i.summary)+'</p>':'')+(i.body?'<div class="article-copy">'+paragraphs+'</div>':'')+(related?'<section class="related-stories"><h2>Related coverage</h2>'+related+'</section>':'')+'<div class="article-sources"><h2>Sources</h2>'+src+(i.attribution?'<p>'+esc(i.attribution)+'</p>':'')+'</div><div class="share">'+share+'</div></article>',i.summary||i.title,i.url);
   }
   function urlsXML(paths){return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+paths.map(p=>'<url><loc>'+esc(DOMAIN+p)+'</loc></url>').join("\n")+'\n</urlset>\n';}
   function pagePath(m,n){return monthPath(m)+(n===1?"":"page/"+n+"/");}
@@ -51,11 +56,13 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
     let rec=json(recordPath(i.id));
     if(rec){ensure(rec.town===c.id&&stable(rec.item)===stable(i),"permanent record altered "+i.id);for(const k of keyset(i))ensure(bucket(k)[k]===i.id,"identity mismatch "+i.id);ensure(read(htmlPath(articlePath(i.id)))!==null,"missing permanent article page");}
     else{
-      ensure(initial||i.editorial?.decision==="approved"&&i.editorial?.policy==="eab-editorial-1","new article lacks editorial approval");
+      const approved=i.editorial?.decision==='approved'&&(i.editorial?.policy==='eab-editorial-1'||['eab-manual-1','eab-regional-facts-1'].includes(i.editorial?.policy)&&/^[a-f0-9]{64}$/.test(i.editorial.evidence_sha256||'')&&Number.isFinite(Date.parse(i.editorial.verified_at))&&Array.isArray(i.editorial.checks)&&i.editorial.checks.length>=5);
+      const imported=legacy&&legacy.items[i.id]?.town===c.id&&stable(legacy.items[i.id].item)===stable(i);
+      ensure(initial||approved||imported,"new article lacks editorial approval");
       for(const k of keyset(i))ensure(!Object.prototype.hasOwnProperty.call(bucket(k),k),"duplicate historical identity "+i.id);
-      rec={schema_version:VERSION,town:c.id,date:date(i),item:i};putJson(recordPath(i.id),rec);put(htmlPath(articlePath(i.id)),article(rec));
+      rec={schema_version:VERSION,town:c.id,date:date(i),item:i,...(imported?{legacy_import:{commit:legacy.commit,verification:'Existing published snapshot preserved; not retrospectively editorially certified.'}}:{})};putJson(recordPath(i.id),rec);put(htmlPath(articlePath(i.id)),article(rec));
       for(const k of keyset(i)){bucket(k)[k]=i.id;}
-      const m=rec.date.month,entry={id:i.id,town:c.id,title:i.title,label:rec.date.label,sort:rec.date.sort};
+      const m=rec.date.month,entry={id:i.id,town:c.id,title:i.title,label:rec.date.label,sort:rec.date.sort,...(i.coverage?.scope==='county'?{county:i.coverage.counties[0]}:{})};
       month(m).push(entry);changed.add(m);catalog.total++;
     }
     current.push({id:i.id,town:c.id,sort:rec.date.sort,label:rec.date.label,item:i});
@@ -68,7 +75,7 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
     putJson("data/archive/months/"+m+".json",{month:m,entries});
     for(let n=1;n<=pages;n++){
       const path=pagePath(m,n);pageURLs.push(path);
-      const lis=entries.slice((n-1)*PAGE,n*PAGE).map(e=>'<li><a href="'+articlePath(e.id)+'">'+esc(e.title)+'</a><span>'+esc(cities.get(e.town).name+" · "+e.label)+'</span></li>').join("");
+      const lis=entries.slice((n-1)*PAGE,n*PAGE).map(e=>'<li><a href="'+articlePath(e.id)+'">'+esc(e.title)+'</a><span>'+esc((e.county?e.county[0].toUpperCase()+e.county.slice(1)+' · County-wide':cities.get(e.town).name)+" · "+e.label)+'</span></li>').join("");
       const pag=(n>1?'<a rel="prev" href="'+pagePath(m,n-1)+'">Previous</a>':'')+'<span>Page '+n+' of '+pages+'</span>'+(n<pages?'<a rel="next" href="'+pagePath(m,n+1)+'">Next</a>':'');
       put(htmlPath(path),shell(monthTitle(m),path,'<h1 class="permanent-title">'+esc(monthTitle(m))+'</h1><p>'+entries.length+' archived stories. Dates without verified publication metadata are labelled.</p><p><a href="/archive/">All archive years</a></p><ol class="archive-list" start="'+((n-1)*PAGE+1)+'">'+lis+'</ol><nav class="archive-nav" aria-label="Archive pages">'+pag+'</nav>'));
     }
@@ -91,4 +98,11 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
   return {writes,catalog,current:keep.length,added:catalog.total-(oldCatalog?Object.values(oldCatalog.months).reduce((n,m)=>n+m.count,0):0),stats:{total:catalog.total,current:keep.length,months:keys,pages:keys.reduce((n,m)=>n+catalog.months[m].pages,0)}};
 }
 module.exports={archiveBuild};
-if(require.main===module){const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..');const read=p=>{try{return fs.readFileSync(path.join(root,p),'utf8')}catch(e){if(e.code==='ENOENT')return null;throw e}};const result=archiveBuild({read},JSON.parse(read('data/news.json')),JSON.parse(read('data/categories.json')));if(process.argv.includes('--check')){if(result.writes.size)throw Error('Archive is not in sync: '+[...result.writes.keys()].slice(0,8).join(', '));}else{for(const [p,text] of result.writes){const target=path.join(root,p);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,text,'utf8');}}console.log('ARCHIVE_SYNC '+JSON.stringify({...result.stats,changed_files:result.writes.size}));}
+if(require.main===module){const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..');const read=p=>{try{return fs.readFileSync(path.join(root,p),'utf8')}catch(e){if(e.code==='ENOENT')return null;throw e}};
+  const opts={},importArg=process.argv.find(x=>x.startsWith('--import-existing-snapshot='));
+  if(importArg){
+    const commit=importArg.split('=')[1];if(!/^[a-f0-9]{40}$/.test(commit))throw Error('Import requires a complete existing commit SHA');
+    const saved=JSON.parse(require('node:child_process').execFileSync('git',['show',commit+':data/news.json'],{cwd:root,encoding:'utf8'}));
+    opts.legacyImport={commit,snapshotTotal:saved.archive_total,items:Object.fromEntries(saved.cities.flatMap(c=>c.items.map(i=>[i.id,{town:c.id,item:i}])))};
+  }
+  const result=archiveBuild({read},JSON.parse(read('data/news.json')),JSON.parse(read('data/categories.json')),opts);if(process.argv.includes('--check')){if(result.writes.size)throw Error('Archive is not in sync: '+[...result.writes.keys()].slice(0,8).join(', '));}else{for(const [p,text] of result.writes){const target=path.join(root,p);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,text,'utf8');}}console.log('ARCHIVE_SYNC '+JSON.stringify({...result.stats,changed_files:result.writes.size}));}

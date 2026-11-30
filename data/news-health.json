@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-11-30T19:22:03Z",
+  "status": "ok",
+  "providers": {
+    "bbc-norfolk": {
+      "status": "ok",
+      "mode": "discovery",
+      "discovered": 17,
+      "recent_candidates": 11,
+      "review_count": 8,
+      "new_count": 0,
+      "excluded_count": 2
+    },
+    "bbc-suffolk": {
+      "status": "ok",
+      "mode": "discovery",
+      "discovered": 20,
+      "recent_candidates": 10,
+      "review_count": 10,
+      "new_count": 0,
+      "excluded_count": 0
+    },
+    "ipswich-council": {
+      "status": "ok",
+      "mode": "discovery",
+      "discovered": 10,
+      "recent_candidates": 5,
+      "review_count": 5,
+      "new_count": 0,
+      "excluded_count": 0
+    },
+    "west-norfolk-council": {
+      "status": "ok",
+      "mode": "discovery",
+      "discovered": 20,
+      "recent_candidates": 2,
+      "review_count": 2,
+      "new_count": 0,
+      "excluded_count": 0
+    },
+    "norwich-council": {
+      "status": "ok",
+      "mode": "independent_facts",
+      "discovered": 12,
+      "recent_candidates": 4,
+      "review_count": 3,
+      "new_count": 0,
+      "excluded_count": 0
+    }
+  },
+  "published": [],
+  "ai_calls": 0,
+  "new_count": 0,
+  "review_count": 26,
+  "high_priority_reviews": 7,
+  "coverage_status": "review_needed"
+}

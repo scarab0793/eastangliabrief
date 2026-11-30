@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "town": "dereham",
+  "date": {
+    "month": "2026-11",
+    "sort": 1794960000000,
+    "label": "Recorded date: 18 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "id": "a20261118derehamforum",
+    "when": "18 Nov",
+    "title": "Residents invited to discuss Dereham's priorities",
+    "summary": "Breckland Council has announced a free public drop-in at Memorial Hall on 9 December, from 2pm to 7pm. Residents can discuss housing, community safety and local support with the Dereham Taskforce.",
+    "source": "Breckland Council",
+    "url": "https://www.breckland.gov.uk/article/26831/18-11-2026-Dereham-Taskforce-invites-residents-to-share-their-views-on-future-priorities",
+    "official": true,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  },
+  "legacy_import": {
+    "commit": "614fc0580a7dc9f4aec30ce5da343a1ab080b99a",
+    "verification": "Existing published snapshot preserved; not retrospectively editorially certified."
+  }
+}

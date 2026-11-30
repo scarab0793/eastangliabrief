@@ -429,10 +429,10 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
             if detail.get("content_id") and (detail["content_id"] in content_ids or history.lookup("content:"+detail["content_id"])):reasons["duplicate_content_id"]+=1;continue
             facts,reason=fact_template(detail["title"],detail["description"],detail["body"],config,detail["publisher"],city_names)
             if not facts:
-                if not find_towns(detail["title"]+" "+detail["description"]+" "+detail["body"],config):
+                if not find_towns(detail["title"]+" "+detail["description"]+" "+detail["body"],config) and not re.search(r"\b(?:Norfolk|Suffolk)\b",detail["title"]+" "+detail["description"],re.I):
                     reasons["no_local_relevance"]+=1;continue
                 reasons[reason]+=1
-                if reason not in {"excluded_topic","sensitive_or_complex"} and len(report["review_queue"])<100:report["review_queue"].append({"url":url,"source":p["id"],"published_at":iso(dt),"reason":reason})
+                if reason!="excluded_topic" and len(report["review_queue"])<100:report["review_queue"].append({"url":url,"source":p["id"],"published_at":iso(dt),"reason":reason})
                 continue
             if any(similar(detail["title"],t) for t in known) or any(similar(facts["title"],t) for t in known):
                 reasons["possible_duplicate_title"]+=1;continue

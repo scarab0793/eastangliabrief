@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+collector-out/
+collector-control/
+editorial-out/
+editorial-control/
+regional-out/
+audit-results/
+node_modules/
+.openai/
+dist/

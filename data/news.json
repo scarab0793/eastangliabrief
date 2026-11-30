@@ -75,6 +75,164 @@
       ],
       "items": [
         {
+          "id": "ac956ffceae85ff29857093d",
+          "when": "30 Nov",
+          "published_at": "2026-11-30T19:18:56Z",
+          "source_published_on": "2026-11-30",
+          "collected_at": "2026-11-30T19:18:56Z",
+          "title": "Norwich: woodland access and habitat proposals for Lion Wood",
+          "summary": "Norwich City Council has outlined proposals for access, habitat management and flood resilience at Lion Wood in Norwich. These are plans, rather than a report of completed works.",
+          "body": "The council announcement is dated 2026-11-30. Its original notice sets out the proposals and how to find further information. This briefing reports the proposed scope without treating anticipated improvements as established outcomes.",
+          "source": "Norwich City Council",
+          "url": "https://www.norwich.gov.uk/news/2026/plans-will-improve-access-biodiversity-and-flood-resilience-lion-wood",
+          "official": true,
+          "paywall": false,
+          "category": "environment",
+          "categories": [
+            "environment"
+          ],
+          "category_classification": "independent_facts_v1",
+          "sources": [
+            {
+              "label": "Norwich City Council — original announcement",
+              "url": "https://www.norwich.gov.uk/news/2026/plans-will-improve-access-biodiversity-and-flood-resilience-lion-wood"
+            }
+          ],
+          "attribution": "Independent factual briefing. The original text and photographs are not reproduced.",
+          "collector": {
+            "provider_id": "norwich-council",
+            "method": "regional_verified_fact_v1",
+            "topic": "woodland access and habitat management",
+            "source_checked_at": "2026-11-30T19:18:56Z"
+          },
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-regional-facts-1",
+            "verified_at": "2026-11-30T19:18:56Z",
+            "evidence_sha256": "c4aa410c7ea65cd6d24887d6726d87f8a0571c98c58fc1783768177e88209347",
+            "checks": [
+              "reviewed_endpoint",
+              "original_identity",
+              "original_publication_date",
+              "headline_and_lead",
+              "explicit_place",
+              "proposal_not_outcome",
+              "independent_prose",
+              "content_policy"
+            ]
+          }
+        },
+        {
+          "when": "30 Nov",
+          "published_at": "2026-11-30T19:17:08Z",
+          "collected_at": "2026-11-30T19:17:08Z",
+          "source": "BBC News; Broadland Radio",
+          "official": false,
+          "paywall": false,
+          "category": "politics",
+          "categories": [
+            "politics"
+          ],
+          "category_classification": "manual_source_review",
+          "coverage": {
+            "scope": "county",
+            "counties": [
+              "norfolk"
+            ]
+          },
+          "story_group": "norfolk-council-leadership-2026",
+          "sources": [
+            {
+              "label": "BBC News — leadership vote, response and background",
+              "url": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo"
+            },
+            {
+              "label": "Broadland Radio — leadership vote and next steps",
+              "url": "https://www.broadlandradio.co.uk/news/broadland-news/reform-removes-norfolk-council-group-leader/"
+            },
+            {
+              "label": "Eastern Daily Press — related reaction report; subscription may be required",
+              "url": "https://www.edp24.co.uk/news/26773446.reaction-norfolk-county-council-leader-resigns/"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "verified_at": "2026-11-30T19:17:08Z",
+            "method": "original_source_review",
+            "evidence_sha256": "1a62bef999c8c680d98239b6d805024bdeb6ac5695fb0a963b744d595b6af3f0",
+            "checks": [
+              "original_sources_read",
+              "public_office_and_group_distinguished",
+              "allegations_attributed",
+              "suspension_not_guilt",
+              "independent_english_prose",
+              "no_quotes_or_source_photos"
+            ]
+          },
+          "id": "af2b17d106e71169152e0b0e",
+          "url": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo",
+          "title": "Norfolk council leader plans to leave after losing Reform group vote",
+          "summary": "David Bick intends to leave the leadership of Norfolk County Council at its 8 December meeting after his Reform group voted against him. Robin Hunter-Clarke is the interim group leader; this is distinct from taking over the council leadership.",
+          "body": "The group held its confidence vote on Sunday 29 November. Bick remains council leader pending his planned departure and says he will continue as a councillor.\n\nThe decision followed Friday’s suspension of chief executive Dennis Bacon and the announcement of a formal investigation. The authority has not disclosed the reason for the suspension, which does not establish wrongdoing.\n\nOpposition councillors have questioned the administration’s stability and accountability. Liberal Democrat leader Brian Watkins raised concerns about the council’s reputation, while Conservative leader Kay Mason Billig sought clarity over continuity of services.\n\nThis briefing covers the leadership change and reactions reported by the BBC and Broadland Radio. The linked EDP report offers further reaction. The separate background briefing explains the appointment controversy.",
+          "related_articles": [
+            "af32b67baa429629002b0514"
+          ]
+        },
+        {
+          "when": "30 Nov",
+          "published_at": "2026-11-30T19:17:08Z",
+          "collected_at": "2026-11-30T19:17:08Z",
+          "source": "BBC News; Broadland Radio",
+          "official": false,
+          "paywall": false,
+          "category": "politics",
+          "categories": [
+            "politics"
+          ],
+          "category_classification": "manual_source_review",
+          "coverage": {
+            "scope": "county",
+            "counties": [
+              "norfolk"
+            ]
+          },
+          "story_group": "norfolk-council-leadership-2026",
+          "sources": [
+            {
+              "label": "BBC News — leadership vote, response and background",
+              "url": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo"
+            },
+            {
+              "label": "Broadland Radio — leadership vote and next steps",
+              "url": "https://www.broadlandradio.co.uk/news/broadland-news/reform-removes-norfolk-council-group-leader/"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "verified_at": "2026-11-30T19:17:08Z",
+            "method": "original_source_review",
+            "evidence_sha256": "1a62bef999c8c680d98239b6d805024bdeb6ac5695fb0a963b744d595b6af3f0",
+            "checks": [
+              "original_sources_read",
+              "public_office_and_group_distinguished",
+              "allegations_attributed",
+              "suspension_not_guilt",
+              "independent_english_prose",
+              "no_quotes_or_source_photos"
+            ]
+          },
+          "id": "af32b67baa429629002b0514",
+          "url": "https://www.broadlandradio.co.uk/news/broadland-news/reform-removes-norfolk-council-group-leader/",
+          "title": "Background: the appointment dispute behind Norfolk’s leadership crisis",
+          "summary": "Dennis Bacon’s recruitment had faced scrutiny before his suspension on 27 November. David Bick chaired the appointment panel; earlier reporting questioned the selection process and a meal at a hotel operated by Bacon.",
+          "body": "Bacon began the chief executive role on 7 September, with an annual salary reported as £215,000. The BBC reported criticism of the recruitment process, including the length of his interview.\n\nA separate issue concerned a £50 meal received by Bick before the vacancy was advertised. Bick said the dinner involved local businesses and that he could not remember meeting Bacon there. These reported circumstances do not establish misconduct.\n\nThe council announced a formal investigation when Bacon was suspended. It did not state the reason. No finding of wrongdoing is reported in these sources. The Reform group’s subsequent confidence vote and Bick’s planned departure are covered in the linked update.",
+          "related_articles": [
+            "af2b17d106e71169152e0b0e"
+          ]
+        },
+        {
           "id": "g305f7e4f907db5067c0d561",
           "when": "30 Nov",
           "published_at": "2026-11-30T11:10:48Z",
@@ -3364,12 +3522,24 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-11-30T13:22:38Z",
+  "collector_last_publication": "2026-11-30T19:18:56Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 72,
+  "archive_total": 75,
   "archive_limit": 300,
   "archive_dates": {
+    "ac956ffceae85ff29857093d": {
+      "label": "2026-11-30",
+      "sort": 1796066336000
+    },
+    "af2b17d106e71169152e0b0e": {
+      "label": "2026-11-30",
+      "sort": 1796066228000
+    },
+    "af32b67baa429629002b0514": {
+      "label": "2026-11-30",
+      "sort": 1796066228000
+    },
     "g305f7e4f907db5067c0d561": {
       "label": "2026-11-30",
       "sort": 1796037048000
@@ -3398,9 +3568,41 @@
       "label": "Recorded date: 27 Nov 2026 (unverified)",
       "sort": 1795737600000
     },
+    "a3738333b312p362z2t3825nov": {
+      "label": "Recorded date: 25 Nov 2026 (unverified)",
+      "sort": 1795564800000
+    },
     "a1qy07je86yuly": {
       "label": "Recorded date: 24 Nov 2026 (unverified)",
       "sort": 1795478400000
+    },
+    "a2s2x373724nov": {
+      "label": "Recorded date: 24 Nov 2026 (unverified)",
+      "sort": 1795478400000
+    },
+    "a2w2p3a2t362w2x303020nov": {
+      "label": "Recorded date: 20 Nov 2026 (unverified)",
+      "sort": 1795132800000
+    },
+    "a20261118derehamforum": {
+      "label": "Recorded date: 18 Nov 2026 (unverified)",
+      "sort": 1794960000000
+    },
+    "a37392s2q39363d17nov": {
+      "label": "Recorded date: 17 Nov 2026 (unverified)",
+      "sort": 1794873600000
+    },
+    "a322t3b312p362z2t3812nov": {
+      "label": "Recorded date: 12 Nov 2026 (unverified)",
+      "sort": 1794441600000
+    },
+    "a20261110swaffhamheritage": {
+      "label": "Recorded date: 10 Nov 2026 (unverified)",
+      "sort": 1794268800000
+    },
+    "a20261109derehamheritage": {
+      "label": "Recorded date: 9 Nov 2026 (unverified)",
+      "sort": 1794182400000
     },
     "a14uazewvcxvea": {
       "label": "Recorded date: 5 Nov 2026 (unverified)",
@@ -3522,6 +3724,10 @@
       "label": "Recorded date: 2 Nov 2026 (unverified)",
       "sort": 1793577600000
     },
+    "a3b3d3133322s2w2p3124nov": {
+      "label": "Recorded date: 1 Nov 2026 (unverified)",
+      "sort": 1793491200000
+    },
     "a10sh4qi1is48ds": {
       "label": "Recorded date: 31 Oct 2026 (unverified)",
       "sort": 1793404800000
@@ -3553,6 +3759,10 @@
     "ax3pef51g96e6v": {
       "label": "Recorded date: 28 Oct 2026 (unverified)",
       "sort": 1793145600000
+    },
+    "a2r3633312t3626oct": {
+      "label": "Recorded date: 26 Oct 2026 (unverified)",
+      "sort": 1792972800000
     },
     "aepv6ri1ioi9t6": {
       "label": "Recorded date: 22 Oct 2026 (unverified)",
@@ -3617,46 +3827,6 @@
     "am5k7d61eafmhe": {
       "label": "Publication date not recorded",
       "sort": 0
-    },
-    "a2r3633312t3626oct": {
-      "label": "Recorded date: 26 Oct 2026 (unverified)",
-      "sort": 1792972800000
-    },
-    "a20261118derehamforum": {
-      "label": "Recorded date: 18 Nov 2026 (unverified)",
-      "sort": 1794960000000
-    },
-    "a20261109derehamheritage": {
-      "label": "Recorded date: 9 Nov 2026 (unverified)",
-      "sort": 1794182400000
-    },
-    "a20261110swaffhamheritage": {
-      "label": "Recorded date: 10 Nov 2026 (unverified)",
-      "sort": 1794268800000
-    },
-    "a2s2x373724nov": {
-      "label": "Recorded date: 24 Nov 2026 (unverified)",
-      "sort": 1795478400000
-    },
-    "a3b3d3133322s2w2p3124nov": {
-      "label": "Recorded date: 1 Nov 2026 (unverified)",
-      "sort": 1793491200000
-    },
-    "a322t3b312p362z2t3812nov": {
-      "label": "Recorded date: 12 Nov 2026 (unverified)",
-      "sort": 1794441600000
-    },
-    "a2w2p3a2t362w2x303020nov": {
-      "label": "Recorded date: 20 Nov 2026 (unverified)",
-      "sort": 1795132800000
-    },
-    "a37392s2q39363d17nov": {
-      "label": "Recorded date: 17 Nov 2026 (unverified)",
-      "sort": 1794873600000
-    },
-    "a3738333b312p362z2t3825nov": {
-      "label": "Recorded date: 25 Nov 2026 (unverified)",
-      "sort": 1795564800000
     }
   }
 }

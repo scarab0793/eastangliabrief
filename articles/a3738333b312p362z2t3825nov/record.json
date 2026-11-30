@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "town": "stowmarket",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795564800000,
+    "label": "Recorded date: 25 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "id": "a3738333b312p362z2t3825nov",
+    "when": "25 Nov",
+    "title": "Further community grants planned near Gateway 14",
+    "summary": "More than £60,000 has already been allocated across 15 projects. Another £30,000 is planned, with applications due to open on 14 December.",
+    "source": "Mid Suffolk District Council",
+    "url": "https://www.midsuffolk.gov.uk/w/-90k-boost-for-local-community-projects-from-gateway-14",
+    "official": true,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  },
+  "legacy_import": {
+    "commit": "614fc0580a7dc9f4aec30ce5da343a1ab080b99a",
+    "verification": "Existing published snapshot preserved; not retrospectively editorially certified."
+  }
+}

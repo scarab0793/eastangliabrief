@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "town": "dereham",
+  "date": {
+    "month": "2026-11",
+    "sort": 1794182400000,
+    "label": "Recorded date: 9 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "id": "a20261109derehamheritage",
+    "when": "9 Nov",
+    "title": "Dereham heritage scheme proposed at £615,000",
+    "summary": "Breckland Council has backed proposals to restore the Orion Cinema and improve historic buildings. The council has agreed to contribute £100,000, but the wider programme depends on external funding.",
+    "source": "Breckland Council",
+    "url": "https://www.breckland.gov.uk/article/26798/09-11-2026-615-000-regeneration-programme-proposed-to-unlock-major-investment-for-Dereham",
+    "official": true,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  },
+  "legacy_import": {
+    "commit": "614fc0580a7dc9f4aec30ce5da343a1ab080b99a",
+    "verification": "Existing published snapshot preserved; not retrospectively editorially certified."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "town": "wymondham",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793491200000,
+    "label": "Recorded date: 1 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "id": "a3b3d3133322s2w2p3124nov",
+    "when": "1 Nov",
+    "title": "Wynterfest returns to Wymondham on 6 December",
+    "summary": "The town centre festival is scheduled for 6 December, from 11am to 4.30pm, with music, stalls and local businesses taking part.",
+    "source": "Wymondham Magazine",
+    "url": "https://www.wymondhammagazine.co.uk/news/essential-xmas-dates-2026",
+    "official": false,
+    "paywall": false,
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1",
+    "sources": [
+      {
+        "label": "South Norfolk Council announcement",
+        "url": "https://www.southnorfolkandbroadland.gov.uk/news/south-norfolk-gets-set-for-a-love-local-christmas"
+      }
+    ]
+  },
+  "legacy_import": {
+    "commit": "614fc0580a7dc9f4aec30ce5da343a1ab080b99a",
+    "verification": "Existing published snapshot preserved; not retrospectively editorially certified."
+  }
+}

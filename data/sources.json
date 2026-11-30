@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "edition": "2026-11-30-r6",
+  "edition": "2026-11-30-r7",
   "scope": "Norfolk and Suffolk; 28 active town routes.",
   "policy": {
     "news_collection_enabled": true,
@@ -276,19 +276,22 @@
           "kind": "rss",
           "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
           "documentation_url": "https://www.bbc.co.uk/usingthebbc/terms/",
-          "permission": "permission_required",
-          "scope": "Regional news",
-          "status": "unverified",
-          "terms_url": "https://www.bbc.co.uk/usingthebbc/terms/",
-          "reviewed_on": null,
-          "news_enabled": false
+          "permission": "discovery_metadata_only",
+          "scope": "No original headlines, article text, feed descriptions or photos are republished. Metadata review queue only, except separately verified original factual templates where enabled.",
+          "status": "live_checked",
+          "terms_url": "https://www.bbc.co.uk/news/10628494",
+          "reviewed_on": "2026-11-30",
+          "news_enabled": false,
+          "regional_discovery_enabled": true
         }
       ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
-        "min_interval_minutes": 60
+        "min_interval_minutes": 60,
+        "regional_discovery_enabled": true,
+        "independent_facts_enabled": false
       },
       "review": {
         "status": "identity_confirmed",
@@ -357,19 +360,22 @@
           "kind": "rss",
           "url": "https://feeds.bbci.co.uk/news/england/suffolk/rss.xml",
           "documentation_url": "https://www.bbc.co.uk/usingthebbc/terms/",
-          "permission": "permission_required",
-          "scope": "Regional news",
-          "status": "unverified",
-          "terms_url": "https://www.bbc.co.uk/usingthebbc/terms/",
-          "reviewed_on": null,
-          "news_enabled": false
+          "permission": "discovery_metadata_only",
+          "scope": "No original headlines, article text, feed descriptions or photos are republished. Metadata review queue only, except separately verified original factual templates where enabled.",
+          "status": "live_checked",
+          "terms_url": "https://www.bbc.co.uk/news/10628494",
+          "reviewed_on": "2026-11-30",
+          "news_enabled": false,
+          "regional_discovery_enabled": true
         }
       ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
-        "min_interval_minutes": 60
+        "min_interval_minutes": 60,
+        "regional_discovery_enabled": true,
+        "independent_facts_enabled": false
       },
       "review": {
         "status": "identity_confirmed",
@@ -2463,16 +2469,31 @@
       },
       "terms": {
         "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "url": "https://www.norwich.gov.uk/disclaimer",
+        "checked_on": "2026-11-30",
+        "note": "Public newsroom and original notices reviewed on 2026-11-30. Original factual reporting only: no article text, photos, quotes, feed descriptions or source headline republication. Not an open-content licence. Automatic output requires an explicitly supported proposal in the original headline and early paragraphs; all other topics need editorial review. Respect robots and recheck access each run."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "html",
+          "url": "https://www.norwich.gov.uk/news",
+          "documentation_url": "https://www.norwich.gov.uk/news",
+          "news_enabled": false,
+          "regional_discovery_enabled": true,
+          "permission": "independent_factual_reporting",
+          "scope": "No original headlines, article text, feed descriptions or photos are republished. Metadata review queue only, except separately verified original factual templates where enabled.",
+          "status": "live_checked",
+          "terms_url": "https://www.norwich.gov.uk/disclaimer",
+          "reviewed_on": "2026-11-30"
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
-        "min_interval_minutes": 60
+        "min_interval_minutes": 60,
+        "regional_discovery_enabled": true,
+        "independent_facts_enabled": true
       },
       "review": {
         "status": "page_reviewed",
@@ -2576,19 +2597,22 @@
           "kind": "rss",
           "url": "https://www.west-norfolk.gov.uk/rss/news",
           "documentation_url": "https://www.west-norfolk.gov.uk/newsroom",
-          "permission": "review_required",
-          "scope": "Advertised feed; content, licence and freshness not yet verified",
-          "status": "discovered_unverified",
-          "terms_url": null,
-          "reviewed_on": null,
-          "news_enabled": false
+          "permission": "discovery_metadata_only",
+          "scope": "No original headlines, article text, feed descriptions or photos are republished. Metadata review queue only, except separately verified original factual templates where enabled.",
+          "status": "live_checked",
+          "terms_url": "https://www.west-norfolk.gov.uk/disclaimer",
+          "reviewed_on": "2026-11-30",
+          "news_enabled": false,
+          "regional_discovery_enabled": true
         }
       ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
-        "min_interval_minutes": 60
+        "min_interval_minutes": 60,
+        "regional_discovery_enabled": true,
+        "independent_facts_enabled": false
       },
       "review": {
         "status": "page_reviewed",
@@ -2857,19 +2881,22 @@
           "kind": "rss",
           "url": "https://www.ipswich.gov.uk/news/4171/feed.rss",
           "documentation_url": "https://www.ipswich.gov.uk/ipswich-newsroom",
-          "permission": "review_required",
-          "scope": "Advertised feed; content, licence and freshness not yet verified",
-          "status": "discovered_unverified",
-          "terms_url": null,
-          "reviewed_on": null,
-          "news_enabled": false
+          "permission": "discovery_metadata_only",
+          "scope": "No original headlines, article text, feed descriptions or photos are republished. Metadata review queue only, except separately verified original factual templates where enabled.",
+          "status": "live_checked",
+          "terms_url": "https://www.ipswich.gov.uk/terms-and-disclaimer",
+          "reviewed_on": "2026-11-30",
+          "news_enabled": false,
+          "regional_discovery_enabled": true
         }
       ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
-        "min_interval_minutes": 60
+        "min_interval_minutes": 60,
+        "regional_discovery_enabled": true,
+        "independent_facts_enabled": false
       },
       "review": {
         "status": "page_reviewed",

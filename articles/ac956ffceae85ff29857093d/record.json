@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1796066336000,
+    "label": "2026-11-30",
+    "verified": true
+  },
+  "item": {
+    "id": "ac956ffceae85ff29857093d",
+    "when": "30 Nov",
+    "published_at": "2026-11-30T19:18:56Z",
+    "source_published_on": "2026-11-30",
+    "collected_at": "2026-11-30T19:18:56Z",
+    "title": "Norwich: woodland access and habitat proposals for Lion Wood",
+    "summary": "Norwich City Council has outlined proposals for access, habitat management and flood resilience at Lion Wood in Norwich. These are plans, rather than a report of completed works.",
+    "body": "The council announcement is dated 2026-11-30. Its original notice sets out the proposals and how to find further information. This briefing reports the proposed scope without treating anticipated improvements as established outcomes.",
+    "source": "Norwich City Council",
+    "url": "https://www.norwich.gov.uk/news/2026/plans-will-improve-access-biodiversity-and-flood-resilience-lion-wood",
+    "official": true,
+    "paywall": false,
+    "category": "environment",
+    "categories": [
+      "environment"
+    ],
+    "category_classification": "independent_facts_v1",
+    "sources": [
+      {
+        "label": "Norwich City Council — original announcement",
+        "url": "https://www.norwich.gov.uk/news/2026/plans-will-improve-access-biodiversity-and-flood-resilience-lion-wood"
+      }
+    ],
+    "attribution": "Independent factual briefing. The original text and photographs are not reproduced.",
+    "collector": {
+      "provider_id": "norwich-council",
+      "method": "regional_verified_fact_v1",
+      "topic": "woodland access and habitat management",
+      "source_checked_at": "2026-11-30T19:18:56Z"
+    },
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-regional-facts-1",
+      "verified_at": "2026-11-30T19:18:56Z",
+      "evidence_sha256": "c4aa410c7ea65cd6d24887d6726d87f8a0571c98c58fc1783768177e88209347",
+      "checks": [
+        "reviewed_endpoint",
+        "original_identity",
+        "original_publication_date",
+        "headline_and_lead",
+        "explicit_place",
+        "proposal_not_outcome",
+        "independent_prose",
+        "content_policy"
+      ]
+    }
+  }
+}

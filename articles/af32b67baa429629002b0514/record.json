@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1796066228000,
+    "label": "2026-11-30",
+    "verified": true
+  },
+  "item": {
+    "when": "30 Nov",
+    "published_at": "2026-11-30T19:17:08Z",
+    "collected_at": "2026-11-30T19:17:08Z",
+    "source": "BBC News; Broadland Radio",
+    "official": false,
+    "paywall": false,
+    "category": "politics",
+    "categories": [
+      "politics"
+    ],
+    "category_classification": "manual_source_review",
+    "coverage": {
+      "scope": "county",
+      "counties": [
+        "norfolk"
+      ]
+    },
+    "story_group": "norfolk-council-leadership-2026",
+    "sources": [
+      {
+        "label": "BBC News — leadership vote, response and background",
+        "url": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo"
+      },
+      {
+        "label": "Broadland Radio — leadership vote and next steps",
+        "url": "https://www.broadlandradio.co.uk/news/broadland-news/reform-removes-norfolk-council-group-leader/"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "verified_at": "2026-11-30T19:17:08Z",
+      "method": "original_source_review",
+      "evidence_sha256": "1a62bef999c8c680d98239b6d805024bdeb6ac5695fb0a963b744d595b6af3f0",
+      "checks": [
+        "original_sources_read",
+        "public_office_and_group_distinguished",
+        "allegations_attributed",
+        "suspension_not_guilt",
+        "independent_english_prose",
+        "no_quotes_or_source_photos"
+      ]
+    },
+    "id": "af32b67baa429629002b0514",
+    "url": "https://www.broadlandradio.co.uk/news/broadland-news/reform-removes-norfolk-council-group-leader/",
+    "title": "Background: the appointment dispute behind Norfolk’s leadership crisis",
+    "summary": "Dennis Bacon’s recruitment had faced scrutiny before his suspension on 27 November. David Bick chaired the appointment panel; earlier reporting questioned the selection process and a meal at a hotel operated by Bacon.",
+    "body": "Bacon began the chief executive role on 7 September, with an annual salary reported as £215,000. The BBC reported criticism of the recruitment process, including the length of his interview.\n\nA separate issue concerned a £50 meal received by Bick before the vacancy was advertised. Bick said the dinner involved local businesses and that he could not remember meeting Bacon there. These reported circumstances do not establish misconduct.\n\nThe council announced a formal investigation when Bacon was suspended. It did not state the reason. No finding of wrongdoing is reported in these sources. The Reform group’s subsequent confidence vote and Bick’s planned departure are covered in the linked update.",
+    "related_articles": [
+      "af2b17d106e71169152e0b0e"
+    ]
+  }
+}

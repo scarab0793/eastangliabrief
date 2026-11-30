@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "lookback_days": 7,
+  "max_new_per_run": 12,
+  "providers": [
+    {
+      "id": "bbc-norfolk",
+      "publisher": "BBC News",
+      "kind": "rss",
+      "endpoint": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
+      "endpoint_host": "feeds.bbci.co.uk",
+      "article_host": "www.bbc.co.uk",
+      "article_path": "/news/(?:articles|videos)/[a-z0-9]+",
+      "county": "norfolk",
+      "mode": "discovery",
+      "reviewed_on": "2026-11-30",
+      "terms_url": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "bbc-suffolk",
+      "publisher": "BBC News",
+      "kind": "rss",
+      "endpoint": "https://feeds.bbci.co.uk/news/england/suffolk/rss.xml",
+      "endpoint_host": "feeds.bbci.co.uk",
+      "article_host": "www.bbc.co.uk",
+      "article_path": "/news/(?:articles|videos)/[a-z0-9]+",
+      "county": "suffolk",
+      "mode": "discovery",
+      "reviewed_on": "2026-11-30",
+      "terms_url": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "ipswich-council",
+      "publisher": "Ipswich Borough Council",
+      "kind": "rss",
+      "endpoint": "https://www.ipswich.gov.uk/news/4171/feed.rss",
+      "endpoint_host": "www.ipswich.gov.uk",
+      "article_host": "www.ipswich.gov.uk",
+      "article_path": "/ipswich-newsroom/20[0-9]{2}/[a-z0-9-]+",
+      "county": "suffolk",
+      "mode": "discovery",
+      "reviewed_on": "2026-11-30",
+      "terms_url": "https://www.ipswich.gov.uk/terms-and-disclaimer"
+    },
+    {
+      "id": "west-norfolk-council",
+      "publisher": "Borough Council of King's Lynn & West Norfolk",
+      "kind": "rss",
+      "endpoint": "https://www.west-norfolk.gov.uk/rss/news",
+      "endpoint_host": "www.west-norfolk.gov.uk",
+      "article_host": "www.west-norfolk.gov.uk",
+      "article_path": "/news/article/[0-9]+/[a-z0-9_-]+",
+      "county": "norfolk",
+      "mode": "discovery",
+      "reviewed_on": "2026-11-30",
+      "terms_url": "https://www.west-norfolk.gov.uk/disclaimer"
+    },
+    {
+      "id": "norwich-council",
+      "publisher": "Norwich City Council",
+      "kind": "html",
+      "endpoint": "https://www.norwich.gov.uk/news",
+      "endpoint_host": "www.norwich.gov.uk",
+      "article_host": "www.norwich.gov.uk",
+      "article_path": "/news/20[0-9]{2}/[a-z0-9-]+",
+      "county": "norfolk",
+      "mode": "independent_facts",
+      "towns": ["norwich"],
+      "max_articles": 12,
+      "reviewed_on": "2026-11-30",
+      "terms_url": "https://www.norwich.gov.uk/disclaimer",
+      "facts_review": "Public newsroom and original notices reviewed on 2026-11-30. Original factual reporting only: no article text, photos, quotes, feed descriptions or source headline republication. Not an open-content licence. Automatic output requires an explicitly supported proposal in the original headline and early paragraphs; all other topics need editorial review. Respect robots and recheck access each run."
+    }
+  ]
+}

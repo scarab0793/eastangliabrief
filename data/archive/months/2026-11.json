@@ -2,6 +2,29 @@
   "month": "2026-11",
   "entries": [
     {
+      "id": "ac956ffceae85ff29857093d",
+      "town": "norwich",
+      "title": "Norwich: woodland access and habitat proposals for Lion Wood",
+      "label": "2026-11-30",
+      "sort": 1796066336000
+    },
+    {
+      "id": "af2b17d106e71169152e0b0e",
+      "town": "norwich",
+      "title": "Norfolk council leader plans to leave after losing Reform group vote",
+      "label": "2026-11-30",
+      "sort": 1796066228000,
+      "county": "norfolk"
+    },
+    {
+      "id": "af32b67baa429629002b0514",
+      "town": "norwich",
+      "title": "Background: the appointment dispute behind Norfolk’s leadership crisis",
+      "label": "2026-11-30",
+      "sort": 1796066228000,
+      "county": "norfolk"
+    },
+    {
       "id": "g305f7e4f907db5067c0d561",
       "town": "norwich",
       "title": "Norwich: £600,000 pollution fine for Anglian Water",
@@ -51,11 +74,67 @@
       "sort": 1795737600000
     },
     {
+      "id": "a3738333b312p362z2t3825nov",
+      "town": "stowmarket",
+      "title": "Further community grants planned near Gateway 14",
+      "label": "Recorded date: 25 Nov 2026 (unverified)",
+      "sort": 1795564800000
+    },
+    {
       "id": "a1qy07je86yuly",
       "town": "kings-lynn",
       "title": "First Bus takes ownership of West Norfolk operator Lynx",
       "label": "Recorded date: 24 Nov 2026 (unverified)",
       "sort": 1795478400000
+    },
+    {
+      "id": "a2s2x373724nov",
+      "town": "diss",
+      "title": "Diss prepares for December Christmas celebrations",
+      "label": "Recorded date: 24 Nov 2026 (unverified)",
+      "sort": 1795478400000
+    },
+    {
+      "id": "a2w2p3a2t362w2x303020nov",
+      "town": "haverhill",
+      "title": "Thousands of bulbs planted at St Mary's churchyard",
+      "label": "Recorded date: 20 Nov 2026 (unverified)",
+      "sort": 1795132800000
+    },
+    {
+      "id": "a20261118derehamforum",
+      "town": "dereham",
+      "title": "Residents invited to discuss Dereham's priorities",
+      "label": "Recorded date: 18 Nov 2026 (unverified)",
+      "sort": 1794960000000
+    },
+    {
+      "id": "a37392s2q39363d17nov",
+      "town": "sudbury",
+      "title": "Belle Vue Park improvements due to begin in December",
+      "label": "Recorded date: 17 Nov 2026 (unverified)",
+      "sort": 1794873600000
+    },
+    {
+      "id": "a322t3b312p362z2t3812nov",
+      "town": "newmarket",
+      "title": "Council announced free parking for November Christmas event",
+      "label": "Recorded date: 12 Nov 2026 (unverified)",
+      "sort": 1794441600000
+    },
+    {
+      "id": "a20261110swaffhamheritage",
+      "town": "swaffham",
+      "title": "Historic Swaffham shopfront repairs scheduled",
+      "label": "Recorded date: 10 Nov 2026 (unverified)",
+      "sort": 1794268800000
+    },
+    {
+      "id": "a20261109derehamheritage",
+      "town": "dereham",
+      "title": "Dereham heritage scheme proposed at £615,000",
+      "label": "Recorded date: 9 Nov 2026 (unverified)",
+      "sort": 1794182400000
     },
     {
       "id": "a14uazewvcxvea",
@@ -266,6 +345,13 @@
       "title": "West Norfolk welcomes four new honorary aldermen",
       "label": "Recorded date: 2 Nov 2026 (unverified)",
       "sort": 1793577600000
+    },
+    {
+      "id": "a3b3d3133322s2w2p3124nov",
+      "town": "wymondham",
+      "title": "Wynterfest returns to Wymondham on 6 December",
+      "label": "Recorded date: 1 Nov 2026 (unverified)",
+      "sort": 1793491200000
     }
   ]
 }
