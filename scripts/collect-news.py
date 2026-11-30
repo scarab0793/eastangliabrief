@@ -211,20 +211,29 @@ def get_topic(text):
     return found[0] if len(found)==1 else None
 
 def corporate_environmental_fine(title,body,publisher,config,city_names):
+    # Only a completed corporate fine reported by the regulator itself. No
+    # personal names, individual allegations, appeal predictions or copied text.
     if publisher.lower()!="environment agency":return None
-    match=re.fullmatch(r"(Anglian Water(?: Services(?: Ltd| Limited)?)?) (?:has been )?fined (£[\d,]+) for (?:[A-Za-z -]{0,45} )?pollution",normal(title).strip(),re.I)
+    match=re.fullmatch(r"(Anglian Water(?: Services(?: Ltd| Limited)?)?|Essex (?:and|&) Suffolk Water) (?:has been )?fined (£[\d,]+) for (?:[A-Za-z -]{0,60} )?pollution",normal(title).strip(),re.I)
     if not match:return None
     company,amount=match.groups()
-    lead=normal(body)[:1600]
+    lead=normal(body)[:2400]
     if not re.search(re.escape(company)+r"\s+(?:has been|was)\s+fined\s+"+re.escape(amount)+r"(?![\d,])",lead,re.I):return None
-    if re.search(r"\b(?:appeal(?:ed|s|ing)?|alleged|pending|child|children|sexual|fatal|human death|injur\w*)\b",lead,re.I):return None
-    if not re.search(r"\b(?:pollution|sewage|discharge)\b",lead,re.I):return None
-    towns=find_towns(lead,config)
+    if re.search(r"\b(?:appeal(?:ed|s|ing)?|alleged|pending|sexual|fatal|human death|injur\w*)\b",lead,re.I):return None
+    towns=set()
+    # An incident-location sentence must connect the local place to water
+    # pollution. Court location and unrelated past incidents are not evidence.
+    for sentence in re.split(r"(?<=[.!?])\s+",lead):
+        if not re.search(r"\b(?:pollution|sewage|discharge|river|waterway)\b",sentence,re.I):continue
+        if not re.search(r"\b(?:fined|poured?|pour|pollut\w*|discharg\w*|died|killed|spill\w*|overflow\w*)\b",sentence,re.I):continue
+        if re.search(r"\b(?:court|magistrate\w*|hearing|prosecut\w*|previous|earlier|elsewhere)\b",sentence,re.I):continue
+        for town,aliases in config["regions"].items():
+            if any(re.search(r"\b(?:in|near|outside|on the outskirts of|close to|at)\s+(?:the\s+)?"+re.escape(normal(alias))+r"(?!\w)",sentence,re.I) for alias in aliases):
+                towns.add(town)
     if len(towns)!=1:return None
-    town=towns[0]
-    if not any(re.search(r"\b(?:in|near|outside|on the outskirts of|close to)\s+(?:the\s+)?"+re.escape(normal(alias))+r"(?!\w)",lead,re.I) for alias in config["regions"][town]):return None
+    town=next(iter(towns))
     name=city_names[town]
-    return {"town":town,"title":f"{name}: {amount} pollution fine for Anglian Water","summary":f"The Environment Agency reports that Anglian Water has been fined {amount} over water pollution in the {name} area.","category":"environment","event":"corporate_environmental_fine","topic":"water pollution"}
+    return {"town":town,"title":f"{name}: {amount} pollution fine for {company}","summary":f"The Environment Agency reports that {company} has been fined {amount} over water pollution in the {name} area.","category":"environment","event":"corporate_environmental_fine","topic":"water pollution"}
 
 def fact_template(title,description,body,config,publisher,city_names):
     # Locality, event and subject must coexist in a single short factual clause
@@ -450,9 +459,9 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
     return result,report
 
 def verify_live_control(net,p,config,registry,old):
-    # A known real historical release proves the search and content adapters
+    # A known real official release proves the search and content adapters
     # return actual documents. Never pass this control to the publisher.
-    path="/government/news/674-million-ipswich-tidal-flood-barrier-officially-opened"
+    path="/government/news/anglian-water-fined-600000-for-norfolk-pollution"
     url="https://www.gov.uk"+path
     query=urlencode({"filter_link":path,"filter_content_store_document_type":["news_story","press_release"],"count":1,"fields":["link","title","content_store_document_type"]},doseq=True)
     response=net.json(p["endpoint"]+"?"+query)
@@ -464,10 +473,10 @@ def verify_live_control(net,p,config,registry,old):
     net.article(url)
     dt=parse_date(detail["date"])
     facts,why=fact_template(detail["title"],detail["description"],detail["body"],config,detail["publisher"],{x["id"]:x["name"] for x in old["cities"]})
-    if not facts or facts["town"]!="ipswich":raise CollectorError("live control: locality/template mismatch "+str(why))
+    if not facts or facts["town"]!="norwich":raise CollectorError("live control: locality/template mismatch "+str(why))
     item=new_item(facts,detail,p,dt,dt+timedelta(minutes=1))
     validate_new(item,dt,dt+timedelta(minutes=1),p,config)
-    return {"status":"ok","url":url,"first_published_at":detail["date"],"town":facts["town"],"category":facts["category"],"publication":"historical test only; never published"}
+    return {"status":"ok","url":url,"first_published_at":detail["date"],"town":facts["town"],"category":facts["category"],"publication":"independent test only; never published"}
     
 def main():
     ap=argparse.ArgumentParser()
