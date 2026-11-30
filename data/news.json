@@ -1,6 +1,6 @@
 {
-  "updated": "Sunday 29 November 2026",
-  "note": "Independent local news coverage based on verified sources.",
+  "updated": "Monday 30 November 2026",
+  "note": "Independent local news coverage based on verified sources. Automatically collected official notices are brief, attributed summaries; read the original release for full details.",
   "cities": [
     {
       "id": "norwich",
@@ -74,6 +74,39 @@
         }
       ],
       "items": [
+        {
+          "id": "g305f7e4f907db5067c0d561",
+          "when": "30 Nov",
+          "published_at": "2026-11-30T11:10:48Z",
+          "collected_at": "2026-11-30T13:22:38Z",
+          "title": "Norwich: £600,000 pollution fine for Anglian Water",
+          "summary": "The Environment Agency reports that Anglian Water has been fined £600,000 over water pollution in the Norwich area.",
+          "body": "The official notice was first published on 30 Nov 2026. For the full announcement, its scope and any conditions, follow the original source below.",
+          "source": "Environment Agency (GOV.UK)",
+          "url": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution",
+          "official": true,
+          "paywall": false,
+          "category": "environment",
+          "sources": [
+            {
+              "label": "Original official release — Environment Agency (GOV.UK)",
+              "url": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution"
+            },
+            {
+              "label": "Open Government Licence v3.0",
+              "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+            }
+          ],
+          "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+          "collector": {
+            "provider_id": "govuk-news",
+            "content_id": "f4f28943-5be2-4981-9140-472c7d7e2e7d",
+            "method": "verified_fact_template_v1",
+            "event": "corporate_environmental_fine",
+            "topic": "water pollution",
+            "source_checked_at": "2026-11-30T13:22:38Z"
+          }
+        },
         {
           "when": "27 Nov",
           "title": "Victorian bandstand returns to community use in Chapelfield Gardens",
@@ -240,42 +273,6 @@
           "id": "a1cppdoh1jr64kp"
         },
         {
-          "when": "today",
-          "title": "Warning over scam emails offering fake council tax refunds",
-          "summary": "The local paper urges residents to be on guard against the misleading messages.",
-          "source": "Great Yarmouth Mercury",
-          "url": "https://c.newsnow.co.uk/A/1329102789?-58931%3A49098",
-          "paywall": true,
-          "id": "a1qzlewci8c0y8"
-        },
-        {
-          "when": "today",
-          "title": "Questions over the future of the Poundland store after a kitchen retailer announces plans",
-          "summary": "The announcement leaves it unclear what happens to the current shop.",
-          "source": "Eastern Daily Press",
-          "url": "https://c.newsnow.co.uk/A/1329087693?-58931%3A49098",
-          "paywall": true,
-          "id": "a4zhqssmrj29i"
-        },
-        {
-          "when": "today",
-          "title": "Man held after 27-hour siege over an alleged bomb hoax",
-          "summary": "The paper reports that he handed a letter to a council chief.",
-          "source": "Great Yarmouth Mercury",
-          "url": "https://c.newsnow.co.uk/A/1329075559?-58931%3A49098",
-          "paywall": true,
-          "id": "a1nxzvg01taut32"
-        },
-        {
-          "when": "today",
-          "title": "Robert Chenery leads the field at Great Yarmouth North Beach parkrun",
-          "summary": "Result of the weekly free timed run.",
-          "source": "Great Yarmouth Mercury",
-          "url": "https://c.newsnow.co.uk/A/1329079549?-58931%3A49098",
-          "paywall": true,
-          "id": "a1ldbhs77safxv"
-        },
-        {
           "when": "4 Nov",
           "title": "Great Yarmouth Pride Halloween event hailed a resounding success",
           "summary": "Organisers say the event exceeded expectations.",
@@ -319,6 +316,42 @@
           "url": "https://c.newsnow.co.uk/A/1328748222?-58931%3A49098",
           "paywall": true,
           "id": "a1sq1iix1s05wfx"
+        },
+        {
+          "when": "today",
+          "title": "Warning over scam emails offering fake council tax refunds",
+          "summary": "The local paper urges residents to be on guard against the misleading messages.",
+          "source": "Great Yarmouth Mercury",
+          "url": "https://c.newsnow.co.uk/A/1329102789?-58931%3A49098",
+          "paywall": true,
+          "id": "a1qzlewci8c0y8"
+        },
+        {
+          "when": "today",
+          "title": "Questions over the future of the Poundland store after a kitchen retailer announces plans",
+          "summary": "The announcement leaves it unclear what happens to the current shop.",
+          "source": "Eastern Daily Press",
+          "url": "https://c.newsnow.co.uk/A/1329087693?-58931%3A49098",
+          "paywall": true,
+          "id": "a4zhqssmrj29i"
+        },
+        {
+          "when": "today",
+          "title": "Man held after 27-hour siege over an alleged bomb hoax",
+          "summary": "The paper reports that he handed a letter to a council chief.",
+          "source": "Great Yarmouth Mercury",
+          "url": "https://c.newsnow.co.uk/A/1329075559?-58931%3A49098",
+          "paywall": true,
+          "id": "a1nxzvg01taut32"
+        },
+        {
+          "when": "today",
+          "title": "Robert Chenery leads the field at Great Yarmouth North Beach parkrun",
+          "summary": "Result of the weekly free timed run.",
+          "source": "Great Yarmouth Mercury",
+          "url": "https://c.newsnow.co.uk/A/1329079549?-58931%3A49098",
+          "paywall": true,
+          "id": "a1ldbhs77safxv"
         }
       ]
     },
@@ -410,16 +443,6 @@
           "id": "a1qy07je86yuly"
         },
         {
-          "when": "tonight",
-          "title": "Fawkes in the Walks: fireworks and live entertainment in King's Lynn",
-          "summary": "The event takes place tonight, Friday 6 November, with thousands of visitors expected.",
-          "source": "West Norfolk Council",
-          "url": "https://www.west-norfolk.gov.uk/news/article/2111/kings_lynn_set_to_light_up_as_fawkes_in_the_walks_returns_this_november",
-          "paywall": false,
-          "official": true,
-          "id": "a1uhtuh2h68bae"
-        },
-        {
           "when": "3 Nov",
           "title": "King's Lynn prepares for Remembrance Sunday ceremonies across West Norfolk",
           "summary": "A civic procession, wreath-laying and two-minute silence are planned in King's Lynn on Sunday 8 November, with commemorations also taking place in nearby communities.",
@@ -489,6 +512,16 @@
           "paywall": false,
           "official": true,
           "id": "ab4wkj211qwjeg"
+        },
+        {
+          "when": "tonight",
+          "title": "Fawkes in the Walks: fireworks and live entertainment in King's Lynn",
+          "summary": "The event takes place tonight, Friday 6 November, with thousands of visitors expected.",
+          "source": "West Norfolk Council",
+          "url": "https://www.west-norfolk.gov.uk/news/article/2111/kings_lynn_set_to_light_up_as_fawkes_in_the_walks_returns_this_november",
+          "paywall": false,
+          "official": true,
+          "id": "a1uhtuh2h68bae"
         }
       ]
     },
@@ -595,6 +628,33 @@
           "id": "a18ku41jyeuco3"
         },
         {
+          "when": "5 Nov",
+          "title": "Fireworks displays set to light up the town's skies",
+          "summary": "Family events, including in nearby communities.",
+          "source": "Lowestoft Journal",
+          "url": "https://c.newsnow.co.uk/A/1329008839?-59001%3A49050",
+          "paywall": true,
+          "id": "a1y8vbqeb1fcg"
+        },
+        {
+          "when": "5 Nov",
+          "title": "Talks continue on resuming powerboat racing after the fatal crash inquest",
+          "summary": "The inquest into the fatal crash has concluded.",
+          "source": "Lowestoft Journal",
+          "url": "https://c.newsnow.co.uk/A/1328976890?-59001%3A49050",
+          "paywall": true,
+          "id": "a1c1eo261ck9xci"
+        },
+        {
+          "when": "2 Nov",
+          "title": "At-risk A&Es handed a reprieve, but maternity units still face the axe",
+          "summary": "The local paper reports on the fate of hospital units at risk.",
+          "source": "Lowestoft Journal",
+          "url": "https://c.newsnow.co.uk/A/1328690140?-59001%3A49050",
+          "paywall": true,
+          "id": "a1i5xgu9qcoa29"
+        },
+        {
           "when": "today",
           "title": "KTM Duke motorbike stolen in a late-night raid",
           "summary": "The paper reports a night-time theft by thieves.",
@@ -665,33 +725,6 @@
           "url": "https://c.newsnow.co.uk/A/1329067978?-59001%3A49050",
           "paywall": true,
           "id": "a12mvs2lo7chh9"
-        },
-        {
-          "when": "5 Nov",
-          "title": "Fireworks displays set to light up the town's skies",
-          "summary": "Family events, including in nearby communities.",
-          "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1329008839?-59001%3A49050",
-          "paywall": true,
-          "id": "a1y8vbqeb1fcg"
-        },
-        {
-          "when": "5 Nov",
-          "title": "Talks continue on resuming powerboat racing after the fatal crash inquest",
-          "summary": "The inquest into the fatal crash has concluded.",
-          "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1328976890?-59001%3A49050",
-          "paywall": true,
-          "id": "a1c1eo261ck9xci"
-        },
-        {
-          "when": "2 Nov",
-          "title": "At-risk A&Es handed a reprieve, but maternity units still face the axe",
-          "summary": "The local paper reports on the fate of hospital units at risk.",
-          "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1328690140?-59001%3A49050",
-          "paywall": true,
-          "id": "a1i5xgu9qcoa29"
         }
       ]
     },
@@ -1033,5 +1066,6 @@
         }
       ]
     }
-  ]
+  ],
+  "collector_last_publication": "2026-11-30T13:22:38Z"
 }
