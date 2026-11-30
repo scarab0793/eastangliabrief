@@ -253,7 +253,7 @@ def govuk_candidates(net,p,config,since):
     # Content API, never the search index's last-update timestamp alone.
     for town,aliases in config["regions"].items():
         for term in aliases[:1]:
-            q=urlencode({"q":term,"count":35,"order":"-public_timestamp","filter_format":"news_article","filter_public_timestamp":"from:"+since.date().isoformat(),"fields":"title,description,link,public_timestamp,format"})
+            q=urlencode({"q":term,"count":35,"order":"-public_timestamp","filter_content_store_document_type":["news_story","press_release"],"filter_public_timestamp":"from:"+since.date().isoformat(),"fields":["title","description","link","public_timestamp","content_store_document_type"]},doseq=True)
             result=net.json(p["endpoint"]+"?"+q)
             if not isinstance(result,dict) or not isinstance(result.get("results"),list):raise CollectorError("search response schema changed")
             for item in result["results"]:
@@ -425,11 +425,27 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
     validate_merge(old,result,added)
     return result,report
 
+def verify_live_control(net,p):
+    # A known real historical release proves the search and content adapters
+    # return actual documents. Never pass this control to the publisher.
+    path="/government/news/193-million-for-new-flood-defences-in-eastern-england"
+    url="https://www.gov.uk"+path
+    query=urlencode({"filter_link":path,"filter_content_store_document_type":["news_story","press_release"],"count":1,"fields":["link","title","content_store_document_type"]},doseq=True)
+    response=net.json(p["endpoint"]+"?"+query)
+    if not isinstance(response,dict) or not any(isinstance(x,dict) and x.get("link")==path for x in response.get("results",[])):
+        raise CollectorError("live control: known official news not found")
+    detail,reason=govuk_detail(net,{"url":url},p)
+    if not detail or not parse_date(detail.get("date")) or not detail.get("body"):
+        raise CollectorError("live control: known article details unavailable: "+str(reason))
+    net.article(url)
+    return {"status":"ok","url":url,"first_published_at":detail["date"],"publication":"test only"}
+    
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--out",type=Path,default=ROOT/"collector-out")
     ap.add_argument("--initial",action="store_true")
     ap.add_argument("--probe",action="store_true")
+    ap.add_argument("--live-control",action="store_true")
     args=ap.parse_args();args.out.mkdir(parents=True,exist_ok=True)
     old=json.loads((ROOT/"data/news.json").read_text())
     now=datetime.now(UTC)
@@ -437,7 +453,9 @@ def main():
         config=json.loads((ROOT/"data/collector-config.json").read_text())
         registry=json.loads((ROOT/"data/sources.json").read_text())
         net=Network()
+        control_result=verify_live_control(net,next(p for p in validate_config(config,registry) if p["kind"]=="govuk_search")) if args.live_control else None
         new,report=collect(config,registry,old,net,now,args.initial,args.probe)
+        if control_result:report["live_control"]=control_result
         report["requests"]=net.requests
     except Exception as e:
         new=old;report={"schema_version":1,"checked_at":iso(now),"status":"failed","new_count":0,"ai_calls":0,"failure":{"reason":str(e)[:300]}}
@@ -446,6 +464,6 @@ def main():
     if report["status"]!="ok":
         print("::error title=News collection failed::"+json.dumps(report.get("failure",report.get("providers",{})),ensure_ascii=True));return 1
     (args.out/"news.json").write_text(json.dumps(new,indent=2,ensure_ascii=False)+"\n")
-    print(json.dumps({k:report[k] for k in ["status","new_count","providers","reasons","ai_calls","requests"]},ensure_ascii=False))
+    print(json.dumps({k:report[k] for k in ["status","new_count","providers","reasons","ai_calls","requests"] + (["live_control"] if "live_control" in report else [])},ensure_ascii=False))
     return 0
 if __name__=="__main__":sys.exit(main())
