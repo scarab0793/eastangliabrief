@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "edition": "2026-11-30-r5",
-  "scope": "Norfolk and Suffolk; 28 planned towns. Existing six site routes unchanged.",
+  "edition": "2026-11-30-r6",
+  "scope": "Norfolk and Suffolk; 28 active town routes.",
   "policy": {
     "news_collection_enabled": true,
     "automatic_publication": true,
@@ -39,67 +39,67 @@
       "id": "cromer",
       "name": "Cromer",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "sheringham",
       "name": "Sheringham",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "thetford",
       "name": "Thetford",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "dereham",
       "name": "Dereham",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "fakenham",
       "name": "Fakenham",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "swaffham",
       "name": "Swaffham",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "diss",
       "name": "Diss",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "hunstanton",
       "name": "Hunstanton",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "wymondham",
       "name": "Wymondham",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "north-walsham",
       "name": "North Walsham",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "downham-market",
       "name": "Downham Market",
       "county": "norfolk",
-      "active": false
+      "active": true
     },
     {
       "id": "lowestoft",
@@ -123,67 +123,67 @@
       "id": "felixstowe",
       "name": "Felixstowe",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "beccles",
       "name": "Beccles",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "bungay",
       "name": "Bungay",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "southwold",
       "name": "Southwold",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "newmarket",
       "name": "Newmarket",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "haverhill",
       "name": "Haverhill",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "sudbury",
       "name": "Sudbury",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "stowmarket",
       "name": "Stowmarket",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "woodbridge",
       "name": "Woodbridge",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "aldeburgh",
       "name": "Aldeburgh",
       "county": "suffolk",
-      "active": false
+      "active": true
     },
     {
       "id": "leiston",
       "name": "Leiston",
       "county": "suffolk",
-      "active": false
+      "active": true
     }
   ],
   "groups": {
