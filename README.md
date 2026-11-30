@@ -1,7 +1,6 @@
 # East Anglia Brief
 
-A daily local news roundup for Norfolk and Suffolk, with a tab for each town:
-Norwich, Great Yarmouth, King's Lynn, Lowestoft, Ipswich and Bury St Edmunds.
+A regional news roundup for Norfolk and Suffolk, with 28 town routes (14 in each county). Editorial coverage is being expanded; a town route does not guarantee daily local stories.
 
 Each story is a short summary in our own words with a link to the original
 source (local papers via NewsNow, and official council releases).
@@ -17,7 +16,7 @@ source (local papers via NewsNow, and official council releases).
 
 ## Weather and travel
 
-- `#weather`: current conditions, 48 hourly forecast periods for each of the six
+- `#weather`: current conditions, 48 hourly forecast periods for supported
   towns, five-day outlooks and official Met Office warnings for East of England.
 - `#travel`: the supported Waze live traffic map, Greater Anglia JourneyCheck
   notices, six official station departure links, other rail operators and a
@@ -65,3 +64,7 @@ See [docs/COLLECTOR.md](docs/COLLECTOR.md). Scheduled every 30 minutes (UTC minu
 ## Geography (Phase 07)
 
 28 active towns (14 per county); county indexes at `#norfolk` and `#suffolk`, town routes and local forecast links at `#weather/<town-id>`. Existing article IDs and stories remain unchanged. New town pages show an explicit empty state until an approved local story is available. Source links are selected from the regional registry; automated news collection remains restricted to approved providers and editorial policy. Weather uses approximate town-centre coordinates. Traffic and operator-specific transport information retain Phase 03 coverage; regional transport links are not town-specific live feeds.
+
+## Editorial coverage gap
+
+The source directory is not an automatic publishing allowlist. GOV.UK is currently the only enabled news provider. Local council and publisher articles may be reviewed manually and summarized as independently written facts with original links; automated extraction remains disabled until provider-specific permission and endpoint checks are documented. Empty town pages must not be populated with invented stories or generic county-wide announcements presented as town-specific news.
