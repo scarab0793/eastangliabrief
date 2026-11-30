@@ -68,3 +68,7 @@ See [docs/COLLECTOR.md](docs/COLLECTOR.md). Scheduled every 30 minutes (UTC minu
 ## Editorial coverage gap
 
 The source directory is not an automatic publishing allowlist. The OGL publication pipeline uses GOV.UK. A separate regional coverage pipeline monitors BBC Norfolk, BBC Suffolk, Ipswich Borough Council, West Norfolk Council and Norwich City Council. See [docs/REGIONAL_NEWS.md](docs/REGIONAL_NEWS.md). Other local council and publisher articles may be reviewed manually and summarized as independently written facts with original links; automated extraction remains disabled until provider-specific permission and endpoint checks are documented. Empty town pages must not be populated with invented stories or generic county-wide announcements presented as town-specific news.
+
+## SEO and Google integration (Phase 10)
+
+Permanent articles include individual metadata, NewsArticle JSON-LD, visible publisher bylines, canonical URLs and Open Graph/Twitter cards. Every article is linked through the static archive and the regular sitemap. `/news-sitemap.xml` contains only known local publication dates in the last 48 hours and refreshes hourly. Public information is at `/about/`, `/editorial-policy/` and `/contact/`. See [docs/SEO.md](docs/SEO.md) for checks, date provenance and the account-side Search Console verification/submission steps. Search Console verification and Google News inclusion must not be inferred from successful builds.

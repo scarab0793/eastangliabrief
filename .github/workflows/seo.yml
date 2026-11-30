@@ -1,0 +1,71 @@
+name: SEO and news sitemap
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/seo.cjs'
+      - 'scripts/test-seo.cjs'
+      - 'scripts/archive-news.cjs'
+      - 'articles/**'
+      - 'about/**'
+      - 'contact/**'
+      - 'editorial-policy/**'
+      - 'index.html'
+      - 'robots.txt'
+      - 'data/search-console.json'
+      - '.github/workflows/seo.yml'
+  pull_request:
+    paths:
+      - 'scripts/*seo*'
+      - 'scripts/archive-news.cjs'
+      - 'articles/**'
+      - 'index.html'
+      - 'data/search-console.json'
+      - '.github/workflows/seo.yml'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: seo-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  seo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh time-limited Google News sitemap
+        run: node scripts/seo.cjs
+      - name: Check metadata, structured data and HTML discovery
+        run: |
+          node scripts/archive-news.cjs --check
+          node --test scripts/test-seo.cjs scripts/test-archive.cjs
+      - name: Persist generated SEO changes
+        id: save
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add news-sitemap.xml data/seo-state.json robots.txt index.html about contact editorial-policy
+          if [ -d news ]; then git add -A news; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh publication metadata and time-limited news sitemap'
+          git fetch origin main
+          if ! git diff --quiet HEAD^ origin/main -- articles data/news.json data/seo-state.json scripts/seo.cjs scripts/archive-news.cjs; then
+            echo '::error::SEO inputs changed; preserve newer main and retry next refresh.'
+            exit 1
+          fi
+          git rebase origin/main
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Refresh GitHub Pages
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

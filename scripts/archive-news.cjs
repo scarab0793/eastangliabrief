@@ -1,4 +1,5 @@
 'use strict';
+const seo=require('./seo.cjs');
 // Pure incremental archive writer shared by migration, CI and load tests.
 function archiveBuild(io,snapshot,taxonomy,opts={}){
   const LIMIT=300,PAGE=100,DOMAIN="https://eastangliabrief.co.uk",VERSION=1,MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],LONG=["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -32,8 +33,8 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
     if(m&&MONTHS.includes(m[2])){const mo=MONTHS.indexOf(m[2]),day=Number(m[1]);let year=refYear,t=Date.UTC(year,mo,day);if(t>ref+2*86400000){year--;t=Date.UTC(year,mo,day);}if(new Date(t).getUTCMonth()===mo&&new Date(t).getUTCDate()===day)return {month:new Date(t).toISOString().slice(0,7),sort:t,label:"Recorded date: "+day+" "+m[2]+" "+year+" (unverified)",verified:false};}
     return {month:"undated",sort:0,label:"Publication date not recorded",verified:false};
   }
-  function shell(title,path,body,description="",key=""){
-    return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' | East Anglia Brief</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+DOMAIN+path+'"><link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/assets/brand-mark.svg"><link rel="manifest" href="/manifest.json"><script defer src="/assets/permanent.js"></script></head><body'+(key?' data-read-key="'+esc(key)+'"':'')+'><div class="wrap"><header class="mast"><a class="brand-home" href="/#all" aria-label="East Anglia Brief home"><img class="brand-mark" src="/assets/brand-mark.svg" width="64" height="64" alt=""><span class="archive-brand">East Anglia Brief</span></a><p class="motto">Your region. Your stories.</p></header><nav class="archive-nav" aria-label="Site navigation"><a href="/#latest">Latest News</a><a href="/#norfolk">Norfolk</a><a href="/#suffolk">Suffolk</a><a href="/archive/">Archive</a><button id="theme" type="button">Change theme</button></nav><main id="panel" class="panel">'+body+'</main><footer><a href="/#sources">Our sources</a><a href="/feed.xml">RSS feed</a><span>East Anglia Brief</span></footer></div></body></html>\n';
+  function shell(title,path,body,description="",key="",item=null){
+    return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'+seo.head(title,path,description,{item})+'<link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/assets/brand-mark.svg"><link rel="manifest" href="/manifest.json"><script defer src="/assets/permanent.js"></script></head><body'+(key?' data-read-key="'+esc(key)+'"':'')+'><div class="wrap"><header class="mast"><a class="brand-home" href="/#all" aria-label="East Anglia Brief home"><img class="brand-mark" src="/assets/brand-mark.svg" width="64" height="64" alt=""><span class="archive-brand">East Anglia Brief</span></a><p class="motto">Your region. Your stories.</p></header><nav class="archive-nav" aria-label="Site navigation"><a href="/#latest">Latest News</a><a href="/#norfolk">Norfolk</a><a href="/#suffolk">Suffolk</a><a href="/archive/">Archive</a><button id="theme" type="button">Change theme</button></nav><main id="panel" class="panel">'+body+'</main><footer><a href="/#sources">Our sources</a><a href="/feed.xml">RSS feed</a><a href="/about/">About</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Contact and corrections</a><span>East Anglia Brief</span></footer></div></body></html>\n';
   }
   function article(rec){
     const i=rec.item,c=cities.get(rec.town),path=articlePath(i.id);
@@ -41,12 +42,13 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
     const place=county?county[0].toUpperCase()+county.slice(1):c.name,back=county||rec.town;
     const category=i.categories.map(k=>'<a class="section-tag" href="/#'+esc(k)+'">'+esc(labels[k])+'</a>').join(" ");
     const src=(i.sources?.length?i.sources:[{label:i.source,url:i.url}]).filter(s=>url(s.url)).map(s=>'<p><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label||"Original source")+'</a></p>').join("");
-    const dt=rec.date.verified?'<time datetime="'+esc(i.published_at)+'">'+esc(rec.date.label)+'</time>':esc(rec.date.label);
+    const dt=rec.date.verified?(seo.published(i)?'':'Source announcement: ')+'<time datetime="'+esc(i.published_at)+'">'+esc(rec.date.label)+'</time>':esc(rec.date.label);
+    const publication=seo.published(i),byline='<p class="article-byline">By <a rel="author" href="/about/">East Anglia Brief</a></p>',pubLabel=publication?'<p class="article-publication">Published <time datetime="'+esc(publication)+'">'+esc(new Date(publication).toLocaleString('en-GB',{timeZone:'Europe/London',dateStyle:'long',timeStyle:'short'}))+' (London time)</time></p>':'';
     const image=i.image&&i.imageLicence&&i.imageCredit&&url(i.image)?'<figure class="article-figure"><img src="'+esc(i.image)+'" alt="'+esc(i.imageAlt||"")+'"><figcaption>'+esc(i.imageCredit+" · "+i.imageLicence)+'</figcaption></figure>':'';
     const share=[["Facebook","https://www.facebook.com/sharer/sharer.php?u="],["WhatsApp","https://wa.me/?text="],["X","https://twitter.com/intent/tweet?url="]].map(([name,u])=>'<a href="'+esc(u+encodeURIComponent(DOMAIN+path))+'" target="_blank" rel="noopener noreferrer">Share on '+name+'</a>').join("");
     const related=(i.related_articles||[]).filter(validId).map(id=>{const other=current.find(x=>x.id===id)?.item||json(recordPath(id))?.item||snapshot.cities.flatMap(c=>c.items).find(x=>x.id===id);return other?'<p><a href="'+articlePath(id)+'">'+esc(other.title)+'</a></p>':'';}).join('');
     const paragraphs=i.body?i.body.split(/\n\s*\n/).map(p=>'<p>'+esc(p)+'</p>').join(''):'';
-    return shell(i.title,path,'<article class="article-view"><a class="back-link" href="/#'+esc(back)+'">← '+esc(place)+'</a> · <a href="'+monthPath(rec.date.month)+'">Archive</a><div class="stamp">'+esc(place+(county?' / County-wide':" / "+c.county))+'</div><h1 class="permanent-title">'+esc(i.title)+'</h1><div class="article-meta">'+dt+(i.official?' · official release':'')+(i.paywall?' · subscription source':'')+'</div><div class="article-tags">'+category+'</div>'+image+(i.summary?'<p class="article-lead">'+esc(i.summary)+'</p>':'')+(i.body?'<div class="article-copy">'+paragraphs+'</div>':'')+(related?'<section class="related-stories"><h2>Related coverage</h2>'+related+'</section>':'')+'<div class="article-sources"><h2>Sources</h2>'+src+(i.attribution?'<p>'+esc(i.attribution)+'</p>':'')+'</div><div class="share">'+share+'</div></article>',i.summary||i.title,i.url);
+    return shell(i.title,path,'<article class="article-view"><a class="back-link" href="/#'+esc(back)+'">← '+esc(place)+'</a> · <a href="'+monthPath(rec.date.month)+'">Archive</a><div class="stamp">'+esc(place+(county?' / County-wide':" / "+c.county))+'</div><h1 class="permanent-title">'+esc(i.title)+'</h1><div class="article-meta">'+dt+(i.official?' · official release':'')+(i.paywall?' · subscription source':'')+'</div>'+byline+pubLabel+'<div class="article-tags">'+category+'</div>'+image+(i.summary?'<p class="article-lead">'+esc(i.summary)+'</p>':'')+(i.body?'<div class="article-copy">'+paragraphs+'</div>':'')+(related?'<section class="related-stories"><h2>Related coverage</h2>'+related+'</section>':'')+'<div class="article-sources"><h2>Sources</h2>'+src+(i.attribution?'<p>'+esc(i.attribution)+'</p>':'')+'</div><div class="share">'+share+'</div></article>',i.summary||i.title,i.url,i);
   }
   function urlsXML(paths){return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+paths.map(p=>'<url><loc>'+esc(DOMAIN+p)+'</loc></url>').join("\n")+'\n</urlset>\n';}
   function pagePath(m,n){return monthPath(m)+(n===1?"":"page/"+n+"/");}
@@ -69,6 +71,16 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
   }
   for(const [s,obj] of sh){if(Object.keys(obj).length){putJson("data/archive/identity/"+s+".json",obj);if(!catalog.shards.includes(s))catalog.shards.push(s);}}
   catalog.shards.sort();
+  if(catalog.render_version!==3){
+    for(const m of Object.keys(catalog.months)){
+      for(const entry of month(m)){
+        const rec=json(recordPath(entry.id));ensure(rec,"missing archive record during template migration");
+        put(htmlPath(articlePath(entry.id)),article(rec));
+      }
+      changed.add(m);
+    }
+    catalog.render_version=3;
+  }
   for(const m of changed){
     const entries=months.get(m).sort(cmp);ensure(new Set(entries.map(e=>e.id)).size===entries.length,"duplicate monthly record");
     const pages=Math.max(1,Math.ceil(entries.length/PAGE)),pageURLs=[];
@@ -87,7 +99,7 @@ function archiveBuild(io,snapshot,taxonomy,opts={}){
   const monthLink=m=>'<li><a href="'+monthPath(m)+'">'+esc(monthTitle(m))+'</a><span>'+catalog.months[m].count+' stories</span></li>';
   put("archive/index.html",shell("News archive","/archive/",'<h1 class="permanent-title">News archive</h1><p>'+catalog.total+' permanent stories across Norfolk and Suffolk. Browse by year or month.</p><ul class="archive-list">'+years.map(y=>'<li><a href="/archive/'+y+'/">'+y+'</a><span>'+keys.filter(m=>m.startsWith(y)).reduce((n,m)=>n+catalog.months[m].count,0)+' stories</span></li>').join("")+(catalog.months.undated?monthLink("undated"):"")+'</ul><h2>Months</h2><ul class="archive-list">'+keys.filter(m=>m!=="undated").map(monthLink).join("")+'</ul>'));
   for(const y of years)put("archive/"+y+"/index.html",shell(y+" archive","/archive/"+y+"/",'<h1 class="permanent-title">'+y+' archive</h1><p><a href="/archive/">All years</a></p><ul class="archive-list">'+keys.filter(m=>m.startsWith(y)).map(monthLink).join("")+'</ul>'));
-  put("archive/sitemap-static.xml",urlsXML(["/","/archive/",...years.map(y=>"/archive/"+y+"/")]));
+  put("archive/sitemap-static.xml",urlsXML(["/","/about/","/editorial-policy/","/contact/","/archive/",...years.map(y=>"/archive/"+y+"/")]));
   put("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+["/archive/sitemap-static.xml",...keys.flatMap(m=>catalog.months[m].sitemaps)].map(p=>'<sitemap><loc>'+DOMAIN+p+'</loc></sitemap>').join("\n")+'\n</sitemapindex>\n');
   current.sort(cmp);
   const rss=current.slice(0,50).map(({item:i})=>'<item><title>'+esc(i.title)+'</title><link>'+DOMAIN+articlePath(i.id)+'</link><guid isPermaLink="true">'+DOMAIN+articlePath(i.id)+'</guid><description>'+esc(i.summary||"")+'</description>'+(i.published_at?'<pubDate>'+new Date(i.published_at).toUTCString()+'</pubDate>':'')+i.categories.map(k=>'<category>'+esc(labels[k])+'</category>').join("")+'</item>').join("\n");
@@ -105,4 +117,4 @@ if(require.main===module){const fs=require('node:fs'),path=require('node:path'),
     const saved=JSON.parse(require('node:child_process').execFileSync('git',['show',commit+':data/news.json'],{cwd:root,encoding:'utf8'}));
     opts.legacyImport={commit,snapshotTotal:saved.archive_total,items:Object.fromEntries(saved.cities.flatMap(c=>c.items.map(i=>[i.id,{town:c.id,item:i}])))};
   }
-  const result=archiveBuild({read},JSON.parse(read('data/news.json')),JSON.parse(read('data/categories.json')),opts);if(process.argv.includes('--check')){if(result.writes.size)throw Error('Archive is not in sync: '+[...result.writes.keys()].slice(0,8).join(', '));}else{for(const [p,text] of result.writes){const target=path.join(root,p);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,text,'utf8');}}console.log('ARCHIVE_SYNC '+JSON.stringify({...result.stats,changed_files:result.writes.size}));}
+  const result=archiveBuild({read},JSON.parse(read('data/news.json')),JSON.parse(read('data/categories.json')),opts);if(process.argv.includes('--check')){if(result.writes.size)throw Error('Archive is not in sync: '+[...result.writes.keys()].slice(0,8).join(', '));}else{for(const [p,text] of result.writes){const target=path.join(root,p);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,text,'utf8');}}if(!process.argv.includes('--check'))console.log('SEO_BUILD '+JSON.stringify(seo.build(root)));console.log('ARCHIVE_SYNC '+JSON.stringify({...result.stats,changed_files:result.writes.size}));}
