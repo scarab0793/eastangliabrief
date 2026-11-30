@@ -1,0 +1,2 @@
+const services=require('../assets/services.js');
+(async()=>{const response=await fetch(services.forecastUrl(),{signal:AbortSignal.timeout(30000)});if(!response.ok)throw Error('Weather HTTP '+response.status);const rows=services.validateForecast(await response.json());console.log(JSON.stringify({live_locations:rows.length,hourly_periods:rows[0].hourly.time.length,daily_periods:rows[0].daily.time.length}));})().catch(e=>{console.error(e);process.exitCode=1});
