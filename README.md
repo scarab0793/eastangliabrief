@@ -61,3 +61,7 @@ publisher's paywall.
 ## Autonomous news collector (Phase 05)
 
 See [docs/COLLECTOR.md](docs/COLLECTOR.md). Scheduled every 30 minutes (UTC minutes 13 and 43; GitHub delays are possible). Only individually authorised official endpoints may be enabled. The collector verifies first-publication dates and original source links, extracts narrowly scoped facts and preserves all existing stories. Uncertain material is not published. No AI API or paid service is required. Failure reports are in GitHub Actions artifacts and run summaries.
+
+## Geography (Phase 07)
+
+28 active towns (14 per county); county indexes at `#norfolk` and `#suffolk`, town routes and local forecast links at `#weather/<town-id>`. Existing article IDs and stories remain unchanged. New town pages show an explicit empty state until an approved local story is available. Source links are selected from the regional registry; automated news collection remains restricted to approved providers and editorial policy. Weather uses approximate town-centre coordinates. Traffic and operator-specific transport information retain Phase 03 coverage; regional transport links are not town-specific live feeds.
