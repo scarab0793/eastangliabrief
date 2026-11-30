@@ -157,14 +157,19 @@ async function runCase(name, options, callback) {
             await page.getByRole('heading',{name:county+' news',exact:true}).waitFor();
             assert.equal(await page.locator('.section-head').count(),14);
             assert.equal(await page.getByLabel(county+' town',{exact:true}).locator('option').count(),15);
+            const countyStories=towns.flatMap(t=>t.items).filter(i=>i.coverage?.scope==='county'&&i.coverage.counties.includes(county.toLowerCase()));
+            assert.equal(await page.locator('.county-stories .story').count(),countyStories.length,'County reporting must remain available on the county overview');
             for(const town of towns.filter(t=>t.county===code)) {
               await page.getByLabel(county+' town',{exact:true}).selectOption(town.id);
               await page.getByRole('heading',{name:town.name,exact:true}).waitFor();
               assert.equal(new URL(page.url()).hash,'#'+town.id);
               assert.equal(await page.locator('.town-weather-link').getAttribute('href'),'#weather/'+town.id);
               assert.equal(await page.locator('.town-sources a').count(),town.sources.length);
-              assert.equal(await page.locator('.story').count(),town.items.length);
-              if(!town.items.length)assert.match(await page.locator('#panel').innerText(),/No verified stories published yet/);
+              const localStories=town.items.filter(i=>i.coverage?.scope!=='county');
+              assert.equal(await page.locator('.story').count(),localStories.length,'Town pages must not mislabel county-wide reporting as town-specific');
+              const townLinks=await page.locator('.story h4 a').evaluateAll(a=>a.map(x=>x.getAttribute('href')));
+              for(const item of countyStories)assert.ok(!townLinks.includes('/articles/'+item.id+'/'),'County story leaked into '+town.name);
+              if(!localStories.length)assert.match(await page.locator('#panel').innerText(),/No verified stories published yet/);
               await noOverflow(page,town.name);
             }
           }
