@@ -73,6 +73,22 @@ The normal archive consistency check is time-independent. SEO state records the
 generation clock for reproducible News sitemap validation. No AI, Google API
 credential or paid dependency is needed to build or maintain these files.
 
+## Confirmed Search Console setup — 30 November 2026
+
+The owner signed in and explicitly approved verification for this website.
+Google confirmed ownership of the URL-prefix property
+`https://eastangliabrief.co.uk/` using the published HTML meta tag.
+Both `/sitemap.xml` and `/news-sitemap.xml` were submitted in that property and
+subsequently displayed **Success** in Google's sitemap report. The News sitemap
+report identified three recent article URLs at the time of submission.
+The permanent verification tag is stored in `data/search-console.json` and
+rendered into the homepage by the SEO builder; retain it to preserve ownership.
+Google's live URL inspection of the newly published council-leadership briefing
+returned “URL is available to Google” and “Page can be indexed”. Its stored
+Google Index record was not yet known at the time of setup; no indexing success
+was claimed from the live test. Submission and successful parsing do not
+establish that all articles are indexed or that Google News will display them.
+
 ## Search Console: account-side work
 
 Generating a sitemap does not verify ownership or prove that Google indexed it.
