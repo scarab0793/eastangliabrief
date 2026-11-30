@@ -45,7 +45,7 @@ def validate(data):
     ids=[s["id"] for s in data["sources"]]
     assert len(ids)==len(set(ids)) and all(re.fullmatch(r"[a-z0-9-]+",x) for x in ids)
     towns={t["id"]:t for t in data["towns"]}
-    assert len(towns)==28 and sum(t["active"] for t in towns.values())==6
+    assert len(towns)==28 and sum(t["active"] for t in towns.values())==28
     assert len(data["categories"])==14
     assert set(t["county"] for t in towns.values())=={"norfolk","suffolk"}
     seen=set()

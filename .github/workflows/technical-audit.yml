@@ -2,26 +2,41 @@ name: Technical audit
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/technical-audit.yml'
       - 'index.html'
       - 'assets/**'
       - 'data/news.json'
       - 'scripts/technical-audit.cjs'
+  pull_request:
+    paths:
+      - '.github/workflows/technical-audit.yml'
+      - 'index.html'
+      - 'assets/**'
+      - 'data/news.json'
+      - 'scripts/technical-audit.cjs'
+concurrency:
+  group: technical-audit-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
   audit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: node --check assets/site.js
-      - run: npm install --no-save playwright
+      - run: npm install --no-save playwright@1.56.1
       - run: npx playwright install --with-deps chromium
-      - run: python3 -m http.server 8000 > /tmp/eab-server.log 2>&1 &
+      - name: Start local server
+        run: |
+          python3 -m http.server 8000 > /tmp/eab-server.log 2>&1 &
+          for i in {1..20}; do curl -fs http://127.0.0.1:8000/ >/dev/null && exit 0; sleep 1; done
+          exit 1
       - name: Browser and link audit
         run: node scripts/technical-audit.cjs
       - uses: actions/upload-artifact@v4

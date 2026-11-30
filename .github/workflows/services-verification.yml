@@ -2,6 +2,15 @@ name: Services verification
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'data/news.json'
+      - 'data/sources.json'
+      - 'scripts/*services*'
+      - 'scripts/*geography*'
+      - '.github/workflows/services-verification.yml'
   push:
     branches: [main, 'phase03/**']
     paths:
@@ -35,6 +44,10 @@ jobs:
           node --test scripts/services-unit.cjs
           python scripts/test-services.py
           python scripts/test-rail.py
+          python scripts/test-geography.py
+      - name: Live 28-town weather API validation
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+        run: node scripts/live-weather-geography.cjs
       - run: npm install --no-save playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - name: Browser regression checks

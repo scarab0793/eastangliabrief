@@ -15,16 +15,17 @@
   var ids = ['all'].concat(data.cities.map(function (c) { return c.id; }));
 
   function buildTabs(active) {
-    tabsEl.textContent = '';
-    var all = el('a'); all.href = '#all'; all.setAttribute('role', 'tab');
-    all.setAttribute('aria-selected', active === 'all');
-    all.appendChild(el('small', null, 'NFK + SFK')); all.appendChild(el('b', null, 'All'));
-    tabsEl.appendChild(all);
-    data.cities.forEach(function (c) {
-      var a = el('a'); a.href = '#' + c.id; a.setAttribute('role', 'tab');
-      a.setAttribute('aria-selected', active === c.id);
-      a.appendChild(el('small', null, c.county)); a.appendChild(el('b', null, c.name));
-      tabsEl.appendChild(a);
+    tabsEl.replaceChildren();
+    var selected=data.cities.find(c=>c.id===active);
+    var all=el('a',null,'All');all.href='#all';if(active==='all')all.setAttribute('aria-current','page');tabsEl.appendChild(all);
+    [['NFK','Norfolk'],['SFK','Suffolk']].forEach(function(pair){
+      var group=el('div','county-menu'),a=el('a',null,pair[1]);a.href='#'+pair[1].toLowerCase();
+      if(active===pair[1].toLowerCase()||(selected&&selected.county===pair[0]))a.setAttribute('aria-current','page');
+      var select=el('select','county-select');select.setAttribute('aria-label',pair[1]+' town');var placeholder=el('option',null,'Choose a town');placeholder.value='';select.appendChild(placeholder);
+      data.cities.filter(c=>c.county===pair[0]).forEach(c=>{var o=el('option',null,c.name);o.value=c.id;select.appendChild(o);});
+      select.value=selected&&selected.county===pair[0]?selected.id:'';
+      select.addEventListener('change',()=>{if(select.value)location.hash=select.value;});
+      group.append(a,select);tabsEl.appendChild(group);
     });
   }
 
@@ -57,7 +58,7 @@
     return box;
   }
 
-  function skylineFallback(city){var box=el('div','city-banner');var ns='http://www.w3.org/2000/svg';var svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 900 150');svg.setAttribute('preserveAspectRatio','xMidYMid slice');svg.setAttribute('role','img');svg.setAttribute('aria-label','Stylised regional skyline for '+city.name);var shapes={norwich:'M0 125H90V95H150V110H220V70H250V110H340V60H380V110H425V45H445L460 5L475 45H495V110H570V80H640V110H730V65H770V125H900V150H0Z','great-yarmouth':'M0 120H100V95H170V120H250V70H280V120H350V95H450V120H530V65H560V120H650V95H740V120H900V150H0Z','kings-lynn':'M0 125H100V90H170V125H240V75H300V125H380V55H405V35H430V55H455V125H540V80H610V125H700V90H770V125H900V150H0Z',lowestoft:'M0 125H100V95H180V125H260V75H280V125H350V105H450V125H540V65H555V30H575V65H590V125H690V95H780V125H900V150H0Z',ipswich:'M0 125H90V80H170V125H230V65H300V125H360V45H420V125H490V85H560V125H630V55H650V125H730V80H800V125H900V150H0Z',bury:'M0 125H100V90H190V125H270V75H340V125H400V50H425V35H450V50H475V125H550V85H630V125H700V75H780V125H900V150H0Z'};var p=document.createElementNS(ns,'path');p.setAttribute('d',shapes[city.id]||shapes.norwich);p.setAttribute('fill','#b7c9d7');svg.appendChild(p);box.appendChild(svg);box.appendChild(el('div','city-caption',city.name+' · Original stylised skyline illustration (not a photograph)'));return box;}
+  function skylineFallback(city){var box=el('div','city-banner');var ns='http://www.w3.org/2000/svg';var svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 900 150');svg.setAttribute('preserveAspectRatio','xMidYMid slice');svg.setAttribute('role','img');svg.setAttribute('aria-label','Stylised regional skyline for '+city.name);var shapes={norwich:'M0 125H90V95H150V110H220V70H250V110H340V60H380V110H425V45H445L460 5L475 45H495V110H570V80H640V110H730V65H770V125H900V150H0Z','great-yarmouth':'M0 120H100V95H170V120H250V70H280V120H350V95H450V120H530V65H560V120H650V95H740V120H900V150H0Z','kings-lynn':'M0 125H100V90H170V125H240V75H300V125H380V55H405V35H430V55H455V125H540V80H610V125H700V90H770V125H900V150H0Z',lowestoft:'M0 125H100V95H180V125H260V75H280V125H350V105H450V125H540V65H555V30H575V65H590V125H690V95H780V125H900V150H0Z',ipswich:'M0 125H90V80H170V125H230V65H300V125H360V45H420V125H490V85H560V125H630V55H650V125H730V80H800V125H900V150H0Z',bury:'M0 125H100V90H190V125H270V75H340V125H400V50H425V35H450V50H475V125H550V85H630V125H700V75H780V125H900V150H0Z'};var p=document.createElementNS(ns,'path');p.setAttribute('d',shapes[city.id]||shapes.norwich);p.setAttribute('fill','#b7c9d7');svg.appendChild(p);box.appendChild(svg);box.appendChild(el('div','city-caption',city.name+' · Generic decorative skyline illustration (not a depiction of the town)'));return box;}
   var cityPhotos={"norwich":["Norwich Skyline.jpg","Andrew Hurley","CC BY-SA 2.0","2.0"],"great-yarmouth":["Great Yarmouth seafront - geograph.org.uk - 847466.jpg","Ray Stanton","CC BY-SA 2.0","2.0"],"kings-lynn":["King's Lynn ^ Custom House as seen from West Lynn - geograph.org.uk - 6682938.jpg","Colin Park","CC BY-SA 2.0","2.0"],"lowestoft":["Lowestoft Beach from the promenade - geograph.org.uk - 8425889.jpg","DS Pugh","CC BY-SA 2.0","2.0"],"ipswich":["Ipswich waterfront - geograph.org.uk - 1468058.jpg","Andrew Hill","CC BY-SA 2.0","2.0"],"bury":["StEdmundsburyAbbeyPanorama.jpg","JohnArmagh","Public domain","pd"]};
   function cityBanner(city){var p=cityPhotos[city.id];if(!p)return skylineFallback(city);var box=el('figure','city-banner');var im=el('img');var file=encodeURIComponent(p[0].replace(/ /g,'_'));im.src='https://commons.wikimedia.org/wiki/Special:FilePath/'+file+'?width=1200';im.alt=p[0].split(' - geograph')[0].replace(/\.jpg$/i,'');im.decoding='async';im.referrerPolicy='no-referrer';im.addEventListener('error',function(){box.replaceWith(skylineFallback(city));},{once:true});box.appendChild(im);var cap=el('figcaption','city-caption');var source=el('a',null,p[0]+' — '+p[1]);source.href='https://commons.wikimedia.org/wiki/File:'+file;source.target='_blank';source.rel='noopener noreferrer';cap.appendChild(source);cap.appendChild(document.createTextNode(' · '));var license=el('a',null,p[2]);license.href=p[3]==='pd'?'https://creativecommons.org/publicdomain/mark/1.0/':p[3]==='by'?'https://creativecommons.org/licenses/by/2.0/':'https://creativecommons.org/licenses/by-sa/2.0/';cap.appendChild(license);cap.appendChild(document.createTextNode(' · Resized and displayed with crop'));box.appendChild(cap);return box;}
   function renderCity(city) {
@@ -67,27 +68,29 @@
     head.appendChild(el('p', null, city.blurb));
     panel.appendChild(head);
     panel.appendChild(cityBanner(city));
+    var weather=el('a','town-weather-link','Weather in '+city.name+' →');weather.href='#weather/'+city.id;panel.appendChild(weather);
+    var local=el('details','town-sources');local.appendChild(el('summary',null,'Local sources'));local.appendChild(sourceLinks(city));panel.appendChild(local);
     var grid=el("div","news-grid"); panel.appendChild(grid);
-    if (!city.items.length) { panel.appendChild(el('p', 'empty', 'No new stories for this town today.')); return; }
+    if (!city.items.length) { panel.appendChild(el('p', 'empty', 'No verified stories published yet. Check the local sources above for the latest information.')); return; }
     city.items.forEach(function (it, i) { it._city = city.id; it._index = i; grid.appendChild(story(it)); });
   }
 
-  function renderAll() {
+  function renderAll(county) {
     panel.textContent = '';
     var head = el('div', 'panel-head');
-    head.appendChild(el('h2', null, 'Today at a glance'));
+    head.appendChild(el('h2', null, county?(county==='NFK'?'Norfolk':'Suffolk')+' news':'Today at a glance'));
     head.appendChild(el('p', null, 'The three latest stories for each town. Select a town to see all of its news.'));
     panel.appendChild(head);
-    var featured=allItems().slice(0,4);
+    var featured=allItems().filter(it=>!county||data.cities.find(c=>c.id===it._city).county===county).slice(0,4);
     if(featured.length){var hero=el('div','hero-grid');hero.appendChild(story(featured[0]));var side=el('div','hero-side');featured.slice(1).forEach(function(it){side.appendChild(story(it));});hero.appendChild(side);panel.appendChild(hero);}
-    data.cities.forEach(function (c) {
+    data.cities.filter(c=>!county||c.county===county).forEach(function (c) {
       var sh = el('div', 'section-head');
       var h3 = el('h3', null, c.name); h3.appendChild(el('small', null, c.county));
       sh.appendChild(h3);
       var more = el('a', 'more', 'All ' + c.items.length + ' stories →'); more.href = '#' + c.id;
       sh.appendChild(more);
       panel.appendChild(sh);
-      var grid=el('div','news-grid');panel.appendChild(grid);c.items.slice(0,3).forEach(function(it,i){it._city=c.id;it._index=i;grid.appendChild(story(it));});
+      var grid=el('div','news-grid');panel.appendChild(grid);if(!c.items.length)grid.appendChild(el('p','empty','No verified stories published yet.'));c.items.slice(0,3).forEach(function(it,i){it._city=c.id;it._index=i;grid.appendChild(story(it));});
     });
   }
 
@@ -123,7 +126,7 @@
   function allItems(){var items=[];data.cities.forEach(function(c){c.items.forEach(function(it,i){it._city=c.id;it._index=i;items.push(it);});});var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];function key(it){var stamp=Date.parse(it.published_at||'');if(Number.isFinite(stamp))return stamp;var p=String(it.when).split(' '),m=months.indexOf(p[1]);var ref=new Date();var year=Number((String(data.updated).match(/\b20\d{2}\b/)||[])[0])||ref.getUTCFullYear();if(m<0)return 0;var legacy=Date.UTC(year,m,Number(p[0])||1);if(legacy>Date.now()+172800000)legacy=Date.UTC(year-1,m,Number(p[0])||1);return legacy;}return items.sort(function(a,b){return key(b)-key(a);});}
   function listing(query){panel.textContent='';panel.appendChild(el('h2',null,query?'Search results':'Latest news & archive'));var grid=el('div','news-grid');var items=allItems().filter(function(it){return !query||[it.title,it.summary,it.body,it._city].join(' ').toLowerCase().includes(query.toLowerCase());});items.forEach(function(it){grid.appendChild(story(it));});if(!items.length)grid.appendChild(el('p','empty','No matching stories.'));panel.appendChild(grid);}
   async function directory(){panel.textContent='';var view=el('section','registry-view');panel.appendChild(view);view.appendChild(el('h2',null,'Our sources'));view.appendChild(el('p',null,'Loading regional source directory…'));try{var replies=await Promise.all([fetch('data/sources.json',{cache:'no-cache'}),fetch('data/source-checks.json',{cache:'no-cache'}).catch(()=>null)]);if(!replies[0].ok)throw Error('Registry unavailable');var registry=await replies[0].json();var audit=replies[1]&&replies[1].ok?await replies[1].json():null;if(!view.isConnected)return;view.textContent='';view.appendChild(el('h2',null,'Our sources'));view.appendChild(el('p','category-intro','Regional source directory for Norfolk and Suffolk. Candidate listings are not endorsements or permission to reuse content.'));var controls=el('div','registry-controls'), results=el('div','registry-results'), count=el('p','registry-count');count.setAttribute('aria-live','polite');var q=el('input');q.type='search';q.placeholder='Search sources';q.setAttribute('aria-label','Search sources');function select(label,values){var l=el('label',null,label+' '),v=el('select');v.setAttribute('aria-label',label);values.forEach(function(pair){var o=el('option',null,pair[1]);o.value=pair[0];v.appendChild(o);});l.appendChild(v);controls.appendChild(l);return v;}controls.appendChild(q);var county=select('County',[['','All counties'],['norfolk','Norfolk'],['suffolk','Suffolk']]);var town=select('Town',[['','All towns']].concat(registry.towns.map(t=>[t.id,t.name])));var group=select('Source type',[['','All types']].concat(Object.entries(registry.groups)));var status=select('Review',[['','All statuses'],['page_reviewed','Page reviewed'],['identity_confirmed','Identity confirmed'],['needs_review','Awaiting review']]);var checks=new Map((audit&&audit.registry_edition===registry.edition&&Array.isArray(audit.records)?audit.records:[]).map(x=>[x.source_id,x.page]));function draw(){results.textContent='';var matches=registry.sources.filter(s=>(!county.value||s.coverage.counties.includes(county.value))&&(!town.value||s.coverage.towns.includes(town.value))&&(!group.value||s.group===group.value)&&(!status.value||s.review.status===status.value)&&(!q.value||[s.name,s.news_url,s.group].join(' ').toLowerCase().includes(q.value.toLowerCase())));count.textContent=matches.length+' of '+registry.sources.length+' sources';matches.forEach(function(s){var card=el('article','registry-card');var h=el('h3',null,s.name);card.appendChild(h);card.appendChild(el('p','registry-meta',registry.groups[s.group]+' · '+s.coverage.counties.join(', ')+' · '+s.review.status.replaceAll('_',' ')));var check=checks.get(s.id);if(check&&check.url!==s.news_url)check=null;var a=el('a',null,'Visit source');var blocked=check&&['not_found','restricted_or_error_page','redirect_review','invalid_url','unexpected_content','redirect_loop'].includes(check.status);if(s.collection.mode!=='hold'&&s.review.status!=='needs_review'&&!blocked&&/^https:\/\//.test(s.news_url)){a.href=s.news_url;a.target='_blank';a.rel='noopener noreferrer';card.appendChild(a);}else{card.appendChild(el('p','registry-meta','Direct link withheld pending verification.'));}card.appendChild(el('p','registry-meta','Availability: '+(check?check.status.replaceAll('_',' ')+' · '+check.checked_at:'not yet checked')));card.appendChild(el('p','registry-meta','Access: '+s.paywall.status.replaceAll('_',' ')+' · Automated news collection: '+(s.collection.news_enabled?'enabled for approved endpoint':'disabled')));var details=el('details','registry-meta');details.appendChild(el('summary',null,'Source details'));details.appendChild(el('p',null,'Last identity review: '+(s.review.last_verified_on||'not verified')));details.appendChild(el('p',null,s.review.note));details.appendChild(el('p',null,'Coverage: '+s.coverage.towns.map(id=>(registry.towns.find(t=>t.id===id)||{name:id}).name).join(', ')));details.appendChild(el('p',null,'Categories: '+s.categories.join(', ')));details.appendChild(el('p',null,'Reuse terms: '+s.terms.status.replaceAll('_',' ')+' · '+(s.terms.checked_on||'not reviewed')));details.appendChild(el('p',null,s.terms.note));details.appendChild(el('p',null,'Data endpoints: '+(s.endpoints.length?s.endpoints.map(e=>e.kind.toUpperCase()+' ('+e.permission.replaceAll('_',' ')+', '+e.status.replaceAll('_',' ')+')').join('; '):'none documented')));card.appendChild(details);results.appendChild(card);});if(!matches.length)results.appendChild(el('p',null,'No matching sources.'));}view.appendChild(controls);view.appendChild(count);view.appendChild(results);[q,county,town,group,status].forEach(x=>x.addEventListener(x===q?'input':'change',draw));draw();}catch(e){if(!view.isConnected)return;view.textContent='';view.appendChild(el('h2',null,'Our sources'));view.appendChild(el('p',null,'Regional directory temporarily unavailable. Original town links are listed below.'));data.cities.forEach(c=>{view.appendChild(el('h3',null,c.name));view.appendChild(sourceLinks(c));});}}
-  function renderWeather(force) { window.EABServices.renderWeather(panel, force); }
+  function renderWeather(force,town) { window.EABServices.renderWeather(panel, force,town); }
   function articleKey(it){return it.url||it.title;}
   function readCounts(){try{return JSON.parse(localStorage.getItem('eab-read-counts')||'{}')||{};}catch(e){return {};}}
   function recordRead(it){try{var counts=readCounts(),key=articleKey(it);counts[key]=(Number(counts[key])||0)+1;localStorage.setItem('eab-read-counts',JSON.stringify(counts));}catch(e){}}
@@ -144,7 +147,7 @@
     var h = (location.hash || '').replace('#', '');
     if(['politics','business','events','popular'].indexOf(h)!==-1){buildTabs('');categoryPage(h);window.scrollTo(0,0);return;}
     if(h==='travel'){buildTabs('');renderTravel();window.scrollTo(0,0);return;}
-    if(h==='weather'){buildTabs('');renderWeather(false);window.scrollTo(0,0);return;}
+    if(h==='weather'||h.startsWith('weather/')){buildTabs('');renderWeather(false,h.split('/')[1]);window.scrollTo(0,0);return;}
     if(h==='sources'||h==='latest'){buildTabs('');if(h==='sources')directory();else listing('');window.scrollTo(0,0);return;}
     if (h.indexOf('article/') === 0) {
       var parts = h.split('/');
@@ -154,11 +157,12 @@
       if(item){if(token!==id)history.replaceState(null,'','#article/'+city.id+'/'+id);buildTabs(city.id);recordRead(item);renderArticle(city,item);window.scrollTo(0,0);return;}
       panel.textContent='';buildTabs(city?city.id:'all');panel.appendChild(el('h2',null,'Article unavailable'));var back=el('a',null,'Return to latest news');back.href='#latest';panel.appendChild(back);return;
     }
+    if(h==='norfolk'||h==='suffolk'){buildTabs(h);renderAll(h==='norfolk'?'NFK':'SFK');window.scrollTo(0,0);return;}
     if (ids.indexOf(h) === -1) h = 'all';
     buildTabs(h);
     if (h === 'all') renderAll();
     else renderCity(data.cities.filter(function (c) { return c.id === h; })[0]);
-    var sel = tabsEl.querySelector('[aria-selected="true"]');
+    var sel = tabsEl.querySelector('[aria-current="page"]');
     if (sel && sel.scrollIntoView) { try { sel.scrollIntoView({ block: 'nearest', inline: 'center' }); } catch (e) {} }
     window.scrollTo(0, 0);
   }

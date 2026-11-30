@@ -35,7 +35,7 @@ function forecastFixture() {
   }));
 }
 
-test('hourly request covers all six towns, 48 hours, five days and explicit UK timezone', () => {
+test('hourly request covers all 28 towns, 48 hours, five days and explicit UK timezone', () => {
   const url = new URL(services.forecastUrl());
   assert.equal(url.origin, 'https://api.open-meteo.com');
   assert.equal(url.searchParams.get('timeformat'), 'unixtime');
@@ -43,15 +43,15 @@ test('hourly request covers all six towns, 48 hours, five days and explicit UK t
   assert.equal(url.searchParams.get('forecast_hours'), '48');
   assert.equal(url.searchParams.get('forecast_days'), '5');
   assert.equal(url.searchParams.get('wind_speed_unit'), 'mph');
-  assert.equal(url.searchParams.get('latitude').split(',').length, 6);
-  assert.equal(url.searchParams.get('longitude').split(',').length, 6);
+  assert.equal(url.searchParams.get('latitude').split(',').length, 28);
+  assert.equal(url.searchParams.get('longitude').split(',').length, 28);
   assert.ok(url.searchParams.get('hourly').split(',').includes('precipitation_probability'));
 });
 
-test('valid six-town forecast survives validation without data loss', () => {
+test('valid 28-town forecast survives validation without data loss', () => {
   const rows = forecastFixture();
   assert.equal(services.validateForecast(rows), rows);
-  assert.equal(rows.length, 6);
+  assert.equal(rows.length, 28);
   assert.equal(rows[3].hourly.time.length, 48);
 });
 
@@ -179,4 +179,17 @@ test('external feed links allow HTTPS and reject executable or credential-bearin
     'https://user:password@example.com/', '//example.com/', 'not a URL']) {
     assert.equal(services.safeUrl(url), null);
   }
+});
+
+test('all 28 town IDs match active registry', () => {
+ const registry=require('../data/sources.json');
+ const ids=services.places.map(p=>p[3]);
+ assert.equal(ids.length,28);
+ assert.equal(new Set(ids).size,28);
+ assert.deepEqual(ids.slice().sort(),registry.towns.filter(t=>t.active).map(t=>t.id).sort());
+ assert.ok(services.places.every(p=>p[1]>=51.9&&p[1]<=53.0&&p[2]>=0.3&&p[2]<=1.9));
+});
+test('a distant mismatched forecast location is rejected', () => {
+ const rows=forecastFixture();[rows[0],rows[4]]=[rows[4],rows[0]];
+ assert.throws(()=>services.validateForecast(rows));
 });
