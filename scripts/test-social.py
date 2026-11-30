@@ -12,7 +12,7 @@ class SocialTests(unittest.TestCase):
   result=social.approved(rows,NOW);self.assertEqual(len(result),1);self.assertEqual(result[0]['id'],'afixture1234')
  def test_copy_limits_links_and_sensitive_hold(self):
   p=social.build([record(title='A very long title '*70,summary='An investigation has been announced.')],NOW)[0]
-  self.assertTrue(p['review_required']);self.assertLessEqual(len(p['variants']['x']['text']),280);self.assertLessEqual(len(p['variants']['bluesky']['text']),300);self.assertTrue(p['variants']['x']['text'].endswith(p['url']))
+  self.assertTrue(p['review_required']);self.assertLessEqual(len(p['variants']['x']['text']),280);self.assertLessEqual(len(p['variants']['bluesky']['text']),300);self.assertTrue(p['variants']['x']['text'].endswith(p['url']));self.assertLessEqual(len(p['variants']['threads']['text']),500);self.assertLessEqual(len(p['variants']['instagram']['text']),2200)
  def test_missing_channels_and_disabled_targets_fail_before_network(self):
   with self.assertRaises(pub.PublishError):pub.binding('facebook',{'enabled':False})
   with self.assertRaises(pub.PublishError):pub.binding('facebook',{'enabled':True,'page_id':'https://evil'})
@@ -53,4 +53,15 @@ class SocialTests(unittest.TestCase):
   page=social.page('<script>bad</script>','https://eastangliabrief.co.uk/briefings/','<p>Body</p>');self.assertNotIn('<title><script>',page);self.assertIn('&lt;script&gt;',page)
  def test_weekly_issue_stays_in_current_london_week(self):
   before=record('afixtureold1',published_at='2026-11-29T12:00:00Z');posts=social.build([record(),before],NOW);weekly=next(p for p in posts if p['kind']=='weekly');self.assertEqual(weekly['article_ids'],['afixture1234']);self.assertIn('Week of 30 November',weekly['title'])
+ def test_full_issue_build_and_card_render_are_repeatable(self):
+  from PIL import Image
+  import xml.etree.ElementTree as ET
+  with tempfile.TemporaryDirectory() as temp:
+   root=pathlib.Path(temp);records=[record()];posts=social.build(records,NOW);config=configuration();config['channels']['facebook']['enabled']=False;config['channels']['bluesky']['enabled']=False
+   social.write(root,posts,records,NOW,config)
+   for file in ['feed.xml','weekly.xml','sitemap.xml']:ET.parse(root/'briefings'/file)
+   self.assertEqual(len(ET.parse(root/'briefings/weekly.xml').findall('./channel/item')),0)
+   with Image.open(next((root/'social/cards').glob('*.png'))) as img:self.assertEqual(img.size,(1080,1080))
+   first={str(p.relative_to(root)):p.read_bytes() for p in root.rglob('*') if p.is_file()};social.write(root,posts,records,NOW,config)
+   self.assertEqual(first,{str(p.relative_to(root)):p.read_bytes() for p in root.rglob('*') if p.is_file()})
 if __name__=='__main__':unittest.main()

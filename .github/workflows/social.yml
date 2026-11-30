@@ -13,6 +13,7 @@ on:
     paths:
       - 'scripts/social*.py'
       - 'scripts/test-social.py'
+      - 'assets/briefings.css'
       - 'data/social/config.json'
       - 'data/social/approvals.json'
       - '.github/workflows/social.yml'
@@ -20,6 +21,7 @@ on:
     paths:
       - 'scripts/social*.py'
       - 'scripts/test-social.py'
+      - 'assets/briefings.css'
       - 'data/social/config.json'
       - '.github/workflows/social.yml'
 permissions:
