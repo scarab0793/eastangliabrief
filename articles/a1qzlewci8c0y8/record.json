@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "great-yarmouth",
+  "date": {
+    "month": "undated",
+    "sort": 0,
+    "label": "Publication date not recorded",
+    "verified": false
+  },
+  "item": {
+    "when": "today",
+    "title": "Warning over scam emails offering fake council tax refunds",
+    "summary": "The local paper urges residents to be on guard against the misleading messages.",
+    "source": "Great Yarmouth Mercury",
+    "url": "https://c.newsnow.co.uk/A/1329102789?-58931%3A49098",
+    "paywall": true,
+    "id": "a1qzlewci8c0y8",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

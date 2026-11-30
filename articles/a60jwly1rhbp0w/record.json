@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "great-yarmouth",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793750400000,
+    "label": "Recorded date: 4 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "4 Nov",
+    "title": "Great Yarmouth Pride Halloween event hailed a resounding success",
+    "summary": "Organisers say the event exceeded expectations.",
+    "source": "Dereham Times",
+    "url": "https://c.newsnow.co.uk/A/1328868828?-58931%3A49098",
+    "paywall": true,
+    "id": "a60jwly1rhbp0w",
+    "category": "events",
+    "categories": [
+      "events",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

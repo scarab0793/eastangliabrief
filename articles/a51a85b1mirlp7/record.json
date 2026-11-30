@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795737600000,
+    "label": "Recorded date: 27 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "27 Nov",
+    "title": "West Suffolk faces £1.67m financial pressure ahead of next budget",
+    "summary": "The council expects to balance its 2027–28 finances but has not yet decided next year's council tax.",
+    "source": "West Suffolk Council",
+    "url": "https://www.westsuffolk.gov.uk/news/pr20261127ws01.cfm",
+    "official": true,
+    "paywall": false,
+    "body": "West Suffolk Council is reviewing its financial plans after new pressures opened a gap in its proposed budget for 2027–28.\n\nA report considered by scrutiny councillors on 26 November identified £1.67 million in additional pressures. These include the loss of £1.1 million in government adjustment funding, alongside inflation and nationally negotiated pay costs.\n\nThe authority is looking at recurring savings, operational efficiencies and additional income. It has joined other Suffolk councils in asking the government to retain the adjustment grant throughout the three-year funding settlement.\n\nThe council believes a balanced budget remains achievable if its assumptions hold and no additional pressures arise. A further scrutiny review is expected in January, before budget proposals go to Cabinet and full council in February. No council tax decision for 2027–28 has yet been taken.",
+    "id": "a51a85b1mirlp7",
+    "category": "politics",
+    "categories": [
+      "politics"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

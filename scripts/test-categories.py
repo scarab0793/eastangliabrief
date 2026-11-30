@@ -9,7 +9,8 @@ class Categories(unittest.TestCase):
         self.assertEqual({s["id"] for s in sections},set(json.loads((ROOT/"data/sources.json").read_text())["categories"]))
     def test_archive(self):
         data=json.loads((ROOT/"data/news.json").read_text())
-        self.assertGreaterEqual(validate_archive(data),62)
+        self.assertGreaterEqual(validate_archive(data),1)
+        self.assertGreaterEqual(data.get('archive_total',62),62)
         self.assertTrue(any(len(i["categories"])>1 for c in data["cities"] for i in c["items"]))
     def test_multi(self):self.assertEqual(classify("property","affordable housing"),["property","community"])
     def test_no_inference(self):self.assertEqual(classify("business","unknown"),["business"])

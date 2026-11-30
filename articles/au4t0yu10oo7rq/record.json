@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Dropped YouTubers plan their own rival Christmas lights switch-on in Norwich",
+    "summary": "Covered by the BBC and the Norwich Evening News. Another report says Terry Bakes has put himself forward to switch on the official lights.",
+    "source": "BBC",
+    "url": "https://c.newsnow.co.uk/A/1328865076?-53928%3A41323",
+    "paywall": false,
+    "id": "au4t0yu10oo7rq",
+    "category": "events",
+    "categories": [
+      "events",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

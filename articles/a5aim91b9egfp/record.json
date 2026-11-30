@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-10",
+    "sort": 1793318400000,
+    "label": "Recorded date: 30 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "30 Oct",
+    "title": "Witchcraft memorial described as 'an image of defiance rather than suppression'",
+    "summary": "West Suffolk Council's announcement about the memorial.",
+    "source": "West Suffolk Council",
+    "url": "https://c.newsnow.co.uk/A/1328490575?-59002%3A49103",
+    "paywall": false,
+    "official": true,
+    "id": "a5aim91b9egfp",
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

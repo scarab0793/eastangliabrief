@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "2026-10",
+    "sort": 1793145600000,
+    "label": "Recorded date: 28 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "28 Oct",
+    "title": "£600,000 for a new fire service training facility at King's Lynn South",
+    "summary": "Planning work is under way after the funding package was confirmed.",
+    "source": "West Norfolk Council",
+    "url": "https://www.west-norfolk.gov.uk/news/article/2114/investment_agreed_to_build_state-of-the-art_fire_service_training_facility_at_kings_lynn_south",
+    "paywall": false,
+    "official": true,
+    "id": "a10pjg091otmhax",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety",
+      "education",
+      "property"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

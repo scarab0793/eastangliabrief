@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793577600000,
+    "label": "Recorded date: 2 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "2 Nov",
+    "title": "West Norfolk welcomes four new honorary aldermen",
+    "summary": "Four former councillors were appointed at a special council meeting on 29 October.",
+    "source": "West Norfolk Council",
+    "url": "https://www.west-norfolk.gov.uk/news/article/2116/west_norfolk_welcomes_four_new_aldermen",
+    "paywall": false,
+    "official": true,
+    "id": "aixx2o119cbtkj",
+    "category": "politics",
+    "categories": [
+      "politics",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

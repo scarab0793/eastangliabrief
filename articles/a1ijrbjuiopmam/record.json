@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793664000000,
+    "label": "Recorded date: 3 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "3 Nov",
+    "title": "Stop, look up and you'll see the town's Demon Frieze",
+    "summary": "A local-history piece on a distinctive decoration in the town centre.",
+    "source": "Suffolk News",
+    "url": "https://c.newsnow.co.uk/A/1328744024?-59002%3A49103",
+    "paywall": true,
+    "id": "a1ijrbjuiopmam",
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

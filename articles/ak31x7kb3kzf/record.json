@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Ten historic Suffolk buildings added to the 'at risk' register",
+    "summary": "The listed buildings need urgent help.",
+    "source": "Ipswich Star",
+    "url": "https://c.newsnow.co.uk/A/1328961227?-57431%3A46381",
+    "paywall": true,
+    "id": "ak31x7kb3kzf",
+    "category": "property",
+    "categories": [
+      "property",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

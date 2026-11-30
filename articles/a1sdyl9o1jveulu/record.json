@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "great-yarmouth",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793664000000,
+    "label": "Recorded date: 3 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "3 Nov",
+    "title": "New heritage trail launches after a £285,000 project",
+    "summary": "The trail showcases the town's local history.",
+    "source": "Great Yarmouth Mercury",
+    "url": "https://c.newsnow.co.uk/A/1328764470?-58931%3A49098",
+    "paywall": true,
+    "id": "a1sdyl9o1jveulu",
+    "category": "community",
+    "categories": [
+      "community",
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

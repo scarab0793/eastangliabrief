@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793750400000,
+    "label": "Recorded date: 4 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "4 Nov",
+    "title": "Riviera D'Amour opens its doors on the Ipswich Waterfront",
+    "summary": "A new venue has opened on the waterfront.",
+    "source": "Ipswich.co.uk",
+    "url": "https://c.newsnow.co.uk/A/1328885721?-57431%3A46381",
+    "paywall": false,
+    "id": "a1u8bz5hlu6qhf",
+    "category": "business",
+    "categories": [
+      "business"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795478400000,
+    "label": "Recorded date: 24 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "24 Nov",
+    "title": "First Bus takes ownership of West Norfolk operator Lynx",
+    "summary": "The King's Lynn bus company will retain its identity and existing management following the acquisition.",
+    "source": "First Bus",
+    "url": "https://news.firstbus.co.uk/news/first-bus-acquires-lynx-coastal-red-ltd-to-expand-norfolk-network",
+    "official": true,
+    "paywall": false,
+    "body": "First Bus has acquired Coastal Red Ltd, the company behind the Lynx bus network in North and West Norfolk.\n\nThe acquisition, announced on 24 November, brings a local operator with 38 vehicles, 80 staff and 25 routes into the national transport group's portfolio. Lynx began operating in 2014 and its network includes the Coastliner 36.\n\nFor passengers, the immediate organisational change is not intended to mean the disappearance of the Lynx brand. First Bus says the company will continue as a distinct operating business, with its current leadership remaining in place.\n\nThe buyer already operates Excel services in the region and describes the networks as complementary. Its announcement did not specify new fares or timetable changes.",
+    "id": "a1qy07je86yuly",
+    "category": "business",
+    "categories": [
+      "business",
+      "travel"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

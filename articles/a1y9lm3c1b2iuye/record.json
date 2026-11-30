@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Drug gang stayed in Ipswich before an £80m cocaine plot",
+    "summary": "The story covers the Ipswich link in a large cocaine conspiracy.",
+    "source": "East Anglian Daily Times",
+    "url": "https://c.newsnow.co.uk/A/1328968065?-57431%3A46381",
+    "paywall": true,
+    "id": "a1y9lm3c1b2iuye",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

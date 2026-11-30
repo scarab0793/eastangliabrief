@@ -7,6 +7,7 @@ to a metadata-only review report. Network failures never replace the news file.
 from __future__ import annotations
 import argparse
 from categories import classify, validate_article, validate_archive
+from archive_identity import ArchiveIdentity
 from collections import Counter
 from copy import deepcopy
 from datetime import datetime, timedelta, timezone
@@ -378,6 +379,7 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
     if set(city_names)!=set(config["regions"]):raise CollectorError("news routes mismatch")
     since=now-timedelta(days=config["initial_lookback_days"] if initial else config["lookback_days"])
     report={"schema_version":1,"checked_at":iso(now),"status":"ok","providers":{},"review_queue":[],"reasons":{},"published":[],"new_count":0,"ai_calls":0}
+    history=ArchiveIdentity()
     all_existing=[i for c in old["cities"] for i in c["items"]]
     urls={canonical(i.get("url")) for i in all_existing}
     ids={i["id"] for i in all_existing};content_ids={i.get("collector",{}).get("content_id") for i in all_existing}-{None,""}
@@ -408,7 +410,7 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
     seen_candidates=set()
     for c,p in candidates:
         url=c["url"]
-        if url in seen_candidates or url in urls:reasons["duplicate_url"]+=1;continue
+        if url in seen_candidates or url in urls or history.lookup('url:'+str(canonical(url))):reasons["duplicate_url"]+=1;continue
         seen_candidates.add(url)
         if len(seen_candidates)>config["max_candidates"]:reasons["candidate_limit"]+=1;continue
         if len(report["published"])>=config["max_new_per_run"]:reasons["publication_limit"]+=1;continue
@@ -423,7 +425,7 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
                 reasons[reason]+=1;continue
             dt=parse_date(detail["date"])
             if not dt or dt<since or dt>now+timedelta(minutes=5):reasons["date_outside_window"]+=1;continue
-            if detail.get("content_id") and detail["content_id"] in content_ids:reasons["duplicate_content_id"]+=1;continue
+            if detail.get("content_id") and (detail["content_id"] in content_ids or history.lookup("content:"+detail["content_id"])):reasons["duplicate_content_id"]+=1;continue
             facts,reason=fact_template(detail["title"],detail["description"],detail["body"],config,detail["publisher"],city_names)
             if not facts:
                 if not find_towns(detail["title"]+" "+detail["description"]+" "+detail["body"],config):
@@ -436,7 +438,7 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
             net.article(url)
             item=new_item(facts,detail,p,dt,now)
             validate_new(item,dt,now,p,config)
-            if item["id"] in ids:reasons["duplicate_id"]+=1;continue
+            if item["id"] in ids or history.lookup("id:"+item["id"]):reasons["duplicate_id"]+=1;continue
             next_city=next(x for x in result["cities"] if x["id"]==facts["town"])
             next_city["items"].append(item)
             urls.add(url);ids.add(item["id"]);known.extend([detail["title"],item["title"]])

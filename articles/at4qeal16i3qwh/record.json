@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-10",
+    "sort": 1793318400000,
+    "label": "Recorded date: 30 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "30 Oct",
+    "title": "Greene King commits to preserving the town centre brewhouse as a heritage and visitor destination",
+    "summary": "The company has pledged to protect the brewhouse in future.",
+    "source": "Suffolk News",
+    "url": "https://c.newsnow.co.uk/A/1328483625?-59002%3A49103",
+    "paywall": true,
+    "id": "at4qeal16i3qwh",
+    "category": "business",
+    "categories": [
+      "business",
+      "property",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

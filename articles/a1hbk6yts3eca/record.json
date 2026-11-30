@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "undated",
+    "sort": 0,
+    "label": "Publication date not recorded",
+    "verified": false
+  },
+  "item": {
+    "when": "today",
+    "title": "Delays warning as a road is set to close for overnight works",
+    "summary": "The closure is overnight, so delays are expected.",
+    "source": "Lowestoft Journal",
+    "url": "https://c.newsnow.co.uk/A/1329084963?-59001%3A49050",
+    "paywall": true,
+    "id": "a1hbk6yts3eca",
+    "category": "travel",
+    "categories": [
+      "travel"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

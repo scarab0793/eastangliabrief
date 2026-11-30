@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-10",
+    "sort": 1793404800000,
+    "label": "Recorded date: 31 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "31 Oct",
+    "title": "Rick Parfitt tribute to be held in Suffolk ten years after his death",
+    "summary": "A tribute to the late Status Quo guitarist.",
+    "source": "East Anglian Daily Times",
+    "url": "https://c.newsnow.co.uk/A/1328555280?-59002%3A49103",
+    "paywall": true,
+    "id": "a10sh4qi1is48ds",
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

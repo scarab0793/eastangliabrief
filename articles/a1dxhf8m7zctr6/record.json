@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793750400000,
+    "label": "Recorded date: 4 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "4 Nov",
+    "title": "Ipswich dog breeder fined after operating without a licence",
+    "summary": "A woman who bred and advertised nine litters of puppies without a licence has been fined following a prosecution by Ipswich Borough Council.",
+    "source": "Ipswich Borough Council",
+    "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/woman-prosecuted-breeding-and-selling-puppies-without-licence",
+    "paywall": false,
+    "official": true,
+    "body": "An Ipswich resident has been sentenced after admitting that she ran a dog-breeding business without the licence required by the local authority.\n\nAnita Holea, from St Helens Street, pleaded guilty at Ipswich Magistrates’ Court on 19 October 2026. According to Ipswich Borough Council, investigators established that nine litters of puppies had been bred and advertised for sale between 10 October 2023 and 1 September 2025.\n\nThe council said the activity continued despite repeated warnings. The court imposed a £666 fine, a £266 victim surcharge and prosecution costs of £4,399.43. Together, those amounts total £5,331.43.\n\nThe case highlights the legal obligations that apply to commercial dog breeding. The council says licensing is intended to safeguard animal welfare and provide reassurance to people buying puppies. It has urged anyone planning to breed and sell dogs for profit to check the requirements and seek advice before starting.\n\nThe prosecution was announced by the council on 4 November. The details above are drawn from its published account of the court case.",
+    "id": "a1dxhf8m7zctr6",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

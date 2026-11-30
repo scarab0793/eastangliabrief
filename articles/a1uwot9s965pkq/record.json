@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793664000000,
+    "label": "Recorded date: 3 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "3 Nov",
+    "title": "Extra Disney show announced for Norwich on first UK tour",
+    "summary": "An additional date has been added to the previously announced show.",
+    "source": "Eastern Daily Press",
+    "url": "https://c.newsnow.co.uk/A/1328759278?-53928%3A41323",
+    "paywall": true,
+    "id": "a1uwot9s965pkq",
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

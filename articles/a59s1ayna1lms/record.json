@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795737600000,
+    "label": "Recorded date: 27 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "27 Nov",
+    "title": "Victorian bandstand returns to community use in Chapelfield Gardens",
+    "summary": "Restoration has made the historic Norwich venue available for performances again.",
+    "source": "Norwich City Council",
+    "url": "https://new.norwich.gov.uk/news/2026/festive-brass-concert-launches-restored-bandstand",
+    "official": true,
+    "paywall": false,
+    "body": "Community groups in Norwich can once again book the bandstand in Chapelfield Gardens following a restoration project supported by Historic England.\n\nThe structure dates from 1899. Repairs included work on its timber and structural elements, improvements to lighting and the installation of a ramp to improve access.\n\nThe council announced a free concert by Norfolk Unity Brass Band for Saturday 28 November to mark the reopening. The published programme ran from 1pm until 2.45pm. The authority's announcement confirms the arrangements, rather than attendance figures or the outcome of the concert.\n\nThe longer-term purpose of the project is to bring the venue back into everyday use for local performances and community gatherings.",
+    "id": "a59s1ayna1lms",
+    "category": "community",
+    "categories": [
+      "community",
+      "events",
+      "property"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

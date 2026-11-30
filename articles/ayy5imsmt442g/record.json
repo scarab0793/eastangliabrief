@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Award-winning West End show coming to Norwich on its first UK tour",
+    "summary": "The production arrives in the city as part of its first-ever UK tour.",
+    "source": "Norwich Evening News",
+    "url": "https://c.newsnow.co.uk/A/1328910491?-53928%3A41323",
+    "paywall": true,
+    "id": "ayy5imsmt442g",
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793750400000,
+    "label": "Recorded date: 4 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "4 Nov",
+    "title": "Decisions from the Ipswich Borough Council Executive meeting of 3 November",
+    "summary": "The council's summary of what the meeting decided.",
+    "source": "Ipswich Borough Council",
+    "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/decisions-ipswich-borough-councils-executive-0",
+    "paywall": false,
+    "official": true,
+    "id": "ajug1b0196o85s",
+    "category": "politics",
+    "categories": [
+      "politics"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

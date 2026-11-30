@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "2026-10",
+    "sort": 1792454400000,
+    "label": "Recorded date: 20 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "20 Oct",
+    "title": "Survey on healthcare services at the planned new Queen Elizabeth Hospital",
+    "summary": "Residents are asked for their views on the future range of services.",
+    "source": "West Norfolk Council",
+    "url": "https://www.west-norfolk.gov.uk/news/article/2110/make_your_voice_heard_over_future_of_qeh_healthcare_services",
+    "paywall": false,
+    "official": true,
+    "id": "ab4wkj211qwjeg",
+    "category": "health",
+    "categories": [
+      "health",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

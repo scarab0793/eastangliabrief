@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "great-yarmouth",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795737600000,
+    "label": "Recorded date: 27 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "27 Nov",
+    "title": "Court imposes 27-month sentence over Gorleston and Burgh Castle vehicle thefts",
+    "summary": "A 19-year-old from Great Yarmouth has received a prison sentence following an investigation into October thefts.",
+    "source": "Broadland Radio",
+    "url": "https://www.broadlandradio.co.uk/news/broadland-news/great-yarmouth-teen-jailed-for-vehicle-thefts/",
+    "official": false,
+    "paywall": false,
+    "body": "A series of incidents involving motorcycles and a quad bike in the Great Yarmouth area has resulted in a custodial sentence at Norwich Crown Court.\n\nKayne Thomas, 19, was sentenced on 23 November to 27 months in prison. The incidents under investigation occurred on 11 and 12 October in Gorleston and Burgh Castle, where vehicles were targeted at residential properties.\n\nInvestigators examined camera recordings before making an arrest on 20 October. A quad bike reported stolen from a garage was subsequently located in Gorleston.\n\nBroadland Radio reported that the defendant faced eight charges and admitted two further vehicle thefts that were considered by the court at sentencing. The case was reported locally on 27 November.",
+    "id": "a1cppdoh1jr64kp",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

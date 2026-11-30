@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-10",
+    "sort": 1793318400000,
+    "label": "Recorded date: 30 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "30 Oct",
+    "title": "4am queues as the new Norwich LEGO store opens",
+    "summary": "Shoppers left the store carrying towering stacks of sets.",
+    "source": "Eastern Daily Press",
+    "url": "https://c.newsnow.co.uk/A/1328388965?-53928%3A41323",
+    "paywall": true,
+    "id": "a1e25p2j14lajpx",
+    "category": "business",
+    "categories": [
+      "business"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

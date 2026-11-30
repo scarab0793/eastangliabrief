@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Concerns for stretched GP services amid plans for nearly 14,000 homes",
+    "summary": "Fears that the planned housing will overload local healthcare.",
+    "source": "Ipswich Star",
+    "url": "https://c.newsnow.co.uk/A/1328955876?-57431%3A46381",
+    "paywall": true,
+    "id": "a14uazewvcxvea",
+    "category": "health",
+    "categories": [
+      "health",
+      "property"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

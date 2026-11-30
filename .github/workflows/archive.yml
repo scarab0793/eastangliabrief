@@ -1,0 +1,30 @@
+name: Archive verification
+on:
+  pull_request:
+    paths:
+      - 'articles/**'
+      - 'archive/**'
+      - 'data/**'
+      - 'assets/**'
+      - 'scripts/*archive*'
+      - '.github/workflows/archive.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/archive-news.cjs --check
+      - run: node --test scripts/test-archive.cjs
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8000 --bind 127.0.0.1 &
+          for i in {1..20}; do curl -fs http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/test-archive-browser.cjs

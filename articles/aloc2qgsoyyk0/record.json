@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795737600000,
+    "label": "Recorded date: 27 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "27 Nov",
+    "title": "Former Lowestoft post office moves closer to opening as arts centre",
+    "summary": "Building work has finished at the listed London Road North property ahead of a planned 2027 opening.",
+    "source": "Suffolk Coast News",
+    "url": "https://suffolkcoastnews.co.uk/lowestoft-former-post-office-arts-venue-works-complete/",
+    "official": false,
+    "paywall": false,
+    "body": "A vacant landmark in Lowestoft town centre is moving into a new phase following the completion of construction work to convert it into a cultural venue.\n\nThe former post office on London Road North is a Grade II listed building dating from 1880. The conversion makes space available for exhibitions, education, artists and community activities.\n\nMessums East is expected to operate the new venue, with public opening planned for late spring 2027. The completion of building work does not mean the galleries are already open to visitors.\n\nThe project represents a new use for a historic town-centre property. Further details about the opening programme will be needed before visitors can plan their first visit.",
+    "id": "aloc2qgsoyyk0",
+    "category": "property",
+    "categories": [
+      "property",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}
