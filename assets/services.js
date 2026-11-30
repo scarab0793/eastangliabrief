@@ -2,9 +2,31 @@
   'use strict';
 
   var places = [
-    ['Norwich', 52.6309, 1.2974], ['Great Yarmouth', 52.6083, 1.7305],
-    ["King's Lynn", 52.7517, 0.3952], ['Lowestoft', 52.4752, 1.7517],
-    ['Ipswich', 52.0567, 1.1482], ['Bury St Edmunds', 52.2463, 0.7111]
+    ['Norwich', 52.6309, 1.2974, 'norwich'], ['Great Yarmouth', 52.6083, 1.7305, 'great-yarmouth'],
+    ["King's Lynn", 52.7517, 0.3952, 'kings-lynn'], ['Lowestoft', 52.4752, 1.7517, 'lowestoft'],
+    ['Ipswich', 52.0567, 1.1482, 'ipswich'], ['Bury St Edmunds', 52.2463, 0.7111, 'bury'],
+    ["Cromer",52.931,1.302,"cromer"],
+    ["Sheringham",52.943,1.21,"sheringham"],
+    ["Thetford",52.414,0.75,"thetford"],
+    ["Dereham",52.681,0.94,"dereham"],
+    ["Fakenham",52.829,0.85,"fakenham"],
+    ["Swaffham",52.647,0.688,"swaffham"],
+    ["Diss",52.376,1.107,"diss"],
+    ["Hunstanton",52.94,0.49,"hunstanton"],
+    ["Wymondham",52.571,1.116,"wymondham"],
+    ["North Walsham",52.822,1.387,"north-walsham"],
+    ["Downham Market",52.603,0.377,"downham-market"],
+    ["Felixstowe",51.963,1.351,"felixstowe"],
+    ["Beccles",52.459,1.563,"beccles"],
+    ["Bungay",52.455,1.44,"bungay"],
+    ["Southwold",52.327,1.68,"southwold"],
+    ["Newmarket",52.244,0.406,"newmarket"],
+    ["Haverhill",52.083,0.438,"haverhill"],
+    ["Sudbury",52.04,0.731,"sudbury"],
+    ["Stowmarket",52.188,0.997,"stowmarket"],
+    ["Woodbridge",52.094,1.32,"woodbridge"],
+    ["Aldeburgh",52.153,1.602,"aldeburgh"],
+    ["Leiston",52.207,1.577,"leiston"]
   ];
   var forecastCache = null, forecastPending = null, servicesCache = null, servicesPending = null;
   var FORECAST_TTL = 10 * 60 * 1000, MAX_FORECAST_AGE = 2 * 60 * 60 * 1000;
@@ -95,7 +117,7 @@
   function readForecastCache() {
     if (forecastCache) return;
     try {
-      var cached = JSON.parse(sessionStorage.getItem('eab-weather-v3') || 'null');
+      var cached = JSON.parse(sessionStorage.getItem('eab-weather-v4') || 'null');
       if (cached && Number.isFinite(cached.at) && cached.at <= Date.now() && Date.now() - cached.at < MAX_FORECAST_AGE) {
         validateForecast(cached.rows); forecastCache = cached;
       }
@@ -107,7 +129,7 @@
     if (!force && forecastCache && Date.now() - forecastCache.at < FORECAST_TTL) return Promise.resolve(Object.assign({}, forecastCache, {cached: false}));
     forecastPending = fetchJson(forecastUrl()).then(function (rows) {
       forecastCache = {at: Date.now(), rows: validateForecast(rows)};
-      try { sessionStorage.setItem('eab-weather-v3', JSON.stringify(forecastCache)); } catch (_) {}
+      try { sessionStorage.setItem('eab-weather-v4', JSON.stringify(forecastCache)); } catch (_) {}
       return Object.assign({}, forecastCache, {cached: false});
     }).catch(function (error) {
       if (forecastCache && Date.now() - forecastCache.at < MAX_FORECAST_AGE) return Object.assign({}, forecastCache, {cached: true});
@@ -220,12 +242,12 @@
       card.appendChild(days); container.appendChild(card);
     });
   }
-  function renderWeather(panel, force) {
+  function renderWeather(panel, force, town) {
     panel.textContent = '';
     var view = el('section', 'weather-view services-view'); panel.appendChild(view);
     view.appendChild(el('div', 'service-kicker', 'Local services / Weather'));
     view.appendChild(el('h2', null, 'Norfolk & Suffolk weather'));
-    view.appendChild(el('p', 'service-intro', 'Plan the next two days with hourly forecasts for six towns, five-day outlooks and official weather warnings.'));
+    view.appendChild(el('p', 'service-intro', 'Plan the next two days with hourly forecasts for 28 towns, five-day outlooks and official weather warnings.'));
     var warningBox = el('section', 'warnings-section');
     warningBox.appendChild(el('h3', null, 'Met Office warnings — East of England'));
     warningBox.appendChild(el('p', 'service-detail', 'Official warnings for the wider region, including Norfolk and Suffolk. Open a warning to check its affected areas and validity.'));
@@ -234,7 +256,8 @@
     var controls = el('div', 'service-controls'), label = el('label', null, 'Hourly forecast for'); label.htmlFor = 'weather-place';
     var select = el('select', 'service-select'); select.id = 'weather-place';
     places.forEach(function (p, i) { var option = el('option', null, p[0]); option.value = String(i); select.appendChild(option); });
-    try { var saved = sessionStorage.getItem('eab-weather-place'); if (/^[0-5]$/.test(saved || '')) select.value = saved; } catch (_) {}
+    try { var saved = sessionStorage.getItem('eab-weather-place'); if (/^\d+$/.test(saved || '') && Number(saved)<places.length) select.value = saved; } catch (_) {}
+    var chosen=places.findIndex(p=>p[3]===town);if(chosen>=0)select.value=String(chosen);
     var refresh = el('button', 'weather-refresh', 'Refresh weather'); refresh.type = 'button';
     controls.appendChild(label); controls.appendChild(select); controls.appendChild(refresh); view.appendChild(controls);
     var status = el('p', 'service-status', 'Loading hourly forecast…'); status.setAttribute('role', 'status'); view.appendChild(status);
