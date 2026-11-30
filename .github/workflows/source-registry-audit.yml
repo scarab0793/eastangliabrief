@@ -1,0 +1,57 @@
+name: Regional source registry audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * 1'
+  push:
+    branches: [main, 'phase04/**']
+    paths:
+      - 'data/sources.json'
+      - 'scripts/audit-sources.py'
+      - 'scripts/test-source-registry.py'
+      - '.github/workflows/source-registry-audit.yml'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: source-audit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source registry and safety tests
+        run: python scripts/test-source-registry.py
+      - name: Check public source metadata and permitted data endpoints
+        run: python scripts/audit-sources.py
+      - name: Publish source audit report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/source-checks.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Record regional source availability audit'
+          git pull --rebase origin "$BRANCH"
+          git push origin "HEAD:$BRANCH"
+          if [ "$BRANCH" = main ]; then
+            gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: regional-source-checks
+          path: data/source-checks.json
