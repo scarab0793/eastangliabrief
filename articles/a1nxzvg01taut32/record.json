@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "great-yarmouth",
+  "date": {
+    "month": "undated",
+    "sort": 0,
+    "label": "Publication date not recorded",
+    "verified": false
+  },
+  "item": {
+    "when": "today",
+    "title": "Man held after 27-hour siege over an alleged bomb hoax",
+    "summary": "The paper reports that he handed a letter to a council chief.",
+    "source": "Great Yarmouth Mercury",
+    "url": "https://c.newsnow.co.uk/A/1329075559?-58931%3A49098",
+    "paywall": true,
+    "id": "a1nxzvg01taut32",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

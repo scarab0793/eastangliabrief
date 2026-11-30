@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795737600000,
+    "label": "Recorded date: 27 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "27 Nov",
+    "title": "Christmas sponsorship includes support for 300 Lowestoft families",
+    "summary": "ScottishPower Renewables is backing the town's festive lights and a separate community assistance initiative.",
+    "source": "ScottishPower Renewables",
+    "url": "https://www.scottishpowerrenewables.com/w/scottishpower-gets-set-to-light-up-lowestoft-and-spread-some-christmas-kindness",
+    "official": true,
+    "paywall": false,
+    "body": "Financial support for Lowestoft's festive programme this year will also benefit households experiencing hardship.\n\nScottishPower Renewables announced on 27 November that its sponsorship covers the Christmas lighting organised by Lowestoft Vision as well as funding for 300 seasonal support bags.\n\nThe bags are intended to contain food, small presents and other festive items. Distribution is being organised through the Lowestoft Food Partnership alongside East Suffolk Council's Community Help Hub.\n\nThe company describes the lighting sponsorship as support for town-centre businesses during the Christmas period. The community assistance is a separate benefit of the funding. The announcement does not provide individual eligibility criteria or a distribution timetable.",
+    "id": "a18ku41jyeuco3",
+    "category": "community",
+    "categories": [
+      "community",
+      "events",
+      "business"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

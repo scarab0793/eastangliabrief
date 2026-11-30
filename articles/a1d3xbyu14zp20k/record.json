@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Former Norwich tip could become an industrial facility",
+    "summary": "The story is about a proposed change of use for the site.",
+    "source": "Norwich Evening News",
+    "url": "https://c.newsnow.co.uk/A/1328868619?-53928%3A41323",
+    "paywall": true,
+    "id": "a1d3xbyu14zp20k",
+    "category": "property",
+    "categories": [
+      "property",
+      "business"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

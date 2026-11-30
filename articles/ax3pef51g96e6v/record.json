@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-10",
+    "sort": 1793145600000,
+    "label": "Recorded date: 28 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "28 Oct",
+    "title": "West Suffolk backs late-night shopping with free parking",
+    "summary": "The council is offering free parking to encourage evening shopping.",
+    "source": "West Suffolk Council",
+    "url": "https://c.newsnow.co.uk/A/1328280147?-59002%3A49103",
+    "paywall": false,
+    "official": true,
+    "id": "ax3pef51g96e6v",
+    "category": "business",
+    "categories": [
+      "business",
+      "travel"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "New M&S outside Ipswich moves closer as construction date revealed",
+    "summary": "A start date for building work has been confirmed.",
+    "source": "East Anglian Daily Times",
+    "url": "https://c.newsnow.co.uk/A/1328955748?-57431%3A46381",
+    "paywall": true,
+    "id": "aoqokk4lrjoeo",
+    "category": "business",
+    "categories": [
+      "business",
+      "property"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

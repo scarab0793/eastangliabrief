@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eastangliabrief.co.uk/sitemap.xml

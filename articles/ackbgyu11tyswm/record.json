@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "undated",
+    "sort": 0,
+    "label": "Publication date not recorded",
+    "verified": false
+  },
+  "item": {
+    "when": "today",
+    "title": "KTM Duke motorbike stolen in a late-night raid",
+    "summary": "The paper reports a night-time theft by thieves.",
+    "source": "Lowestoft Journal",
+    "url": "https://c.newsnow.co.uk/A/1329109163?-59001%3A49050",
+    "paywall": true,
+    "id": "ackbgyu11tyswm",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

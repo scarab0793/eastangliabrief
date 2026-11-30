@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793664000000,
+    "label": "Recorded date: 3 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "3 Nov",
+    "title": "Blazin' Fiddles to bring high-energy Scottish music to Bury St Edmunds",
+    "summary": "A lively concert in the town.",
+    "source": "East Anglian Daily Times",
+    "url": "https://c.newsnow.co.uk/A/1328794374?-59002%3A49103",
+    "paywall": true,
+    "id": "a1vgosoj1d2tnf9",
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793750400000,
+    "label": "Recorded date: 4 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "4 Nov",
+    "title": "Bury cinema shortlisted to be named best in the country",
+    "summary": "Locals spoke warmly about the venue.",
+    "source": "Suffolk News",
+    "url": "https://c.newsnow.co.uk/A/1328873085?-59002%3A49103",
+    "paywall": true,
+    "id": "a1x5c0021ygwp0e",
+    "category": "business",
+    "categories": [
+      "business",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

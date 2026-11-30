@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "undated",
+    "sort": 0,
+    "label": "Publication date not recorded",
+    "verified": false
+  },
+  "item": {
+    "when": "tonight",
+    "title": "Fawkes in the Walks: fireworks and live entertainment in King's Lynn",
+    "summary": "The event takes place tonight, Friday 6 November, with thousands of visitors expected.",
+    "source": "West Norfolk Council",
+    "url": "https://www.west-norfolk.gov.uk/news/article/2111/kings_lynn_set_to_light_up_as_fawkes_in_the_walks_returns_this_november",
+    "paywall": false,
+    "official": true,
+    "id": "a1uhtuh2h68bae",
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

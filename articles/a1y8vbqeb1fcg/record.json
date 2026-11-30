@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Fireworks displays set to light up the town's skies",
+    "summary": "Family events, including in nearby communities.",
+    "source": "Lowestoft Journal",
+    "url": "https://c.newsnow.co.uk/A/1329008839?-59001%3A49050",
+    "paywall": true,
+    "id": "a1y8vbqeb1fcg",
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

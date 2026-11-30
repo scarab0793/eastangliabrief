@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1796037048000,
+    "label": "2026-11-30",
+    "verified": true
+  },
+  "item": {
+    "id": "g305f7e4f907db5067c0d561",
+    "when": "30 Nov",
+    "published_at": "2026-11-30T11:10:48Z",
+    "collected_at": "2026-11-30T13:22:38Z",
+    "title": "Norwich: £600,000 pollution fine for Anglian Water",
+    "summary": "The Environment Agency reports that Anglian Water has been fined £600,000 over water pollution in the Norwich area.",
+    "body": "The official notice was first published on 30 Nov 2026. For the full announcement, its scope and any conditions, follow the original source below.",
+    "source": "Environment Agency (GOV.UK)",
+    "url": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution",
+    "official": true,
+    "paywall": false,
+    "category": "environment",
+    "sources": [
+      {
+        "label": "Original official release — Environment Agency (GOV.UK)",
+        "url": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution"
+      },
+      {
+        "label": "Open Government Licence v3.0",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      }
+    ],
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "collector": {
+      "provider_id": "govuk-news",
+      "content_id": "f4f28943-5be2-4981-9140-472c7d7e2e7d",
+      "method": "verified_fact_template_v1",
+      "event": "corporate_environmental_fine",
+      "topic": "water pollution",
+      "source_checked_at": "2026-11-30T13:22:38Z"
+    },
+    "categories": [
+      "environment",
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

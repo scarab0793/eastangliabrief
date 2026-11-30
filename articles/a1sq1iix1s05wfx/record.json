@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "great-yarmouth",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793664000000,
+    "label": "Recorded date: 3 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "3 Nov",
+    "title": "Greenpeace ship docks at the Norfolk port after a protest against sea trawling",
+    "summary": "The vessel arrived in Great Yarmouth following the protest action.",
+    "source": "Great Yarmouth Mercury",
+    "url": "https://c.newsnow.co.uk/A/1328748222?-58931%3A49098",
+    "paywall": true,
+    "id": "a1sq1iix1s05wfx",
+    "category": "environment",
+    "categories": [
+      "environment"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

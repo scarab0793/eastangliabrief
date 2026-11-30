@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "undated",
+    "sort": 0,
+    "label": "Publication date not recorded",
+    "verified": false
+  },
+  "item": {
+    "when": "today",
+    "title": "30 cyclists join the Lowestoft Glow Ride for safer night cycling",
+    "summary": "The ride called attention to safety for cyclists after dark.",
+    "source": "Lowestoft Journal",
+    "url": "https://c.newsnow.co.uk/A/1329108145?-59001%3A49050",
+    "paywall": true,
+    "id": "a7lcn2l1t3fphv",
+    "category": "travel",
+    "categories": [
+      "travel",
+      "community",
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

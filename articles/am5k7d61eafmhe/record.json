@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "undated",
+    "sort": 0,
+    "label": "Publication date not recorded",
+    "verified": false
+  },
+  "item": {
+    "when": "today",
+    "title": "Road siege ends with a man's arrest after a petrol fire threat",
+    "summary": "A siege-style situation on a road ended with the man taken into custody.",
+    "source": "Lowestoft Journal",
+    "url": "https://c.newsnow.co.uk/A/1329068600?-59001%3A49050",
+    "paywall": true,
+    "id": "am5k7d61eafmhe",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

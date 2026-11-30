@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793750400000,
+    "label": "Recorded date: 4 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "4 Nov",
+    "title": "A12 to close overnight for roadworks",
+    "summary": "A stretch of the A12 was closed for the night.",
+    "source": "Ipswich Star",
+    "url": "https://c.newsnow.co.uk/A/1328917009?-57431%3A46381",
+    "paywall": true,
+    "id": "a13byrcs1e1phuc",
+    "category": "travel",
+    "categories": [
+      "travel"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

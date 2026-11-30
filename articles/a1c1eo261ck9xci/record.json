@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Talks continue on resuming powerboat racing after the fatal crash inquest",
+    "summary": "The inquest into the fatal crash has concluded.",
+    "source": "Lowestoft Journal",
+    "url": "https://c.newsnow.co.uk/A/1328976890?-59001%3A49050",
+    "paywall": true,
+    "id": "a1c1eo261ck9xci",
+    "category": "sport",
+    "categories": [
+      "sport",
+      "crime-safety"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1795737600000,
+    "label": "Recorded date: 27 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "27 Nov",
+    "title": "Two defendants remanded following fatal Ipswich road collision",
+    "summary": "Police continue to request evidence after a pedestrian died on Wherstead Road on Wednesday.",
+    "source": "Suffolk Constabulary",
+    "url": "https://www.suffolk.police.uk/news/suffolk/news/news/2026/november/update---two-men-charged-after-ipswich-fatal-rtc/",
+    "official": true,
+    "paywall": false,
+    "body": "Two men have appeared before magistrates in Ipswich following a collision on Wherstead Road on 25 November in which a 58-year-old pedestrian died.\n\nSuffolk Police said the incident involved a grey Nissan and that emergency services attended during the afternoon. Following inquiries, two men aged 19 and 20 were arrested and subsequently charged with causing death by dangerous driving.\n\nBoth appeared before magistrates on 27 November and were remanded in custody. Their next scheduled hearing is at Ipswich Crown Court on 4 January 2027.\n\nInvestigators are still seeking witnesses and relevant dashcam recordings. Anyone with information can contact Suffolk Police on 101, quoting 37/69210/26. The charges remain allegations pending court proceedings.",
+    "id": "a9ezwc8j4vktg",
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety",
+      "travel"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

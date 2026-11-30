@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "2026-10",
+    "sort": 1792627200000,
+    "label": "Recorded date: 22 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "22 Oct",
+    "title": "Wildflower meadow takes root at Fairstead Recreation Ground",
+    "summary": "The transformation continues with help from volunteers.",
+    "source": "West Norfolk Council",
+    "url": "https://www.west-norfolk.gov.uk/news/article/2112/wildflower_meadow_project_takes_root_at_fairstead_recreation_ground",
+    "paywall": false,
+    "official": true,
+    "id": "arccz9n6presr",
+    "category": "environment",
+    "categories": [
+      "environment",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

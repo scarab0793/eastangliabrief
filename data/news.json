@@ -132,6 +132,51 @@
         },
         {
           "when": "5 Nov",
+          "title": "Former Norwich tip could become an industrial facility",
+          "summary": "The story is about a proposed change of use for the site.",
+          "source": "Norwich Evening News",
+          "url": "https://c.newsnow.co.uk/A/1328868619?-53928%3A41323",
+          "paywall": true,
+          "id": "a1d3xbyu14zp20k",
+          "category": "property",
+          "categories": [
+            "property",
+            "business"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "5 Nov",
+          "title": "Region's rising film-makers get the spotlight at BAFTA-qualifying city festival",
+          "summary": "The festival showcases young film talent from across the area.",
+          "source": "Norwich Evening News",
+          "url": "https://c.newsnow.co.uk/A/1328882185?-53928%3A41323",
+          "paywall": true,
+          "id": "a3im8neeizx76",
+          "category": "events",
+          "categories": [
+            "events"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "5 Nov",
+          "title": "Norwich prepares for Remembrance Sunday",
+          "summary": "The city council's announcement about Sunday's (8 Nov) remembrance events.",
+          "source": "Norwich City Council",
+          "url": "https://c.newsnow.co.uk/A/1328871066?-53928%3A41323",
+          "paywall": false,
+          "official": true,
+          "id": "ahl02wwsnjoaa",
+          "category": "events",
+          "categories": [
+            "events",
+            "community"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "5 Nov",
           "title": "Dropped YouTubers plan their own rival Christmas lights switch-on in Norwich",
           "summary": "Covered by the BBC and the Norwich Evening News. Another report says Terry Bakes has put himself forward to switch on the official lights.",
           "source": "BBC",
@@ -161,22 +206,6 @@
         },
         {
           "when": "5 Nov",
-          "title": "Norwich prepares for Remembrance Sunday",
-          "summary": "The city council's announcement about Sunday's (8 Nov) remembrance events.",
-          "source": "Norwich City Council",
-          "url": "https://c.newsnow.co.uk/A/1328871066?-53928%3A41323",
-          "paywall": false,
-          "official": true,
-          "id": "ahl02wwsnjoaa",
-          "category": "events",
-          "categories": [
-            "events",
-            "community"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "5 Nov",
           "title": "Award-winning West End show coming to Norwich on its first UK tour",
           "summary": "The production arrives in the city as part of its first-ever UK tour.",
           "source": "Norwich Evening News",
@@ -186,35 +215,6 @@
           "category": "events",
           "categories": [
             "events"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "5 Nov",
-          "title": "Region's rising film-makers get the spotlight at BAFTA-qualifying city festival",
-          "summary": "The festival showcases young film talent from across the area.",
-          "source": "Norwich Evening News",
-          "url": "https://c.newsnow.co.uk/A/1328882185?-53928%3A41323",
-          "paywall": true,
-          "id": "a3im8neeizx76",
-          "category": "events",
-          "categories": [
-            "events"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "5 Nov",
-          "title": "Former Norwich tip could become an industrial facility",
-          "summary": "The story is about a proposed change of use for the site.",
-          "source": "Norwich Evening News",
-          "url": "https://c.newsnow.co.uk/A/1328868619?-53928%3A41323",
-          "paywall": true,
-          "id": "a1d3xbyu14zp20k",
-          "category": "property",
-          "categories": [
-            "property",
-            "business"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -334,21 +334,6 @@
         },
         {
           "when": "4 Nov",
-          "title": "Great Yarmouth Pride Halloween event hailed a resounding success",
-          "summary": "Organisers say the event exceeded expectations.",
-          "source": "Dereham Times",
-          "url": "https://c.newsnow.co.uk/A/1328868828?-58931%3A49098",
-          "paywall": true,
-          "id": "a60jwly1rhbp0w",
-          "category": "events",
-          "categories": [
-            "events",
-            "community"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "4 Nov",
           "title": "St Elizabeth Hospice announces its first Silent Jingle Bell Jog in Great Yarmouth",
           "summary": "A charity run for the Christmas season.",
           "source": "Great Yarmouth Mercury",
@@ -364,17 +349,17 @@
           "category_classification": "archive_subject_review_v1"
         },
         {
-          "when": "3 Nov",
-          "title": "Remembrance events begin with the blessing of crosses at the cenotaph",
-          "summary": "The opening event of the town's remembrance programme.",
-          "source": "Great Yarmouth Mercury",
-          "url": "https://c.newsnow.co.uk/A/1328796939?-58931%3A49098",
+          "when": "4 Nov",
+          "title": "Great Yarmouth Pride Halloween event hailed a resounding success",
+          "summary": "Organisers say the event exceeded expectations.",
+          "source": "Dereham Times",
+          "url": "https://c.newsnow.co.uk/A/1328868828?-58931%3A49098",
           "paywall": true,
-          "id": "a7pzzppfqlf8f",
-          "category": "community",
+          "id": "a60jwly1rhbp0w",
+          "category": "events",
           "categories": [
-            "community",
-            "events"
+            "events",
+            "community"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -408,6 +393,50 @@
           "category_classification": "archive_subject_review_v1"
         },
         {
+          "when": "3 Nov",
+          "title": "Remembrance events begin with the blessing of crosses at the cenotaph",
+          "summary": "The opening event of the town's remembrance programme.",
+          "source": "Great Yarmouth Mercury",
+          "url": "https://c.newsnow.co.uk/A/1328796939?-58931%3A49098",
+          "paywall": true,
+          "id": "a7pzzppfqlf8f",
+          "category": "community",
+          "categories": [
+            "community",
+            "events"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "today",
+          "title": "Robert Chenery leads the field at Great Yarmouth North Beach parkrun",
+          "summary": "Result of the weekly free timed run.",
+          "source": "Great Yarmouth Mercury",
+          "url": "https://c.newsnow.co.uk/A/1329079549?-58931%3A49098",
+          "paywall": true,
+          "id": "a1ldbhs77safxv",
+          "category": "sport",
+          "categories": [
+            "sport",
+            "community"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "today",
+          "title": "Man held after 27-hour siege over an alleged bomb hoax",
+          "summary": "The paper reports that he handed a letter to a council chief.",
+          "source": "Great Yarmouth Mercury",
+          "url": "https://c.newsnow.co.uk/A/1329075559?-58931%3A49098",
+          "paywall": true,
+          "id": "a1nxzvg01taut32",
+          "category": "crime-safety",
+          "categories": [
+            "crime-safety"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
           "when": "today",
           "title": "Warning over scam emails offering fake council tax refunds",
           "summary": "The local paper urges residents to be on guard against the misleading messages.",
@@ -433,35 +462,6 @@
           "categories": [
             "business",
             "property"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "today",
-          "title": "Man held after 27-hour siege over an alleged bomb hoax",
-          "summary": "The paper reports that he handed a letter to a council chief.",
-          "source": "Great Yarmouth Mercury",
-          "url": "https://c.newsnow.co.uk/A/1329075559?-58931%3A49098",
-          "paywall": true,
-          "id": "a1nxzvg01taut32",
-          "category": "crime-safety",
-          "categories": [
-            "crime-safety"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "today",
-          "title": "Robert Chenery leads the field at Great Yarmouth North Beach parkrun",
-          "summary": "Result of the weekly free timed run.",
-          "source": "Great Yarmouth Mercury",
-          "url": "https://c.newsnow.co.uk/A/1329079549?-58931%3A49098",
-          "paywall": true,
-          "id": "a1ldbhs77safxv",
-          "category": "sport",
-          "categories": [
-            "sport",
-            "community"
           ],
           "category_classification": "archive_subject_review_v1"
         }
@@ -1663,23 +1663,6 @@
       "items": [
         {
           "when": "27 Nov",
-          "title": "Former Lowestoft post office moves closer to opening as arts centre",
-          "summary": "Building work has finished at the listed London Road North property ahead of a planned 2027 opening.",
-          "source": "Suffolk Coast News",
-          "url": "https://suffolkcoastnews.co.uk/lowestoft-former-post-office-arts-venue-works-complete/",
-          "official": false,
-          "paywall": false,
-          "body": "A vacant landmark in Lowestoft town centre is moving into a new phase following the completion of construction work to convert it into a cultural venue.\n\nThe former post office on London Road North is a Grade II listed building dating from 1880. The conversion makes space available for exhibitions, education, artists and community activities.\n\nMessums East is expected to operate the new venue, with public opening planned for late spring 2027. The completion of building work does not mean the galleries are already open to visitors.\n\nThe project represents a new use for a historic town-centre property. Further details about the opening programme will be needed before visitors can plan their first visit.",
-          "id": "aloc2qgsoyyk0",
-          "category": "property",
-          "categories": [
-            "property",
-            "community"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "27 Nov",
           "title": "Christmas sponsorship includes support for 300 Lowestoft families",
           "summary": "ScottishPower Renewables is backing the town's festive lights and a separate community assistance initiative.",
           "source": "ScottishPower Renewables",
@@ -1697,16 +1680,19 @@
           "category_classification": "archive_subject_review_v1"
         },
         {
-          "when": "5 Nov",
-          "title": "Fireworks displays set to light up the town's skies",
-          "summary": "Family events, including in nearby communities.",
-          "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1329008839?-59001%3A49050",
-          "paywall": true,
-          "id": "a1y8vbqeb1fcg",
-          "category": "events",
+          "when": "27 Nov",
+          "title": "Former Lowestoft post office moves closer to opening as arts centre",
+          "summary": "Building work has finished at the listed London Road North property ahead of a planned 2027 opening.",
+          "source": "Suffolk Coast News",
+          "url": "https://suffolkcoastnews.co.uk/lowestoft-former-post-office-arts-venue-works-complete/",
+          "official": false,
+          "paywall": false,
+          "body": "A vacant landmark in Lowestoft town centre is moving into a new phase following the completion of construction work to convert it into a cultural venue.\n\nThe former post office on London Road North is a Grade II listed building dating from 1880. The conversion makes space available for exhibitions, education, artists and community activities.\n\nMessums East is expected to operate the new venue, with public opening planned for late spring 2027. The completion of building work does not mean the galleries are already open to visitors.\n\nThe project represents a new use for a historic town-centre property. Further details about the opening programme will be needed before visitors can plan their first visit.",
+          "id": "aloc2qgsoyyk0",
+          "category": "property",
           "categories": [
-            "events"
+            "property",
+            "community"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -1726,6 +1712,20 @@
           "category_classification": "archive_subject_review_v1"
         },
         {
+          "when": "5 Nov",
+          "title": "Fireworks displays set to light up the town's skies",
+          "summary": "Family events, including in nearby communities.",
+          "source": "Lowestoft Journal",
+          "url": "https://c.newsnow.co.uk/A/1329008839?-59001%3A49050",
+          "paywall": true,
+          "id": "a1y8vbqeb1fcg",
+          "category": "events",
+          "categories": [
+            "events"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
           "when": "2 Nov",
           "title": "At-risk A&Es handed a reprieve, but maternity units still face the axe",
           "summary": "The local paper reports on the fate of hospital units at risk.",
@@ -1741,15 +1741,74 @@
         },
         {
           "when": "today",
-          "title": "KTM Duke motorbike stolen in a late-night raid",
-          "summary": "The paper reports a night-time theft by thieves.",
+          "title": "Broads Authority criticised after raising tolls for a sixth year running",
+          "summary": "The authority has again increased tolls on the Broads.",
           "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1329109163?-59001%3A49050",
+          "url": "https://c.newsnow.co.uk/A/1329067978?-59001%3A49050",
           "paywall": true,
-          "id": "ackbgyu11tyswm",
+          "id": "a12mvs2lo7chh9",
+          "category": "travel",
+          "categories": [
+            "travel",
+            "politics"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "today",
+          "title": "Man charged following thefts at Boots store",
+          "summary": "A police charge over thefts at the shop.",
+          "source": "Lowestoft Journal",
+          "url": "https://c.newsnow.co.uk/A/1329095314?-59001%3A49050",
+          "paywall": true,
+          "id": "a14fur601jtxg5s",
           "category": "crime-safety",
           "categories": [
             "crime-safety"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "today",
+          "title": "War memorial sites cleaned after vandals struck",
+          "summary": "The sites were restored ahead of Sunday's Remembrance events.",
+          "source": "Lowestoft Journal",
+          "url": "https://c.newsnow.co.uk/A/1329074032?-59001%3A49050",
+          "paywall": true,
+          "id": "a1apjjhu12w2b08",
+          "category": "community",
+          "categories": [
+            "community",
+            "crime-safety"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "today",
+          "title": "Delays warning as a road is set to close for overnight works",
+          "summary": "The closure is overnight, so delays are expected.",
+          "source": "Lowestoft Journal",
+          "url": "https://c.newsnow.co.uk/A/1329084963?-59001%3A49050",
+          "paywall": true,
+          "id": "a1hbk6yts3eca",
+          "category": "travel",
+          "categories": [
+            "travel"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "today",
+          "title": "Former discount store to be demolished for port development",
+          "summary": "The site is being cleared for the port development project.",
+          "source": "Lowestoft Journal",
+          "url": "https://c.newsnow.co.uk/A/1329069613?-59001%3A49050",
+          "paywall": true,
+          "id": "a3rhs651iw141d",
+          "category": "property",
+          "categories": [
+            "property",
+            "business"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -1771,59 +1830,15 @@
         },
         {
           "when": "today",
-          "title": "Man charged following thefts at Boots store",
-          "summary": "A police charge over thefts at the shop.",
+          "title": "KTM Duke motorbike stolen in a late-night raid",
+          "summary": "The paper reports a night-time theft by thieves.",
           "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1329095314?-59001%3A49050",
+          "url": "https://c.newsnow.co.uk/A/1329109163?-59001%3A49050",
           "paywall": true,
-          "id": "a14fur601jtxg5s",
+          "id": "ackbgyu11tyswm",
           "category": "crime-safety",
           "categories": [
             "crime-safety"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "today",
-          "title": "Delays warning as a road is set to close for overnight works",
-          "summary": "The closure is overnight, so delays are expected.",
-          "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1329084963?-59001%3A49050",
-          "paywall": true,
-          "id": "a1hbk6yts3eca",
-          "category": "travel",
-          "categories": [
-            "travel"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "today",
-          "title": "War memorial sites cleaned after vandals struck",
-          "summary": "The sites were restored ahead of Sunday's Remembrance events.",
-          "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1329074032?-59001%3A49050",
-          "paywall": true,
-          "id": "a1apjjhu12w2b08",
-          "category": "community",
-          "categories": [
-            "community",
-            "crime-safety"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "today",
-          "title": "Former discount store to be demolished for port development",
-          "summary": "The site is being cleared for the port development project.",
-          "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1329069613?-59001%3A49050",
-          "paywall": true,
-          "id": "a3rhs651iw141d",
-          "category": "property",
-          "categories": [
-            "property",
-            "business"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -1838,21 +1853,6 @@
           "category": "crime-safety",
           "categories": [
             "crime-safety"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "today",
-          "title": "Broads Authority criticised after raising tolls for a sixth year running",
-          "summary": "The authority has again increased tolls on the Broads.",
-          "source": "Lowestoft Journal",
-          "url": "https://c.newsnow.co.uk/A/1329067978?-59001%3A49050",
-          "paywall": true,
-          "id": "a12mvs2lo7chh9",
-          "category": "travel",
-          "categories": [
-            "travel",
-            "politics"
           ],
           "category_classification": "archive_subject_review_v1"
         }
@@ -1949,6 +1949,21 @@
         },
         {
           "when": "5 Nov",
+          "title": "Concerns for stretched GP services amid plans for nearly 14,000 homes",
+          "summary": "Fears that the planned housing will overload local healthcare.",
+          "source": "Ipswich Star",
+          "url": "https://c.newsnow.co.uk/A/1328955876?-57431%3A46381",
+          "paywall": true,
+          "id": "a14uazewvcxvea",
+          "category": "health",
+          "categories": [
+            "health",
+            "property"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "5 Nov",
           "title": "Drug gang stayed in Ipswich before an £80m cocaine plot",
           "summary": "The story covers the Ipswich link in a large cocaine conspiracy.",
           "source": "East Anglian Daily Times",
@@ -1973,21 +1988,6 @@
           "categories": [
             "property",
             "community"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "5 Nov",
-          "title": "Concerns for stretched GP services amid plans for nearly 14,000 homes",
-          "summary": "Fears that the planned housing will overload local healthcare.",
-          "source": "Ipswich Star",
-          "url": "https://c.newsnow.co.uk/A/1328955876?-57431%3A46381",
-          "paywall": true,
-          "id": "a14uazewvcxvea",
-          "category": "health",
-          "categories": [
-            "health",
-            "property"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -2022,15 +2022,17 @@
         },
         {
           "when": "4 Nov",
-          "title": "Lead Reform councillor dropped after sharing an AI image",
-          "summary": "The paper also carries readers' reactions.",
-          "source": "Ipswich Star",
-          "url": "https://c.newsnow.co.uk/A/1328889320?-57431%3A46381",
-          "paywall": true,
-          "id": "a1vsaey0m21bui",
-          "category": "politics",
+          "title": "Ipswich dog breeder fined after operating without a licence",
+          "summary": "A woman who bred and advertised nine litters of puppies without a licence has been fined following a prosecution by Ipswich Borough Council.",
+          "source": "Ipswich Borough Council",
+          "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/woman-prosecuted-breeding-and-selling-puppies-without-licence",
+          "paywall": false,
+          "official": true,
+          "body": "An Ipswich resident has been sentenced after admitting that she ran a dog-breeding business without the licence required by the local authority.\n\nAnita Holea, from St Helens Street, pleaded guilty at Ipswich Magistrates’ Court on 19 October 2026. According to Ipswich Borough Council, investigators established that nine litters of puppies had been bred and advertised for sale between 10 October 2023 and 1 September 2025.\n\nThe council said the activity continued despite repeated warnings. The court imposed a £666 fine, a £266 victim surcharge and prosecution costs of £4,399.43. Together, those amounts total £5,331.43.\n\nThe case highlights the legal obligations that apply to commercial dog breeding. The council says licensing is intended to safeguard animal welfare and provide reassurance to people buying puppies. It has urged anyone planning to breed and sell dogs for profit to check the requirements and seek advice before starting.\n\nThe prosecution was announced by the council on 4 November. The details above are drawn from its published account of the court case.",
+          "id": "a1dxhf8m7zctr6",
+          "category": "crime-safety",
           "categories": [
-            "politics"
+            "crime-safety"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -2050,17 +2052,15 @@
         },
         {
           "when": "4 Nov",
-          "title": "Ipswich dog breeder fined after operating without a licence",
-          "summary": "A woman who bred and advertised nine litters of puppies without a licence has been fined following a prosecution by Ipswich Borough Council.",
-          "source": "Ipswich Borough Council",
-          "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/woman-prosecuted-breeding-and-selling-puppies-without-licence",
-          "paywall": false,
-          "official": true,
-          "body": "An Ipswich resident has been sentenced after admitting that she ran a dog-breeding business without the licence required by the local authority.\n\nAnita Holea, from St Helens Street, pleaded guilty at Ipswich Magistrates’ Court on 19 October 2026. According to Ipswich Borough Council, investigators established that nine litters of puppies had been bred and advertised for sale between 10 October 2023 and 1 September 2025.\n\nThe council said the activity continued despite repeated warnings. The court imposed a £666 fine, a £266 victim surcharge and prosecution costs of £4,399.43. Together, those amounts total £5,331.43.\n\nThe case highlights the legal obligations that apply to commercial dog breeding. The council says licensing is intended to safeguard animal welfare and provide reassurance to people buying puppies. It has urged anyone planning to breed and sell dogs for profit to check the requirements and seek advice before starting.\n\nThe prosecution was announced by the council on 4 November. The details above are drawn from its published account of the court case.",
-          "id": "a1dxhf8m7zctr6",
-          "category": "crime-safety",
+          "title": "Lead Reform councillor dropped after sharing an AI image",
+          "summary": "The paper also carries readers' reactions.",
+          "source": "Ipswich Star",
+          "url": "https://c.newsnow.co.uk/A/1328889320?-57431%3A46381",
+          "paywall": true,
+          "id": "a1vsaey0m21bui",
+          "category": "politics",
           "categories": [
-            "crime-safety"
+            "politics"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -2218,20 +2218,6 @@
         },
         {
           "when": "3 Nov",
-          "title": "Blazin' Fiddles to bring high-energy Scottish music to Bury St Edmunds",
-          "summary": "A lively concert in the town.",
-          "source": "East Anglian Daily Times",
-          "url": "https://c.newsnow.co.uk/A/1328794374?-59002%3A49103",
-          "paywall": true,
-          "id": "a1vgosoj1d2tnf9",
-          "category": "events",
-          "categories": [
-            "events"
-          ],
-          "category_classification": "archive_subject_review_v1"
-        },
-        {
-          "when": "3 Nov",
           "title": "Stop, look up and you'll see the town's Demon Frieze",
           "summary": "A local-history piece on a distinctive decoration in the town centre.",
           "source": "Suffolk News",
@@ -2241,6 +2227,20 @@
           "category": "community",
           "categories": [
             "community"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "when": "3 Nov",
+          "title": "Blazin' Fiddles to bring high-energy Scottish music to Bury St Edmunds",
+          "summary": "A lively concert in the town.",
+          "source": "East Anglian Daily Times",
+          "url": "https://c.newsnow.co.uk/A/1328794374?-59002%3A49103",
+          "paywall": true,
+          "id": "a1vgosoj1d2tnf9",
+          "category": "events",
+          "categories": [
+            "events"
           ],
           "category_classification": "archive_subject_review_v1"
         },
@@ -3200,5 +3200,258 @@
     }
   ],
   "collector_last_publication": "2026-11-30T13:22:38Z",
-  "category_schema_version": 1
+  "category_schema_version": 1,
+  "archive_version": 1,
+  "archive_total": 62,
+  "archive_limit": 300,
+  "archive_dates": {
+    "g305f7e4f907db5067c0d561": {
+      "label": "2026-11-30",
+      "sort": 1796037048000
+    },
+    "a18ku41jyeuco3": {
+      "label": "Recorded date: 27 Nov 2026 (unverified)",
+      "sort": 1795737600000
+    },
+    "a1cppdoh1jr64kp": {
+      "label": "Recorded date: 27 Nov 2026 (unverified)",
+      "sort": 1795737600000
+    },
+    "a51a85b1mirlp7": {
+      "label": "Recorded date: 27 Nov 2026 (unverified)",
+      "sort": 1795737600000
+    },
+    "a59s1ayna1lms": {
+      "label": "Recorded date: 27 Nov 2026 (unverified)",
+      "sort": 1795737600000
+    },
+    "a9ezwc8j4vktg": {
+      "label": "Recorded date: 27 Nov 2026 (unverified)",
+      "sort": 1795737600000
+    },
+    "aloc2qgsoyyk0": {
+      "label": "Recorded date: 27 Nov 2026 (unverified)",
+      "sort": 1795737600000
+    },
+    "a1qy07je86yuly": {
+      "label": "Recorded date: 24 Nov 2026 (unverified)",
+      "sort": 1795478400000
+    },
+    "a14uazewvcxvea": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "a1c1eo261ck9xci": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "a1d3xbyu14zp20k": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "a1y8vbqeb1fcg": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "a1y9lm3c1b2iuye": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "a3im8neeizx76": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "ahl02wwsnjoaa": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "ak31x7kb3kzf": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "aoqokk4lrjoeo": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "au4t0yu10oo7rq": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "ax068axbjzzp1": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "ayy5imsmt442g": {
+      "label": "Recorded date: 5 Nov 2026 (unverified)",
+      "sort": 1793836800000
+    },
+    "a13byrcs1e1phuc": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "a1dxhf8m7zctr6": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "a1q9964zmd635j": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "a1u8bz5hlu6qhf": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "a1vsaey0m21bui": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "a1x5c0021ygwp0e": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "a60jwly1rhbp0w": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "ag27z053rbx8": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "ajug1b0196o85s": {
+      "label": "Recorded date: 4 Nov 2026 (unverified)",
+      "sort": 1793750400000
+    },
+    "a1ijrbjuiopmam": {
+      "label": "Recorded date: 3 Nov 2026 (unverified)",
+      "sort": 1793664000000
+    },
+    "a1kdod3l1xf7t5t": {
+      "label": "Recorded date: 3 Nov 2026 (unverified)",
+      "sort": 1793664000000
+    },
+    "a1sdyl9o1jveulu": {
+      "label": "Recorded date: 3 Nov 2026 (unverified)",
+      "sort": 1793664000000
+    },
+    "a1sq1iix1s05wfx": {
+      "label": "Recorded date: 3 Nov 2026 (unverified)",
+      "sort": 1793664000000
+    },
+    "a1uwot9s965pkq": {
+      "label": "Recorded date: 3 Nov 2026 (unverified)",
+      "sort": 1793664000000
+    },
+    "a1vgosoj1d2tnf9": {
+      "label": "Recorded date: 3 Nov 2026 (unverified)",
+      "sort": 1793664000000
+    },
+    "a7pzzppfqlf8f": {
+      "label": "Recorded date: 3 Nov 2026 (unverified)",
+      "sort": 1793664000000
+    },
+    "a1i5xgu9qcoa29": {
+      "label": "Recorded date: 2 Nov 2026 (unverified)",
+      "sort": 1793577600000
+    },
+    "aixx2o119cbtkj": {
+      "label": "Recorded date: 2 Nov 2026 (unverified)",
+      "sort": 1793577600000
+    },
+    "a10sh4qi1is48ds": {
+      "label": "Recorded date: 31 Oct 2026 (unverified)",
+      "sort": 1793404800000
+    },
+    "a1e25p2j14lajpx": {
+      "label": "Recorded date: 30 Oct 2026 (unverified)",
+      "sort": 1793318400000
+    },
+    "a3cxkkqo4gmpu": {
+      "label": "Recorded date: 30 Oct 2026 (unverified)",
+      "sort": 1793318400000
+    },
+    "a5aim91b9egfp": {
+      "label": "Recorded date: 30 Oct 2026 (unverified)",
+      "sort": 1793318400000
+    },
+    "at4qeal16i3qwh": {
+      "label": "Recorded date: 30 Oct 2026 (unverified)",
+      "sort": 1793318400000
+    },
+    "a1okk6otthj401": {
+      "label": "Recorded date: 29 Oct 2026 (unverified)",
+      "sort": 1793232000000
+    },
+    "a10pjg091otmhax": {
+      "label": "Recorded date: 28 Oct 2026 (unverified)",
+      "sort": 1793145600000
+    },
+    "ax3pef51g96e6v": {
+      "label": "Recorded date: 28 Oct 2026 (unverified)",
+      "sort": 1793145600000
+    },
+    "aepv6ri1ioi9t6": {
+      "label": "Recorded date: 22 Oct 2026 (unverified)",
+      "sort": 1792627200000
+    },
+    "arccz9n6presr": {
+      "label": "Recorded date: 22 Oct 2026 (unverified)",
+      "sort": 1792627200000
+    },
+    "ab4wkj211qwjeg": {
+      "label": "Recorded date: 20 Oct 2026 (unverified)",
+      "sort": 1792454400000
+    },
+    "a12mvs2lo7chh9": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a14fur601jtxg5s": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a1apjjhu12w2b08": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a1hbk6yts3eca": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a1ldbhs77safxv": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a1nxzvg01taut32": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a1qzlewci8c0y8": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a1uhtuh2h68bae": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a3rhs651iw141d": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a4zhqssmrj29i": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "a7lcn2l1t3fphv": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "ackbgyu11tyswm": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    },
+    "am5k7d61eafmhe": {
+      "label": "Publication date not recorded",
+      "sort": 0
+    }
+  }
 }

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793750400000,
+    "label": "Recorded date: 4 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "4 Nov",
+    "title": "Free ice rink and fairground rides return for Christmas in the historic town",
+    "summary": "The Christmas programme again includes an ice rink and rides.",
+    "source": "Bury St Edmunds Mercury",
+    "url": "https://c.newsnow.co.uk/A/1328870095?-59002%3A49103",
+    "paywall": true,
+    "id": "ag27z053rbx8",
+    "category": "events",
+    "categories": [
+      "events",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

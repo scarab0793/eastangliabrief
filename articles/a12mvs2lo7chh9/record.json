@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "undated",
+    "sort": 0,
+    "label": "Publication date not recorded",
+    "verified": false
+  },
+  "item": {
+    "when": "today",
+    "title": "Broads Authority criticised after raising tolls for a sixth year running",
+    "summary": "The authority has again increased tolls on the Broads.",
+    "source": "Lowestoft Journal",
+    "url": "https://c.newsnow.co.uk/A/1329067978?-59001%3A49050",
+    "paywall": true,
+    "id": "a12mvs2lo7chh9",
+    "category": "travel",
+    "categories": [
+      "travel",
+      "politics"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793577600000,
+    "label": "Recorded date: 2 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "2 Nov",
+    "title": "At-risk A&Es handed a reprieve, but maternity units still face the axe",
+    "summary": "The local paper reports on the fate of hospital units at risk.",
+    "source": "Lowestoft Journal",
+    "url": "https://c.newsnow.co.uk/A/1328690140?-59001%3A49050",
+    "paywall": true,
+    "id": "a1i5xgu9qcoa29",
+    "category": "health",
+    "categories": [
+      "health"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

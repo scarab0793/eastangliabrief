@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "2026-10",
+    "sort": 1793232000000,
+    "label": "Recorded date: 29 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "29 Oct",
+    "title": "Council Leader responds to the Government's update on local government reorganisation",
+    "summary": "Alistair Beales reacted to the Government's announcement that day.",
+    "source": "West Norfolk Council",
+    "url": "https://www.west-norfolk.gov.uk/news/article/2115/council_leader_statement_on_governments_lgr_review_update",
+    "paywall": false,
+    "official": true,
+    "id": "a1okk6otthj401",
+    "category": "politics",
+    "categories": [
+      "politics"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

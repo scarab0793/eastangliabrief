@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "2026-10",
+    "sort": 1792627200000,
+    "label": "Recorded date: 22 Oct 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "22 Oct",
+    "title": "Docking neighbourhood plan referendum set for 26 November",
+    "summary": "Voters in Docking will go to the polls on the Neighbourhood Plan.",
+    "source": "West Norfolk Council",
+    "url": "https://www.west-norfolk.gov.uk/news/article/2113/notice_of_neighbourhood_plan_referendum_docking_parish",
+    "paywall": false,
+    "official": true,
+    "id": "aepv6ri1ioi9t6",
+    "category": "politics",
+    "categories": [
+      "politics",
+      "property"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

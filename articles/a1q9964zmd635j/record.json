@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "great-yarmouth",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793750400000,
+    "label": "Recorded date: 4 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "4 Nov",
+    "title": "St Elizabeth Hospice announces its first Silent Jingle Bell Jog in Great Yarmouth",
+    "summary": "A charity run for the Christmas season.",
+    "source": "Great Yarmouth Mercury",
+    "url": "https://c.newsnow.co.uk/A/1328862971?-58931%3A49098",
+    "paywall": true,
+    "id": "a1q9964zmd635j",
+    "category": "events",
+    "categories": [
+      "events",
+      "community",
+      "sport"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

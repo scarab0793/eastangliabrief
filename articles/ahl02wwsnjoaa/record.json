@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Norwich prepares for Remembrance Sunday",
+    "summary": "The city council's announcement about Sunday's (8 Nov) remembrance events.",
+    "source": "Norwich City Council",
+    "url": "https://c.newsnow.co.uk/A/1328871066?-53928%3A41323",
+    "paywall": false,
+    "official": true,
+    "id": "ahl02wwsnjoaa",
+    "category": "events",
+    "categories": [
+      "events",
+      "community"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}

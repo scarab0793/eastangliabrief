@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-11",
+    "sort": 1793836800000,
+    "label": "Recorded date: 5 Nov 2026 (unverified)",
+    "verified": false
+  },
+  "item": {
+    "when": "5 Nov",
+    "title": "Region's rising film-makers get the spotlight at BAFTA-qualifying city festival",
+    "summary": "The festival showcases young film talent from across the area.",
+    "source": "Norwich Evening News",
+    "url": "https://c.newsnow.co.uk/A/1328882185?-53928%3A41323",
+    "paywall": true,
+    "id": "a3im8neeizx76",
+    "category": "events",
+    "categories": [
+      "events"
+    ],
+    "category_classification": "archive_subject_review_v1"
+  }
+}
