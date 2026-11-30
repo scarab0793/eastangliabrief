@@ -769,7 +769,23 @@
           "url": "https://www.england.nhs.uk/east-of-england/news/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a2r3633312t3626oct",
+          "when": "26 Oct",
+          "title": "Plans to revive Cromer Station House move forward",
+          "summary": "The Norfolk Railway Foundation proposes restoring the former station building for community and visitor use. Town councillors backed a possible office relocation in principle, subject to funding and approvals.",
+          "source": "North Norfolk District Council",
+          "url": "https://www.north-norfolk.gov.uk/news/2026/october/all-aboard-major-new-cromer-restoration-project-unveiled/",
+          "official": true,
+          "paywall": false,
+          "category": "property",
+          "categories": [
+            "property"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "sheringham",
@@ -1302,7 +1318,23 @@
           "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a2s2x373724nov",
+          "when": "24 Nov",
+          "title": "Diss prepares for December Christmas celebrations",
+          "summary": "The district council says the town's festive event will run from 4.30pm to 7pm on 5 December, with the lights due to be switched on at 6pm.",
+          "source": "South Norfolk Council",
+          "url": "https://www.southnorfolkandbroadland.gov.uk/news/south-norfolk-gets-set-for-a-love-local-christmas",
+          "official": true,
+          "paywall": false,
+          "category": "events",
+          "categories": [
+            "events"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "hunstanton",
@@ -1464,7 +1496,23 @@
           "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a3b3d3133322s2w2p3124nov",
+          "when": "24 Nov",
+          "title": "Wynterfest returns to Wymondham on 6 December",
+          "summary": "The council has announced a town-centre celebration from 11am until 4pm, featuring market stalls, music and a festive parade.",
+          "source": "South Norfolk Council",
+          "url": "https://www.southnorfolkandbroadland.gov.uk/news/south-norfolk-gets-set-for-a-love-local-christmas",
+          "official": true,
+          "paywall": false,
+          "category": "events",
+          "categories": [
+            "events"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "north-walsham",
@@ -2757,7 +2805,23 @@
           "url": "https://www.eastamb.nhs.uk/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a322t3b312p362z2t3812nov",
+          "when": "12 Nov",
+          "title": "Council announced free parking for November Christmas event",
+          "summary": "West Suffolk Council announced free town-centre parking from 4pm for the 20 November lights event, with extended opening at the Guineas car park. The announcement concerns a past event.",
+          "source": "West Suffolk Council",
+          "url": "https://www.westsuffolk.gov.uk/news/pr20261112ws02.cfm",
+          "official": true,
+          "paywall": false,
+          "category": "events",
+          "categories": [
+            "events"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "haverhill",
@@ -2838,7 +2902,23 @@
           "url": "https://www.eastamb.nhs.uk/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a2w2p3a2t362w2x303020nov",
+          "when": "20 Nov",
+          "title": "Thousands of bulbs planted at St Mary's churchyard",
+          "summary": "Volunteers, students and council park rangers planted 8,000 bulbs on 16 November to provide flowers and wildlife habitat in the coming seasons.",
+          "source": "West Suffolk Council",
+          "url": "https://www.westsuffolk.gov.uk/news/pr261120ws01.cfm",
+          "official": true,
+          "paywall": false,
+          "category": "environment",
+          "categories": [
+            "environment"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "sudbury",
@@ -2919,7 +2999,23 @@
           "url": "https://www.nsft.nhs.uk/news/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a37392s2q39363d17nov",
+          "when": "17 Nov",
+          "title": "Belle Vue Park improvements due to begin in December",
+          "summary": "Preparatory work on a café and accessible facilities is due to begin in December. The council also expects a temporary park closure from 3 December while play equipment is installed.",
+          "source": "Babergh District Council",
+          "url": "https://www.babergh.gov.uk/w/work-set-to-start-on-new-caf%C3%A9-toilets-and-play-areas-in-belle-vue-park-sudbury",
+          "official": true,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "stowmarket",
@@ -3000,7 +3096,23 @@
           "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a3738333b312p362z2t3825nov",
+          "when": "25 Nov",
+          "title": "Further community grants planned near Gateway 14",
+          "summary": "More than £60,000 has already been allocated across 15 projects. Another £30,000 is planned, with applications due to open on 14 December.",
+          "source": "Mid Suffolk District Council",
+          "url": "https://www.midsuffolk.gov.uk/w/-90k-boost-for-local-community-projects-from-gateway-14",
+          "official": true,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "woodbridge",
