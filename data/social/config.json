@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/London",
+  "max_articles_per_day": 3,
+  "daily_digest_hour": 18,
+  "weekly_digest_weekday": 6,
+  "channels": {
+    "facebook": {
+      "enabled": false,
+      "page_id": null,
+      "graph_version": "v27.0"
+    },
+    "bluesky": {
+      "enabled": false,
+      "handle": null,
+      "did": null,
+      "pds": "https://bsky.social"
+    },
+    "x": {
+      "enabled": false,
+      "status": "profile_and_api_access_required"
+    },
+    "instagram": {
+      "enabled": false,
+      "status": "profile_and_publishing_access_required"
+    },
+    "threads": {
+      "enabled": false,
+      "status": "profile_and_publishing_access_required"
+    },
+    "newsletter": {
+      "enabled": false,
+      "status": "sender_provider_and_opt_in_subscribers_required"
+    }
+  }
+}

@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Sitemap: https://eastangliabrief.co.uk/sitemap.xml
 Sitemap: https://eastangliabrief.co.uk/news-sitemap.xml
+Sitemap: https://eastangliabrief.co.uk/briefings/sitemap.xml

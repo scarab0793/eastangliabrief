@@ -9,3 +9,4 @@ audit-results/
 node_modules/
 .openai/
 dist/
+social-control/

@@ -76,7 +76,7 @@ function build(root,options={}){
     }
   }
   writes+=put('index.html',home);
-  writes+=put('robots.txt','User-agent: *\nAllow: /\nSitemap: '+DOMAIN+'/sitemap.xml\nSitemap: '+DOMAIN+'/news-sitemap.xml\n');
+  writes+=put('robots.txt','User-agent: *\nAllow: /\nSitemap: '+DOMAIN+'/sitemap.xml\nSitemap: '+DOMAIN+'/news-sitemap.xml\nSitemap: '+DOMAIN+'/briefings/sitemap.xml\n');
   return {articles:records.length,recent_news:news.count,changed_files:writes};
 }
 module.exports={head,published,articleSchema,newsSitemaps,build,DOMAIN,esc};

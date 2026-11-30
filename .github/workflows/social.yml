@@ -1,0 +1,81 @@
+name: Social drafts and controlled publishing
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish only to explicitly enabled East Anglia Brief targets'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/social*.py'
+      - 'scripts/test-social.py'
+      - 'data/social/config.json'
+      - 'data/social/approvals.json'
+      - '.github/workflows/social.yml'
+  pull_request:
+    paths:
+      - 'scripts/social*.py'
+      - 'scripts/test-social.py'
+      - 'data/social/config.json'
+      - '.github/workflows/social.yml'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: social-publication-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  social:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install card renderer
+        run: pip install Pillow==13.0.0
+      - name: Validate copy, target matching, duplicate protection and uncertain outcomes
+        run: python scripts/test-social.py
+      - name: Prepare posts, cards and daily/weekly issues
+        run: python scripts/social.py
+      - name: Persist prepared material
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: python scripts/social_commit.py 'Refresh social drafts and daily/weekly briefings'
+      - name: Publish only enabled and verified targets
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.publish == true)
+        env:
+          EAB_FACEBOOK_PAGE_TOKEN: ${{ secrets.EAB_FACEBOOK_PAGE_TOKEN }}
+          EAB_BLUESKY_APP_PASSWORD: ${{ secrets.EAB_BLUESKY_APP_PASSWORD }}
+        shell: bash
+        run: |
+          for channel in facebook bluesky; do
+            if ! python -c "import json,sys; c=json.load(open('data/social/config.json')); sys.exit(0 if c['channels']['$channel']['enabled'] else 1)"; then
+              continue
+            fi
+            python scripts/social_publish.py reserve --channel "$channel"
+            python scripts/social_commit.py "Reserve $channel posts before remote publication"
+            failure=0
+            python scripts/social_publish.py send --channel "$channel" || failure=$?
+            python scripts/social_commit.py "Record $channel publication confirmations or uncertain outcomes"
+            if [ "$failure" -ne 0 ]; then exit "$failure"; fi
+          done
+      - name: Refresh public briefings on GitHub Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+      - name: Attach reviewable publication material
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-review-${{ github.run_id }}
+          path: |
+            data/social/queue.json
+            data/social/status.json
+            social/cards/
+            briefings/

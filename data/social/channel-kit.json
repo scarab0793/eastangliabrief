@@ -1,0 +1,23 @@
+{
+  "name": "East Anglia Brief",
+  "website": "https://eastangliabrief.co.uk/",
+  "suggested_handle": "eastangliabrief",
+  "handle_availability": "not_checked",
+  "bios": {
+    "facebook": "Norfolk and Suffolk, in brief. Independent local news summaries, with links to the original reporting. Your region. Your stories.",
+    "x": "Norfolk & Suffolk local news, in brief. Original summaries with links to the sources. Your region. Your stories.",
+    "instagram": "Norfolk & Suffolk, in brief. Local stories, original summaries and source links. Read the latest on our website.",
+    "bluesky": "Independent Norfolk and Suffolk local news briefings. Original summaries and links to the sources. Your region. Your stories.",
+    "threads": "Norfolk & Suffolk, in brief. Original local news summaries and links to the sources."
+  },
+  "profile_images": {
+    "facebook": "https://eastangliabrief.co.uk/assets/branding/facebook-profile.png",
+    "instagram": "https://eastangliabrief.co.uk/assets/branding/instagram-profile.png",
+    "x": "https://eastangliabrief.co.uk/assets/branding/x-profile.png",
+    "other": "https://eastangliabrief.co.uk/assets/branding/icon-512.png"
+  },
+  "covers": {
+    "facebook": "https://eastangliabrief.co.uk/assets/branding/facebook-cover.png",
+    "x": "https://eastangliabrief.co.uk/assets/branding/x-cover.png"
+  }
+}
