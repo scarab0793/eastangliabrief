@@ -49,3 +49,11 @@ and the current GitHub Pages configuration when publishing.
 Summaries are paraphrased; read the full story at the publisher. Links to local
 papers open via the NewsNow aggregator, and some articles are behind the
 publisher's paywall.
+
+## Regional source registry (Phase 04)
+
+- [`data/sources.json`](data/sources.json): canonical machine-readable source register, including coverage, categories, paywall indicators, data endpoints, permission and identity evidence.
+- [`data/source-checks.json`](data/source-checks.json): independent technical availability evidence with timestamps. A successful HTTP response is not editorial verification or reuse permission.
+- [`docs/SOURCES.md`](docs/SOURCES.md): registry contract and safe Phase 05 integration.
+- `#sources` provides filters and source details. Held or invalid destinations are not linked.
+- `python scripts/test-source-registry.py` validates registry invariants; `python scripts/audit-sources.py` runs a bounded metadata-only audit. Weekly audit on main, no AI calls.
