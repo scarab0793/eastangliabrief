@@ -54,7 +54,7 @@ test('news sitemaps split after 1000 articles and preserve every recent URL',()=
 });
 test('JSON-LD and meta text cannot break out of script or HTML contexts',()=>{
   const i={id:'afixture000',title:'</script><script>alert(1)</script>',summary:'" onload="bad',categories:['community'],url:'https://example.org/'};
-  const h=seo.head(i.title,'/articles/'+i.id+'/',i.summary,{item:i});assert.equal((h.match(/<script/g)||[]).length,1);
+  const h=seo.head(i.title,'/articles/'+i.id+'/',i.summary,{item:i});assert.equal((h.match(/<script/g)||[]).length,3);assert.equal((h.match(/<script defer src="\/assets\/analytics(?:-config)?\.js"><\/script>/g)||[]).length,2);
   const body=h.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1];assert.equal(JSON.parse(body).headline,i.title);
 });
 test('published news files are well-formed and match their recorded generation clock',()=>{

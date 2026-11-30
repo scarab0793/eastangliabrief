@@ -1,0 +1,30 @@
+name: Readership integration
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/analytics*.js'
+      - 'assets/site.js'
+      - 'assets/permanent.js'
+      - 'scripts/test-analytics.cjs'
+      - '.github/workflows/analytics.yml'
+  pull_request:
+    paths:
+      - 'assets/analytics*.js'
+      - 'assets/site.js'
+      - 'assets/permanent.js'
+      - 'scripts/test-analytics.cjs'
+      - '.github/workflows/analytics.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/test-analytics.cjs
+      - run: node --check assets/analytics.js && node --check assets/site.js && node --check assets/permanent.js

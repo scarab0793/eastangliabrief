@@ -13,6 +13,7 @@ on:
       - 'about/**'
       - 'contact/**'
       - 'editorial-policy/**'
+      - 'privacy/**'
       - 'index.html'
       - 'robots.txt'
       - 'data/search-console.json'
@@ -52,7 +53,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add news-sitemap.xml data/seo-state.json robots.txt index.html about contact editorial-policy
+          git add news-sitemap.xml data/seo-state.json robots.txt index.html about contact editorial-policy privacy
           if [ -d news ]; then git add -A news; fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Refresh publication metadata and time-limited news sitemap'
