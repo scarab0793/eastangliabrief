@@ -1012,7 +1012,38 @@
           "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a20261118derehamforum",
+          "when": "18 Nov",
+          "title": "Residents invited to discuss Dereham's priorities",
+          "summary": "Breckland Council has announced a free public drop-in at Memorial Hall on 9 December, from 2pm to 7pm. Residents can discuss housing, community safety and local support with the Dereham Taskforce.",
+          "source": "Breckland Council",
+          "url": "https://www.breckland.gov.uk/article/26831/18-11-2026-Dereham-Taskforce-invites-residents-to-share-their-views-on-future-priorities",
+          "official": true,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        },
+        {
+          "id": "a20261109derehamheritage",
+          "when": "9 Nov",
+          "title": "Dereham heritage scheme proposed at £615,000",
+          "summary": "Breckland Council has backed proposals to restore the Orion Cinema and improve historic buildings. The council has agreed to contribute £100,000, but the wider programme depends on external funding.",
+          "source": "Breckland Council",
+          "url": "https://www.breckland.gov.uk/article/26798/09-11-2026-615-000-regeneration-programme-proposed-to-unlock-major-investment-for-Dereham",
+          "official": true,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "fakenham",
@@ -1174,7 +1205,23 @@
           "url": "https://www.england.nhs.uk/east-of-england/news/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a20261110swaffhamheritage",
+          "when": "10 Nov",
+          "title": "Historic Swaffham shopfront repairs scheduled",
+          "summary": "Breckland Council announced that the final building projects under its heritage programme were scheduled to begin on 16 November, with work expected to finish in January. Businesses were expected to remain open.",
+          "source": "Breckland Council",
+          "url": "https://www.breckland.gov.uk/swaffham-blog",
+          "official": true,
+          "paywall": false,
+          "category": "property",
+          "categories": [
+            "property"
+          ],
+          "category_classification": "archive_subject_review_v1"
+        }
+      ]
     },
     {
       "id": "diss",
