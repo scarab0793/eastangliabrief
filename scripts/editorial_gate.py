@@ -129,6 +129,9 @@ def claim(title,paragraphs,full,config,names):
         if m:found.append((event,m.group("subject").casefold(),aliases[m.group("place").casefold()]))
     hold(len(found)!=1,"headline_outside_approved_grammar")
     event,subject,town=found[0]
+    if town in config.get("county_confirmation_required",[]):
+        county=config["county_by_town"][town]
+        hold(not re.search(r"\b"+re.escape(county)+r"\b",title+" "+full,re.I),"county_not_confirmed")
     category,topic,topic_pattern=TOPICS[subject]
     heading,verb,event_pattern=EVENTS[event]
     # Match the same closed claim in the lead, allowing tense variants and
@@ -161,7 +164,7 @@ def claim(title,paragraphs,full,config,names):
             # A delivery to the county with an explicitly named local installation
             # is also supported; never infer an installation has been completed.
             if event=="arrive" and subject=="tidal flood barrier gate":
-                county="Suffolk" if town in {"ipswich","bury","lowestoft"} else "Norfolk"
+                county=config.get("county_by_town",{}).get(town,"suffolk" if town in {"ipswich","bury","lowestoft"} else "norfolk").title()
                 direct=direct or re.search(r"\b(?:\d[\d,.]* (?:tonne|ton) )?tidal gate has arrived in "+county+r", ready to be installed at "+loc+r"'s (?:new )?flood barrier\b",sentence,re.I)
             if not direct:continue
             # No lists of places or nationwide outcomes masquerading as local news.
