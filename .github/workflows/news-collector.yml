@@ -6,6 +6,7 @@ on:
   pull_request:
     paths:
       - 'scripts/*collect*'
+      - 'scripts/*editorial*'
       - 'data/collector-config.json'
       - 'data/sources.json'
       - '.github/workflows/news-collector.yml'
@@ -13,6 +14,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/*collect*'
+      - 'scripts/*editorial*'
       - 'data/collector-config.json'
       - '.github/workflows/news-collector.yml'
 permissions:
@@ -34,25 +36,23 @@ jobs:
         run: |
           python scripts/test-source-registry.py
           python scripts/test-collector.py
+          python scripts/test-editorial.py
           node --check assets/site.js
       - name: Live official source collection
         run: python scripts/collect-news.py --probe
       - name: Independent live publication gate control (PR only)
         if: github.event_name == 'pull_request'
         run: python scripts/collect-news.py --probe --live-control --out collector-control
+      - name: Mandatory editorial gate
+        run: python scripts/editorial_gate.py
+      - name: Live editorial controls (PR only)
+        if: github.event_name == 'pull_request'
+        run: python scripts/editorial_gate.py --controls --out editorial-control
       - name: Publish only validated additions on main
         id: publish
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
-          python - <<'PY'
-          import json, pathlib, shutil
-          r=json.loads(pathlib.Path('collector-out/report.json').read_text())
-          import hashlib
-          assert r['status']=='ok'
-          assert hashlib.sha256(pathlib.Path('data/news.json').read_bytes()).hexdigest()==r['base_news_sha256'], 'News changed since collection'
-          if r['new_count']:
-              shutil.copyfile('collector-out/news.json','data/news.json')
-          PY
+          python scripts/editorial_gate.py --publish-ready
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/news.json
@@ -76,6 +76,7 @@ jobs:
         run: |
           if [ -f collector-out/report.json ]; then
             cat collector-out/report.json >> "$GITHUB_STEP_SUMMARY"
+            if [ -f editorial-out/report.json ]; then cat editorial-out/report.json >> "$GITHUB_STEP_SUMMARY"; fi
           else
             echo 'Collector failed before report creation; existing news retained.' >> "$GITHUB_STEP_SUMMARY"
           fi
@@ -83,5 +84,8 @@ jobs:
         if: always()
         with:
           name: collector-report
-          path: collector-out/report.json
+          path: |
+            collector-out/report.json
+            editorial-out/report.json
+            editorial-control/report.json
           retention-days: 14
