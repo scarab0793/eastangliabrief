@@ -29,6 +29,10 @@ class Tests(unittest.TestCase):
     def test_access_denial_not_reachable(self):
         with patch.object(a,"robot_state",return_value="allowed"),patch.object(a,"request",return_value=(403,{},b"","http_error")):
             self.assertEqual(a.audit_url("https://example.org/")["status"],"restricted")
+    def test_repurposed_domain_is_not_reachable(self):
+        html=b'<html><title>Best Online Non GamStop Casinos UK</title></html>'
+        with patch.object(a,"robot_state",return_value="allowed"),patch.object(a,"request",return_value=(200,{"Content-Type":"text/html"},html,"")):
+            self.assertEqual(a.audit_url("https://example.org/")["status"],"restricted_or_error_page")
     def test_valid_rss(self):
         with patch.object(a,"robot_state",return_value="allowed"),patch.object(a,"request",return_value=(200,{},b"<rss version='2.0'><channel/></rss>","")):
             self.assertEqual(a.audit_url("https://example.org/feed","rss")["status"],"feed_valid")
