@@ -8,6 +8,7 @@ No source text, quotes, pictures or personal details enter the output or report.
 """
 from __future__ import annotations
 import argparse
+from categories import classify, validate_article
 from copy import deepcopy
 from datetime import datetime,timedelta,timezone
 import hashlib
@@ -227,7 +228,7 @@ def render(e,p,now):
     summary=f'{publisher} {f["verb"]} {f["topic"]} in the {f["city"]} area.'
     if f["event"]=="arrive":summary=f'{publisher} confirms delivery of equipment for the tidal flood barrier in {f["city"]}.'
     body=f'The authority published the announcement on {dt.day} {collector.MONTHS[dt.month-1]} {dt.year}. The original release provides the project details.'
-    item={"id":item_id,"when":f"{dt.day} {collector.MONTHS[dt.month-1]}","published_at":collector.iso(dt),"collected_at":collector.iso(now),"title":title,"summary":summary,"body":body,"source":label,"url":url,"official":True,"paywall":False,"category":f["category"],"sources":[{"label":"Original official release - "+label,"url":url},{"label":"Open Government Licence v3.0","url":OGL}],"attribution":"Contains public sector information licensed under the Open Government Licence v3.0.","collector":{"provider_id":p["id"],"content_id":e["content_id"],"method":"editorial_closed_grammar_v1","event":f["event"],"topic":f["topic"],"source_checked_at":collector.iso(now)},"editorial":{"decision":"approved","policy":VERSION,"verified_at":collector.iso(now),"evidence_sha256":e["evidence_sha256"],"checks":["approved_provider","original_article","first_publication_date","place_and_claim","independent_english_render","sensitive_content","neutral_attribution","licence_and_labels"]}}
+    item={"id":item_id,"when":f"{dt.day} {collector.MONTHS[dt.month-1]}","published_at":collector.iso(dt),"collected_at":collector.iso(now),"title":title,"summary":summary,"body":body,"source":label,"url":url,"official":True,"paywall":False,"category":f["category"],"categories":classify(f["category"],f["topic"]),"category_classification":"verified_subject_v1","sources":[{"label":"Original official release - "+label,"url":url},{"label":"Open Government Licence v3.0","url":OGL}],"attribution":"Contains public sector information licensed under the Open Government Licence v3.0.","collector":{"provider_id":p["id"],"content_id":e["content_id"],"method":"editorial_closed_grammar_v1","event":f["event"],"topic":f["topic"],"source_checked_at":collector.iso(now)},"editorial":{"decision":"approved","policy":VERSION,"verified_at":collector.iso(now),"evidence_sha256":e["evidence_sha256"],"checks":["approved_provider","original_article","first_publication_date","place_and_claim","independent_english_render","sensitive_content","neutral_attribution","licence_and_labels"]}}
     policy_check(title+" "+summary+" "+body)
     collector.validate_new(item,dt,now,p,{"initial_lookback_days":30})
     return item
