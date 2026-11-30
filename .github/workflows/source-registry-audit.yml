@@ -5,7 +5,7 @@ on:
   schedule:
     - cron: '23 4 * * 1'
   push:
-    branches: [main, 'phase04/**']
+    branches: [main]
     paths:
       - 'data/sources.json'
       - 'scripts/audit-sources.py'
@@ -18,7 +18,7 @@ permissions:
 
 concurrency:
   group: source-audit-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   verify:
@@ -42,6 +42,12 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Do not publish an audit generated against a superseded registry.
+          git fetch origin "$BRANCH"
+          if [ "$(git rev-parse HEAD:data/sources.json)" != "$(git rev-parse "origin/$BRANCH:data/sources.json")" ]; then
+            echo "Registry changed during audit; discard superseded report."
+            exit 0
+          fi
           git add data/source-checks.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Record regional source availability audit'
