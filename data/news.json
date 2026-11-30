@@ -1499,18 +1499,24 @@
       "items": [
         {
           "id": "a3b3d3133322s2w2p3124nov",
-          "when": "24 Nov",
+          "when": "1 Nov",
           "title": "Wynterfest returns to Wymondham on 6 December",
-          "summary": "The council has announced a town-centre celebration from 11am until 4pm, featuring market stalls, music and a festive parade.",
-          "source": "South Norfolk Council",
-          "url": "https://www.southnorfolkandbroadland.gov.uk/news/south-norfolk-gets-set-for-a-love-local-christmas",
-          "official": true,
+          "summary": "The town centre festival is scheduled for 6 December, from 11am to 4.30pm, with music, stalls and local businesses taking part.",
+          "source": "Wymondham Magazine",
+          "url": "https://www.wymondhammagazine.co.uk/news/essential-xmas-dates-2026",
+          "official": false,
           "paywall": false,
           "category": "events",
           "categories": [
             "events"
           ],
-          "category_classification": "archive_subject_review_v1"
+          "category_classification": "archive_subject_review_v1",
+          "sources": [
+            {
+              "label": "South Norfolk Council announcement",
+              "url": "https://www.southnorfolkandbroadland.gov.uk/news/south-norfolk-gets-set-for-a-love-local-christmas"
+            }
+          ]
         }
       ]
     },
@@ -3361,7 +3367,7 @@
   "collector_last_publication": "2026-11-30T13:22:38Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 62,
+  "archive_total": 72,
   "archive_limit": 300,
   "archive_dates": {
     "g305f7e4f907db5067c0d561": {
@@ -3611,6 +3617,46 @@
     "am5k7d61eafmhe": {
       "label": "Publication date not recorded",
       "sort": 0
+    },
+    "a2r3633312t3626oct": {
+      "label": "Recorded date: 26 Oct 2026 (unverified)",
+      "sort": 1792972800000
+    },
+    "a20261118derehamforum": {
+      "label": "Recorded date: 18 Nov 2026 (unverified)",
+      "sort": 1794960000000
+    },
+    "a20261109derehamheritage": {
+      "label": "Recorded date: 9 Nov 2026 (unverified)",
+      "sort": 1794182400000
+    },
+    "a20261110swaffhamheritage": {
+      "label": "Recorded date: 10 Nov 2026 (unverified)",
+      "sort": 1794268800000
+    },
+    "a2s2x373724nov": {
+      "label": "Recorded date: 24 Nov 2026 (unverified)",
+      "sort": 1795478400000
+    },
+    "a3b3d3133322s2w2p3124nov": {
+      "label": "Recorded date: 1 Nov 2026 (unverified)",
+      "sort": 1793491200000
+    },
+    "a322t3b312p362z2t3812nov": {
+      "label": "Recorded date: 12 Nov 2026 (unverified)",
+      "sort": 1794441600000
+    },
+    "a2w2p3a2t362w2x303020nov": {
+      "label": "Recorded date: 20 Nov 2026 (unverified)",
+      "sort": 1795132800000
+    },
+    "a37392s2q39363d17nov": {
+      "label": "Recorded date: 17 Nov 2026 (unverified)",
+      "sort": 1794873600000
+    },
+    "a3738333b312p362z2t3825nov": {
+      "label": "Recorded date: 25 Nov 2026 (unverified)",
+      "sort": 1795564800000
     }
   }
 }
