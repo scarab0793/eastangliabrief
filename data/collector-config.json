@@ -31,6 +31,72 @@
     "bury": [
       "Bury St Edmunds",
       "Bury St. Edmunds"
+    ],
+    "cromer": [
+      "Cromer"
+    ],
+    "sheringham": [
+      "Sheringham"
+    ],
+    "thetford": [
+      "Thetford"
+    ],
+    "dereham": [
+      "Dereham"
+    ],
+    "fakenham": [
+      "Fakenham"
+    ],
+    "swaffham": [
+      "Swaffham"
+    ],
+    "diss": [
+      "Diss"
+    ],
+    "hunstanton": [
+      "Hunstanton"
+    ],
+    "wymondham": [
+      "Wymondham"
+    ],
+    "north-walsham": [
+      "North Walsham"
+    ],
+    "downham-market": [
+      "Downham Market"
+    ],
+    "felixstowe": [
+      "Felixstowe"
+    ],
+    "beccles": [
+      "Beccles"
+    ],
+    "bungay": [
+      "Bungay"
+    ],
+    "southwold": [
+      "Southwold"
+    ],
+    "newmarket": [
+      "Newmarket"
+    ],
+    "haverhill": [
+      "Haverhill"
+    ],
+    "sudbury": [
+      "Sudbury"
+    ],
+    "stowmarket": [
+      "Stowmarket"
+    ],
+    "woodbridge": [
+      "Woodbridge"
+    ],
+    "aldeburgh": [
+      "Aldeburgh"
+    ],
+    "leiston": [
+      "Leiston"
     ]
   },
   "providers": [
@@ -83,5 +149,59 @@
     "sensitive_topics": "hold_or_exclude",
     "partial_source_failure": "do_not_publish",
     "retain_existing_articles": true
-  }
+  },
+  "county_by_town": {
+    "norwich": "norfolk",
+    "great-yarmouth": "norfolk",
+    "kings-lynn": "norfolk",
+    "cromer": "norfolk",
+    "sheringham": "norfolk",
+    "thetford": "norfolk",
+    "dereham": "norfolk",
+    "fakenham": "norfolk",
+    "swaffham": "norfolk",
+    "diss": "norfolk",
+    "hunstanton": "norfolk",
+    "wymondham": "norfolk",
+    "north-walsham": "norfolk",
+    "downham-market": "norfolk",
+    "lowestoft": "suffolk",
+    "ipswich": "suffolk",
+    "bury": "suffolk",
+    "felixstowe": "suffolk",
+    "beccles": "suffolk",
+    "bungay": "suffolk",
+    "southwold": "suffolk",
+    "newmarket": "suffolk",
+    "haverhill": "suffolk",
+    "sudbury": "suffolk",
+    "stowmarket": "suffolk",
+    "woodbridge": "suffolk",
+    "aldeburgh": "suffolk",
+    "leiston": "suffolk"
+  },
+  "county_confirmation_required": [
+    "cromer",
+    "sheringham",
+    "thetford",
+    "dereham",
+    "fakenham",
+    "swaffham",
+    "diss",
+    "hunstanton",
+    "wymondham",
+    "north-walsham",
+    "downham-market",
+    "felixstowe",
+    "beccles",
+    "bungay",
+    "southwold",
+    "newmarket",
+    "haverhill",
+    "sudbury",
+    "stowmarket",
+    "woodbridge",
+    "aldeburgh",
+    "leiston"
+  ]
 }
