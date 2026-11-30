@@ -267,8 +267,8 @@
       "terms": {
         "status": "restricted",
         "url": "https://www.bbc.co.uk/usingthebbc/terms/",
-        "checked_on": "2026-11-30",
-        "note": "BBC business metadata and RSS use requires permission. Candidate URL, not authorisation. No extraction."
+        "checked_on": null,
+        "note": "BBC business metadata and RSS use requires permission. Candidate URL, not authorisation. No extraction. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -279,7 +279,7 @@
           "scope": "Regional news",
           "status": "unverified",
           "terms_url": "https://www.bbc.co.uk/usingthebbc/terms/",
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -348,8 +348,8 @@
       "terms": {
         "status": "restricted",
         "url": "https://www.bbc.co.uk/usingthebbc/terms/",
-        "checked_on": "2026-11-30",
-        "note": "BBC business metadata and RSS use requires permission. Candidate URL, not authorisation. No extraction."
+        "checked_on": null,
+        "note": "BBC business metadata and RSS use requires permission. Candidate URL, not authorisation. No extraction. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -360,7 +360,7 @@
           "scope": "Regional news",
           "status": "unverified",
           "terms_url": "https://www.bbc.co.uk/usingthebbc/terms/",
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -438,7 +438,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -449,17 +449,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.itv.com/news/anglia",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1241,17 +1241,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1297,17 +1297,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1353,17 +1353,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1409,17 +1409,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1465,17 +1465,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1521,17 +1521,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1579,17 +1579,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1636,17 +1636,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1750,17 +1750,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.ipswich.co.uk/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1785,7 +1785,7 @@
         "events"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -1796,17 +1796,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://thenorwichradical.com/",
-        "note": "Progressive analysis and arts; distinguish opinion from independently corroborated facts."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1844,7 +1844,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -1855,17 +1855,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.radiowestnorfolk.co.uk/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -1983,11 +1983,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.suffolkcoastnews.co.uk/about/",
-        "note": "Self-described independent information source; corroborate with primary evidence."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2039,11 +2039,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://norwichtimes.co.uk/about/",
-        "note": "Self-described independent information source; corroborate with primary evidence."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2066,7 +2066,7 @@
         "latest"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2083,11 +2083,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.newsnow.co.uk/h/UK/England/Norfolk/Norwich",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2306,7 +2306,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2317,17 +2317,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.norfolk.gov.uk/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2370,7 +2370,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2381,17 +2381,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.suffolk.gov.uk/council-and-democracy/council-news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2421,7 +2421,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2432,17 +2432,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.norwich.gov.uk/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2472,7 +2472,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2483,17 +2483,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.great-yarmouth.gov.uk/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2525,7 +2525,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2536,17 +2536,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.west-norfolk.gov.uk/newsroom",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2578,7 +2578,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2589,17 +2589,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.breckland.gov.uk/communications/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2631,7 +2631,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2642,17 +2642,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.southnorfolkandbroadland.gov.uk/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2685,7 +2685,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2696,17 +2696,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.north-norfolk.gov.uk/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2743,7 +2743,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2754,17 +2754,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.eastsuffolk.gov.uk/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2794,7 +2794,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2805,17 +2805,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.ipswich.gov.uk/ipswich-newsroom",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2847,7 +2847,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2858,17 +2858,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.westsuffolk.gov.uk/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2898,7 +2898,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2909,17 +2909,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.babergh.gov.uk/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -2949,7 +2949,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -2960,17 +2960,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.midsuffolk.gov.uk/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -3000,7 +3000,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -3011,17 +3011,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://lowestofttowncouncil.gov.uk/latest-news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -3064,7 +3064,7 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -3081,11 +3081,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4296,7 +4296,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -4307,17 +4307,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.norfolk.police.uk/news/norfolk/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4355,7 +4355,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -4366,17 +4366,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.suffolk.police.uk/news/suffolk/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4473,7 +4473,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -4484,17 +4484,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4547,14 +4547,14 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
         "status": "review_required",
         "url": "https://data.police.uk/about/",
-        "checked_on": "2026-11-30",
-        "note": "Statistical data API, not live press releases; verify licence and limitations."
+        "checked_on": null,
+        "note": "Statistical data API, not live press releases; verify licence and limitations. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -4563,9 +4563,9 @@
           "documentation_url": "https://data.police.uk/docs/",
           "permission": "review_required",
           "scope": "Force and crime statistics",
-          "status": "documented",
+          "status": "unverified",
           "terms_url": null,
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -4576,11 +4576,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://data.police.uk/docs/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4611,7 +4611,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -4622,17 +4622,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.nnuh.nhs.uk/news-and-events/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4672,17 +4672,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/east-of-england-region/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4722,17 +4722,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.qehkl.nhs.uk/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4774,17 +4774,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/east-of-england-region/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4815,7 +4815,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -4826,17 +4826,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.wsh.nhs.uk/news/newsroom",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4889,7 +4889,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -4900,17 +4900,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.nsft.nhs.uk/press",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -4952,7 +4952,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -4963,17 +4963,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/",
-        "note": "Successor to Norfolk Community Health and Care NHS Trust following April 2026 merger; current provider newsroom inspected."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5037,17 +5037,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/east-of-england-region/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5100,7 +5100,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -5111,17 +5111,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5174,7 +5174,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -5185,17 +5185,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.england.nhs.uk/east-of-england/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5220,7 +5220,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -5231,17 +5231,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.uea.ac.uk/about/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5408,7 +5408,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -5419,17 +5419,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.eastcoast.ac.uk/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5457,7 +5457,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -5468,17 +5468,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.wsc.ac.uk/about-the-college/news",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5655,7 +5655,7 @@
         "jobs"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -5666,17 +5666,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://norfolkchamber.co.uk/news/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5713,7 +5713,7 @@
         "jobs"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -5724,17 +5724,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.suffolkchamber.co.uk/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5775,8 +5775,8 @@
       "terms": {
         "status": "review_required",
         "url": null,
-        "checked_on": "2026-11-30",
-        "note": "Public syndication feed; existing phase 03 factual service adapter only. No general republication licence established."
+        "checked_on": null,
+        "note": "Public syndication feed; existing phase 03 factual service adapter only. No general republication licence established. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -5787,7 +5787,7 @@
           "scope": "Greater Anglia network notices",
           "status": "tested_previous_phase",
           "terms_url": null,
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -5798,11 +5798,11 @@
         "min_interval_minutes": 15
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.journeycheck.com/greateranglia/help/home",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -5860,8 +5860,8 @@
       "terms": {
         "status": "registration_required",
         "url": "https://www.nationalrail.co.uk/developers/knowledgebase-data-feeds/",
-        "checked_on": "2026-11-30",
-        "note": "Rail Data Marketplace registration required."
+        "checked_on": null,
+        "note": "Rail Data Marketplace registration required. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -5870,9 +5870,9 @@
           "documentation_url": "https://www.nationalrail.co.uk/developers/knowledgebase-data-feeds/",
           "permission": "registration_required",
           "scope": "GB rail data",
-          "status": "documented",
+          "status": "unverified",
           "terms_url": null,
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -5883,11 +5883,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.nationalrail.co.uk/developers/knowledgebase-data-feeds/",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -6442,14 +6442,14 @@
         "business"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
         "status": "registration_required",
         "url": null,
-        "checked_on": "2026-11-30",
-        "note": "API onboarding and terms review required before use."
+        "checked_on": null,
+        "note": "API onboarding and terms review required before use. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -6458,9 +6458,9 @@
           "documentation_url": "https://data.bus-data.dft.gov.uk/",
           "permission": "registration_required",
           "scope": "England bus timetables, location and fares",
-          "status": "documented",
+          "status": "unverified",
           "terms_url": null,
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -6471,11 +6471,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.gov.uk/government/collections/bus-open-data-service",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -6533,8 +6533,8 @@
       "terms": {
         "status": "embed_only",
         "url": "https://developers.google.com/waze/iframe",
-        "checked_on": "2026-11-30",
-        "note": "Supported map embed only; no raw data extraction."
+        "checked_on": null,
+        "note": "Supported map embed only; no raw data extraction. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -6545,7 +6545,7 @@
           "scope": "Traffic map",
           "status": "tested_previous_phase",
           "terms_url": null,
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -6556,11 +6556,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://developers.google.com/waze/iframe",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -6584,7 +6584,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -6595,17 +6595,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://norwichtheatre.org/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -6629,7 +6629,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -6640,17 +6640,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.marinatheatre.co.uk/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -6719,7 +6719,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -6730,17 +6730,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://theatreroyal.org/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -6764,7 +6764,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -6775,17 +6775,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.kingslynncornexchange.co.uk/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -6867,7 +6867,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -6878,17 +6878,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.museums.norfolk.gov.uk/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -7062,7 +7062,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -7073,17 +7073,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://visitnorfolk.co.uk/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -7120,7 +7120,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -7131,17 +7131,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://visitsuffolk.com/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -7167,7 +7167,7 @@
         "community"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
@@ -7178,17 +7178,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://norfolkshowground.co.uk/",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -7421,14 +7421,14 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
         "status": "open_licence_with_exceptions",
         "url": "https://www.gov.uk/help/terms-conditions",
-        "checked_on": "2026-11-30",
-        "note": "Eligible GOV.UK information under OGL, exceptions and third-party rights apply. Regional relevance required."
+        "checked_on": null,
+        "note": "Eligible GOV.UK information under OGL, exceptions and third-party rights apply. Regional relevance required. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -7439,7 +7439,7 @@
           "scope": "National announcements",
           "status": "unverified",
           "terms_url": "https://www.gov.uk/help/terms-conditions",
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         },
         {
@@ -7448,24 +7448,24 @@
           "documentation_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
           "permission": "open_government_licence",
           "scope": "Flood warnings and river data only",
-          "status": "documented",
+          "status": "unverified",
           "terms_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
       "collection": {
-        "mode": "manual_review",
+        "mode": "hold",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://www.gov.uk/government/organisations/environment-agency",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -7518,14 +7518,14 @@
         "travel"
       ],
       "paywall": {
-        "status": "public_listing",
+        "status": "unknown",
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
         "status": "conditional_rss",
         "url": "https://www.metoffice.gov.uk/policies/tandc",
-        "checked_on": "2026-11-30",
-        "note": "Use official RSS unchanged, with attribution and supplied links; existing Phase 03 service."
+        "checked_on": null,
+        "note": "Use official RSS unchanged, with attribution and supplied links; existing Phase 03 service. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -7536,7 +7536,7 @@
           "scope": "East of England warnings",
           "status": "tested_previous_phase",
           "terms_url": "https://www.metoffice.gov.uk/policies/tandc",
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -7547,11 +7547,11 @@
         "min_interval_minutes": 15
       },
       "review": {
-        "status": "page_reviewed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://weather.metoffice.gov.uk/guides/rss",
-        "note": "Provider page inspected in public web research; page may be cached. Live checks are separate."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
@@ -7610,8 +7610,8 @@
       "terms": {
         "status": "noncommercial_only",
         "url": "https://open-meteo.com/en/terms",
-        "checked_on": "2026-11-30",
-        "note": "Free endpoint for noncommercial use; attribution required; review before monetisation."
+        "checked_on": null,
+        "note": "Free endpoint for noncommercial use; attribution required; review before monetisation. Current terms have not been independently reverified in this session."
       },
       "endpoints": [
         {
@@ -7622,7 +7622,7 @@
           "scope": "Forecasts; required query parameters",
           "status": "tested_previous_phase",
           "terms_url": "https://open-meteo.com/en/terms",
-          "reviewed_on": "2026-11-30",
+          "reviewed_on": null,
           "news_enabled": false
         }
       ],
@@ -7633,11 +7633,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "identity_confirmed",
+        "status": "needs_review",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": "2026-11-30",
+        "last_verified_on": null,
         "evidence_url": "https://open-meteo.com/en/docs",
-        "note": "Identity corroborated; precise URL and live access require verification."
+        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
       }
     },
     {
