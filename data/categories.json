@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "latest",
+      "title": "Latest News",
+      "description": "All published local stories, newest first.",
+      "kind": "aggregate"
+    },
+    {
+      "id": "politics",
+      "title": "Local Politics",
+      "description": "Local government, civic decisions, council budgets and elections.",
+      "kind": "news"
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "description": "Local employers, trade, investment, retail and the regional economy.",
+      "kind": "news"
+    },
+    {
+      "id": "crime-safety",
+      "title": "Crime & Safety",
+      "description": "Public safety, emergency services and verified crime and court reporting.",
+      "kind": "news"
+    },
+    {
+      "id": "health",
+      "title": "Health & NHS",
+      "description": "Hospitals, NHS services, healthcare and public health.",
+      "kind": "news"
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "description": "Schools, colleges, universities, skills and training.",
+      "kind": "news"
+    },
+    {
+      "id": "sport",
+      "title": "Local Sport",
+      "description": "Local clubs, competitions, results and participation.",
+      "kind": "news"
+    },
+    {
+      "id": "property",
+      "title": "Property",
+      "description": "Housing, planning, buildings, development and regeneration.",
+      "kind": "news"
+    },
+    {
+      "id": "environment",
+      "title": "Environment",
+      "description": "Nature, pollution, conservation, water and environmental protection.",
+      "kind": "news"
+    },
+    {
+      "id": "jobs",
+      "title": "Local Jobs",
+      "description": "Verified vacancies, recruitment, apprenticeships and employment opportunities.",
+      "kind": "news"
+    },
+    {
+      "id": "community",
+      "title": "Community",
+      "description": "Neighbourhood projects, charities, civic life and local heritage.",
+      "kind": "news"
+    },
+    {
+      "id": "events",
+      "title": "What's On",
+      "description": "Events, arts and entertainment. Check original sources for dates and availability; older reports are not current event listings.",
+      "kind": "news"
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "description": "Local forecasts, official warnings and weather-related news.",
+      "kind": "service"
+    },
+    {
+      "id": "travel",
+      "title": "Traffic & Travel",
+      "description": "Transport, road and rail updates, and local travel news.",
+      "kind": "service"
+    }
+  ],
+  "automatic_topic_tags": {
+    "flood protection": [
+      "environment",
+      "crime-safety"
+    ],
+    "tidal flood protection": [
+      "environment",
+      "crime-safety"
+    ],
+    "tidal barrier equipment": [
+      "environment"
+    ],
+    "cycling routes": [
+      "travel"
+    ],
+    "heritage restoration": [
+      "community",
+      "property"
+    ],
+    "affordable housing": [
+      "property",
+      "community"
+    ],
+    "community facilities": [
+      "community"
+    ],
+    "school facilities": [
+      "education"
+    ],
+    "broadband infrastructure": [
+      "business"
+    ],
+    "nature restoration": [
+      "environment"
+    ],
+    "road improvements": [
+      "travel"
+    ]
+  },
+  "policy": "Latest News is a derived view. Every story has one primary category and a unique ordered list of one or more thematic categories. Secondary tags are supported by its verified subject, never by publisher-wide keywords."
+}
