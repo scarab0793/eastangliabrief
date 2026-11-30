@@ -37,6 +37,9 @@ jobs:
           node --check assets/site.js
       - name: Live official source collection
         run: python scripts/collect-news.py --probe
+      - name: Independent live publication gate control (PR only)
+        if: github.event_name == 'pull_request'
+        run: python scripts/collect-news.py --probe --live-control --out collector-control
       - name: Publish only validated additions on main
         id: publish
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -44,7 +47,9 @@ jobs:
           python - <<'PY'
           import json, pathlib, shutil
           r=json.loads(pathlib.Path('collector-out/report.json').read_text())
+          import hashlib
           assert r['status']=='ok'
+          assert hashlib.sha256(pathlib.Path('data/news.json').read_bytes()).hexdigest()==r['base_news_sha256'], 'News changed since collection'
           if r['new_count']:
               shutil.copyfile('collector-out/news.json','data/news.json')
           PY
@@ -53,7 +58,12 @@ jobs:
           git add data/news.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Publish verified official regional news'
-          git pull --rebase origin main
+          git fetch origin main
+          if [ "$(git rev-parse HEAD^:data/news.json)" != "$(git rev-parse origin/main:data/news.json)" ]; then
+            echo '::error::News snapshot changed; preserve newer main data and retry next cycle.'
+            exit 1
+          fi
+          git rebase origin/main
           git push origin HEAD:main
           echo 'changed=true' >> "$GITHUB_OUTPUT"
       - name: Refresh GitHub Pages
