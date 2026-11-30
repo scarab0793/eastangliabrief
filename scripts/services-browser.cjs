@@ -13,14 +13,16 @@ const output = path.resolve('audit-results/services');
 fs.mkdirSync(output, {recursive: true});
 const report = {started_at: new Date().toISOString(), base, provider_requests: 'mocked', checks: []};
 const directory = JSON.parse(fs.readFileSync(path.resolve('data/transport-links.json'), 'utf8'));
-const placeNames = ['Norwich', 'Great Yarmouth', "King's Lynn", 'Lowestoft', 'Ipswich', 'Bury St Edmunds'];
+const weatherPlaces = require('../assets/services.js').places;
+const placeNames = weatherPlaces.map(p=>p[0]);
+const towns = require('../data/news.json').cities;
 let browser;
 
 function forecastFixture() {
   const hour = Math.floor(Date.now() / 3600000) * 3600;
   const day = Math.floor(hour / 86400) * 86400;
   return placeNames.map((name, city) => ({
-    timezone: 'Europe/London', utc_offset_seconds: 0,
+    latitude: weatherPlaces[city][1], longitude: weatherPlaces[city][2], timezone: 'Europe/London', utc_offset_seconds: 0,
     current: {time: hour, temperature_2m: city === 0 ? null : 8 + city,
       apparent_temperature: 6 + city, relative_humidity_2m: 74,
       weather_code: 3, wind_speed_10m: 12, wind_gusts_10m: 21, is_day: 1},
@@ -149,6 +151,30 @@ async function runCase(name, options, callback) {
         await runCase(`${device}-${theme}`, {viewport: {width, height}, theme}, async (page, state, requests) => {
           await page.goto(base + '#all', {waitUntil: 'domcontentloaded'});
           await page.locator('.story h4 a').first().waitFor();
+
+          for (const [county,code] of [['Norfolk','NFK'],['Suffolk','SFK']]) {
+            await page.goto(base+'#'+county.toLowerCase());
+            await page.getByRole('heading',{name:county+' news',exact:true}).waitFor();
+            assert.equal(await page.locator('.section-head').count(),14);
+            assert.equal(await page.getByLabel(county+' town',{exact:true}).locator('option').count(),15);
+            for(const town of towns.filter(t=>t.county===code)) {
+              await page.getByLabel(county+' town',{exact:true}).selectOption(town.id);
+              await page.getByRole('heading',{name:town.name,exact:true}).waitFor();
+              assert.equal(new URL(page.url()).hash,'#'+town.id);
+              assert.equal(await page.locator('.town-weather-link').getAttribute('href'),'#weather/'+town.id);
+              assert.equal(await page.locator('.town-sources a').count(),town.sources.length);
+              assert.equal(await page.locator('.story').count(),town.items.length);
+              if(!town.items.length)assert.match(await page.locator('#panel').innerText(),/No verified stories published yet/);
+              await noOverflow(page,town.name);
+            }
+          }
+          await page.goto(base+'#weather/leiston');
+          await waitForecast(page,'ok');
+          assert.match(await page.locator('.hourly-table caption').textContent(),/Leiston/);
+          assert.equal(await page.locator('.weather-card').count(),28);
+          await noOverflow(page,'Leiston weather');
+          await page.goto(base+'#all');
+          await page.locator('.story h4 a').first().waitFor();
           const first = page.locator('.story h4 a').first();
           const articleUrl = await first.getAttribute('href');
           const articleTitle = await first.textContent();
@@ -158,16 +184,17 @@ async function runCase(name, options, callback) {
           await waitForecast(page, 'ok');
           await waitFeed(page, '.warnings-section', 'ok');
           assert.equal(await page.locator('.hourly-table tbody tr').count(), 48);
-          assert.equal(await page.locator('.weather-card').count(), 6);
-          assert.equal(await page.locator('.weather-day').count(), 30);
+          assert.equal(await page.locator('.weather-card').count(), 28);
+          assert.equal(await page.locator('.weather-day').count(), 140);
           assert.match(await page.locator('.warning-notice').innerText(), /TEST FIXTURE/);
+          await page.getByLabel('Hourly forecast for',{exact:true}).selectOption({label:'Norwich'});
           assert.equal((await page.locator('.hourly-table tbody tr').first().locator('td').nth(1).textContent()).trim(), '—');
           assert.equal(await page.locator('html').getAttribute('data-theme'), theme);
           const beforeSelect = requests.forecast;
           await page.getByLabel('Hourly forecast for', {exact: true}).selectOption({label: 'Lowestoft'});
           assert.match(await page.locator('.hourly-table caption').textContent(), /Lowestoft/);
           assert.equal((await page.locator('.hourly-table tbody tr').first().locator('td').nth(1).textContent()).trim(), '11°C');
-          assert.equal(requests.forecast, beforeSelect, 'Changing town should reuse the six-town forecast');
+          assert.equal(requests.forecast, beforeSelect, 'Changing town should reuse the 28-town forecast');
           await page.getByRole('button', {name: 'Refresh weather', exact: true}).click();
           await page.waitForFunction(() => !document.querySelector('.weather-refresh')?.disabled);
           assert.equal(requests.forecast, beforeSelect + 1, 'Refresh must request a new forecast');
