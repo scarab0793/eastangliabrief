@@ -67,14 +67,14 @@ async function captureErrors(page, expectedOrigin, metadata, externalLog) {
           await page.goto(base);
           await page.waitForSelector('.story');
           const first = await page.locator('.story h4 a').first().getAttribute('href');
-          if (!/^#article\/[^/]+\/a[a-z0-9]+$/.test(first)) throw Error('Unstable article URL');
+          if (!/^#article\/[^/]+\/[ag][a-z0-9]+$/.test(first)) throw Error('Unstable article URL');
           await audit.flush();
           const startup = audit.snapshot();
           if (startup.errors.length) {
             report.browser.push({name, theme, route: 'initial-load', ...startup});
             failures++;
           }
-          for (const route of ['all', 'norwich', 'great-yarmouth', 'kings-lynn', 'lowestoft', 'ipswich', 'bury',
+          for (const route of ['all', 'norfolk', 'suffolk', ...require('../data/news.json').cities.map(c=>c.id),
             'latest', 'sources', 'politics', 'business', 'events', 'popular', 'weather', 'travel', first.slice(1)]) {
             audit.reset(route);
             const result = {name, theme, route};
@@ -96,7 +96,7 @@ async function captureErrors(page, expectedOrigin, metadata, externalLog) {
                   result.weather.fallbackUsable = await fallback.isVisible() &&
                     await fallback.getAttribute('href') === 'https://weather.metoffice.gov.uk/' && await refresh.isEnabled();
                   if (!result.weather.fallbackUsable || hourlyRows || weatherCards) throw Error('Weather unavailable state is not usable');
-                } else if (hourlyRows !== 48 || weatherCards !== 6) {
+                } else if (hourlyRows !== 48 || weatherCards !== 28) {
                   throw Error('Weather forecast is incomplete');
                 }
               }
@@ -130,16 +130,11 @@ async function captureErrors(page, expectedOrigin, metadata, externalLog) {
     }
     const data = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
     const urls = [...new Set(data.cities.flatMap(city => [...city.sources.map(source => source.url), ...city.items.map(item => item.url)]))];
-    for (let i = 0; i < urls.length; i += 8) {
-      await Promise.all(urls.slice(i, i + 8).map(async url => {
-        try {
-          const response = await fetch(url, {signal: AbortSignal.timeout(12000), headers: {'User-Agent': 'Mozilla/5.0'}});
-          report.links.push({url, status: response.status, ok: response.ok});
-          await response.body?.cancel();
-        } catch (error) {
-          report.links.push({url, error: error.message});
-        }
-      }));
+    // Syntax check only: the separate source audit performs robots-aware availability checks.
+    for(const url of urls) {
+      let ok=false;try{const p=new URL(url);ok=p.protocol==='https:'&&!p.username&&!p.password;}catch(_){}
+      report.links.push({url,ok,check:'https_syntax_only'});
+      if(!ok)failures++;
     }
     const liveUrl = 'https://eastangliabrief.co.uk/';
     const page = await browser.newPage();
