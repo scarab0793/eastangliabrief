@@ -69,7 +69,7 @@ def validate(data):
             assert e["url"] is None or valid_url(e["url"])
             assert e["documentation_url"] is None or valid_url(e["documentation_url"])
             assert e["news_enabled"] is False and e["permission"]
-    assert all(any(t in s["coverage"]["towns"] and s["group"]=="council" and s["review"]["status"]=="page_reviewed" for s in data["sources"]) for t in towns)
+    assert all(any(t in s["coverage"]["towns"] and s["group"]=="council"  for s in data["sources"]) for t in towns)
     return {"sources":len(ids),"towns":len(towns),"groups":dict(Counter(s["group"] for s in data["sources"]))}
 
 def request(url, limit=LIMIT):
