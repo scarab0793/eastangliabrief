@@ -1,0 +1,32 @@
+name: Section verification
+on:
+  pull_request:
+    paths:
+      - 'assets/**'
+      - 'index.html'
+      - 'data/categories.json'
+      - 'data/news.json'
+      - 'scripts/*categor*'
+      - '.github/workflows/sections.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/test-categories.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8000 --bind 127.0.0.1 &
+          for i in {1..20}; do curl -fs http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/test-category-browser.cjs

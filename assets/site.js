@@ -1,5 +1,10 @@
 (async function () {
   var data; try { var response=await fetch('data/news.json',{cache:'no-cache'}); if(!response.ok)throw Error('News data unavailable'); data=await response.json(); if(!Array.isArray(data.cities))throw Error('Invalid news data'); } catch(e) { var fallback=document.getElementById('news-data'); if(fallback){data=JSON.parse(fallback.textContent);}else{document.getElementById('panel').textContent='News temporarily unavailable. Please reload.';return;} }
+  var taxonomy;try{var tr=await fetch('data/categories.json',{cache:'no-cache'});if(!tr.ok)throw Error();taxonomy=await tr.json();if(taxonomy.sections.length!==14)throw Error();}catch(e){document.getElementById('panel').textContent='Section directory temporarily unavailable. Please reload.';return;}
+  var sections=new Map(taxonomy.sections.map(s=>[s.id,s]));
+  function tags(it){return Array.isArray(it.categories)?it.categories.filter(x=>sections.has(x)&&x!=='latest'):sections.has(it.category)?[it.category]:[];}
+  var nav=document.getElementById('section-nav');
+  taxonomy.sections.forEach(s=>{var a=document.createElement('a');a.href='#'+s.id;a.textContent=s.title;nav.appendChild(a);});
   var tabsEl = document.getElementById('tabs');
   var panel = document.getElementById('panel');
 
@@ -44,6 +49,7 @@
     var src = el('div', 'src');
     if (item.official) src.appendChild(el('span', 'tag off', 'official release'));
     if (item.paywall) src.appendChild(el('span', 'tag pay', 'subscription'));
+    tags(item).forEach(id=>{var link=el('a','section-tag',sections.get(id).title);link.href='#'+id;src.appendChild(link);});
     body.appendChild(src);
     row.appendChild(body);
     return row;
@@ -109,6 +115,7 @@
       fig.appendChild(el('figcaption', null, item.imageCredit || item.imageLicence));
       article.appendChild(fig);
     }
+    var labels=el('div','article-tags');tags(item).forEach(id=>{var a=el('a','section-tag',sections.get(id).title);a.href='#'+id;labels.appendChild(a);});article.appendChild(labels);
     if (item.summary) article.appendChild(el('p', 'article-lead', item.summary));
     if (item.body) article.appendChild(el('div', 'article-copy', item.body));
     else article.appendChild(el('p', 'article-copy', 'This is a short briefing based on the information currently verified. Further details will be added when reliable sources are available.'));
@@ -130,24 +137,31 @@
   function articleKey(it){return it.url||it.title;}
   function readCounts(){try{return JSON.parse(localStorage.getItem('eab-read-counts')||'{}')||{};}catch(e){return {};}}
   function recordRead(it){try{var counts=readCounts(),key=articleKey(it);counts[key]=(Number(counts[key])||0)+1;localStorage.setItem('eab-read-counts',JSON.stringify(counts));}catch(e){}}
-  function categoryPage(kind){var config={politics:['Local Politics','Council decisions, public budgets, elections and local government.',/\b(council|councillor|election|mayor|planning committee|budget|local government|parliament)\b/i],business:['Business','Local employers, investment, shops and the regional economy.',/\b(business|company|companies|investment|jobs|retail|shop|acquisition|acquires|economy|employer|factory|development)\b/i],events:['What’s On','Local events and cultural news. Check the original organiser for dates and availability.',/\b(event|festival|concert|exhibition|market|fair|theatre|christmas|performance|arts centre|show)\b/i]};panel.textContent='';var items=allItems();if(kind==='popular'){panel.appendChild(el('h2',null,'Most Read — on this device'));panel.appendChild(el('p','category-intro','Based on article opens recorded in this browser only. Site-wide readership statistics are not yet available.'));var counts=readCounts();items=items.filter(function(it){return counts[articleKey(it)]>0;}).sort(function(a,b){return counts[articleKey(b)]-counts[articleKey(a)];}).slice(0,20);}else{var c=config[kind];panel.appendChild(el('h2',null,c[0]));panel.appendChild(el('p','category-intro',c[1]));items=items.filter(function(it){return it.category===kind||c[2].test(it.title+' '+it.summary);});}var grid=el('div','news-grid');items.forEach(function(it){grid.appendChild(story(it));});if(!items.length)grid.appendChild(el('p','empty',kind==='popular'?'Open an article to start your reading history.':'No matching articles currently available.'));panel.appendChild(grid);if(kind==='events'){var links=el('div','live-links');[['Visit Norfolk','https://www.visitnorfolk.co.uk/'],['Visit Suffolk','https://www.visitsuffolk.com/']].forEach(function(l){var a=el('a',null,l[0]);a.href=l[1];a.target='_blank';a.rel='noopener noreferrer';links.appendChild(a);});panel.appendChild(links);}}
-  function renderTravel() {
-    window.EABTravel.render(panel);
-    var view = panel.querySelector('.travel-view') || panel;
-    var section = el('section', 'travel-section');
-    section.appendChild(el('h3', null, 'Local transport news'));
-    section.appendChild(el('p', 'service-detail', 'From our news archive. These articles are separate from live travel information above.'));
-    var stories = allItems().filter(function (it) { return /\b(roadworks?|road closure|traffic|railway|train services?|bus|buses|transport|diversion|bridge closure)\b/i.test(it.title + ' ' + it.summary); });
-    var news = el('div', 'news-grid');
-    stories.slice(0, 12).forEach(function (it) { news.appendChild(story(it)); });
-    if (!stories.length) news.appendChild(el('p', 'empty', 'No matching transport articles in the current news archive.'));
-    section.appendChild(news); view.appendChild(section);
+  function sectionArchive(parent,kind,heading){
+    var view=el('section','section-archive');view.dataset.section=kind;parent.appendChild(view);
+    if(heading)view.appendChild(el('h3',null,heading));
+    var controls=el('div','section-filters'),county=el('select'),town=el('select');
+    county.setAttribute('aria-label','Filter by county');town.setAttribute('aria-label','Filter by town');
+    [['','All counties'],['NFK','Norfolk'],['SFK','Suffolk']].forEach(pair=>{var o=el('option',null,pair[1]);o.value=pair[0];county.appendChild(o);});
+    controls.append(county,town);view.appendChild(controls);
+    var count=el('p','registry-count');count.setAttribute('aria-live','polite');view.appendChild(count);
+    var grid=el('div','news-grid');view.appendChild(grid);
+    function towns(){town.replaceChildren();var o=el('option',null,'All towns');o.value='';town.appendChild(o);data.cities.filter(c=>!county.value||c.county===county.value).forEach(c=>{var o=el('option',null,c.name);o.value=c.id;town.appendChild(o);});}
+    function draw(){grid.replaceChildren();var seen=new Set();var items=allItems().filter(it=>{var c=data.cities.find(c=>c.id===it._city);if(!c||county.value&&c.county!==county.value||town.value&&c.id!==town.value||kind!=='latest'&&!tags(it).includes(kind)||seen.has(stableId(it)))return false;seen.add(stableId(it));return true;});count.textContent=items.length+' '+(items.length===1?'story':'stories');items.forEach(it=>grid.appendChild(story(it)));if(!items.length)grid.appendChild(el('p','empty','No matching verified articles currently available.'));}
+    county.addEventListener('change',()=>{towns();draw();});town.addEventListener('change',draw);towns();draw();
   }
+  function categoryPage(kind){
+    panel.replaceChildren();
+    if(kind==='popular'){panel.appendChild(el('h2',null,'Most Read — on this device'));panel.appendChild(el('p','category-intro','Based on article opens recorded in this browser only.'));var counts=readCounts(),items=allItems().filter(it=>counts[articleKey(it)]>0).sort((a,b)=>counts[articleKey(b)]-counts[articleKey(a)]).slice(0,20),grid=el('div','news-grid');items.forEach(it=>grid.appendChild(story(it)));if(!items.length)grid.appendChild(el('p','empty','Open an article to start your reading history.'));panel.appendChild(grid);return;}
+    var section=sections.get(kind);panel.appendChild(el('h2',null,section.title));panel.appendChild(el('p','category-intro',section.description));sectionArchive(panel,kind);
+  }
+  function renderTravel(){window.EABTravel.render(panel);sectionArchive(panel.querySelector('.travel-view')||panel,'travel','Local transport news');}
   function route() {
     var h = (location.hash || '').replace('#', '');
-    if(['politics','business','events','popular'].indexOf(h)!==-1){buildTabs('');categoryPage(h);window.scrollTo(0,0);return;}
+    nav.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+h.split('/')[0])a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+    if(h==='popular'||sections.has(h)&&!['weather','travel'].includes(h)){buildTabs('');categoryPage(h);window.scrollTo(0,0);return;}
     if(h==='travel'){buildTabs('');renderTravel();window.scrollTo(0,0);return;}
-    if(h==='weather'||h.startsWith('weather/')){buildTabs('');renderWeather(false,h.split('/')[1]);window.scrollTo(0,0);return;}
+    if(h==='weather'||h.startsWith('weather/')){buildTabs('');renderWeather(false,h.split('/')[1]);sectionArchive(panel.querySelector('.weather-view')||panel,'weather','Local weather news');window.scrollTo(0,0);return;}
     if(h==='sources'||h==='latest'){buildTabs('');if(h==='sources')directory();else listing('');window.scrollTo(0,0);return;}
     if (h.indexOf('article/') === 0) {
       var parts = h.split('/');

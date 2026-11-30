@@ -75,7 +75,7 @@ async function captureErrors(page, expectedOrigin, metadata, externalLog) {
             failures++;
           }
           for (const route of ['all', 'norfolk', 'suffolk', ...require('../data/news.json').cities.map(c=>c.id),
-            'latest', 'sources', 'politics', 'business', 'events', 'popular', 'weather', 'travel', first.slice(1)]) {
+            ...require('../data/categories.json').sections.map(s=>s.id), 'sources', 'popular', first.slice(1)]) {
             audit.reset(route);
             const result = {name, theme, route};
             try {

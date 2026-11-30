@@ -6,6 +6,7 @@ to a metadata-only review report. Network failures never replace the news file.
 """
 from __future__ import annotations
 import argparse
+from categories import classify, validate_article, validate_archive
 from collections import Counter
 from copy import deepcopy
 from datetime import datetime, timedelta, timezone
@@ -350,15 +351,17 @@ def new_item(facts,detail,p,dt,now):
     source_label="Original official release — "+label
     attribution="Contains public sector information licensed under the Open Government Licence v3.0."
     if p["kind"]=="rss":attribution+=" "+p["attribution"]+"."
-    return {"id":id,"when":f"{dt.day} {MONTHS[dt.month-1]}","published_at":iso(dt),"collected_at":iso(now),"title":facts["title"],"summary":facts["summary"],"body":f"The official notice was first published on {dt.day} {MONTHS[dt.month-1]} {dt.year}. For the full announcement, its scope and any conditions, follow the original source below.","source":label,"url":url,"official":True,"paywall":False,"category":facts["category"],"sources":[{"label":source_label,"url":url},{"label":"Open Government Licence v3.0","url":OGL}],"attribution":attribution,"collector":{"provider_id":p["id"],"content_id":detail.get("content_id",""),"method":"verified_fact_template_v1","event":facts["event"],"topic":facts["topic"],"source_checked_at":iso(now)}}
+    return {"id":id,"when":f"{dt.day} {MONTHS[dt.month-1]}","published_at":iso(dt),"collected_at":iso(now),"title":facts["title"],"summary":facts["summary"],"body":f"The official notice was first published on {dt.day} {MONTHS[dt.month-1]} {dt.year}. For the full announcement, its scope and any conditions, follow the original source below.","source":label,"url":url,"official":True,"paywall":False,"category":facts["category"],"categories":classify(facts["category"],facts["topic"]),"category_classification":"verified_subject_v1","sources":[{"label":source_label,"url":url},{"label":"Open Government Licence v3.0","url":OGL}],"attribution":attribution,"collector":{"provider_id":p["id"],"content_id":detail.get("content_id",""),"method":"verified_fact_template_v1","event":facts["event"],"topic":facts["topic"],"source_checked_at":iso(now)}}
 
 def validate_new(item,dt,now,p,config):
+    validate_article(item)
     if not news_link(item["url"],p) or not item["official"] or item["paywall"] or "image" in item:raise CollectorError("publication validation: source")
     if not item["title"] or len(item["title"])>170 or not 20<=len(item["summary"])<=350 or EXCLUDED.search(item["title"]+" "+item["summary"]):raise CollectorError("publication validation: text")
     if not now-timedelta(days=config["initial_lookback_days"])<=dt<=now+timedelta(minutes=5):raise CollectorError("publication validation: date")
     if not item["sources"] or item["sources"][0]["url"]!=item["url"] or item["sources"][1]["url"]!=OGL:raise CollectorError("publication validation: attribution")
 
 def validate_merge(old,new,added):
+    validate_archive(new)
     if [c["id"] for c in old["cities"]]!=[c["id"] for c in new["cities"]]:raise CollectorError("city routes changed")
     before={c["id"]:c for c in old["cities"]}
     for city in new["cities"]:

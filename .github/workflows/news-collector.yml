@@ -7,6 +7,8 @@ on:
     paths:
       - 'scripts/*collect*'
       - 'scripts/*editorial*'
+      - 'scripts/*categor*'
+      - 'data/categories.json'
       - 'data/collector-config.json'
       - 'data/sources.json'
       - '.github/workflows/news-collector.yml'
@@ -15,6 +17,8 @@ on:
     paths:
       - 'scripts/*collect*'
       - 'scripts/*editorial*'
+      - 'scripts/*categor*'
+      - 'data/categories.json'
       - 'data/collector-config.json'
       - '.github/workflows/news-collector.yml'
 permissions:
@@ -37,6 +41,7 @@ jobs:
           python scripts/test-source-registry.py
           python scripts/test-collector.py
           python scripts/test-editorial.py
+          python scripts/test-categories.py
           node --check assets/site.js
       - name: Live official source collection
         run: python scripts/collect-news.py --probe
