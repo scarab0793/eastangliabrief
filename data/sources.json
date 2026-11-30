@@ -13,7 +13,8 @@
     ],
     "source_copying": false,
     "source_images": false,
-    "location_required": true
+    "location_required": true,
+    "public_directory": "Links withheld for held, invalid or unverified destinations. Audit results must match current source URL and registry edition."
   },
   "towns": [
     {
@@ -1700,11 +1701,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Direct website access denied by robots.txt. Publisher and current URL not independently verified here; quarantined."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.iliffemedia.co.uk/news/iliffe-media-group-acquires-your-local-paper/",
+        "note": "Publisher's 31 January 2023 acquisition announcement confirms identity and ownership. Current independent site activity/access not verified. Hold."
       }
     },
     {
