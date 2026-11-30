@@ -167,6 +167,8 @@ def claim(title,paragraphs,full,config,names):
                 county=config.get("county_by_town",{}).get(town,"suffolk" if town in {"ipswich","bury","lowestoft"} else "norfolk").title()
                 direct=direct or re.search(r"\b(?:\d[\d,.]* (?:tonne|ton) )?tidal gate has arrived in "+county+r", ready to be installed at "+loc+r"'s (?:new )?flood barrier\b",sentence,re.I)
             if not direct:continue
+            if town in config.get("county_confirmation_required",[]):
+                if not re.search(r"\b"+re.escape(config["county_by_town"][town])+r"\b",sentence,re.I):continue
             # No lists of places or nationwide outcomes masquerading as local news.
             if re.search(r"\b(?:nationwide|across England|across the UK|including|among|one of)\b",sentence,re.I):continue
             evidence=True;break
