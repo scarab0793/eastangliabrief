@@ -35,6 +35,20 @@ class Tests(unittest.TestCase):
         f,e=c.fact_template("Work begins on flood defences in Lowestoft next year if approved","","",config,"Environment Agency",names)
         self.assertIsNone(f)
     def test_unrelated_host(self): self.assertFalse(c.news_link("https://example.com/government/news/test",config["providers"][0]))
+    def test_corporate_fine_incident_not_court(self):
+        title="Anglian Water fined £600,000 for Norfolk pollution"
+        body="Anglian Water has been fined £600,000 following sewage pollution. Fish died in the River Yare on the outskirts of Norwich. Great Yarmouth magistrates heard the case. A children's canoeing event was diverted."
+        f,e=c.fact_template(title,"",body,config,"Environment Agency",names)
+        self.assertIsNone(e);self.assertEqual(f["town"],"norwich");self.assertEqual(f["event"],"corporate_environmental_fine")
+        self.assertNotIn("canoe",f["summary"]);self.assertNotIn("Great Yarmouth",f["summary"])
+    def test_corporate_fine_amount_unconfirmed(self):
+        title="Anglian Water fined £600,000 for Norfolk pollution"
+        body="Anglian Water has been fined £500,000. Sewage polluted a river near Norwich."
+        self.assertIsNone(c.fact_template(title,"",body,config,"Environment Agency",names)[0])
+    def test_corporate_fine_ambiguous(self):
+        title="Anglian Water fined £600,000 for Norfolk pollution"
+        body="Anglian Water has been fined £600,000. Sewage polluted a river near Norwich. A discharge polluted a river near Ipswich."
+        self.assertIsNone(c.fact_template(title,"",body,config,"Environment Agency",names)[0])
     def test_end_to_end(self):
         with patch.object(c,"govuk_candidates",return_value=[{"url":url,"title":detail["title"],"description":detail["description"]}]),patch.object(c,"govuk_detail",return_value=(detail,None)):
             new,report=c.collect(config,registry,old,Fake(),now)
