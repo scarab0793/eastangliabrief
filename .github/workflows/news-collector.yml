@@ -45,6 +45,9 @@ jobs:
         run: python scripts/collect-news.py --probe --live-control --out collector-control
       - name: Mandatory editorial gate
         run: python scripts/editorial_gate.py
+      - name: Live editorial controls (PR only)
+        if: github.event_name == 'pull_request'
+        run: python scripts/editorial_gate.py --controls --out editorial-control
       - name: Publish only validated additions on main
         id: publish
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -84,4 +87,5 @@ jobs:
           path: |
             collector-out/report.json
             editorial-out/report.json
+            editorial-control/report.json
           retention-days: 14
