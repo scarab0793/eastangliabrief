@@ -9,6 +9,7 @@ No source text, quotes, pictures or personal details enter the output or report.
 from __future__ import annotations
 import argparse
 from categories import classify, validate_article
+from archive_identity import ArchiveIdentity
 from copy import deepcopy
 from datetime import datetime,timedelta,timezone
 import hashlib
@@ -250,6 +251,7 @@ def editorial_batch(old,staged,report,config,registry,net,now):
     require(len(proposed)==report.get("new_count") and len(proposed)<=config["max_new_per_run"],"collector_report_count_mismatch")
     listed={(p["town"],p["id"],p["url"]) for p in report.get("published",[])}
     require(len(listed)==len(proposed) and listed=={(town,i["id"],i["url"]) for town,i in proposed},"collector_manifest_mismatch")
+    history=ArchiveIdentity()
     result=deepcopy(old)
     names={c["id"]:c["name"] for c in old["cities"]}
     known_urls={collector.canonical(i.get("url")) for c in old["cities"] for i in c["items"]}
@@ -272,7 +274,7 @@ def editorial_batch(old,staged,report,config,registry,net,now):
             hold(draft["id"]!=item["id"],"draft_identity_mismatch")
             # The draft's text is intentionally ignored; no generated/copy-pasted
             # text can bypass the gate. Only the independently rendered item survives.
-            hold(url in known_urls or e["content_id"] in known_content or normalize(item["title"]).casefold() in known_titles,"duplicate_story")
+            hold(url in known_urls or e["content_id"] in known_content or history.lookup("url:"+str(collector.canonical(url))) or history.lookup("content:"+e["content_id"]) or history.lookup("id:"+item["id"]) or normalize(item["title"]).casefold() in known_titles,"duplicate_story")
             next(c for c in result["cities"] if c["id"]==town)["items"].append(item)
             known_urls.add(url);known_content.add(e["content_id"]);known_titles.add(normalize(item["title"]).casefold())
             row.update(decision="approved",reason="verified_claim_and_original",evidence_sha256=e["evidence_sha256"])

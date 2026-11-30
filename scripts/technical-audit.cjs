@@ -67,7 +67,7 @@ async function captureErrors(page, expectedOrigin, metadata, externalLog) {
           await page.goto(base);
           await page.waitForSelector('.story');
           const first = await page.locator('.story h4 a').first().getAttribute('href');
-          if (!/^#article\/[^/]+\/[ag][a-z0-9]+$/.test(first)) throw Error('Unstable article URL');
+          if (!/^\/articles\/[ag][a-z0-9]+\/$/.test(first)) throw Error('Unstable article URL');
           await audit.flush();
           const startup = audit.snapshot();
           if (startup.errors.length) {
@@ -75,11 +75,11 @@ async function captureErrors(page, expectedOrigin, metadata, externalLog) {
             failures++;
           }
           for (const route of ['all', 'norfolk', 'suffolk', ...require('../data/news.json').cities.map(c=>c.id),
-            ...require('../data/categories.json').sections.map(s=>s.id), 'sources', 'popular', first.slice(1)]) {
+            ...require('../data/categories.json').sections.map(s=>s.id), 'sources', 'popular', 'permanent-article', 'permanent-archive']) {
             audit.reset(route);
             const result = {name, theme, route};
             try {
-              await page.goto(base + '#' + route, {waitUntil: 'domcontentloaded'});
+              await page.goto(route==='permanent-article'?new URL(first,base).href:route==='permanent-archive'?new URL('/archive/',base).href:base+'#'+route,{waitUntil:'domcontentloaded'});if(route.startsWith('permanent-'))await page.locator('.permanent-title').waitFor();
               await page.waitForTimeout(250);
               if (route === 'weather') {
                 // Timeout is a failed check, never a silently accepted empty state.
@@ -102,7 +102,7 @@ async function captureErrors(page, expectedOrigin, metadata, externalLog) {
               }
               result.overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 2);
               result.populated = !!(await page.locator('#panel').innerText()).trim();
-              if (['all', 'weather', first.slice(1)].includes(route)) {
+              if (['all', 'weather', 'permanent-article'].includes(route)) {
                 await page.screenshot({path: dir + '/' + name + '-' + theme + '-' + route.replaceAll('/', '-') + '.png', fullPage: true});
               }
             } catch (error) {

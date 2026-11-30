@@ -178,7 +178,7 @@ async function runCase(name, options, callback) {
           const first = page.locator('.story h4 a').first();
           const articleUrl = await first.getAttribute('href');
           const articleTitle = await first.textContent();
-          assert.match(articleUrl, /^#article\/[^/]+\/[a-z0-9-]+$/i);
+          assert.match(articleUrl, /^\/articles\/[ag][a-z0-9]+\/$/i);
 
           await page.goto(base + '#weather', {waitUntil: 'domcontentloaded'});
           await waitForecast(page, 'ok');
@@ -228,10 +228,10 @@ async function runCase(name, options, callback) {
           await noOverflow(page, `${device} ${theme} travel`);
           await page.screenshot({path: path.join(output, `${device}-${theme}-travel.png`), fullPage: true});
 
-          await page.goto(base + articleUrl, {waitUntil: 'domcontentloaded'});
-          await page.locator('.article-view h2').waitFor();
-          assert.equal((await page.locator('.article-view h2').textContent()).trim(), articleTitle.trim());
-          assert.equal(new URL(page.url()).hash, articleUrl);
+          await page.goto(new URL(articleUrl,base).href, {waitUntil: 'domcontentloaded'});
+          await page.locator('.article-view h1').waitFor();
+          assert.equal((await page.locator('.article-view h1').textContent()).trim(), articleTitle.trim());
+          assert.equal(new URL(page.url()).pathname, articleUrl);
           await noOverflow(page, `${device} ${theme} existing article`);
         });
       }
