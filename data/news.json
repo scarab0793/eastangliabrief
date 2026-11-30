@@ -1,6 +1,6 @@
 {
   "updated": "Monday 30 November 2026",
-  "note": "Independent local news coverage based on verified sources. Automatically collected official notices are brief, attributed summaries; read the original release for full details.",
+  "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
       "id": "norwich",
@@ -524,6 +524,897 @@
           "id": "a1uhtuh2h68bae"
         }
       ]
+    },
+    {
+      "id": "cromer",
+      "name": "Cromer",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Cromer and the surrounding area.",
+      "sources": [
+        {
+          "label": "North Norfolk District Council",
+          "url": "https://www.north-norfolk.gov.uk/news/"
+        },
+        {
+          "label": "North Norfolk News",
+          "url": "https://www.northnorfolknews.co.uk/"
+        },
+        {
+          "label": "Broadland Radio",
+          "url": "https://www.broadlandradio.co.uk/"
+        },
+        {
+          "label": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
+          "url": "https://www.nnuh.nhs.uk/news-and-events/media-centre/press-releases/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        },
+        {
+          "label": "NHS England East of England",
+          "url": "https://www.england.nhs.uk/east-of-england/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "sheringham",
+      "name": "Sheringham",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Sheringham and the surrounding area.",
+      "sources": [
+        {
+          "label": "Sheringham Town Council",
+          "url": "https://sheringhamtowncouncil.gov.uk/"
+        },
+        {
+          "label": "North Norfolk District Council",
+          "url": "https://www.north-norfolk.gov.uk/news/"
+        },
+        {
+          "label": "North Norfolk News",
+          "url": "https://www.northnorfolknews.co.uk/"
+        },
+        {
+          "label": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
+          "url": "https://www.nnuh.nhs.uk/news-and-events/media-centre/press-releases/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        },
+        {
+          "label": "NHS England East of England",
+          "url": "https://www.england.nhs.uk/east-of-england/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "thetford",
+      "name": "Thetford",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Thetford and the surrounding area.",
+      "sources": [
+        {
+          "label": "Thetford & Brandon Times",
+          "url": "https://www.thetfordandbrandontimes.co.uk/"
+        },
+        {
+          "label": "Breckland Council",
+          "url": "https://www.breckland.gov.uk/communications/news"
+        },
+        {
+          "label": "West Suffolk NHS Foundation Trust",
+          "url": "https://www.wsh.nhs.uk/news/newsroom"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        },
+        {
+          "label": "NHS England East of England",
+          "url": "https://www.england.nhs.uk/east-of-england/news/"
+        },
+        {
+          "label": "Environment Agency",
+          "url": "https://www.gov.uk/government/organisations/environment-agency"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "dereham",
+      "name": "Dereham",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Dereham and the surrounding area.",
+      "sources": [
+        {
+          "label": "Dereham Town Council",
+          "url": "https://www.derehamtowncouncil.info/"
+        },
+        {
+          "label": "Breckland Council",
+          "url": "https://www.breckland.gov.uk/communications/news"
+        },
+        {
+          "label": "Dereham Times",
+          "url": "https://www.derehamtimes.co.uk/"
+        },
+        {
+          "label": "Norfolk Showground",
+          "url": "https://norfolkshowground.co.uk/"
+        },
+        {
+          "label": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
+          "url": "https://www.nnuh.nhs.uk/news-and-events/media-centre/press-releases/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "fakenham",
+      "name": "Fakenham",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Fakenham and the surrounding area.",
+      "sources": [
+        {
+          "label": "Fakenham Town Council",
+          "url": "https://www.fakenhamtowncouncil.gov.uk/"
+        },
+        {
+          "label": "Dereham Times",
+          "url": "https://www.derehamtimes.co.uk/"
+        },
+        {
+          "label": "North Norfolk District Council",
+          "url": "https://www.north-norfolk.gov.uk/news/"
+        },
+        {
+          "label": "North Norfolk News",
+          "url": "https://www.northnorfolknews.co.uk/"
+        },
+        {
+          "label": "Radio West Norfolk",
+          "url": "https://www.radiowestnorfolk.co.uk/"
+        },
+        {
+          "label": "Queen Elizabeth Hospital King's Lynn NHS Foundation Trust",
+          "url": "https://qehklmediahub.com/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "swaffham",
+      "name": "Swaffham",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Swaffham and the surrounding area.",
+      "sources": [
+        {
+          "label": "Swaffham Town Council",
+          "url": "https://www.swaffhamtowncouncil.gov.uk/news/"
+        },
+        {
+          "label": "Breckland Council",
+          "url": "https://www.breckland.gov.uk/communications/news"
+        },
+        {
+          "label": "Dereham Times",
+          "url": "https://www.derehamtimes.co.uk/"
+        },
+        {
+          "label": "Queen Elizabeth Hospital King's Lynn NHS Foundation Trust",
+          "url": "https://qehklmediahub.com/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        },
+        {
+          "label": "NHS England East of England",
+          "url": "https://www.england.nhs.uk/east-of-england/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "diss",
+      "name": "Diss",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Diss and the surrounding area.",
+      "sources": [
+        {
+          "label": "Diss Town Council",
+          "url": "https://www.diss.gov.uk/"
+        },
+        {
+          "label": "Diss Express",
+          "url": "https://www.dissexpress.co.uk/"
+        },
+        {
+          "label": "Broadland District & South Norfolk Councils (shared newsroom)",
+          "url": "https://www.southnorfolkandbroadland.gov.uk/news"
+        },
+        {
+          "label": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
+          "url": "https://www.nnuh.nhs.uk/news-and-events/media-centre/press-releases/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "hunstanton",
+      "name": "Hunstanton",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Hunstanton and the surrounding area.",
+      "sources": [
+        {
+          "label": "Hunstanton Town Council",
+          "url": "https://www.hunstantontowncouncil.gov.uk/"
+        },
+        {
+          "label": "Borough Council of King's Lynn & West Norfolk",
+          "url": "https://www.west-norfolk.gov.uk/newsroom"
+        },
+        {
+          "label": "Lynn News",
+          "url": "https://www.lynnnews.co.uk/"
+        },
+        {
+          "label": "Radio West Norfolk",
+          "url": "https://www.radiowestnorfolk.co.uk/"
+        },
+        {
+          "label": "Queen Elizabeth Hospital King's Lynn NHS Foundation Trust",
+          "url": "https://qehklmediahub.com/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "wymondham",
+      "name": "Wymondham",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Wymondham and the surrounding area.",
+      "sources": [
+        {
+          "label": "Wymondham Town Council",
+          "url": "https://wymondhamtowncouncil.gov.uk/"
+        },
+        {
+          "label": "Wymondham & Attleborough Mercury",
+          "url": "https://www.wymondhamandattleboroughmercury.co.uk/"
+        },
+        {
+          "label": "Broadland District & South Norfolk Councils (shared newsroom)",
+          "url": "https://www.southnorfolkandbroadland.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Showground",
+          "url": "https://norfolkshowground.co.uk/"
+        },
+        {
+          "label": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
+          "url": "https://www.nnuh.nhs.uk/news-and-events/media-centre/press-releases/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "north-walsham",
+      "name": "North Walsham",
+      "county": "NFK",
+      "blurb": "Local news and official updates for North Walsham and the surrounding area.",
+      "sources": [
+        {
+          "label": "North Walsham Town Council",
+          "url": "https://www.northwalsham-tc.gov.uk/"
+        },
+        {
+          "label": "North Norfolk District Council",
+          "url": "https://www.north-norfolk.gov.uk/news/"
+        },
+        {
+          "label": "North Norfolk News",
+          "url": "https://www.northnorfolknews.co.uk/"
+        },
+        {
+          "label": "Broadland Radio",
+          "url": "https://www.broadlandradio.co.uk/"
+        },
+        {
+          "label": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
+          "url": "https://www.nnuh.nhs.uk/news-and-events/media-centre/press-releases/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "downham-market",
+      "name": "Downham Market",
+      "county": "NFK",
+      "blurb": "Local news and official updates for Downham Market and the surrounding area.",
+      "sources": [
+        {
+          "label": "Downham Market Town Council",
+          "url": "https://www.downhammarkettowncouncil.org.uk/"
+        },
+        {
+          "label": "College of West Anglia",
+          "url": "https://www.cwa.ac.uk/"
+        },
+        {
+          "label": "Fenland Citizen",
+          "url": "https://www.fenlandcitizen.co.uk/"
+        },
+        {
+          "label": "Borough Council of King's Lynn & West Norfolk",
+          "url": "https://www.west-norfolk.gov.uk/newsroom"
+        },
+        {
+          "label": "Lynn News",
+          "url": "https://www.lynnnews.co.uk/"
+        },
+        {
+          "label": "Radio West Norfolk",
+          "url": "https://www.radiowestnorfolk.co.uk/"
+        },
+        {
+          "label": "Queen Elizabeth Hospital King's Lynn NHS Foundation Trust",
+          "url": "https://qehklmediahub.com/"
+        },
+        {
+          "label": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/news"
+        },
+        {
+          "label": "Norfolk Constabulary",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/"
+        },
+        {
+          "label": "Norfolk Fire and Rescue Service",
+          "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service"
+        },
+        {
+          "label": "Norfolk Wildlife Trust",
+          "url": "https://www.norfolkwildlifetrust.org.uk/"
+        },
+        {
+          "label": "BBC News Norfolk",
+          "url": "https://www.bbc.co.uk/news/england/norfolk"
+        },
+        {
+          "label": "Norfolk Chambers of Commerce",
+          "url": "https://norfolkchamber.co.uk/news/"
+        },
+        {
+          "label": "Norfolk Museums Service",
+          "url": "https://www.museums.norfolk.gov.uk/"
+        },
+        {
+          "label": "Visit Norfolk",
+          "url": "https://visitnorfolk.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        }
+      ],
+      "items": []
     },
     {
       "id": "lowestoft",
@@ -1065,6 +1956,897 @@
           "id": "ax3pef51g96e6v"
         }
       ]
+    },
+    {
+      "id": "felixstowe",
+      "name": "Felixstowe",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Felixstowe and the surrounding area.",
+      "sources": [
+        {
+          "label": "Felixstowe Town Council",
+          "url": "https://felixstowe.gov.uk/"
+        },
+        {
+          "label": "Ipswich Star",
+          "url": "https://www.ipswichstar.co.uk/"
+        },
+        {
+          "label": "East Suffolk and North Essex NHS Foundation Trust",
+          "url": "https://www.esneft.nhs.uk/"
+        },
+        {
+          "label": "East Suffolk Council",
+          "url": "https://www.eastsuffolk.gov.uk/news"
+        },
+        {
+          "label": "Suffolk Coast News",
+          "url": "https://www.suffolkcoastnews.co.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "beccles",
+      "name": "Beccles",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Beccles and the surrounding area.",
+      "sources": [
+        {
+          "label": "Beccles Town Council",
+          "url": "https://becclestowncouncil.gov.uk/"
+        },
+        {
+          "label": "Beccles & Bungay Journal",
+          "url": "https://www.becclesandbungayjournal.co.uk/"
+        },
+        {
+          "label": "James Paget University Hospitals NHS Foundation Trust",
+          "url": "https://www.jpaget.nhs.uk/"
+        },
+        {
+          "label": "Broads Authority",
+          "url": "https://www.broads-authority.gov.uk/"
+        },
+        {
+          "label": "East Suffolk Council",
+          "url": "https://www.eastsuffolk.gov.uk/news"
+        },
+        {
+          "label": "Suffolk Coast News",
+          "url": "https://www.suffolkcoastnews.co.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "bungay",
+      "name": "Bungay",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Bungay and the surrounding area.",
+      "sources": [
+        {
+          "label": "Bungay Town Council",
+          "url": "https://www.bungaytowncouncil.gov.uk/"
+        },
+        {
+          "label": "Beccles & Bungay Journal",
+          "url": "https://www.becclesandbungayjournal.co.uk/"
+        },
+        {
+          "label": "James Paget University Hospitals NHS Foundation Trust",
+          "url": "https://www.jpaget.nhs.uk/"
+        },
+        {
+          "label": "Broads Authority",
+          "url": "https://www.broads-authority.gov.uk/"
+        },
+        {
+          "label": "East Suffolk Council",
+          "url": "https://www.eastsuffolk.gov.uk/news"
+        },
+        {
+          "label": "Suffolk Coast News",
+          "url": "https://www.suffolkcoastnews.co.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "East of England Community Health and Care NHS Trust",
+          "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "southwold",
+      "name": "Southwold",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Southwold and the surrounding area.",
+      "sources": [
+        {
+          "label": "Southwold Town Council",
+          "url": "https://southwoldtown.com/"
+        },
+        {
+          "label": "Latitude Festival",
+          "url": "https://www.latitudefestival.com/"
+        },
+        {
+          "label": "East Suffolk Council",
+          "url": "https://www.eastsuffolk.gov.uk/news"
+        },
+        {
+          "label": "Suffolk Coast News",
+          "url": "https://www.suffolkcoastnews.co.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "newmarket",
+      "name": "Newmarket",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Newmarket and the surrounding area.",
+      "sources": [
+        {
+          "label": "Newmarket Town Council",
+          "url": "https://www.newmarket.gov.uk/"
+        },
+        {
+          "label": "Newmarket Journal",
+          "url": "https://www.suffolknews.co.uk/newmarket/"
+        },
+        {
+          "label": "West Suffolk Council",
+          "url": "https://www.westsuffolk.gov.uk/news/"
+        },
+        {
+          "label": "West Suffolk College",
+          "url": "https://www.wsc.ac.uk/about-the-college/news"
+        },
+        {
+          "label": "West Suffolk NHS Foundation Trust",
+          "url": "https://www.wsh.nhs.uk/news/newsroom"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "haverhill",
+      "name": "Haverhill",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Haverhill and the surrounding area.",
+      "sources": [
+        {
+          "label": "Haverhill Town Council",
+          "url": "https://haverhill-tc.gov.uk/"
+        },
+        {
+          "label": "Haverhill Echo",
+          "url": "https://www.suffolknews.co.uk/haverhill/"
+        },
+        {
+          "label": "West Suffolk Council",
+          "url": "https://www.westsuffolk.gov.uk/news/"
+        },
+        {
+          "label": "West Suffolk College",
+          "url": "https://www.wsc.ac.uk/about-the-college/news"
+        },
+        {
+          "label": "West Suffolk NHS Foundation Trust",
+          "url": "https://www.wsh.nhs.uk/news/newsroom"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "sudbury",
+      "name": "Sudbury",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Sudbury and the surrounding area.",
+      "sources": [
+        {
+          "label": "Babergh District Council",
+          "url": "https://www.babergh.gov.uk/news"
+        },
+        {
+          "label": "Sudbury Town Council",
+          "url": "https://www.sudbury-tc.gov.uk/"
+        },
+        {
+          "label": "Suffolk Free Press",
+          "url": "https://www.suffolknews.co.uk/sudbury/"
+        },
+        {
+          "label": "West Suffolk College",
+          "url": "https://www.wsc.ac.uk/about-the-college/news"
+        },
+        {
+          "label": "West Suffolk NHS Foundation Trust",
+          "url": "https://www.wsh.nhs.uk/news/newsroom"
+        },
+        {
+          "label": "East Suffolk and North Essex NHS Foundation Trust",
+          "url": "https://www.esneft.nhs.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "stowmarket",
+      "name": "Stowmarket",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Stowmarket and the surrounding area.",
+      "sources": [
+        {
+          "label": "Mid Suffolk District Council",
+          "url": "https://www.midsuffolk.gov.uk/news"
+        },
+        {
+          "label": "Stowmarket Town Council",
+          "url": "https://stowmarkettowncouncil.gov.uk/"
+        },
+        {
+          "label": "West Suffolk NHS Foundation Trust",
+          "url": "https://www.wsh.nhs.uk/news/newsroom"
+        },
+        {
+          "label": "East Suffolk and North Essex NHS Foundation Trust",
+          "url": "https://www.esneft.nhs.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "woodbridge",
+      "name": "Woodbridge",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Woodbridge and the surrounding area.",
+      "sources": [
+        {
+          "label": "Woodbridge Town Council",
+          "url": "https://www.woodbridge-suffolk.gov.uk/"
+        },
+        {
+          "label": "Suffolk New College",
+          "url": "https://www.suffolk.ac.uk/"
+        },
+        {
+          "label": "Ipswich Star",
+          "url": "https://www.ipswichstar.co.uk/"
+        },
+        {
+          "label": "Britten Pears Arts / Snape Maltings",
+          "url": "https://www.brittenpearsarts.org/"
+        },
+        {
+          "label": "East Suffolk and North Essex NHS Foundation Trust",
+          "url": "https://www.esneft.nhs.uk/"
+        },
+        {
+          "label": "East Suffolk Council",
+          "url": "https://www.eastsuffolk.gov.uk/news"
+        },
+        {
+          "label": "Suffolk Coast News",
+          "url": "https://www.suffolkcoastnews.co.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "aldeburgh",
+      "name": "Aldeburgh",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Aldeburgh and the surrounding area.",
+      "sources": [
+        {
+          "label": "Britten Pears Arts / Snape Maltings",
+          "url": "https://www.brittenpearsarts.org/"
+        },
+        {
+          "label": "East Suffolk and North Essex NHS Foundation Trust",
+          "url": "https://www.esneft.nhs.uk/"
+        },
+        {
+          "label": "East Suffolk Council",
+          "url": "https://www.eastsuffolk.gov.uk/news"
+        },
+        {
+          "label": "Suffolk Coast News",
+          "url": "https://www.suffolkcoastnews.co.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        },
+        {
+          "label": "NHS Norfolk and Suffolk ICB",
+          "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "leiston",
+      "name": "Leiston",
+      "county": "SFK",
+      "blurb": "Local news and official updates for Leiston and the surrounding area.",
+      "sources": [
+        {
+          "label": "Leiston-cum-Sizewell Town Council",
+          "url": "https://www.leistontowncouncil.gov.uk/"
+        },
+        {
+          "label": "Britten Pears Arts / Snape Maltings",
+          "url": "https://www.brittenpearsarts.org/"
+        },
+        {
+          "label": "East Suffolk and North Essex NHS Foundation Trust",
+          "url": "https://www.esneft.nhs.uk/"
+        },
+        {
+          "label": "East Suffolk Council",
+          "url": "https://www.eastsuffolk.gov.uk/news"
+        },
+        {
+          "label": "Suffolk Coast News",
+          "url": "https://www.suffolkcoastnews.co.uk/"
+        },
+        {
+          "label": "Suffolk County Council",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news"
+        },
+        {
+          "label": "Suffolk borough, district, parish and town council directory",
+          "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils"
+        },
+        {
+          "label": "Suffolk Constabulary",
+          "url": "https://www.suffolk.police.uk/news/suffolk/news/"
+        },
+        {
+          "label": "Suffolk Fire and Rescue Service",
+          "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents"
+        },
+        {
+          "label": "Suffolk Wildlife Trust",
+          "url": "https://www.suffolkwildlifetrust.org/"
+        },
+        {
+          "label": "BBC News Suffolk",
+          "url": "https://www.bbc.co.uk/news/england/suffolk"
+        },
+        {
+          "label": "Suffolk News",
+          "url": "https://www.suffolknews.co.uk/"
+        },
+        {
+          "label": "Suffolk Chamber of Commerce",
+          "url": "https://www.suffolkchamber.co.uk/"
+        },
+        {
+          "label": "Visit Suffolk",
+          "url": "https://visitsuffolk.com/"
+        },
+        {
+          "label": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/"
+        },
+        {
+          "label": "Police.uk open data",
+          "url": "https://data.police.uk/docs/"
+        },
+        {
+          "label": "Norfolk and Suffolk NHS Foundation Trust",
+          "url": "https://www.nsft.nhs.uk/news/"
+        },
+        {
+          "label": "East of England Ambulance Service NHS Trust",
+          "url": "https://www.eastamb.nhs.uk/"
+        }
+      ],
+      "items": []
     }
   ],
   "collector_last_publication": "2026-11-30T13:22:38Z"
