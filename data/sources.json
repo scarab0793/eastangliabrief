@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "edition": "2026-11-30",
+  "edition": "2026-11-30-r2",
   "scope": "Norfolk and Suffolk; 28 planned towns. Existing six site routes unchanged.",
   "policy": {
     "news_collection_enabled": false,
@@ -284,17 +284,17 @@
         }
       ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "BBC web access blocked in research; public RSS not validated. Hold pending human review."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.bbc.co.uk/news/england/norfolk",
+        "note": "Audited destination title manually compared with source identity: Norfolk | Latest News & Updates | BBC News. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -365,17 +365,17 @@
         }
       ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "BBC web access blocked in research; public RSS not validated. Hold pending human review."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.bbc.co.uk/news/england/suffolk",
+        "note": "Audited destination title manually compared with source identity: Suffolk | Latest News & Updates | BBC News. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -523,27 +523,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
         "status": "restricted",
-        "url": null,
-        "checked_on": null,
-        "note": "Automated access not authorised; public web retrieval blocked. Manual source review only."
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Public web retrieval blocked by robots.txt. Do not automatically fetch pending permission review."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.edp24.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Norfolk Live News, Sport & What's On | Eastern Daily Press. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -594,27 +594,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
         "status": "restricted",
-        "url": null,
-        "checked_on": null,
-        "note": "Automated access not authorised; public web retrieval blocked. Manual source review only."
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Public web retrieval blocked by robots.txt. Do not automatically fetch pending permission review."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.eadt.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Suffolk News, Sport & Things to do | East Anglian Daily Times. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -650,27 +650,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
         "status": "restricted",
-        "url": null,
-        "checked_on": null,
-        "note": "Automated access not authorised; public web retrieval blocked. Manual source review only."
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Public web retrieval blocked by robots.txt. Do not automatically fetch pending permission review."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.eveningnews24.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Norwich News, Sport & Things to do | Norwich Evening News. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -706,27 +706,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
         "status": "restricted",
-        "url": null,
-        "checked_on": null,
-        "note": "Automated access not authorised; public web retrieval blocked. Manual source review only."
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Public web retrieval blocked by robots.txt. Do not automatically fetch pending permission review."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.greatyarmouthmercury.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Great Yarmouth News, Sport & Things to do | Great Yarmouth Mercury. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -762,13 +762,13 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Subscription, sign-in or premium options observed on indexed publisher page; check individual article."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
@@ -820,13 +820,13 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Subscription, sign-in or premium options observed on indexed publisher page; check individual article."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
@@ -876,27 +876,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.burymercury.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Bury St Edmunds News, Sport & Things to do | Bury Mercury. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -934,27 +934,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.derehamtimes.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Dereham News, Sport & Things to do | Dereham Times. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -993,27 +993,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.northnorfolknews.co.uk/",
+        "note": "Audited destination title manually compared with source identity: North Norfolk News, Sport & Things to do | North Norfolk News. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1049,27 +1049,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.thetfordandbrandontimes.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Thetford and Brandon News, Sport & Things to do | Thetford & Brandon Times. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1106,27 +1106,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.becclesandbungayjournal.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Beccles and Bungay News, Sport & Things to do | Beccles & Bungay Journal. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1162,27 +1162,27 @@
       ],
       "paywall": {
         "status": "possible_subscription",
-        "note": "Publisher articles may require subscription. Individual access not verified."
+        "note": "Publisher subscription programme confirmed; each article's access varies."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.newsquest.co.uk/legal/terms-conditions/",
+        "checked_on": "2026-11-30",
+        "note": "Group website terms reviewed: private use, copying/storage/database and redistribution restrictions. Confirm title-specific terms and written permission before automated collection."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.wymondhamandattleboroughmercury.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Wymondham and Attleborough News, Sport & Things to do | Wymondham & Attleborough Mercury. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1297,7 +1297,7 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
@@ -1306,8 +1306,8 @@
         "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": "2026-11-30",
-        "evidence_url": "https://www.suffolknews.co.uk/",
-        "note": "Named local edition linked from the official Suffolk News homepage; individual destination and current access unverified."
+        "evidence_url": "https://www.suffolknews.co.uk/bury-st-edmunds/",
+        "note": "Audited destination title manually compared with source identity: News & Sport for Bury St Edmunds - from the Bury Free Press. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1353,7 +1353,7 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
@@ -1362,8 +1362,8 @@
         "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": "2026-11-30",
-        "evidence_url": "https://www.suffolknews.co.uk/",
-        "note": "Named local edition linked from the official Suffolk News homepage; individual destination and current access unverified."
+        "evidence_url": "https://www.suffolknews.co.uk/newmarket/",
+        "note": "Audited destination title manually compared with source identity: The Latest News & Sport in Newmarket - from Newmarket Journal. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1409,7 +1409,7 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
@@ -1418,8 +1418,8 @@
         "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": "2026-11-30",
-        "evidence_url": "https://www.suffolknews.co.uk/",
-        "note": "Named local edition linked from the official Suffolk News homepage; individual destination and current access unverified."
+        "evidence_url": "https://www.suffolknews.co.uk/haverhill/",
+        "note": "Audited destination title manually compared with source identity: Haverhill latest News and Sport - Haverhill Echo. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1465,7 +1465,7 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
@@ -1474,8 +1474,8 @@
         "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": "2026-11-30",
-        "evidence_url": "https://www.suffolknews.co.uk/",
-        "note": "Named local edition linked from the official Suffolk News homepage; individual destination and current access unverified."
+        "evidence_url": "https://www.suffolknews.co.uk/sudbury/",
+        "note": "Audited destination title manually compared with source identity: Sudbury News - read the latest news from Suffolk News. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1521,17 +1521,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.dissexpress.co.uk/",
+        "note": "Audited destination title manually compared with source identity: The Latest News and Sport from Diss - Diss Express. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1636,17 +1636,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 2,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": "https://www.iliffemedia.co.uk/privacy-policy/",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.fenlandcitizen.co.uk/",
+        "note": "Audited destination title manually compared with source identity: The Latest News and Sport from Wisbech - Fenland Citizen. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -1748,7 +1748,19 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.ipswich.co.uk/rss/",
+          "documentation_url": "https://www.ipswich.co.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -1794,7 +1806,19 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://thenorwichradical.com/feed/",
+          "documentation_url": "https://thenorwichradical.com/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -1975,7 +1999,19 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.suffolkcoastnews.co.uk/feed.xml",
+          "documentation_url": "https://www.suffolkcoastnews.co.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "discovery_only",
         "news_enabled": false,
@@ -1983,11 +2019,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": "https://www.suffolkcoastnews.co.uk/about/",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.suffolkcoastnews.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Woodbridge News, What's On and Weather | Suffolk Coast News. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -2070,10 +2106,10 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "review_required",
+        "url": "https://www.newsnow.co.uk/subscription-terms/",
+        "checked_on": "2026-11-30",
+        "note": "Subscription terms do not authorise extraction. Discovery and manual original publisher verification only."
       },
       "endpoints": [],
       "collection": {
@@ -2083,11 +2119,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.newsnow.co.uk/h/UK/England/Norfolk/Norwich",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Audited destination title manually compared with source identity: Norwich News | Norwich Latest News - NewsNow. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -2114,24 +2150,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "review_required",
+        "url": "https://www.newsnow.co.uk/subscription-terms/",
+        "checked_on": "2026-11-30",
+        "note": "Subscription terms do not authorise extraction. Discovery and manual original publisher verification only."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "discovery_only",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.newsnow.co.uk/h/UK/England/Norfolk/Great+Yarmouth",
+        "note": "Audited destination title manually compared with source identity: Great Yarmouth News | Great Yarmouth Latest News - NewsNow. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -2158,24 +2194,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "review_required",
+        "url": "https://www.newsnow.co.uk/subscription-terms/",
+        "checked_on": "2026-11-30",
+        "note": "Subscription terms do not authorise extraction. Discovery and manual original publisher verification only."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "discovery_only",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Lowestoft",
+        "note": "Audited destination title manually compared with source identity: Lowestoft News | Lowestoft Latest News - NewsNow. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -2202,24 +2238,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "review_required",
+        "url": "https://www.newsnow.co.uk/subscription-terms/",
+        "checked_on": "2026-11-30",
+        "note": "Subscription terms do not authorise extraction. Discovery and manual original publisher verification only."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "discovery_only",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Ipswich",
+        "note": "Audited destination title manually compared with source identity: Ipswich News Today | Ipswich Live News - NewsNow. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -2246,24 +2282,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "review_required",
+        "url": "https://www.newsnow.co.uk/subscription-terms/",
+        "checked_on": "2026-11-30",
+        "note": "Subscription terms do not authorise extraction. Discovery and manual original publisher verification only."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "discovery_only",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Bury+St+Edmunds",
+        "note": "Audited destination title manually compared with source identity: Bury St Edmunds News | Bury St Edmunds Latest News - NewsNow. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -2529,12 +2565,24 @@
         "note": "Public listing inspected. Individual articles and access conditions may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "restricted",
+        "url": "https://www.west-norfolk.gov.uk/disclaimer",
+        "checked_on": "2026-11-30",
+        "note": "Website terms restrict copying/adaptation without written consent. Advertised RSS alone is not permission to republish."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.west-norfolk.gov.uk/rss/news",
+          "documentation_url": "https://www.west-norfolk.gov.uk/newsroom",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -2689,10 +2737,10 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.north-norfolk.gov.uk/info/website/terms-and-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
@@ -2754,17 +2802,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.eastsuffolk.gov.uk/news",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Audited destination title manually compared with source identity: News | East Suffolk Council. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -2803,7 +2851,19 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.ipswich.gov.uk/news/4171/feed.rss",
+          "documentation_url": "https://www.ipswich.gov.uk/ipswich-newsroom",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -3064,8 +3124,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3081,19 +3141,19 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
       "id": "cromer-town",
       "name": "Cromer Town Council",
       "group": "council",
-      "homepage": "https://www.cromertowncouncil.com/",
-      "news_url": "https://www.cromertowncouncil.com/",
+      "homepage": "https://www.cromer-tc.gov.uk/",
+      "news_url": "https://www.cromer-tc.gov.uk/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3132,19 +3192,19 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://modgov.north-norfolk.gov.uk/mgParishCouncilDetails.aspx?ID=213",
+        "note": "District council directory explicitly identifies this town council website; page reachability still to be checked."
       }
     },
     {
       "id": "sheringham-town",
       "name": "Sheringham Town Council",
       "group": "council",
-      "homepage": "https://www.sheringhamtowncouncil.gov.uk/",
-      "news_url": "https://www.sheringhamtowncouncil.gov.uk/",
+      "homepage": "https://sheringhamtowncouncil.gov.uk/",
+      "news_url": "https://sheringhamtowncouncil.gov.uk/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3166,8 +3226,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3177,17 +3237,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://sheringhamtowncouncil.gov.uk/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
@@ -3245,8 +3305,8 @@
       "id": "dereham-town",
       "name": "Dereham Town Council",
       "group": "council",
-      "homepage": "https://www.derehamtowncouncil.org/",
-      "news_url": "https://www.derehamtowncouncil.org/",
+      "homepage": "https://www.derehamtowncouncil.info/",
+      "news_url": "https://www.derehamtowncouncil.info/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3268,8 +3328,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3279,25 +3339,25 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.derehamtowncouncil.info/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
       "id": "fakenham-town",
       "name": "Fakenham Town Council",
       "group": "council",
-      "homepage": "https://www.fakenhamtowncouncil.org.uk/",
-      "news_url": "https://www.fakenhamtowncouncil.org.uk/",
+      "homepage": "https://www.fakenhamtowncouncil.gov.uk/",
+      "news_url": "https://www.fakenhamtowncouncil.gov.uk/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3319,8 +3379,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3330,17 +3390,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.fakenhamtowncouncil.gov.uk/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
@@ -3348,7 +3408,7 @@
       "name": "Swaffham Town Council",
       "group": "council",
       "homepage": "https://www.swaffhamtowncouncil.gov.uk/",
-      "news_url": "https://www.swaffhamtowncouncil.gov.uk/",
+      "news_url": "https://www.swaffhamtowncouncil.gov.uk/news/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3370,8 +3430,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3381,17 +3441,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.swaffhamtowncouncil.gov.uk/news/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
@@ -3432,17 +3492,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.diss.gov.uk/",
+        "note": "Audited destination title manually compared with source identity: Diss Town Council, Norfolk | Home. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -3472,8 +3532,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3483,25 +3543,25 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.hunstantontowncouncil.gov.uk/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
       "id": "wymondham-town",
       "name": "Wymondham Town Council",
       "group": "council",
-      "homepage": "https://www.wymondhamtowncouncil.org/",
-      "news_url": "https://www.wymondhamtowncouncil.org/",
+      "homepage": "https://wymondhamtowncouncil.gov.uk/",
+      "news_url": "https://wymondhamtowncouncil.gov.uk/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3523,8 +3583,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3534,25 +3594,25 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://wymondhamtowncouncil.gov.uk/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
       "id": "north-walsham-town",
       "name": "North Walsham Town Council",
       "group": "council",
-      "homepage": "https://www.nwtc.org.uk/",
-      "news_url": "https://www.nwtc.org.uk/",
+      "homepage": "https://www.northwalsham-tc.gov.uk/",
+      "news_url": "https://www.northwalsham-tc.gov.uk/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3574,8 +3634,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3585,17 +3645,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.northwalsham-tc.gov.uk/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
@@ -3636,17 +3696,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.downhammarkettowncouncil.org.uk/",
+        "note": "Audited destination title manually compared with source identity: Downham Market Town Council | Home. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -3736,27 +3796,39 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://felixstowe.gov.uk/feed/",
+          "documentation_url": "https://felixstowe.gov.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://felixstowe.gov.uk/",
+        "note": "Audited destination title manually compared with source identity: Home Page - Felixstowe Town Council. This verifies identity, not article access or reuse rights."
       }
     },
     {
       "id": "beccles-town",
       "name": "Beccles Town Council",
       "group": "council",
-      "homepage": "https://www.beccles.info/",
-      "news_url": "https://www.beccles.info/",
+      "homepage": "https://becclestowncouncil.gov.uk/",
+      "news_url": "https://becclestowncouncil.gov.uk/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3778,8 +3850,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3789,17 +3861,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://becclestowncouncil.gov.uk/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
@@ -3838,27 +3910,39 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://bungaytowncouncil.gov.uk/feed/",
+          "documentation_url": "https://www.bungaytowncouncil.gov.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://bungaytowncouncil.gov.uk/",
+        "note": "Audited destination title manually compared with source identity: Home - Bungay Town Council. This verifies identity, not article access or reuse rights."
       }
     },
     {
       "id": "southwold-town",
       "name": "Southwold Town Council",
       "group": "council",
-      "homepage": "https://www.southwoldtowncouncil.com/",
-      "news_url": "https://www.southwoldtowncouncil.com/",
+      "homepage": "https://southwoldtown.com/",
+      "news_url": "https://southwoldtown.com/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3880,8 +3964,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3891,17 +3975,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://southwoldtown.com/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
@@ -3940,27 +4024,39 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.newmarket.gov.uk/feed/",
+          "documentation_url": "https://www.newmarket.gov.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.newmarket.gov.uk/",
+        "note": "Audited destination title manually compared with source identity: Newmarket Town Council. This verifies identity, not article access or reuse rights."
       }
     },
     {
       "id": "haverhill-town",
       "name": "Haverhill Town Council",
       "group": "council",
-      "homepage": "https://www.haverhill-tc.gov.uk/",
-      "news_url": "https://www.haverhill-tc.gov.uk/",
+      "homepage": "https://haverhill-tc.gov.uk/",
+      "news_url": "https://haverhill-tc.gov.uk/latest-news/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -3982,8 +4078,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -3993,25 +4089,25 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://haverhill-tc.gov.uk/latest-news/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
       "id": "sudbury-town",
       "name": "Sudbury Town Council",
       "group": "council",
-      "homepage": "https://www.sudburytowncouncil.co.uk/",
-      "news_url": "https://www.sudburytowncouncil.co.uk/",
+      "homepage": "https://www.sudbury-tc.gov.uk/",
+      "news_url": "https://www.sudbury-tc.gov.uk/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -4033,8 +4129,8 @@
         "travel"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -4044,17 +4140,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.sudbury-tc.gov.uk/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
@@ -4095,17 +4191,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://stowmarkettowncouncil.gov.uk/",
+        "note": "Audited destination title manually compared with source identity: Stowmarket Town Council | Stowmarket is a thriving market town, located at the geographical heart of rural Suffolk.. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -4139,24 +4235,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://woodbridge-suffolk.gov.uk/terms-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://woodbridge-suffolk.gov.uk/",
+        "note": "Audited destination title manually compared with source identity: Welcome to the Woodbridge Town Council | Woodbridge Town CouncilFacebookTwitter. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -4246,19 +4342,31 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://leistontowncouncil.gov.uk/feed/",
+          "documentation_url": "https://www.leistontowncouncil.gov.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://leistontowncouncil.gov.uk/",
+        "note": "Audited destination title manually compared with source identity: Leiston-cum-Sizewell – Town Council. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -4576,11 +4684,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://data.police.uk/docs/",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Audited destination title manually compared with source identity: Police API Documentation | data.police.uk. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -4672,17 +4780,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": "https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/east-of-england-region/",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.jpaget.nhs.uk/",
+        "note": "Audited destination title manually compared with source identity: Home | James Paget University Hospitals NHS Foundation TrustCare Quality Commission Logo. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -4720,7 +4828,19 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://qehklmediahub.com/feed/",
+          "documentation_url": "https://qehklmediahub.com/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -5104,10 +5224,10 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.norfolkandsuffolk.icb.nhs.uk/terms-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
@@ -5224,10 +5344,10 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.uea.ac.uk/about/university-information/statutory-and-legal/website",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
@@ -5249,7 +5369,7 @@
       "name": "University of Suffolk",
       "group": "education",
       "homepage": "https://www.uos.ac.uk/",
-      "news_url": "https://www.uos.ac.uk/news/",
+      "news_url": "https://www.uos.ac.uk/about/news/",
       "source_type": "official_organisation",
       "coverage": {
         "counties": [
@@ -5268,8 +5388,8 @@
         "community"
       ],
       "paywall": {
-        "status": "unknown",
-        "note": "Check individual items; never bypass login, subscription or access restrictions."
+        "status": "public_listing",
+        "note": "Public organisation news or homepage inspected; individual access may vary."
       },
       "terms": {
         "status": "unconfirmed",
@@ -5279,17 +5399,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "page_reviewed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.uos.ac.uk/about/news/",
+        "note": "Official organisation page located and inspected in public web research; current URL verified against named organisation."
       }
     },
     {
@@ -5461,12 +5581,35 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.wsc.ac.uk/privacy-and-terms",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.wsc.ac.uk/about-the-college/news?format=feed&type=rss",
+          "documentation_url": "https://www.wsc.ac.uk/about-the-college/news",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        },
+        {
+          "kind": "atom",
+          "url": "https://www.wsc.ac.uk/about-the-college/news?format=feed&type=atom",
+          "documentation_url": "https://www.wsc.ac.uk/about-the-college/news",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -5515,17 +5658,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://cwa.ac.uk/",
+        "note": "Audited destination title manually compared with source identity: College of West Anglia - King's Lynn, Wisbech & Cambridge. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -5555,10 +5698,10 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.suffolk.ac.uk/terms-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
@@ -5798,11 +5941,11 @@
         "min_interval_minutes": 15
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": "https://www.journeycheck.com/greateranglia/help/home",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.journeycheck.com/greateranglia/",
+        "note": "Audited destination title manually compared with source identity: Greater Anglia JourneyCheck - Train times and live real time delay/cancellation/disruption information.. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -5883,11 +6026,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": "https://www.nationalrail.co.uk/developers/knowledgebase-data-feeds/",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.nationalrail.co.uk/disruptions/",
+        "note": "Audited destination title manually compared with source identity: Train Delays, Cancellations and Engineering Works | National RailMagnifying Glass IconLoading travel updates... This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -6019,17 +6162,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.firstbus.co.uk/norfolk-suffolk/service-updates",
+        "note": "Audited destination title manually compared with source identity: Service Updates | First Bus. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -6258,7 +6401,19 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.border-bus.co.uk/feed/",
+          "documentation_url": "https://www.border-bus.co.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "hold",
         "news_enabled": false,
@@ -6373,10 +6528,10 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://nationalhighways.co.uk/about-us/our-responsibilities/terms-and-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
@@ -6386,11 +6541,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://nationalhighways.co.uk/roads-and-travel/live-travel-updates/current-incidents-disruptions-and-delays/",
+        "note": "Audited destination title manually compared with source identity: Check current incidents, disruptions and delays - National Highways. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -6446,10 +6601,10 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "registration_required",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.gov.uk/help/terms-conditions",
         "checked_on": null,
-        "note": "API onboarding and terms review required before use. Current terms have not been independently reverified in this session."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [
         {
@@ -6471,11 +6626,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://www.gov.uk/government/collections/bus-open-data-service",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Audited destination title manually compared with source identity: Bus open data policy - GOV.UKGOV.UK. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -6588,10 +6743,10 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://norwichtheatre.org/terms-conditions",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
@@ -6633,12 +6788,24 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.marinatheatre.co.uk/terms-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.marinatheatre.co.uk/feed/",
+          "documentation_url": "https://www.marinatheatre.co.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -6678,12 +6845,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://ipswichtheatres.co.uk/terms-and-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://ipswichtheatres.co.uk/feed/",
+          "documentation_url": "https://ipswichtheatres.co.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "hold",
         "news_enabled": false,
@@ -6723,12 +6902,24 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://theatreroyal.org/terms-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://theatreroyal.org/feed/",
+          "documentation_url": "https://theatreroyal.org/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -6921,19 +7112,31 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://cimuseums.org.uk/feed/",
+          "documentation_url": "https://www.cimuseums.org.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://cimuseums.org.uk/",
+        "note": "Audited destination title manually compared with source identity: Home - Colchester + Ipswich Museums. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7216,24 +7419,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://suffolkshow.co.uk/terms-conditions/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://suffolkshow.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Visit Suffolk Show! | 2 & 3 June 2027 | Tickets on Sale NOW. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7266,7 +7469,19 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://nnfestival.org.uk/feed/",
+          "documentation_url": "https://nnfestival.org.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
@@ -7306,10 +7521,10 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.latitudefestival.com/terms/",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
@@ -7426,9 +7641,9 @@
       },
       "terms": {
         "status": "open_licence_with_exceptions",
-        "url": "https://check-for-flooding.service.gov.uk/terms-and-conditions",
+        "url": "https://www.gov.uk/help/terms-conditions",
         "checked_on": "2026-11-30",
-        "note": "OGL applies to eligible Environment Agency flood data, with attribution and exceptions. Flood API does not confer general news republication rights."
+        "note": "GOV.UK content generally available under OGL, subject to exceptions, third-party rights and attribution. No unreviewed article copying."
       },
       "endpoints": [
         {
@@ -7464,8 +7679,8 @@
         "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
         "last_verified_on": "2026-11-30",
-        "evidence_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
-        "note": "Official flood-monitoring API documentation inspected. Newsroom destination has separate technical check."
+        "evidence_url": "https://www.gov.uk/government/organisations/environment-agency",
+        "note": "Audited destination title manually compared with source identity: Environment Agency - GOV.UKGOV.UK. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7524,8 +7739,8 @@
       "terms": {
         "status": "conditional_rss",
         "url": "https://www.metoffice.gov.uk/policies/tandc",
-        "checked_on": null,
-        "note": "Use official RSS unchanged, with attribution and supplied links; existing Phase 03 service. Current terms have not been independently reverified in this session."
+        "checked_on": "2026-11-30",
+        "note": "RSS available for any purpose with supplied content and links unchanged; attribute source. Existing service only."
       },
       "endpoints": [
         {
@@ -7547,11 +7762,11 @@
         "min_interval_minutes": 15
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://weather.metoffice.gov.uk/guides/rss",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Audited destination title manually compared with source identity: RSS feeds from the Met Office - Met Office. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7610,8 +7825,8 @@
       "terms": {
         "status": "noncommercial_only",
         "url": "https://open-meteo.com/en/terms",
-        "checked_on": null,
-        "note": "Free endpoint for noncommercial use; attribution required; review before monetisation. Current terms have not been independently reverified in this session."
+        "checked_on": "2026-11-30",
+        "note": "Free API restricted to noncommercial use; CC BY 4.0 attribution. Reassess before advertising or subscriptions."
       },
       "endpoints": [
         {
@@ -7633,11 +7848,11 @@
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
+        "last_verified_on": "2026-11-30",
         "evidence_url": "https://open-meteo.com/en/docs",
-        "note": "Candidate identity and URL; public research did not return independently inspectable evidence in this session. Requires editorial verification."
+        "note": "Audited destination title manually compared with source identity: 🌦️ Docs | Open-Meteo.comGitHubX. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7737,17 +7952,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.norfolkwildlifetrust.org.uk/",
+        "note": "Audited destination title manually compared with source identity: Home | Norfolk Wildlife Trust. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7789,24 +8004,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.suffolkwildlifetrust.org/terms-conditions",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.suffolkwildlifetrust.org/",
+        "note": "Audited destination title manually compared with source identity: Home | Suffolk Wildlife Trust. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7863,24 +8078,36 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "open_licence_with_exceptions",
+        "url": "https://www.gov.uk/help/terms-conditions",
+        "checked_on": "2026-11-30",
+        "note": "GOV.UK content generally available under OGL, subject to exceptions, third-party rights and attribution. No unreviewed article copying."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "atom",
+          "url": "https://www.gov.uk/government/organisations/natural-england.atom",
+          "documentation_url": "https://www.gov.uk/government/organisations/natural-england",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 1,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.gov.uk/government/organisations/natural-england",
+        "note": "Audited destination title manually compared with source identity: Natural England - GOV.UKGOV.UK. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7908,24 +8135,24 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.canaries.co.uk/terms-of-use",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.canaries.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Norwich City Football ClubSearch IconSocial / FacebookIcon / Social / InstagramX IconSocial / YoutubeIcon / Social / TikTok. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7960,17 +8187,17 @@
       },
       "endpoints": [],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.itfc.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Ipswich Town FC | Official Website. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -7998,24 +8225,36 @@
         "note": "Check individual items; never bypass login, subscription or access restrictions."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
+        "status": "review_required",
+        "url": "https://www.kltown.co.uk/terms-and-conditions",
         "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "note": "Provider page advertises a terms link; content not yet reviewed. No automatic extraction or republication authorised."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://kltown.co.uk/feed",
+          "documentation_url": "https://www.kltown.co.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.kltown.co.uk/",
+        "note": "Audited destination title manually compared with source identity: King's Lynn Town | Official Website. This verifies identity, not article access or reuse rights."
       }
     },
     {
@@ -8093,19 +8332,31 @@
         "checked_on": null,
         "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.burytownfc.co.uk/feed/",
+          "documentation_url": "https://www.burytownfc.co.uk/",
+          "permission": "review_required",
+          "scope": "Advertised feed; content, licence and freshness not yet verified",
+          "status": "discovered_unverified",
+          "terms_url": null,
+          "reviewed_on": null,
+          "news_enabled": false
+        }
+      ],
       "collection": {
-        "mode": "hold",
+        "mode": "manual_review",
         "news_enabled": false,
         "priority": 3,
         "min_interval_minutes": 60
       },
       "review": {
-        "status": "needs_review",
+        "status": "identity_confirmed",
         "last_reviewed_on": "2026-11-30",
-        "last_verified_on": null,
-        "evidence_url": null,
-        "note": "Candidate; not approved as verified. Check identity, current address, content and terms."
+        "last_verified_on": "2026-11-30",
+        "evidence_url": "https://www.burytownfc.co.uk/",
+        "note": "Audited destination title manually compared with source identity: Bury Town FC | Founded 1872 · Ram Meadow, Bury St Edmunds. This verifies identity, not article access or reuse rights."
       }
     }
   ]
