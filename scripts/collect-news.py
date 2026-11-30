@@ -284,7 +284,7 @@ def govuk_candidates(net,p,config,since):
     # Query each town separately. First-publication dates are checked using the
     # Content API, never the search index's last-update timestamp alone.
     for town,aliases in list(config["regions"].items())+[("norfolk",["Norfolk"]),("suffolk",["Suffolk"])]:
-        for term in aliases[:1]:
+        for term in aliases:
             q=urlencode({"q":term,"count":20,"filter_organisations":p["approved_organisations"],"order":"-public_timestamp","filter_content_store_document_type":["news_story","press_release"],"filter_public_timestamp":"from:"+since.date().isoformat(),"fields":["title","description","link","public_timestamp","content_store_document_type"]},doseq=True)
             result=net.json(p["endpoint"]+"?"+q)
             if not isinstance(result,dict) or not isinstance(result.get("results"),list):raise CollectorError("search response schema changed")
@@ -407,12 +407,13 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
     # Only consider URLs with credible regional metadata first; unlocalised items
     # are reviewed rather than fetching every national announcement repeatedly.
     candidates.sort(key=lambda x:(bool(find_towns(x[0]["title"]+" "+x[0].get("description",""),config) or re.search(r"\b(?:Norfolk|Suffolk|East Anglia)\b",x[0]["title"]+" "+x[0].get("description",""),re.I)),str(x[0].get("index_date") or x[0].get("date") or "")),reverse=True)
-    seen_candidates=set()
+    seen_candidates=set(); examined=0
     for c,p in candidates:
         url=c["url"]
         if url in seen_candidates or url in urls or history.lookup('url:'+str(canonical(url))):reasons["duplicate_url"]+=1;continue
         seen_candidates.add(url)
-        if len(seen_candidates)>config["max_candidates"]:reasons["candidate_limit"]+=1;continue
+        if examined>=config["max_candidates"]:reasons["candidate_limit"]+=1;continue
+        examined+=1
         if len(report["published"])>=config["max_new_per_run"]:reasons["publication_limit"]+=1;continue
         # GOV.UK search matches full documents, not just title and description.
         if p["kind"]!="govuk_search" and not find_towns(c["title"]+" "+c.get("description",""),config):
