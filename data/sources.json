@@ -5299,12 +5299,24 @@
         "note": "Public organisation or listing page inspected; individual access may vary."
       },
       "terms": {
-        "status": "unconfirmed",
-        "url": null,
-        "checked_on": null,
-        "note": "Permission for automated extraction or republication not established. Manual factual review and links only; no copied articles or images."
+        "status": "open_licence_with_exceptions",
+        "url": "https://www.england.nhs.uk/terms-and-conditions-2/",
+        "checked_on": "2026-11-30",
+        "note": "OGL for eligible NHS England website information; separate RSS attribution required. Third-party information and case studies excluded. Feed endpoint must be tested before enabling."
       },
-      "endpoints": [],
+      "endpoints": [
+        {
+          "kind": "rss",
+          "url": "https://www.england.nhs.uk/east-of-england/feed/",
+          "documentation_url": "https://www.england.nhs.uk/east-of-england/news/",
+          "permission": "open_government_licence",
+          "scope": "East of England news, subject to actual feed verification and attribution",
+          "status": "unverified",
+          "terms_url": "https://www.england.nhs.uk/terms-and-conditions-2/",
+          "reviewed_on": "2026-11-30",
+          "news_enabled": false
+        }
+      ],
       "collection": {
         "mode": "manual_review",
         "news_enabled": false,
