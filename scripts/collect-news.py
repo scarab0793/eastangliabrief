@@ -215,6 +215,7 @@ def fact_template(title,description,body,config,publisher,city_names):
     # in the title or description. Body is used for safety/rights checks only.
     all_text=normal(" ".join([title,description,body]))
     if EXCLUDED.search(all_text):return None,"excluded_topic"
+    if re.search(r"\b(?:not approved|not awarded|no funding|no plans|cancelled|canceled|withdrawn|delayed|rejected|refused|postponed|closed permanently|not going ahead)\b",all_text,re.I):return None,"negated_or_changed_event"
     if REVIEW.search(all_text):return None,"sensitive_or_complex"
     if FOREIGN.search(all_text):return None,"ambiguous_geography"
     primary=find_towns(title,config)
@@ -226,7 +227,7 @@ def fact_template(title,description,body,config,publisher,city_names):
         if len(towns)!=1 or (primary and primary!=towns):continue
         town=towns[0]
         # Explicit place or title containing the place; reject incidental mentions.
-        if clause!=normal(title) and not any(re.search(r"\b(?:in|at|for|near|across|around|to|of)\s+(?:the\s+)?"+re.escape(normal(alias))+r"(?!\w)",clause,re.I) for alias in config["regions"][town]):
+        if not any(re.search(r"\b(?:in|at|for|near|across|around|to|of)\s+(?:the\s+)?"+re.escape(normal(alias))+r"(?!\w)",clause,re.I) for alias in config["regions"][town]):
             continue
         # A clause with other named local towns is ambiguous; county-wide totals
         # or national totals are not presented as local awards.
@@ -239,7 +240,7 @@ def fact_template(title,description,body,config,publisher,city_names):
         summary=f"{publisher} {verb} {label} in the {name} area."
         # Only include an amount explicitly tied to this local subject in the same
         # source clause, never assign a national total to a local authority.
-        amounts=re.findall(r"£\s?[\d,.]+(?:\s?(?:million|billion|m|bn|k))?",clause,re.I)
+        amounts=[] # Never infer local monetary allocations.
         if len(amounts)==1 and event_id=="funding_awarded" and re.search(r"\b(?:local|in|at|for)\b",clause,re.I) and not re.search(r"\b(?:total|share|across|national|region|including|up to|part of|million across)\b",clause,re.I):
             # Report amount as stated in release, not an inferred per-town split.
             summary+=f" The release cites {amounts[0]} in connection with the announcement."
@@ -284,7 +285,7 @@ def rss_candidates(net,p,config,since):
 def govuk_detail(net,c,p):
     path=urlsplit(c["url"]).path
     x=net.json("https://www.gov.uk/api/content"+path)
-    if not isinstance(x,dict) or x.get("document_type") not in NEWS_TYPES or x.get("base_path")!=path or x.get("withdrawn_notice") or x.get("locale","en")!="en":
+    if not isinstance(x,dict) or x.get("document_type") not in NEWS_TYPES or x.get("base_path")!=path or x.get("withdrawn_notice") or x.get("locale","en")!="en" or x.get("details",{}).get("political"):
         return None,"not_live_news"
     orgs=x.get("links",{}).get("organisations",[])
     allowed_orgs=set(p["approved_organisations"])
@@ -294,6 +295,7 @@ def govuk_detail(net,c,p):
     if not publisher or len(publisher)>150:return None,"publisher_unverified"
     body=plain(x.get("details",{}).get("body"))
     if not body or not x.get("title"):return None,"missing_article_content"
+    if re.search(r"\b(?:third.party copyright|copyright holder|all rights reserved|not covered by the Open Government Licence)\b",body,re.I):return None,"rights_review_required"
     return {"url":c["url"],"title":plain(x["title"]),"description":plain(x.get("description")),"body":body,"date":x.get("first_published_at"),"publisher":publisher,"content_id":x.get("content_id") or ""},None
 
 def fingerprint(text):
@@ -393,7 +395,7 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
                 reasons[reason]+=1
                 if reason not in {"excluded_topic","sensitive_or_complex"} and len(report["review_queue"])<100:report["review_queue"].append({"url":url,"source":p["id"],"published_at":iso(dt),"reason":reason})
                 continue
-            if similar(detail["title"]," ".join([])) or any(similar(detail["title"],t) for t in known) or any(similar(facts["title"],t) for t in known):
+            if any(similar(detail["title"],t) for t in known) or any(similar(facts["title"],t) for t in known):
                 reasons["possible_duplicate_title"]+=1;continue
             net.article(url)
             item=new_item(facts,detail,p,dt,now)
