@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T21:03:47Z",
+  "generated_at": "2026-12-01T09:54:07Z",
   "posts": [
     {
       "key": "article:ac956ffceae85ff29857093d",
@@ -79,43 +79,43 @@
       "content_hash": "0f87abab1f1d586151c68c95a8e357f800ed428f11131230a89d952ccf8ab621"
     },
     {
-      "key": "daily:2026-11-30",
+      "key": "daily:2026-12-01",
       "kind": "daily",
-      "title": "Daily Briefing · 30 November 2026",
+      "title": "Daily Briefing · 01 December 2026",
       "summary": "Norfolk and Suffolk: 2 new verified briefings. Norwich: woodland access and habitat proposals for Lion Wood · Norfolk council leader plans to leave after losing Reform group vote",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-11-30/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-01/",
       "article_ids": [
         "ac956ffceae85ff29857093d",
         "af2b17d106e71169152e0b0e"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/020ce3eceb11b480f445.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/530e525cbf4bba4ad2b3.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 30 November 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich: woodland access and habitat proposals for Lion Wood · Norfolk council leader plans to leave after losing Reform group vote\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-11-30/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-11-30/"
+          "text": "Daily Briefing · 01 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich: woodland access and habitat proposals for Lion Wood · Norfolk council leader plans to leave after losing Reform group vote\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-01/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-01/"
         },
         "x": {
-          "text": "Daily Briefing · 30 November 2026\nhttps://eastangliabrief.co.uk/briefings/2026-11-30/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-11-30/"
+          "text": "Daily Briefing · 01 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-01/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-01/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 30 November 2026\nhttps://eastangliabrief.co.uk/briefings/2026-11-30/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-11-30/"
+          "text": "Daily Briefing · 01 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-01/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-01/"
         },
         "threads": {
-          "text": "Daily Briefing · 30 November 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich: woodland access and habitat…\nhttps://eastangliabrief.co.uk/briefings/2026-11-30/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-11-30/"
+          "text": "Daily Briefing · 01 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich: woodland access and habitat…\nhttps://eastangliabrief.co.uk/briefings/2026-12-01/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-01/"
         },
         "instagram": {
-          "text": "Daily Briefing · 30 November 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich: woodland access and habitat proposals for Lion Wood · Norfolk council leader plans to leave after losing Reform group vote\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-11-30/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/020ce3eceb11b480f445.png",
-          "alt": "Daily Briefing · 30 November 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 01 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich: woodland access and habitat proposals for Lion Wood · Norfolk council leader plans to leave after losing Reform group vote\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-01/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/530e525cbf4bba4ad2b3.png",
+          "alt": "Daily Briefing · 01 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-11-30T20:57:19Z",
-      "content_hash": "a3d72c518f252ac5276ba654b37257a46e0c7674a37af7e13ac8c1428c44f4e5"
+      "published_at": "2026-12-01T09:54:07Z",
+      "content_hash": "36ee1e4cdaee898587f3286d2ef7fd1642b362db6f594b75960faae00a1c3fc4"
     },
     {
       "key": "weekly:week-2026-11-30",
