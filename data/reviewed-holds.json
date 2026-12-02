@@ -78,6 +78,18 @@
       "reason": "Report describes a proposed investment that is not finalised. The prospective transaction remains uncertain; await confirmation rather than publishing an uncompleted investment as established fact.",
       "checked_at": "2026-12-02T21:58:40Z",
       "retry_after": "2026-12-03T21:58:40Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c9143vnz5jklo": {
+      "decision": "hold",
+      "reason": "Region-wide emergency healthcare pressure report with clinical and triage guidance. No supported town is explicitly identified; separate editorial review is required.",
+      "checked_at": "2026-12-02T23:42:23Z",
+      "retry_after": "2026-12-03T23:42:23Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ck4gnj924x5po": {
+      "decision": "hold",
+      "reason": "Active burglary investigation and unproven criminal allegations; hold for separate editorial review rather than automatic publication.",
+      "checked_at": "2026-12-02T23:42:23Z",
+      "retry_after": "2026-12-03T23:42:23Z"
     }
   }
 }
