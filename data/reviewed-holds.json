@@ -1,1 +1,11 @@
-{"schema_version":1,"items":{}}
+{
+  "schema_version": 1,
+  "items": {
+    "https://www.west-norfolk.gov.uk/news/article/2130/explore_new_career_opportunities_with_the_borough_council_at_upcoming_job_fair": {
+      "decision": "hold",
+      "reason": "Original source inspect rejected canonical identity mismatch; publication date and article identity could not be verified.",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "retry_after": "2026-12-03T17:20:00Z"
+    }
+  }
+}
