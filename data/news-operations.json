@@ -1,19 +1,16 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T16:30:32Z",
-  "last_successful_cycle": "2026-12-02T16:30:32Z",
-  "cycle_status": "partial",
-  "new_count": 3,
+  "checked_at": "2026-12-02T17:21:08Z",
+  "last_successful_cycle": "2026-12-02T17:21:08Z",
+  "cycle_status": "ok",
+  "new_count": 2,
   "published_ids": [
-    "a26c7cc5adb226d23efa6e1f",
-    "a68675e01939cd07fd049f88",
-    "a863b226a8b065b08b77c5c6"
+    "a48c90082e9db42c294b61bd",
+    "a8dbd5929f53aace5c711841"
   ],
-  "awaiting_review": 58,
-  "high_priority_reviews": 11,
-  "errors": {
-    "national_collection": "Stage returned exit status 1"
-  },
-  "last_publication_at": "2026-12-02T16:30:32Z",
+  "awaiting_review": 56,
+  "high_priority_reviews": 10,
+  "errors": {},
+  "last_publication_at": "2026-12-02T17:21:08Z",
   "recovery": "GitHub schedule plus an independent hourly supervisor; no guaranteed exact delivery interval"
 }

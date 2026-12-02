@@ -21,6 +21,20 @@
       "published_at": "2026-12-02T16:30:09Z",
       "state": "published",
       "evidence_sha256": "c3315fe46ff306be54674226707c37e3b0a069b460dd2d2aa9b5ee9ac7370288"
+    },
+    "https://www.norwich.gov.uk/news/2026/new-norwich-city-council-landlord-forum": {
+      "id": "a48c90082e9db42c294b61bd",
+      "town": "norwich",
+      "published_at": "2026-12-02T17:20:30Z",
+      "state": "published",
+      "evidence_sha256": "cd55e0bbd6d8615fe5349f1759bd559a9540ee132cc418aaf9648885794e1f39"
+    },
+    "https://www.norwich.gov.uk/news/2026/norwich-residents-invited-talk-budget": {
+      "id": "a8dbd5929f53aace5c711841",
+      "town": "norwich",
+      "published_at": "2026-12-02T17:20:30Z",
+      "state": "published",
+      "evidence_sha256": "ac7ca217c271653e2df5e98c7c7332044e514505c1267e96aa593954906bcf11"
     }
   }
 }

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796232030000,
+    "label": "2026-12-02",
+    "verified": true
+  },
+  "item": {
+    "id": "a8dbd5929f53aace5c711841",
+    "when": "2 Dec",
+    "published_at": "2026-12-02T17:20:30Z",
+    "site_published_at": "2026-12-02T17:20:30Z",
+    "collected_at": "2026-12-02T17:20:30Z",
+    "source_published_on": "2026-12-02",
+    "title": "Norwich opens budget survey ahead of February council meeting",
+    "summary": "People in Norwich can give their views on council services, savings and council tax through a survey on Get Talking Norwich. The consultation concerns the city council's budget for 2027-28 and closes on 1 January 2027.",
+    "body": "Council staff also plan to speak with residents at community venues during December. Dates and locations will be announced through the authority's social media channels.\n\nResponses will feed into the wider budget report for the full council meeting on 23 February 2027. A summary of survey results is due on Get Talking Norwich after the consultation ends.",
+    "url": "https://www.norwich.gov.uk/news/2026/norwich-residents-invited-talk-budget",
+    "source": "Norwich City Council",
+    "official": true,
+    "paywall": false,
+    "category": "politics",
+    "categories": [
+      "politics"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "Norwich City Council — original report",
+        "url": "https://www.norwich.gov.uk/news/2026/norwich-residents-invited-talk-budget"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-02T17:20:30Z",
+      "evidence_sha256": "ac7ca217c271653e2df5e98c7c7332044e514505c1267e96aa593954906bcf11",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "norwich-council",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-02T17:20:30Z"
+    }
+  }
+}

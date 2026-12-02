@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796232030000,
+    "label": "2026-12-02",
+    "verified": true
+  },
+  "item": {
+    "id": "a48c90082e9db42c294b61bd",
+    "when": "2 Dec",
+    "published_at": "2026-12-02T17:20:30Z",
+    "site_published_at": "2026-12-02T17:20:30Z",
+    "collected_at": "2026-12-02T17:20:30Z",
+    "source_published_on": "2026-12-02",
+    "title": "Norwich invites housing professionals to help shape landlord forums",
+    "summary": "Norwich City Council is starting a series of meetings for landlords and property professionals. The opening online session on 9 December will ask participants what they want future forums to cover.",
+    "body": "The first session runs from 2pm to 3pm, with registration linked from the council's announcement. Letting, estate and managing agents are among those invited.\n\nThe council plans to review developments during 2026 and discuss the year ahead. The agenda includes empty homes, digital services, energy efficiency and a discretionary licensing consultation.",
+    "url": "https://www.norwich.gov.uk/news/2026/new-norwich-city-council-landlord-forum",
+    "source": "Norwich City Council",
+    "official": true,
+    "paywall": false,
+    "category": "property",
+    "categories": [
+      "property"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "Norwich City Council — original report",
+        "url": "https://www.norwich.gov.uk/news/2026/new-norwich-city-council-landlord-forum"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-02T17:20:30Z",
+      "evidence_sha256": "cd55e0bbd6d8615fe5349f1759bd559a9540ee132cc418aaf9648885794e1f39",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "norwich-council",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-02T17:20:30Z"
+    }
+  }
+}
