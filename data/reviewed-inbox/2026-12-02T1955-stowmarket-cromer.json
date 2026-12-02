@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklex1gyyeo",
+      "source_date": "2026-12-02T10:37:55.303Z",
+      "checked_at": "2026-12-02T19:53:32Z",
+      "evidence_sha256": "540dd62e4c76ab314c47261d876f53644be08e186ed9641aa0344b665837b12d",
+      "town": "stowmarket",
+      "categories": [
+        "travel"
+      ],
+      "title": "Stowmarket station gains step-free platform access as lifts enter service",
+      "summary": "Lifts at Stowmarket railway station are now operating, providing step-free travel between its platforms. Greater Anglia confirmed their opening after a delay to the accessibility project, the BBC reports.",
+      "body": "The footbridge opened to pedestrians in April, but its lifts were not ready at the same time. The operator had attributed the delay to manufacturing problems.\n\nThe facilities form part of a £5.5m station improvement programme. Other work includes a ramp from the main car park to Platform 2, lighting improvements and changes around the access road for Platform 1.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ej4d4kl4o",
+      "source_date": "2026-12-02T06:28:32.526Z",
+      "checked_at": "2026-12-02T19:53:32Z",
+      "evidence_sha256": "6022e2b5a1a92791eef7da58c1aad6240c264868e21d1b0a1c98c902ebce05d6",
+      "town": "cromer",
+      "categories": [
+        "politics",
+        "travel",
+        "property"
+      ],
+      "title": "Cromer parking proposal advances after North Lodge Park land decision",
+      "summary": "North Norfolk District Council's cabinet has voted to remove public open-space protection from the former tennis area at North Lodge Park in Cromer. A proposed council car park would provide 44 spaces, but planning permission is still required.",
+      "body": "The BBC reports that more than 160 people wrote to oppose the change. The former recreation area has been closed to general use for decades.\n\nSupporters of the parking proposal said it could raise money, with some revenue supporting the park. Opponents sought to retain the land for recreation. The cabinet's decision changes the land's protected status; it does not establish that construction has been approved or completed.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
