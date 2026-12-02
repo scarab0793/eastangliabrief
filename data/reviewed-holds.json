@@ -60,6 +60,24 @@
       "reason": "The report is framed around a public figure death claim that has not been independently corroborated in this review. Hold this sensitive claim for separate editorial verification.",
       "checked_at": "2026-12-02T21:10:26Z",
       "retry_after": "2026-12-03T21:10:26Z"
+    },
+    "https://www.norwich.gov.uk/news/2026/rose-lane-car-park-partial-closure": {
+      "decision": "skip",
+      "reason": "Original-source inspect rejected the publication date as outside the seven-day freshness window. Do not retry or present this old notice as current news.",
+      "checked_at": "2026-12-02T21:58:40Z",
+      "retry_after": null
+    },
+    "https://www.norwich.gov.uk/news/2026/have-your-say-proposals-improve-standards-privately-rented-homes": {
+      "decision": "skip",
+      "reason": "Original-source inspect rejected the publication date as outside the seven-day freshness window. Do not retry or present this old notice as current news.",
+      "checked_at": "2026-12-02T21:58:40Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o": {
+      "decision": "hold",
+      "reason": "Report describes a proposed investment that is not finalised. The prospective transaction remains uncertain; await confirmation rather than publishing an uncompleted investment as established fact.",
+      "checked_at": "2026-12-02T21:58:40Z",
+      "retry_after": "2026-12-03T21:58:40Z"
     }
   }
 }
