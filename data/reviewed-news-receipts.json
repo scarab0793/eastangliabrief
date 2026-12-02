@@ -56,6 +56,13 @@
       "published_at": "2026-12-02T19:55:18Z",
       "state": "published",
       "evidence_sha256": "6022e2b5a1a92791eef7da58c1aad6240c264868e21d1b0a1c98c902ebce05d6"
+    },
+    "https://www.norwich.gov.uk/news/2026/festive-brass-concert-launches-restored-bandstand": {
+      "id": "af2a9391845ba5340d0acb47",
+      "town": "norwich",
+      "published_at": "2026-12-02T23:43:03Z",
+      "state": "published",
+      "evidence_sha256": "192776a1e16bce936ac1658e4c8485f76068a876649a5e7f5527be4030b5f2f2"
     }
   }
 }
