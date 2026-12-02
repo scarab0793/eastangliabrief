@@ -35,6 +35,13 @@
       "published_at": "2026-12-02T17:20:30Z",
       "state": "published",
       "evidence_sha256": "ac7ca217c271653e2df5e98c7c7332044e514505c1267e96aa593954906bcf11"
+    },
+    "https://www.bbc.co.uk/news/articles/cme39wgnyz7vo": {
+      "id": "a27dba052b64935e7d755117",
+      "town": "hunstanton",
+      "published_at": "2026-12-02T19:07:04Z",
+      "state": "published",
+      "evidence_sha256": "442237da12d35d8407297307dc332870139b0e21488af0ccc5fa68cbcd4063bd"
     }
   }
 }

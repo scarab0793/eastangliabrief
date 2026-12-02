@@ -1717,7 +1717,56 @@
           "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a27dba052b64935e7d755117",
+          "when": "2 Dec",
+          "published_at": "2026-12-02T19:07:04Z",
+          "site_published_at": "2026-12-02T19:07:04Z",
+          "collected_at": "2026-12-02T19:07:04Z",
+          "source_published_on": "2026-12-02",
+          "title": "Hunstanton receives good rating in annual bathing water assessment",
+          "summary": "Hunstanton's bathing waters have been graded good in the latest Environment Agency classifications, the BBC reports. Across Norfolk, all bathing waters received either good or excellent ratings this year.",
+          "body": "The agency's annual assessments use water samples collected between May and September. The BBC report, published on 2 December, identifies Hunstanton's classification separately from the excellent ratings given to beaches in Great Yarmouth and north Norfolk.\n\nThe classifications describe the annual assessment rather than conditions on a particular day.",
+          "url": "https://www.bbc.co.uk/news/articles/cme39wgnyz7vo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "environment",
+          "categories": [
+            "environment"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cme39wgnyz7vo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-02T19:07:04Z",
+            "evidence_sha256": "442237da12d35d8407297307dc332870139b0e21488af0ccc5fa68cbcd4063bd",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-02T19:07:04Z"
+          }
+        }
+      ]
     },
     {
       "id": "wymondham",
@@ -3764,12 +3813,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-02T17:20:30Z",
+  "collector_last_publication": "2026-12-02T19:07:04Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 80,
+  "archive_total": 81,
   "archive_limit": 300,
   "archive_dates": {
+    "a27dba052b64935e7d755117": {
+      "label": "2026-12-02",
+      "sort": 1796238424000
+    },
     "a48c90082e9db42c294b61bd": {
       "label": "2026-12-02",
       "sort": 1796232030000
