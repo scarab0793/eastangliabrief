@@ -42,6 +42,20 @@
       "published_at": "2026-12-02T19:07:04Z",
       "state": "published",
       "evidence_sha256": "442237da12d35d8407297307dc332870139b0e21488af0ccc5fa68cbcd4063bd"
+    },
+    "https://www.bbc.co.uk/news/articles/cwgklex1gyyeo": {
+      "id": "a9e2386bbd5c56c3c504b6a8",
+      "town": "stowmarket",
+      "published_at": "2026-12-02T19:55:18Z",
+      "state": "published",
+      "evidence_sha256": "540dd62e4c76ab314c47261d876f53644be08e186ed9641aa0344b665837b12d"
+    },
+    "https://www.bbc.co.uk/news/articles/cqn4ej4d4kl4o": {
+      "id": "a726e7fa3b1f7b140646f21f",
+      "town": "cromer",
+      "published_at": "2026-12-02T19:55:18Z",
+      "state": "published",
+      "evidence_sha256": "6022e2b5a1a92791eef7da58c1aad6240c264868e21d1b0a1c98c902ebce05d6"
     }
   }
 }

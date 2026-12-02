@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "stowmarket",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796241318000,
+    "label": "2026-12-02",
+    "verified": true
+  },
+  "item": {
+    "id": "a9e2386bbd5c56c3c504b6a8",
+    "when": "2 Dec",
+    "published_at": "2026-12-02T19:55:18Z",
+    "site_published_at": "2026-12-02T19:55:18Z",
+    "collected_at": "2026-12-02T19:55:18Z",
+    "source_published_on": "2026-12-02",
+    "title": "Stowmarket station gains step-free platform access as lifts enter service",
+    "summary": "Lifts at Stowmarket railway station are now operating, providing step-free travel between its platforms. Greater Anglia confirmed their opening after a delay to the accessibility project, the BBC reports.",
+    "body": "The footbridge opened to pedestrians in April, but its lifts were not ready at the same time. The operator had attributed the delay to manufacturing problems.\n\nThe facilities form part of a £5.5m station improvement programme. Other work includes a ramp from the main car park to Platform 2, lighting improvements and changes around the access road for Platform 1.",
+    "url": "https://www.bbc.co.uk/news/articles/cwgklex1gyyeo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "travel",
+    "categories": [
+      "travel"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cwgklex1gyyeo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-02T19:55:18Z",
+      "evidence_sha256": "540dd62e4c76ab314c47261d876f53644be08e186ed9641aa0344b665837b12d",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-02T19:55:18Z"
+    }
+  }
+}

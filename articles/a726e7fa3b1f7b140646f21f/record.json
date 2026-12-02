@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "town": "cromer",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796241318000,
+    "label": "2026-12-02",
+    "verified": true
+  },
+  "item": {
+    "id": "a726e7fa3b1f7b140646f21f",
+    "when": "2 Dec",
+    "published_at": "2026-12-02T19:55:18Z",
+    "site_published_at": "2026-12-02T19:55:18Z",
+    "collected_at": "2026-12-02T19:55:18Z",
+    "source_published_on": "2026-12-02",
+    "title": "Cromer parking proposal advances after North Lodge Park land decision",
+    "summary": "North Norfolk District Council's cabinet has voted to remove public open-space protection from the former tennis area at North Lodge Park in Cromer. A proposed council car park would provide 44 spaces, but planning permission is still required.",
+    "body": "The BBC reports that more than 160 people wrote to oppose the change. The former recreation area has been closed to general use for decades.\n\nSupporters of the parking proposal said it could raise money, with some revenue supporting the park. Opponents sought to retain the land for recreation. The cabinet's decision changes the land's protected status; it does not establish that construction has been approved or completed.",
+    "url": "https://www.bbc.co.uk/news/articles/cqn4ej4d4kl4o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "politics",
+    "categories": [
+      "politics",
+      "travel",
+      "property"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cqn4ej4d4kl4o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-02T19:55:18Z",
+      "evidence_sha256": "6022e2b5a1a92791eef7da58c1aad6240c264868e21d1b0a1c98c902ebce05d6",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-02T19:55:18Z"
+    }
+  }
+}
