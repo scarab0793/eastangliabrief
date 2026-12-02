@@ -36,6 +36,12 @@
       "reason": "Original source inspect rejected canonical identity mismatch; article identity and publication date could not be verified.",
       "checked_at": "2026-12-02T18:50:53Z",
       "retry_after": "2026-12-03T18:50:53Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cx0538p95d95o": {
+      "decision": "hold",
+      "reason": "County-wide proposed respite funding changes; no supported town is explicitly identified in the original article. Do not assign this policy to a town without evidence.",
+      "checked_at": "2026-12-02T19:54:48Z",
+      "retry_after": "2026-12-03T19:54:48Z"
     }
   }
 }
