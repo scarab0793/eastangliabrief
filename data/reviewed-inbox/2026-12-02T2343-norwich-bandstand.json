@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "norwich-council",
+      "url": "https://www.norwich.gov.uk/news/2026/festive-brass-concert-launches-restored-bandstand",
+      "source_date": "2026-11-27",
+      "checked_at": "2026-12-02T23:41:12Z",
+      "evidence_sha256": "192776a1e16bce936ac1658e4c8485f76068a876649a5e7f5527be4030b5f2f2",
+      "town": "norwich",
+      "categories": [
+        "community",
+        "property"
+      ],
+      "title": "Chapelfield Gardens bandstand returns to community use after restoration",
+      "summary": "Norwich City Council says its restored Chapelfield Gardens bandstand can be booked again by local groups and performers. The council's 27 November announcement describes repairs, renewed lighting and new ramped access.",
+      "body": "The landmark dates from 1899. Historic England supported the restoration, which included work on the timber and structure.\n\nThe council lists performers, community organisations and event organisers among those able to reserve the venue.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
