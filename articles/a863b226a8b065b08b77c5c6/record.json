@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796229009000,
+    "label": "2026-12-02",
+    "verified": true
+  },
+  "item": {
+    "id": "a863b226a8b065b08b77c5c6",
+    "when": "2 Dec",
+    "published_at": "2026-12-02T16:30:09Z",
+    "site_published_at": "2026-12-02T16:30:09Z",
+    "collected_at": "2026-12-02T16:30:09Z",
+    "source_published_on": "2026-12-02",
+    "title": "Ipswich Executive backs recommendations on budgets, conservation, recycling and homes",
+    "summary": "Ipswich Borough Council has confirmed that its Executive approved the recommendations in four reports at its meeting on 1 December. The agenda covered financial monitoring, conservation-area reviews, glass recycling sites and housing development.",
+    "body": "Eight Executive members attended the meeting. The council's 2 December notice lists the reports and links to the agenda and supporting papers.\n\nThe notice confirms approval of the recommendations; it does not establish that every proposed change has already been implemented or that housing work is complete.",
+    "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/decisions-ipswich-borough-councils-executive-1",
+    "source": "Ipswich Borough Council",
+    "official": true,
+    "paywall": false,
+    "category": "politics",
+    "categories": [
+      "politics",
+      "environment",
+      "property"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "Ipswich Borough Council — original report",
+        "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/decisions-ipswich-borough-councils-executive-1"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-02T16:30:09Z",
+      "evidence_sha256": "93a96c4d912f0ff3159e512edcd5f720b87b5706c0297b55750b8b4f07283b62",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "ipswich-council",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-02T16:30:09Z"
+    }
+  }
+}

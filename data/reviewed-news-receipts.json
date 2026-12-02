@@ -1,1 +1,26 @@
-{"schema_version":1,"items":{}}
+{
+  "schema_version": 1,
+  "items": {
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/decisions-ipswich-borough-councils-executive-1": {
+      "id": "a863b226a8b065b08b77c5c6",
+      "town": "ipswich",
+      "published_at": "2026-12-02T16:30:09Z",
+      "state": "published",
+      "evidence_sha256": "93a96c4d912f0ff3159e512edcd5f720b87b5706c0297b55750b8b4f07283b62"
+    },
+    "https://www.bbc.co.uk/news/articles/c8x2rg6pzlezo": {
+      "id": "a68675e01939cd07fd049f88",
+      "town": "ipswich",
+      "published_at": "2026-12-02T16:30:09Z",
+      "state": "published",
+      "evidence_sha256": "3ffd89fc6520b4660329232629556be7de474df2de9b698227e4f83211b5d469"
+    },
+    "https://www.bbc.co.uk/news/articles/cmge3xddrrgdo": {
+      "id": "a26c7cc5adb226d23efa6e1f",
+      "town": "great-yarmouth",
+      "published_at": "2026-12-02T16:30:09Z",
+      "state": "published",
+      "evidence_sha256": "c3315fe46ff306be54674226707c37e3b0a069b460dd2d2aa9b5ee9ac7370288"
+    }
+  }
+}

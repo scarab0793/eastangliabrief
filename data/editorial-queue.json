@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T07:04:19Z",
+  "checked_at": "2026-12-02T16:30:21Z",
   "items": [
     {
       "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/give-gift-theatre-year-and-create-lasting-memories",
@@ -9,10 +9,10 @@
         "ipswich"
       ],
       "source_date": null,
-      "feed_timestamp": "2026-11-27T12:00:00Z",
+      "feed_timestamp": "2026-11-27T12:09:19Z",
       "topic": "local_news",
       "first_seen_at": "2026-11-30T19:18:56Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -24,25 +24,10 @@
         "ipswich"
       ],
       "source_date": null,
-      "feed_timestamp": "2026-11-26T12:00:00Z",
+      "feed_timestamp": "2026-11-26T11:37:37Z",
       "topic": "local_news",
       "first_seen_at": "2026-11-30T19:18:56Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "high",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/better-recycling-success-means-fewer-trips-glass-banks-ipswich-residents",
-      "source_id": "ipswich-council",
-      "county": "suffolk",
-      "towns": [
-        "ipswich"
-      ],
-      "source_date": null,
-      "feed_timestamp": "2026-11-25T12:00:00Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-11-30T19:18:56Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -55,7 +40,7 @@
       "feed_timestamp": "2026-12-01T10:37:42Z",
       "topic": "council_leadership",
       "first_seen_at": "2026-12-01T09:08:11Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -68,6 +53,62 @@
       "feed_timestamp": "2026-12-01T06:13:51Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-01T09:08:11Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "high",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1rdj3m47o",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T07:12:56Z",
+      "topic": "council_leadership",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "high",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.west-norfolk.gov.uk/news/article/2130/explore_new_career_opportunities_with_the_borough_council_at_upcoming_job_fair",
+      "source_id": "west-norfolk-council",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T15:57:00Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "high",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.norwich.gov.uk/news/2026/new-norwich-city-council-landlord-forum",
+      "source_id": "norwich-council",
+      "county": "norfolk",
+      "towns": [
+        "norwich"
+      ],
+      "source_date": "2026-12-02",
+      "feed_timestamp": null,
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "high",
+      "reason": "headline_outside_approved_grammar"
+    },
+    {
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/better-recycling-success-means-fewer-trips-glass-banks-ipswich-residents",
+      "source_id": "ipswich-council",
+      "county": "suffolk",
+      "towns": [
+        "ipswich"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-11-25T12:00:00Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-11-30T19:18:56Z",
       "last_seen_at": "2026-12-02T07:04:19Z",
       "priority": "high",
       "reason": "editorial_review"
@@ -114,6 +155,313 @@
       "reason": "editorial_review"
     },
     {
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/new-planning-applications-45",
+      "source_id": "ipswich-council",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-11-26T18:04:59Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-11-30T19:18:56Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.norwich.gov.uk/news/2026/festive-brass-concert-launches-restored-bandstand",
+      "source_id": "norwich-council",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": "2026-11-27",
+      "feed_timestamp": null,
+      "topic": "local_news",
+      "first_seen_at": "2026-11-30T19:18:56Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "headline_outside_approved_grammar"
+    },
+    {
+      "url": "https://www.norwich.gov.uk/news/2026/norwichs-historic-old-library-become-cultural-centre-japanese-stories",
+      "source_id": "norwich-council",
+      "county": "norfolk",
+      "towns": [
+        "norwich"
+      ],
+      "source_date": "2026-11-26",
+      "feed_timestamp": null,
+      "topic": "local_news",
+      "first_seen_at": "2026-11-30T19:18:56Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "headline_outside_approved_grammar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c69w9vzz2epko",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T08:38:11Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-01T09:08:11Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c539g09p2887o",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T06:27:45Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ej4d4kl4o",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T06:28:32Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckn90837rj19o",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T20:53:20Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn9xlg5w3o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T06:16:58Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9143vnz5jklo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T18:13:56Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6x29p595n1eo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T17:31:12Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckge3xyqneggo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [
+        "felixstowe"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T15:35:10Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c8n501egk964o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T13:17:03Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.west-norfolk.gov.uk/news/article/2129/historic_england_co-ceo_visits_kings_lynn_to_see_a_year_of_exciting_transformation_at_guildhall",
+      "source_id": "west-norfolk-council",
+      "county": "norfolk",
+      "towns": [
+        "kings-lynn"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T11:21:00Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.west-norfolk.gov.uk/news/article/2128/cil_opens_today",
+      "source_id": "west-norfolk-council",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-01T09:47:00Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T07:04:19Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvp70e4pyo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T16:27:16Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckreg33eppljo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T13:07:34Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cme39wgnyz7vo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T13:29:20Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/ckp80z38335jo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T14:02:45Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/cj5y1249n5rko",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T09:24:49Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm20v8j5n56vo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T13:57:01Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cx0538p95d95o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T09:44:39Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwgklex1gyyeo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-02T10:37:55Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.norwich.gov.uk/news/2026/norwich-residents-invited-talk-budget",
+      "source_id": "norwich-council",
+      "county": "norfolk",
+      "towns": [
+        "norwich"
+      ],
+      "source_date": "2026-12-02",
+      "feed_timestamp": null,
+      "topic": "local_news",
+      "first_seen_at": "2026-12-02T16:30:21Z",
+      "last_seen_at": "2026-12-02T16:30:21Z",
+      "priority": "normal",
+      "reason": "headline_outside_approved_grammar"
+    },
+    {
       "url": "https://www.bbc.co.uk/news/articles/ck4gnj924x5po",
       "source_id": "bbc-suffolk",
       "county": "suffolk",
@@ -142,19 +490,6 @@
       "reason": "editorial_review"
     },
     {
-      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/new-planning-applications-45",
-      "source_id": "ipswich-council",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-11-26T12:00:00Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-11-30T19:18:56Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
       "url": "https://www.west-norfolk.gov.uk/news/article/2127/future_talent_tech_hackathon_finale",
       "source_id": "west-norfolk-council",
       "county": "norfolk",
@@ -166,34 +501,6 @@
       "last_seen_at": "2026-12-02T07:04:19Z",
       "priority": "normal",
       "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.norwich.gov.uk/news/2026/festive-brass-concert-launches-restored-bandstand",
-      "source_id": "norwich-council",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": "2026-11-27",
-      "feed_timestamp": null,
-      "topic": "local_news",
-      "first_seen_at": "2026-11-30T19:18:56Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "headline_outside_approved_grammar"
-    },
-    {
-      "url": "https://www.norwich.gov.uk/news/2026/norwichs-historic-old-library-become-cultural-centre-japanese-stories",
-      "source_id": "norwich-council",
-      "county": "norfolk",
-      "towns": [
-        "norwich"
-      ],
-      "source_date": "2026-11-26",
-      "feed_timestamp": null,
-      "topic": "local_news",
-      "first_seen_at": "2026-11-30T19:18:56Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "headline_outside_approved_grammar"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cmwy9p5vrxd0o",
@@ -263,19 +570,6 @@
       "reason": "editorial_review"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c69w9vzz2epko",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-01T08:38:11Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-01T09:08:11Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/c68941djy1j7o",
       "source_id": "bbc-suffolk",
       "county": "suffolk",
@@ -284,58 +578,6 @@
       "feed_timestamp": "2026-12-01T06:12:32Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-01T09:08:11Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c539g09p2887o",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-02T06:27:45Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmge3xddrrgdo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-02T06:29:38Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqn4ej4d4kl4o",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-02T06:28:32Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckn90837rj19o",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-01T20:53:20Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
       "last_seen_at": "2026-12-02T07:04:19Z",
       "priority": "normal",
       "reason": "editorial_review"
@@ -360,116 +602,6 @@
       "towns": [],
       "source_date": null,
       "feed_timestamp": "2026-12-01T13:57:33Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c8x2rg6pzlezo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [
-        "ipswich"
-      ],
-      "source_date": null,
-      "feed_timestamp": "2026-12-02T06:17:42Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn9xlg5w3o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-02T06:16:58Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c9143vnz5jklo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-01T18:13:56Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6x29p595n1eo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-01T17:31:12Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckge3xyqneggo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [
-        "felixstowe"
-      ],
-      "source_date": null,
-      "feed_timestamp": "2026-12-01T15:35:10Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c8n501egk964o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-01T13:17:03Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.west-norfolk.gov.uk/news/article/2129/historic_england_co-ceo_visits_kings_lynn_to_see_a_year_of_exciting_transformation_at_guildhall",
-      "source_id": "west-norfolk-council",
-      "county": "norfolk",
-      "towns": [
-        "kings-lynn"
-      ],
-      "source_date": null,
-      "feed_timestamp": "2026-12-01T11:21:00Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-02T07:04:19Z",
-      "last_seen_at": "2026-12-02T07:04:19Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.west-norfolk.gov.uk/news/article/2128/cil_opens_today",
-      "source_id": "west-norfolk-council",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-01T09:47:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-02T07:04:19Z",
       "last_seen_at": "2026-12-02T07:04:19Z",

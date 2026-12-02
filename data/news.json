@@ -1,5 +1,5 @@
 {
-  "updated": "Monday 30 November 2026",
+  "updated": "Wednesday 2 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -474,6 +474,54 @@
         }
       ],
       "items": [
+        {
+          "id": "a26c7cc5adb226d23efa6e1f",
+          "when": "2 Dec",
+          "published_at": "2026-12-02T16:30:09Z",
+          "site_published_at": "2026-12-02T16:30:09Z",
+          "collected_at": "2026-12-02T16:30:09Z",
+          "source_published_on": "2026-12-02",
+          "title": "Great Yarmouth referee, 88, continues after his 3,001st match",
+          "summary": "Keith Greensides, a football referee from Great Yarmouth, says he intends to carry on officiating after reaching 3,001 matches. The 88-year-old has spent 63 years in the role, according to the BBC.",
+          "body": "His recent milestone came in a fixture between Ormesby Vikings and Harleston Magpies. Greensides now works in youth football after stepping away from adult matches.\n\nHe told the BBC that he continues to enjoy refereeing and still feels nervous before games. The report also describes his long involvement with local clubs.",
+          "url": "https://www.bbc.co.uk/news/articles/cmge3xddrrgdo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "sport",
+          "categories": [
+            "sport"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cmge3xddrrgdo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-02T16:30:09Z",
+            "evidence_sha256": "c3315fe46ff306be54674226707c37e3b0a069b460dd2d2aa9b5ee9ac7370288",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-02T16:30:09Z"
+          }
+        },
         {
           "when": "27 Nov",
           "title": "Court imposes 27-month sentence over Gorleston and Burgh Castle vehicle thefts",
@@ -2190,6 +2238,104 @@
       ],
       "items": [
         {
+          "id": "a68675e01939cd07fd049f88",
+          "when": "2 Dec",
+          "published_at": "2026-12-02T16:30:09Z",
+          "site_published_at": "2026-12-02T16:30:09Z",
+          "collected_at": "2026-12-02T16:30:09Z",
+          "source_published_on": "2026-12-02",
+          "title": "Ipswich's One Sixth Form College gains exceptional Ofsted ratings",
+          "summary": "One Sixth Form College in Ipswich has received exceptional grades for several areas of its work, including support for students with special educational needs and disabilities. The BBC reports that inspectors visited in October under Ofsted's new system of separate report-card judgments.",
+          "body": "The assessment grades different aspects of provision rather than giving a single overall rating. Participation and development for 92 high-needs students was among the areas given an exceptional grade.\n\nThe report also recorded strong standard ratings for education programmes and for inclusion, leadership and governance. These are individual judgments, rather than an overall exceptional rating for the entire college.",
+          "url": "https://www.bbc.co.uk/news/articles/c8x2rg6pzlezo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "education",
+          "categories": [
+            "education"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c8x2rg6pzlezo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-02T16:30:09Z",
+            "evidence_sha256": "3ffd89fc6520b4660329232629556be7de474df2de9b698227e4f83211b5d469",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-02T16:30:09Z"
+          }
+        },
+        {
+          "id": "a863b226a8b065b08b77c5c6",
+          "when": "2 Dec",
+          "published_at": "2026-12-02T16:30:09Z",
+          "site_published_at": "2026-12-02T16:30:09Z",
+          "collected_at": "2026-12-02T16:30:09Z",
+          "source_published_on": "2026-12-02",
+          "title": "Ipswich Executive backs recommendations on budgets, conservation, recycling and homes",
+          "summary": "Ipswich Borough Council has confirmed that its Executive approved the recommendations in four reports at its meeting on 1 December. The agenda covered financial monitoring, conservation-area reviews, glass recycling sites and housing development.",
+          "body": "Eight Executive members attended the meeting. The council's 2 December notice lists the reports and links to the agenda and supporting papers.\n\nThe notice confirms approval of the recommendations; it does not establish that every proposed change has already been implemented or that housing work is complete.",
+          "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/decisions-ipswich-borough-councils-executive-1",
+          "source": "Ipswich Borough Council",
+          "official": true,
+          "paywall": false,
+          "category": "politics",
+          "categories": [
+            "politics",
+            "environment",
+            "property"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "Ipswich Borough Council — original report",
+              "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/decisions-ipswich-borough-councils-executive-1"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-02T16:30:09Z",
+            "evidence_sha256": "93a96c4d912f0ff3159e512edcd5f720b87b5706c0297b55750b8b4f07283b62",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "ipswich-council",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-02T16:30:09Z"
+          }
+        },
+        {
           "when": "27 Nov",
           "title": "Two defendants remanded following fatal Ipswich road collision",
           "summary": "Police continue to request evidence after a pedestrian died on Wherstead Road on Wednesday.",
@@ -3522,12 +3668,24 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-11-30T19:18:56Z",
+  "collector_last_publication": "2026-12-02T16:30:09Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 75,
+  "archive_total": 78,
   "archive_limit": 300,
   "archive_dates": {
+    "a26c7cc5adb226d23efa6e1f": {
+      "label": "2026-12-02",
+      "sort": 1796229009000
+    },
+    "a68675e01939cd07fd049f88": {
+      "label": "2026-12-02",
+      "sort": 1796229009000
+    },
+    "a863b226a8b065b08b77c5c6": {
+      "label": "2026-12-02",
+      "sort": 1796229009000
+    },
     "ac956ffceae85ff29857093d": {
       "label": "2026-11-30",
       "sort": 1796066336000
