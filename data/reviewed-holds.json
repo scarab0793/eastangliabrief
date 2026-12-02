@@ -6,6 +6,24 @@
       "reason": "Original source inspect rejected canonical identity mismatch; publication date and article identity could not be verified.",
       "checked_at": "2026-12-02T17:20:00Z",
       "retry_after": "2026-12-03T17:20:00Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cxdd1rdj3m47o": {
+      "decision": "hold",
+      "reason": "Sensitive political allegations and disputed recruitment claims; requires separate interactive editorial review. County-wide story cannot be assigned to a town from incidental mentions.",
+      "checked_at": "2026-12-02T18:25:17Z",
+      "retry_after": "2026-12-03T18:25:17Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq772zzn7kjko": {
+      "decision": "hold",
+      "reason": "Disputed claims concerning legal enforcement and site safety require separate editorial review. Main location Bramford is not a supported town; nearby Ipswich does not establish town relevance.",
+      "checked_at": "2026-12-02T18:25:17Z",
+      "retry_after": "2026-12-03T18:25:17Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2128/cil_opens_today": {
+      "decision": "hold",
+      "reason": "Original source inspect rejected canonical identity mismatch; article identity and publication date could not be verified.",
+      "checked_at": "2026-12-02T18:25:17Z",
+      "retry_after": "2026-12-03T18:25:17Z"
     }
   }
 }
