@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cme39wgnyz7vo",
+      "source_date": "2026-12-02T13:29:20.461Z",
+      "checked_at": "2026-12-02T18:49:43Z",
+      "evidence_sha256": "442237da12d35d8407297307dc332870139b0e21488af0ccc5fa68cbcd4063bd",
+      "town": "hunstanton",
+      "categories": [
+        "environment"
+      ],
+      "title": "Hunstanton receives good rating in annual bathing water assessment",
+      "summary": "Hunstanton's bathing waters have been graded good in the latest Environment Agency classifications, the BBC reports. Across Norfolk, all bathing waters received either good or excellent ratings this year.",
+      "body": "The agency's annual assessments use water samples collected between May and September. The BBC report, published on 2 December, identifies Hunstanton's classification separately from the excellent ratings given to beaches in Great Yarmouth and north Norfolk.\n\nThe classifications describe the annual assessment rather than conditions on a particular day.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
