@@ -16,6 +16,14 @@
   }
 
   document.getElementById('stamp').textContent = 'Norfolk & Suffolk news · Updated ' + data.updated;
+  var freshness=el('p','news-freshness','Checking news freshness…');freshness.setAttribute('aria-live','polite');document.getElementById('stamp').insertAdjacentElement('afterend',freshness);
+  fetch('data/news-operations.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw Error();return r.json();}).then(function(op){
+    var checked=Date.parse(op.checked_at||'');if(!Number.isFinite(checked)||checked>Date.now()+300000)throw Error();
+    var label=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(checked));
+    if(op.cycle_status==='failed'||Date.now()-checked>5400000){freshness.classList.add('is-overdue');freshness.textContent='News checks delayed · Last checked '+label+' UK time.';}
+    else freshness.textContent='Sources checked '+label+' UK time · '+(Number(op.new_count)||0)+' new briefings in that check.';
+  }).catch(function(){freshness.textContent='News-check time could not be confirmed.';});
+
 
   var ids = ['all'].concat(data.cities.map(function (c) { return c.id; }));
 

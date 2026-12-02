@@ -1,8 +1,6 @@
 name: Autonomous news collector
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '13,43 * * * *'
   pull_request:
     paths:
       - 'scripts/*collect*'
@@ -13,17 +11,6 @@ on:
       - 'data/categories.json'
       - 'data/collector-config.json'
       - 'data/sources.json'
-      - '.github/workflows/news-collector.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/*collect*'
-      - 'scripts/*editorial*'
-      - 'scripts/*categor*'
-      - 'scripts/*archive*'
-      - 'data/archive/**'
-      - 'data/categories.json'
-      - 'data/collector-config.json'
       - '.github/workflows/news-collector.yml'
 permissions:
   contents: write

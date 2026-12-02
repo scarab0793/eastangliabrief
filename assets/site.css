@@ -133,3 +133,5 @@ figure.city-banner{margin:12px 0 24px}.city-banner .city-caption a{color:#fff;te
 
 /* Reader-controlled measurement */
 .analytics-notice{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:1000;width:min(880px,calc(100% - 32px));max-height:80vh;overflow:auto;padding:20px;border:2px solid var(--accent,#277a9d);border-radius:12px;background:var(--panel,#fff);color:var(--ink,#152e40);box-shadow:0 8px 36px #0004}.analytics-notice h2{font-size:1.15rem;margin:0 0 8px}.analytics-notice p{margin:0 0 16px}.analytics-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.analytics-actions button,footer button{font:inherit;padding:10px 14px;border:1px solid currentColor;border-radius:6px;color:inherit;background:transparent;cursor:pointer}.analytics-notice-open{padding-bottom:220px}.analytics-actions a{color:inherit;text-decoration:underline}.most-read-count{font-size:.9rem}
+
+.news-freshness{font-size:.85rem;color:#d5e0eb;line-height:1.5;margin:8px 0 0}.news-freshness.is-overdue{color:#ffdb9a;font-weight:600}

@@ -1,0 +1,83 @@
+name: Newsroom refresh
+on:
+  schedule:
+    - cron: '11,41 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/news-refresh-request.json'
+      - 'data/reviewed-inbox/**'
+      - 'data/regional-config.json'
+      - 'data/collector-config.json'
+      - 'scripts/reviewed_news.py'
+      - 'scripts/news_cycle.py'
+      - '.github/workflows/newsroom.yml'
+  pull_request:
+    paths:
+      - 'scripts/reviewed_news.py'
+      - 'scripts/test-reviewed-news.py'
+      - 'scripts/news_cycle.py'
+      - '.github/workflows/newsroom.yml'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: newsroom-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install Pillow==13.0.0
+      - name: Check editorial, archive and newsroom controls
+        run: |
+          python scripts/test-reviewed-news.py
+          python scripts/test-news-cycle.py
+          python scripts/test-collector.py
+          python scripts/test-editorial.py
+          python scripts/test-regional.py
+          node --test scripts/test-archive.cjs scripts/test-seo.cjs
+      - name: Collect, review and prepare one serial update
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: python scripts/news_cycle.py
+      - name: Persist the verified cycle atomically
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/news.json data/editorial-queue.json data/news-health.json data/news-operations.json data/reviewed-news-receipts.json data/archive data/social articles archive briefings social/cards sitemap.xml feed.xml news-sitemap.xml data/seo-state.json index.html robots.txt about contact editorial-policy privacy
+          if [ -d news ]; then git add -A news; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish verified newsroom cycle and source-check status'
+          git fetch origin main
+          if ! git diff --quiet HEAD^ origin/main -- data/news.json data/editorial-queue.json data/news-operations.json data/reviewed-inbox data/reviewed-news-receipts.json data/archive articles archive scripts data/sources.json data/regional-config.json data/collector-config.json; then
+            echo '::error::Newsroom inputs changed remotely. Preserve newer main and retry from current inputs.'
+            exit 1
+          fi
+          git rebase origin/main
+          git push origin HEAD:main
+      - name: Publish GitHub Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+      - name: Retain source-check and publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: newsroom-evidence-${{ github.run_id }}
+          path: |
+            data/news-operations.json
+            data/reviewed-news-receipts.json
+            collector-out/report.json
+            editorial-out/report.json
+            regional-out/report.json

@@ -1,16 +1,6 @@
 name: Regional news coverage
 on:
-  schedule:
-    - cron: '21,51 * * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/regional_news.py'
-      - 'scripts/test-regional.py'
-      - 'data/regional-config.json'
-      - 'data/sources.json'
-      - '.github/workflows/regional-news.yml'
   pull_request:
     paths:
       - 'scripts/regional_news.py'
