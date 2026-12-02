@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "norwich-council",
+      "url": "https://www.norwich.gov.uk/news/2026/new-norwich-city-council-landlord-forum",
+      "source_date": "2026-12-02",
+      "checked_at": "2026-12-02T17:18:14Z",
+      "evidence_sha256": "cd55e0bbd6d8615fe5349f1759bd559a9540ee132cc418aaf9648885794e1f39",
+      "town": "norwich",
+      "categories": [
+        "property"
+      ],
+      "title": "Norwich invites housing professionals to help shape landlord forums",
+      "summary": "Norwich City Council is starting a series of meetings for landlords and property professionals. The opening online session on 9 December will ask participants what they want future forums to cover.",
+      "body": "The first session runs from 2pm to 3pm, with registration linked from the council's announcement. Letting, estate and managing agents are among those invited.\n\nThe council plans to review developments during 2026 and discuss the year ahead. The agenda includes empty homes, digital services, energy efficiency and a discretionary licensing consultation.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    },
+    {
+      "provider_id": "norwich-council",
+      "url": "https://www.norwich.gov.uk/news/2026/norwich-residents-invited-talk-budget",
+      "source_date": "2026-12-02",
+      "checked_at": "2026-12-02T17:18:25Z",
+      "evidence_sha256": "ac7ca217c271653e2df5e98c7c7332044e514505c1267e96aa593954906bcf11",
+      "town": "norwich",
+      "categories": [
+        "politics"
+      ],
+      "title": "Norwich opens budget survey ahead of February council meeting",
+      "summary": "People in Norwich can give their views on council services, savings and council tax through a survey on Get Talking Norwich. The consultation concerns the city council's budget for 2027-28 and closes on 1 January 2027.",
+      "body": "Council staff also plan to speak with residents at community venues during December. Dates and locations will be announced through the authority's social media channels.\n\nResponses will feed into the wider budget report for the full council meeting on 23 February 2027. A summary of survey results is due on Get Talking Norwich after the consultation ends.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
