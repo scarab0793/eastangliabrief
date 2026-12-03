@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/crd91zd7nyngo",
+      "source_date": "2026-12-01T13:57:33.087Z",
+      "checked_at": "2026-12-03T02:14:45Z",
+      "evidence_sha256": "b1ab78b1176fc50b2239a8d608e581c4ce71142c45d6e8559a20dabf5fa42596",
+      "town": "thetford",
+      "categories": [
+        "crime-safety"
+      ],
+      "title": "Thetford golf clubhouse damaged during Monday blaze",
+      "summary": "A fire damaged the main clubhouse at Thetford Golf Club on Monday. Crews from Norfolk and Suffolk dealt with the incident, according to a BBC report published on 1 December.",
+      "body": "The response lasted three hours, with the fire reported to have begun at around 17:40 GMT. Norfolk's fire service said teams worked to keep the flames from spreading further.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
