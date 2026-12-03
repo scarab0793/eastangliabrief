@@ -168,6 +168,24 @@
       "reason": "Fatal collision and an ongoing police witness appeal require separate editorial review. The incident location is Roydon; nearby King's Lynn must not be substituted for it.",
       "checked_at": "2026-12-03T05:22:48Z",
       "retry_after": "2026-12-04T05:22:48Z"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/consultation-proposed-plans-ipswichs-historic-areas": {
+      "decision": "skip",
+      "reason": "The registered publisher's inspect check rejected the original source as outside the seven-day publication window; do not resubmit stale news.",
+      "checked_at": "2026-12-03T06:33:53Z",
+      "retry_after": null
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/new-planning-applications-45": {
+      "decision": "skip",
+      "reason": "The registered publisher's inspect check rejected the original source as outside the seven-day publication window; do not resubmit stale news.",
+      "checked_at": "2026-12-03T06:33:53Z",
+      "retry_after": null
+    },
+    "https://www.norwich.gov.uk/news/2026/norwichs-historic-old-library-become-cultural-centre-japanese-stories": {
+      "decision": "skip",
+      "reason": "The registered publisher's inspect check rejected the original source as outside the seven-day publication window; do not resubmit stale news.",
+      "checked_at": "2026-12-03T06:33:53Z",
+      "retry_after": null
     }
   }
 }
