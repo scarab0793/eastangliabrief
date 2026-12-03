@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "ipswich-council",
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/give-gift-theatre-year-and-create-lasting-memories",
+      "source_date": "2026-11-27",
+      "checked_at": "2026-12-03T01:20:57Z",
+      "evidence_sha256": "45665402c0ee8c967a5a11c730237cd439702c6d134e765e2d9852b6ee19906e",
+      "town": "ipswich",
+      "categories": [
+        "events"
+      ],
+      "title": "Ipswich Theatres releases programme for the first half of 2027",
+      "summary": "Ipswich Theatres has released its Act 1 brochure for performances at the Regent Theatre and Corn Exchange between January and June 2027. The programme includes theatre, music, comedy and family entertainment, according to Ipswich Borough Council.",
+      "body": "Productions listed for the Regent include Million Dollar Quartet from 2 to 6 March, dinnerladies from 2 to 8 May, and The King's Speech from 8 to 12 June.\n\nThe council's announcement was published on 27 November 2026. It says printed brochures can be collected from the Regent during performances, with the full programme available through Ipswich Theatres.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
