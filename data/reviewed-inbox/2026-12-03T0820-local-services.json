@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/c9e85nee218ro",
+      "source_date": "2026-12-03T06:39:56.305Z",
+      "checked_at": "2026-12-03T08:20:09Z",
+      "evidence_sha256": "100136cea4387e82b09446fdd169927d9d2935d8b6b8b3b2858ff6024f7f6ceb",
+      "town": "great-yarmouth",
+      "categories": [
+        "travel",
+        "politics"
+      ],
+      "title": "Great Yarmouth cabinet backs smaller parking machine network",
+      "summary": "Councillors have supported a proposal to reduce council-owned parking machines from 29 to 20. Annual maintenance savings are estimated at more than \u00a38,500.",
+      "body": "Great Yarmouth Borough Council is considering removing some pay-and-display machines to lower maintenance costs. Its cabinet backed a plan for 20 machines, compared with the current 29. The council cited ageing equipment and problems with card payments or mobile connections. During the discussion, some councillors argued that drivers should continue to have the option of paying with coins. The reduction remains a proposal.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6l92z4pwdo",
+      "source_date": "2026-12-03T06:55:19.569Z",
+      "checked_at": "2026-12-03T08:20:09Z",
+      "evidence_sha256": "e7c7016e94f32bdbb246c00ba298c471a693bb2f3aad65ffa9acfc97683baca2",
+      "town": "ipswich",
+      "categories": [
+        "community"
+      ],
+      "title": "Ipswich community group unveils refurbished Princes Street hub",
+      "summary": "Community Hub Ipswich has revealed its refurbished creative space after volunteers spent a year improving an empty town-centre unit.",
+      "body": "Community Hub Ipswich has transformed a former storeroom on Princes Street into a space for local activities and connections. A \u00a327,000 government grant, administered by Ipswich Borough Council, funded painting, an accessible toilet and a replacement kitchen. Young volunteers worked alongside tradespeople through the charity Volunteer It Yourself. The group has arranged to use the building for several years and plans to install a new front door in the new year.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
