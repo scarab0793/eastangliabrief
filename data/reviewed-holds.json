@@ -198,6 +198,24 @@
       "reason": "Contested planning enforcement, legal costs and allegations about council conduct require separate editorial review. The farm is in Stow Bedon, outside the supported town list.",
       "checked_at": "2026-12-03T08:21:23Z",
       "retry_after": "2026-12-04T08:21:23Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq0k6dr2x14do": {
+      "decision": "hold",
+      "reason": "County-wide mental health inspection report has no explicit supported town. Clinical care concerns and disputed service-quality claims require separate editorial review.",
+      "checked_at": "2026-12-03T09:39:24Z",
+      "retry_after": "2026-12-04T09:39:24Z"
+    },
+    "https://www.bbc.co.uk/news/videos/ck62p033p5v1o": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the video page because its publication date was missing or ambiguous. Complete publication evidence could not be verified.",
+      "checked_at": "2026-12-03T09:39:24Z",
+      "retry_after": "2026-12-04T09:39:24Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2131/carols_at_the_crem_returns_this_christmas_to_mintlyn_crematorium": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the canonical identity mismatch. Article identity and original publication date could not be verified.",
+      "checked_at": "2026-12-03T09:39:24Z",
+      "retry_after": "2026-12-04T09:39:24Z"
     }
   }
 }
