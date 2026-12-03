@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cqde1x9nd0kdo",
+      "source_date": "2026-12-03T14:49:20.490Z",
+      "checked_at": "2026-12-03T16:44:31Z",
+      "evidence_sha256": "91b879bc2b8caed87d109bd7b3e276c83af361625ed21e75fde42996e9c9cc55",
+      "town": "ipswich",
+      "categories": [
+        "sport"
+      ],
+      "title": "Ipswich Witches venue gets track overhaul ahead of new season",
+      "summary": "Foxhall Stadium near Ipswich is undergoing off-season work, including resurfacing, wider bends and drainage improvements, ahead of the next speedway season.",
+      "body": "The Ipswich Witches are preparing for the next season with a track overhaul at Foxhall Stadium, near Ipswich. Planned changes include red shale resurfacing, wider bends and new infield drainage. Club assistant manager Mike Boswell said the work was expected to take five to six weeks. The venue has also been selected to host a Speedway Grand Prix, while fixtures for the spring 2027 domestic season are due to be announced.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
