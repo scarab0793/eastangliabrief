@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgml2lg0g5o",
+      "source_date": "2026-12-03T14:42:08.387Z",
+      "checked_at": "2026-12-03T14:48:23Z",
+      "evidence_sha256": "a58d9e29e7b85cadd5a0733727a35aa24a8cb6da51bccd1c5e50969957a7f70e",
+      "town": "ipswich",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Romanian celebration brings around 200 guests to Ipswich waterfront",
+      "summary": "Ipswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing together guests from different communities in the town.",
+      "body": "Around 200 people attended a celebration organised by Ipswich Romanian Community at The Hold on the waterfront. The programme included traditional drumming and a dancing bear performance, with five people in bear costumes. Deputy Mayor Cathy Frost opened the event. The gathering marked Great Union Day and gave participants an opportunity to share Romanian traditions with other Ipswich communities.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
