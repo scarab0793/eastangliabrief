@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5ed8l788o",
+      "source_date": "2026-11-29T06:40:13.204Z",
+      "checked_at": "2026-12-03T11:29:58Z",
+      "evidence_sha256": "58fdb8598be10570aad507025f1aebaf060f9f0fdb601300dc068b9eff64cc08",
+      "town": "ipswich",
+      "categories": [
+        "community"
+      ],
+      "title": "Christmas gift convoy scheduled to leave Ipswich for Ukraine",
+      "summary": "Donated Christmas gifts are due to leave Ipswich on 7 December for Slovakia, for onward distribution to displaced children in Ukraine.",
+      "body": "A Christmas aid shipment is scheduled to depart from Ipswich on 7 December for Ko\u0161ice in Slovakia. Ukrainian Rotary Clubs will then distribute the presents to displaced children in Ukraine. Organisers said about 230 volunteers attended a wrapping event at Claydon High School, where the project involved around 35,000 gifts. The shipment is also expected to carry a generator, clothing and other supplies.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjldev0xgo",
+      "source_date": "2026-11-29T06:54:28.420Z",
+      "checked_at": "2026-12-03T11:29:58Z",
+      "evidence_sha256": "ee20551d67ea1d20263b85a3915af7d61f746c09a827cfea52f8d98d1728c61e",
+      "town": "ipswich",
+      "categories": [
+        "education",
+        "community"
+      ],
+      "title": "Ipswich student helps college team convert horsebox into sauna",
+      "summary": "Ethan Cattermole from Ipswich was among the Suffolk New College students who converted a horsebox for a club founded by former Town captain Luke Chambers.",
+      "body": "Ipswich student Ethan Cattermole took part in a horsebox conversion project supervised by Suffolk New College staff. The team spent nearly a year creating a sauna for Luke Chambers and his Harmonious Wellness Club. Carpentry and joinery students received mentoring from business partners, with timber supplied by Thorogood Timber. Chambers plans to take the finished horsebox to running events.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
