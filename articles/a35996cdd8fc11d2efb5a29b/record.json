@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796286123000,
+    "label": "2026-12-03",
+    "verified": true
+  },
+  "item": {
+    "id": "a35996cdd8fc11d2efb5a29b",
+    "when": "3 Dec",
+    "published_at": "2026-12-03T08:22:03Z",
+    "site_published_at": "2026-12-03T08:22:03Z",
+    "collected_at": "2026-12-03T08:22:03Z",
+    "source_published_on": "2026-12-03",
+    "title": "Ipswich community group unveils refurbished Princes Street hub",
+    "summary": "Community Hub Ipswich has revealed its refurbished creative space after volunteers spent a year improving an empty town-centre unit.",
+    "body": "Community Hub Ipswich has transformed a former storeroom on Princes Street into a space for local activities and connections. A £27,000 government grant, administered by Ipswich Borough Council, funded painting, an accessible toilet and a replacement kitchen. Young volunteers worked alongside tradespeople through the charity Volunteer It Yourself. The group has arranged to use the building for several years and plans to install a new front door in the new year.",
+    "url": "https://www.bbc.co.uk/news/articles/cvj6l92z4pwdo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6l92z4pwdo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-03T08:22:03Z",
+      "evidence_sha256": "e7c7016e94f32bdbb246c00ba298c471a693bb2f3aad65ffa9acfc97683baca2",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-03T08:22:03Z"
+    }
+  }
+}

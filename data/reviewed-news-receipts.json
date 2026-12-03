@@ -112,6 +112,20 @@
       "published_at": "2026-12-03T07:32:11Z",
       "state": "published",
       "evidence_sha256": "10b0be1e62172ddd12535f43bb0ed7e46efb190a51fe7ad9d56be777ae5bd12f"
+    },
+    "https://www.bbc.co.uk/news/articles/c9e85nee218ro": {
+      "id": "a77f7840b264ea0d24b0ac75",
+      "town": "great-yarmouth",
+      "published_at": "2026-12-03T08:22:03Z",
+      "state": "published",
+      "evidence_sha256": "100136cea4387e82b09446fdd169927d9d2935d8b6b8b3b2858ff6024f7f6ceb"
+    },
+    "https://www.bbc.co.uk/news/articles/cvj6l92z4pwdo": {
+      "id": "a35996cdd8fc11d2efb5a29b",
+      "town": "ipswich",
+      "published_at": "2026-12-03T08:22:03Z",
+      "state": "published",
+      "evidence_sha256": "e7c7016e94f32bdbb246c00ba298c471a693bb2f3aad65ffa9acfc97683baca2"
     }
   }
 }

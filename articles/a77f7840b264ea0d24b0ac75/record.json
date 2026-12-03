@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "great-yarmouth",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796286123000,
+    "label": "2026-12-03",
+    "verified": true
+  },
+  "item": {
+    "id": "a77f7840b264ea0d24b0ac75",
+    "when": "3 Dec",
+    "published_at": "2026-12-03T08:22:03Z",
+    "site_published_at": "2026-12-03T08:22:03Z",
+    "collected_at": "2026-12-03T08:22:03Z",
+    "source_published_on": "2026-12-03",
+    "title": "Great Yarmouth cabinet backs smaller parking machine network",
+    "summary": "Councillors have supported a proposal to reduce council-owned parking machines from 29 to 20. Annual maintenance savings are estimated at more than £8,500.",
+    "body": "Great Yarmouth Borough Council is considering removing some pay-and-display machines to lower maintenance costs. Its cabinet backed a plan for 20 machines, compared with the current 29. The council cited ageing equipment and problems with card payments or mobile connections. During the discussion, some councillors argued that drivers should continue to have the option of paying with coins. The reduction remains a proposal.",
+    "url": "https://www.bbc.co.uk/news/articles/c9e85nee218ro",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "travel",
+    "categories": [
+      "travel",
+      "politics"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c9e85nee218ro"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-03T08:22:03Z",
+      "evidence_sha256": "100136cea4387e82b09446fdd169927d9d2935d8b6b8b3b2858ff6024f7f6ceb",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-03T08:22:03Z"
+    }
+  }
+}
