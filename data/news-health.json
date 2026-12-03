@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-03T16:47:05Z",
+  "checked_at": "2026-12-03T18:27:07Z",
   "status": "ok",
   "providers": {
     "bbc-norfolk": {
       "status": "ok",
       "mode": "discovery",
-      "discovered": 23,
-      "recent_candidates": 15,
-      "review_count": 12,
+      "discovered": 24,
+      "recent_candidates": 16,
+      "review_count": 13,
       "new_count": 0,
       "excluded_count": 1
     },
     "bbc-suffolk": {
       "status": "ok",
       "mode": "discovery",
-      "discovered": 24,
-      "recent_candidates": 15,
-      "review_count": 8,
+      "discovered": 25,
+      "recent_candidates": 16,
+      "review_count": 9,
       "new_count": 0,
       "excluded_count": 1
     },
@@ -24,8 +24,8 @@
       "status": "ok",
       "mode": "discovery",
       "discovered": 10,
-      "recent_candidates": 3,
-      "review_count": 1,
+      "recent_candidates": 2,
+      "review_count": 0,
       "new_count": 0,
       "excluded_count": 0
     },
@@ -51,7 +51,7 @@
   "published": [],
   "ai_calls": 0,
   "new_count": 0,
-  "review_count": 52,
+  "review_count": 53,
   "high_priority_reviews": 11,
   "coverage_status": "review_needed"
 }
