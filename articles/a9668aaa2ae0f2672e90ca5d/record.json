@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "thetford",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796264231000,
+    "label": "2026-12-03",
+    "verified": true
+  },
+  "item": {
+    "id": "a9668aaa2ae0f2672e90ca5d",
+    "when": "3 Dec",
+    "published_at": "2026-12-03T02:17:11Z",
+    "site_published_at": "2026-12-03T02:17:11Z",
+    "collected_at": "2026-12-03T02:17:11Z",
+    "source_published_on": "2026-12-01",
+    "title": "Thetford golf clubhouse damaged during Monday blaze",
+    "summary": "A fire damaged the main clubhouse at Thetford Golf Club on Monday. Crews from Norfolk and Suffolk dealt with the incident, according to a BBC report published on 1 December.",
+    "body": "The response lasted three hours, with the fire reported to have begun at around 17:40 GMT. Norfolk's fire service said teams worked to keep the flames from spreading further.",
+    "url": "https://www.bbc.co.uk/news/articles/crd91zd7nyngo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "crime-safety",
+    "categories": [
+      "crime-safety"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/crd91zd7nyngo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-03T02:17:11Z",
+      "evidence_sha256": "b1ab78b1176fc50b2239a8d608e581c4ce71142c45d6e8559a20dabf5fa42596",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-03T02:17:11Z"
+    }
+  }
+}

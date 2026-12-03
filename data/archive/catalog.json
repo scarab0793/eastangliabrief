@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "total": 85,
+  "total": 86,
   "months": {
     "2026-11": {
       "count": 50,
@@ -24,7 +24,7 @@
       ]
     },
     "2026-12": {
-      "count": 10,
+      "count": 11,
       "pages": 1,
       "sitemaps": [
         "/archive/sitemap-2026-12-1.xml"

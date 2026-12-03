@@ -70,6 +70,13 @@
       "published_at": "2026-12-03T01:22:54Z",
       "state": "published",
       "evidence_sha256": "45665402c0ee8c967a5a11c730237cd439702c6d134e765e2d9852b6ee19906e"
+    },
+    "https://www.bbc.co.uk/news/articles/crd91zd7nyngo": {
+      "id": "a9668aaa2ae0f2672e90ca5d",
+      "town": "thetford",
+      "published_at": "2026-12-03T02:17:11Z",
+      "state": "published",
+      "evidence_sha256": "b1ab78b1176fc50b2239a8d608e581c4ce71142c45d6e8559a20dabf5fa42596"
     }
   }
 }
