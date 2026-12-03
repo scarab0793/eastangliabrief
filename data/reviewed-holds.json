@@ -46,20 +46,20 @@
     "https://www.bbc.co.uk/news/articles/ckreg33eppljo": {
       "decision": "hold",
       "reason": "Clinical and vaccination advice, illness claims and healthcare triage guidance require separate editorial review; do not publish medical advice through this automatic path.",
-      "checked_at": "2026-12-02T21:10:26Z",
-      "retry_after": "2026-12-03T21:10:26Z"
+      "checked_at": "2026-12-03T21:36:07Z",
+      "retry_after": "2026-12-04T21:36:07Z"
     },
     "https://www.bbc.co.uk/news/articles/c539g09p2887o": {
       "decision": "hold",
       "reason": "The conservation work is at Blickling Hall, outside the supported town list; the original article does not identify a supported town affected by the work.",
-      "checked_at": "2026-12-02T21:10:26Z",
-      "retry_after": "2026-12-03T21:10:26Z"
+      "checked_at": "2026-12-03T21:36:07Z",
+      "retry_after": "2026-12-04T21:36:07Z"
     },
     "https://www.bbc.co.uk/news/articles/cm20v8j5n56vo": {
       "decision": "hold",
       "reason": "The report is framed around a public figure death claim that has not been independently corroborated in this review. Hold this sensitive claim for separate editorial verification.",
-      "checked_at": "2026-12-02T21:10:26Z",
-      "retry_after": "2026-12-03T21:10:26Z"
+      "checked_at": "2026-12-03T21:36:07Z",
+      "retry_after": "2026-12-04T21:36:07Z"
     },
     "https://www.norwich.gov.uk/news/2026/rose-lane-car-park-partial-closure": {
       "decision": "skip",
