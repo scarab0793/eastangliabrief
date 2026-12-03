@@ -120,6 +120,18 @@
       "reason": "Explicit sexual subject matter involving schoolchildren and disputed allegations is outside this automatic publication path. Do not retry.",
       "checked_at": "2026-12-03T01:22:12Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/c65y19r9jvmvo": {
+      "decision": "hold",
+      "reason": "Ongoing inquest includes disputed medical evidence and allegations about diagnosis. Findings are not final; separate editorial review is required.",
+      "checked_at": "2026-12-03T02:16:37Z",
+      "retry_after": "2026-12-04T02:16:37Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c8n501egk964o": {
+      "decision": "hold",
+      "reason": "Related to the medical inquest already held under the later report URL. Disputed clinical testimony and sensitive details must not enter automatic publication.",
+      "checked_at": "2026-12-03T02:16:37Z",
+      "retry_after": "2026-12-04T02:16:37Z"
     }
   }
 }
