@@ -63,6 +63,13 @@
       "published_at": "2026-12-02T23:43:03Z",
       "state": "published",
       "evidence_sha256": "192776a1e16bce936ac1658e4c8485f76068a876649a5e7f5527be4030b5f2f2"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/give-gift-theatre-year-and-create-lasting-memories": {
+      "id": "adda23988c8b9d5189876d7c",
+      "town": "ipswich",
+      "published_at": "2026-12-03T01:22:54Z",
+      "state": "published",
+      "evidence_sha256": "45665402c0ee8c967a5a11c730237cd439702c6d134e765e2d9852b6ee19906e"
     }
   }
 }

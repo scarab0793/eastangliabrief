@@ -1,5 +1,5 @@
 {
-  "updated": "Wednesday 2 December 2026",
+  "updated": "Thursday 3 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -2482,6 +2482,54 @@
       ],
       "items": [
         {
+          "id": "adda23988c8b9d5189876d7c",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T01:22:54Z",
+          "site_published_at": "2026-12-03T01:22:54Z",
+          "collected_at": "2026-12-03T01:22:54Z",
+          "source_published_on": "2026-11-27",
+          "title": "Ipswich Theatres releases programme for the first half of 2027",
+          "summary": "Ipswich Theatres has released its Act 1 brochure for performances at the Regent Theatre and Corn Exchange between January and June 2027. The programme includes theatre, music, comedy and family entertainment, according to Ipswich Borough Council.",
+          "body": "Productions listed for the Regent include Million Dollar Quartet from 2 to 6 March, dinnerladies from 2 to 8 May, and The King's Speech from 8 to 12 June.\n\nThe council's announcement was published on 27 November 2026. It says printed brochures can be collected from the Regent during performances, with the full programme available through Ipswich Theatres.",
+          "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/give-gift-theatre-year-and-create-lasting-memories",
+          "source": "Ipswich Borough Council",
+          "official": true,
+          "paywall": false,
+          "category": "events",
+          "categories": [
+            "events"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "Ipswich Borough Council — original report",
+              "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/give-gift-theatre-year-and-create-lasting-memories"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T01:22:54Z",
+            "evidence_sha256": "45665402c0ee8c967a5a11c730237cd439702c6d134e765e2d9852b6ee19906e",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "ipswich-council",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T01:22:54Z"
+          }
+        },
+        {
           "id": "a68675e01939cd07fd049f88",
           "when": "2 Dec",
           "published_at": "2026-12-02T16:30:09Z",
@@ -3960,12 +4008,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-02T23:43:03Z",
+  "collector_last_publication": "2026-12-03T01:22:54Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 84,
+  "archive_total": 85,
   "archive_limit": 300,
   "archive_dates": {
+    "adda23988c8b9d5189876d7c": {
+      "label": "2026-12-03",
+      "sort": 1796260974000
+    },
     "af2a9391845ba5340d0acb47": {
       "label": "2026-12-02",
       "sort": 1796254983000
