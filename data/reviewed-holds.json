@@ -252,6 +252,24 @@
       "reason": "The registered publisher inspect check rejected the original source as outside the seven-day publication window. Do not resubmit stale news.",
       "checked_at": "2026-12-03T12:46:12Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/videos/cqglrgln7kz8o": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the video page because the publication date was missing or ambiguous; complete review evidence is unavailable.",
+      "checked_at": "2026-12-03T13:14:02Z",
+      "retry_after": "2026-12-04T13:14:02Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cr3wg9gj7464o": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the video page because the publication date was missing or ambiguous; complete review evidence is unavailable.",
+      "checked_at": "2026-12-03T13:14:02Z",
+      "retry_after": "2026-12-04T13:14:02Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c539gdr0mxd9o": {
+      "decision": "hold",
+      "reason": "Sensitive bereavement and mental health testimony requires separate editorial review. The central location is Stevenage, outside the supported town list; no supported town is explicitly affected.",
+      "checked_at": "2026-12-03T13:14:02Z",
+      "retry_after": "2026-12-04T13:14:02Z"
     }
   }
 }
