@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "beccles",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796272668000,
+    "label": "2026-12-03",
+    "verified": true
+  },
+  "item": {
+    "id": "ad0388981d22a49b6b5b84e0",
+    "when": "3 Dec",
+    "published_at": "2026-12-03T04:37:48Z",
+    "site_published_at": "2026-12-03T04:37:48Z",
+    "collected_at": "2026-12-03T04:37:48Z",
+    "source_published_on": "2026-11-30",
+    "title": "Public vote selects greener design for Beccles Old Market",
+    "summary": "Katie Makepiece and Flynn Gooch have won a Beccles Society design competition for the town's Old Market following a public vote. Their proposal includes trees, planters, cycle parking and additional seating.",
+    "body": "The square serves as a bus interchange and carries passing traffic. The designers said they wanted planting that could be moved when events are held.\n\nThe BBC's 30 November report says the society has started a fundraiser and an organiser is applying for grants.",
+    "url": "https://www.bbc.co.uk/news/articles/c6vg2kngd50zo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "environment"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2kngd50zo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-03T04:37:48Z",
+      "evidence_sha256": "0841d5b9326ead7a73c00a4343893d9c66990710e31d3fde8bc8358d6365e3a5",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-03T04:37:48Z"
+    }
+  }
+}
