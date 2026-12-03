@@ -192,6 +192,12 @@
       "reason": "Mental health admissions, disputed safety compliance and criticism of clinical provision require separate editorial review; do not publish these sensitive claims automatically.",
       "checked_at": "2026-12-03T07:31:32Z",
       "retry_after": "2026-12-04T07:31:32Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmd61xlnv64xo": {
+      "decision": "hold",
+      "reason": "Contested planning enforcement, legal costs and allegations about council conduct require separate editorial review. The farm is in Stow Bedon, outside the supported town list.",
+      "checked_at": "2026-12-03T08:21:23Z",
+      "retry_after": "2026-12-04T08:21:23Z"
     }
   }
 }
