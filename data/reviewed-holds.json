@@ -108,6 +108,18 @@
       "reason": "Original-source inspect rejected the video page because its article publication date was missing or ambiguous. No complete inspect evidence is available for publication.",
       "checked_at": "2026-12-03T00:07:33Z",
       "retry_after": "2026-12-04T00:07:33Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6n4edvljxzzo": {
+      "decision": "hold",
+      "reason": "Ongoing medical inquest with disputed clinical decisions and testimony; findings are not final. Main locations are outside the supported town list. Separate editorial review is required.",
+      "checked_at": "2026-12-03T01:22:12Z",
+      "retry_after": "2026-12-04T01:22:12Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm4gn9xlg5w3o": {
+      "decision": "exclude",
+      "reason": "Explicit sexual subject matter involving schoolchildren and disputed allegations is outside this automatic publication path. Do not retry.",
+      "checked_at": "2026-12-03T01:22:12Z",
+      "retry_after": null
     }
   }
 }
