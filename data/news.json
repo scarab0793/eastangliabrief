@@ -2727,6 +2727,103 @@
       ],
       "items": [
         {
+          "id": "a69cc791dd4342888d4d10e2",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T11:31:57Z",
+          "site_published_at": "2026-12-03T11:31:57Z",
+          "collected_at": "2026-12-03T11:31:57Z",
+          "source_published_on": "2026-11-29",
+          "title": "Christmas gift convoy scheduled to leave Ipswich for Ukraine",
+          "summary": "Donated Christmas gifts are due to leave Ipswich on 7 December for Slovakia, for onward distribution to displaced children in Ukraine.",
+          "body": "A Christmas aid shipment is scheduled to depart from Ipswich on 7 December for Košice in Slovakia. Ukrainian Rotary Clubs will then distribute the presents to displaced children in Ukraine. Organisers said about 230 volunteers attended a wrapping event at Claydon High School, where the project involved around 35,000 gifts. The shipment is also expected to carry a generator, clothing and other supplies.",
+          "url": "https://www.bbc.co.uk/news/articles/cvkg5ed8l788o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cvkg5ed8l788o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T11:31:57Z",
+            "evidence_sha256": "58fdb8598be10570aad507025f1aebaf060f9f0fdb601300dc068b9eff64cc08",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T11:31:57Z"
+          }
+        },
+        {
+          "id": "ae0c0bd4bd4b1b4c35727009",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T11:31:57Z",
+          "site_published_at": "2026-12-03T11:31:57Z",
+          "collected_at": "2026-12-03T11:31:57Z",
+          "source_published_on": "2026-11-29",
+          "title": "Ipswich student helps college team convert horsebox into sauna",
+          "summary": "Ethan Cattermole from Ipswich was among the Suffolk New College students who converted a horsebox for a club founded by former Town captain Luke Chambers.",
+          "body": "Ipswich student Ethan Cattermole took part in a horsebox conversion project supervised by Suffolk New College staff. The team spent nearly a year creating a sauna for Luke Chambers and his Harmonious Wellness Club. Carpentry and joinery students received mentoring from business partners, with timber supplied by Thorogood Timber. Chambers plans to take the finished horsebox to running events.",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjldev0xgo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "education",
+          "categories": [
+            "education",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjldev0xgo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T11:31:57Z",
+            "evidence_sha256": "ee20551d67ea1d20263b85a3915af7d61f746c09a827cfea52f8d98d1728c61e",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T11:31:57Z"
+          }
+        },
+        {
           "id": "a35996cdd8fc11d2efb5a29b",
           "when": "3 Dec",
           "published_at": "2026-12-03T08:22:03Z",
@@ -4448,12 +4545,20 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-03T10:18:42Z",
+  "collector_last_publication": "2026-12-03T11:31:57Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 94,
+  "archive_total": 96,
   "archive_limit": 300,
   "archive_dates": {
+    "a69cc791dd4342888d4d10e2": {
+      "label": "2026-12-03",
+      "sort": 1796297517000
+    },
+    "ae0c0bd4bd4b1b4c35727009": {
+      "label": "2026-12-03",
+      "sort": 1796297517000
+    },
     "a24b0ce59458c3bf29a7de09": {
       "label": "2026-12-03",
       "sort": 1796293122000

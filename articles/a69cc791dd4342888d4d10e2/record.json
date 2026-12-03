@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796297517000,
+    "label": "2026-12-03",
+    "verified": true
+  },
+  "item": {
+    "id": "a69cc791dd4342888d4d10e2",
+    "when": "3 Dec",
+    "published_at": "2026-12-03T11:31:57Z",
+    "site_published_at": "2026-12-03T11:31:57Z",
+    "collected_at": "2026-12-03T11:31:57Z",
+    "source_published_on": "2026-11-29",
+    "title": "Christmas gift convoy scheduled to leave Ipswich for Ukraine",
+    "summary": "Donated Christmas gifts are due to leave Ipswich on 7 December for Slovakia, for onward distribution to displaced children in Ukraine.",
+    "body": "A Christmas aid shipment is scheduled to depart from Ipswich on 7 December for Košice in Slovakia. Ukrainian Rotary Clubs will then distribute the presents to displaced children in Ukraine. Organisers said about 230 volunteers attended a wrapping event at Claydon High School, where the project involved around 35,000 gifts. The shipment is also expected to carry a generator, clothing and other supplies.",
+    "url": "https://www.bbc.co.uk/news/articles/cvkg5ed8l788o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cvkg5ed8l788o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-03T11:31:57Z",
+      "evidence_sha256": "58fdb8598be10570aad507025f1aebaf060f9f0fdb601300dc068b9eff64cc08",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-03T11:31:57Z"
+    }
+  }
+}

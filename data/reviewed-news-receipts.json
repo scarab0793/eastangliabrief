@@ -133,6 +133,20 @@
       "published_at": "2026-12-03T10:18:42Z",
       "state": "published",
       "evidence_sha256": "14a44cf17213eb17422fb163b1bb259c3d939fa7e1c07436f9bc6ff826eb5069"
+    },
+    "https://www.bbc.co.uk/news/articles/cvkg5ed8l788o": {
+      "id": "a69cc791dd4342888d4d10e2",
+      "town": "ipswich",
+      "published_at": "2026-12-03T11:31:57Z",
+      "state": "published",
+      "evidence_sha256": "58fdb8598be10570aad507025f1aebaf060f9f0fdb601300dc068b9eff64cc08"
+    },
+    "https://www.bbc.co.uk/news/articles/c60qjldev0xgo": {
+      "id": "ae0c0bd4bd4b1b4c35727009",
+      "town": "ipswich",
+      "published_at": "2026-12-03T11:31:57Z",
+      "state": "published",
+      "evidence_sha256": "ee20551d67ea1d20263b85a3915af7d61f746c09a827cfea52f8d98d1728c61e"
     }
   }
 }
