@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm32pznerko",
+      "source_date": "2026-11-30T06:02:16.740Z",
+      "checked_at": "2026-12-03T07:30:41Z",
+      "evidence_sha256": "747dc0741d8e74d27288148819b6aa9030f11e486cf341981a6edb654241d4d8",
+      "town": "lowestoft",
+      "categories": [
+        "education",
+        "community",
+        "events"
+      ],
+      "title": "Lowestoft partnership covers coach costs for school panto visits",
+      "summary": "Eight local schools will receive free coach travel to a Christmas show through a partnership between the Seagull theatre and Belle Coaches.",
+      "body": "The Seagull theatre in Lowestoft is using its reserves to help schools attend its early years Christmas production. Belle Coaches is providing transport at a reduced price, leaving participating schools with no travel charge. The arrangement supports eight local schools after transport costs deterred some from previous visits. Dell Primary and Elm Tree Primary are among the schools involved.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4ge696725o",
+      "source_date": "2026-11-30T05:41:04.522Z",
+      "checked_at": "2026-12-03T07:30:41Z",
+      "evidence_sha256": "10b0be1e62172ddd12535f43bb0ed7e46efb190a51fe7ad9d56be777ae5bd12f",
+      "town": "ipswich",
+      "categories": [
+        "property",
+        "community"
+      ],
+      "title": "Ipswich tower repair programme expected to last more than a year",
+      "summary": "Internal repairs at St Francis Tower were due to begin, according to a BBC report on 30 November. Residents were not expected to return before 2028.",
+      "body": "St Francis Tower in central Ipswich has remained empty since flooding forced residents to leave in July 2023. Reporting on 30 November, the BBC said repairs inside the building were expected to begin later that day and take more than a year. Ipswich MP Jack Abbott described a complex programme of internal work. The reported return date of 2028 is an expectation, rather than a confirmed reopening date.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
