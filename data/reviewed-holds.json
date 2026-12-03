@@ -40,8 +40,8 @@
     "https://www.bbc.co.uk/news/articles/cx0538p95d95o": {
       "decision": "hold",
       "reason": "County-wide proposed respite funding changes; no supported town is explicitly identified in the original article. Do not assign this policy to a town without evidence.",
-      "checked_at": "2026-12-02T19:54:48Z",
-      "retry_after": "2026-12-03T19:54:48Z"
+      "checked_at": "2026-12-03T20:17:17Z",
+      "retry_after": "2026-12-04T20:17:17Z"
     },
     "https://www.bbc.co.uk/news/articles/ckreg33eppljo": {
       "decision": "hold",
@@ -312,6 +312,12 @@
       "reason": "A death announcement and associated biographical claims require separate editorial verification before automatic publication. The original identifies no explicitly affected supported Suffolk town.",
       "checked_at": "2026-12-03T18:28:31Z",
       "retry_after": "2026-12-04T18:28:31Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c5pv97mlzdzro": {
+      "decision": "hold",
+      "reason": "Concluded medical inquest contains sensitive clinical findings and testimony requiring separate editorial review. Main locations are outside the supported town list; a former home in Newmarket does not establish the incident location.",
+      "checked_at": "2026-12-03T20:17:17Z",
+      "retry_after": "2026-12-04T20:17:17Z"
     }
   }
 }
