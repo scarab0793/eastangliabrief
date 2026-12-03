@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xp70n2x4o",
+      "source_date": "2026-11-29T06:23:30.483Z",
+      "checked_at": "2026-12-03T10:17:16Z",
+      "evidence_sha256": "14a44cf17213eb17422fb163b1bb259c3d939fa7e1c07436f9bc6ff826eb5069",
+      "town": "norwich",
+      "categories": [
+        "community",
+        "sport"
+      ],
+      "title": "Norwich collector amasses 1,000 football shirts",
+      "summary": "Billy Pointer's Norwich City shirt collection spans 55 years and occupies a room at his home.",
+      "body": "Norwich supporter Billy Pointer has built a collection of 1,000 Norwich City shirts. Kept in a room at his Norwich home, they cover 55 years of the club's shirts. His collecting has also brought him into contact with former players, including Tim Krul, Onel Hernandez and Christoph Zimmermann.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
