@@ -228,6 +228,12 @@
       "reason": "The filming took place at Billingford Lakes, outside the supported town list. Dereham is mentioned only as a nearby town; do not assign the location to Dereham.",
       "checked_at": "2026-12-03T10:18:08Z",
       "retry_after": "2026-12-04T10:18:08Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ckn90j9j0prjo": {
+      "decision": "hold",
+      "reason": "Sensitive addiction and recovery claims, disputed product labelling and advice about alcohol require separate editorial review. No supported town is explicitly identified in the original.",
+      "checked_at": "2026-12-03T11:31:16Z",
+      "retry_after": "2026-12-04T11:31:16Z"
     }
   }
 }
