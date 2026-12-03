@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnjv7x8q8o",
+      "source_date": "2026-12-01T06:16:47.780Z",
+      "checked_at": "2026-12-03T03:15:46Z",
+      "evidence_sha256": "9204ecd71bfde14f1dd4b25b0a98099bf90ec6c72be09445a9555dd304b8f1ac",
+      "town": "ipswich",
+      "categories": [
+        "travel"
+      ],
+      "title": "Ipswich rail passengers warned of early Christmas Eve finish",
+      "summary": "Greater Anglia says services serving Ipswich and other East of England stations will end earlier on 24 December. The operator will run no Christmas Day trains, with Boxing Day services restricted to a limited Stansted Express operation.",
+      "body": "Passengers should check the operator's timetable for their individual journey. The announced early finish applies both to journeys from London and to trains towards the capital or between regional stations.\n\nThe company also says work in the Forest Gate area will affect some services between London and Ipswich from 27 December to 3 January.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdlw41y0eo",
+      "source_date": "2026-12-01T06:34:39.623Z",
+      "checked_at": "2026-12-03T03:15:46Z",
+      "evidence_sha256": "00d22269e0b51941aacdf62178d61c8951c106089f7e3cedfea122db04d76a23",
+      "town": "dereham",
+      "categories": [
+        "community"
+      ],
+      "title": "Dereham firefighter turns childhood fire-engine hobby into a career",
+      "summary": "Lewis Cram, now 21, works as a full-time firefighter in Dereham after pursuing a childhood interest in fire engines. A BBC profile describes how he bought a former fire-service vehicle at 13 and later returned to work in Norfolk.",
+      "body": "He raised £2,000 through 18 months of odd jobs and lawn mowing to buy the decommissioned truck.\n\nCram was a fire cadet before joining the London Fire Brigade after college. He subsequently moved back to Norfolk and is now an urban search and rescue specialist.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
