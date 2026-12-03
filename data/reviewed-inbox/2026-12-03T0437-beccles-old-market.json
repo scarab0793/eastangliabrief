@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2kngd50zo",
+      "source_date": "2026-11-30T14:25:11.236Z",
+      "checked_at": "2026-12-03T04:35:19Z",
+      "evidence_sha256": "0841d5b9326ead7a73c00a4343893d9c66990710e31d3fde8bc8358d6365e3a5",
+      "town": "beccles",
+      "categories": [
+        "community",
+        "environment"
+      ],
+      "title": "Public vote selects greener design for Beccles Old Market",
+      "summary": "Katie Makepiece and Flynn Gooch have won a Beccles Society design competition for the town's Old Market following a public vote. Their proposal includes trees, planters, cycle parking and additional seating.",
+      "body": "The square serves as a bus interchange and carries passing traffic. The designers said they wanted planting that could be moved when events are held.\n\nThe BBC's 30 November report says the society has started a fundraiser and an organiser is applying for grants.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
