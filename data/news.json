@@ -2310,6 +2310,56 @@
       ],
       "items": [
         {
+          "id": "a78d383d87bf66d7a5737489",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T07:32:11Z",
+          "site_published_at": "2026-12-03T07:32:11Z",
+          "collected_at": "2026-12-03T07:32:11Z",
+          "source_published_on": "2026-11-30",
+          "title": "Lowestoft partnership covers coach costs for school panto visits",
+          "summary": "Eight local schools will receive free coach travel to a Christmas show through a partnership between the Seagull theatre and Belle Coaches.",
+          "body": "The Seagull theatre in Lowestoft is using its reserves to help schools attend its early years Christmas production. Belle Coaches is providing transport at a reduced price, leaving participating schools with no travel charge. The arrangement supports eight local schools after transport costs deterred some from previous visits. Dell Primary and Elm Tree Primary are among the schools involved.",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm32pznerko",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "education",
+          "categories": [
+            "education",
+            "community",
+            "events"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c6gm32pznerko"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T07:32:11Z",
+            "evidence_sha256": "747dc0741d8e74d27288148819b6aa9030f11e486cf341981a6edb654241d4d8",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T07:32:11Z"
+          }
+        },
+        {
           "when": "27 Nov",
           "title": "Christmas sponsorship includes support for 300 Lowestoft families",
           "summary": "ScottishPower Renewables is backing the town's festive lights and a separate community assistance initiative.",
@@ -2578,6 +2628,55 @@
         }
       ],
       "items": [
+        {
+          "id": "a7efd4734e22ce0e1011055b",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T07:32:11Z",
+          "site_published_at": "2026-12-03T07:32:11Z",
+          "collected_at": "2026-12-03T07:32:11Z",
+          "source_published_on": "2026-11-30",
+          "title": "Ipswich tower repair programme expected to last more than a year",
+          "summary": "Internal repairs at St Francis Tower were due to begin, according to a BBC report on 30 November. Residents were not expected to return before 2028.",
+          "body": "St Francis Tower in central Ipswich has remained empty since flooding forced residents to leave in July 2023. Reporting on 30 November, the BBC said repairs inside the building were expected to begin later that day and take more than a year. Ipswich MP Jack Abbott described a complex programme of internal work. The reported return date of 2028 is an expectation, rather than a confirmed reopening date.",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4ge696725o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "property",
+          "categories": [
+            "property",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cjr4ge696725o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T07:32:11Z",
+            "evidence_sha256": "10b0be1e62172ddd12535f43bb0ed7e46efb190a51fe7ad9d56be777ae5bd12f",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T07:32:11Z"
+          }
+        },
         {
           "id": "a10fec720e272a3e8ed2c9e3",
           "when": "3 Dec",
@@ -4203,12 +4302,20 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-03T04:37:48Z",
+  "collector_last_publication": "2026-12-03T07:32:11Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 89,
+  "archive_total": 91,
   "archive_limit": 300,
   "archive_dates": {
+    "a78d383d87bf66d7a5737489": {
+      "label": "2026-12-03",
+      "sort": 1796283131000
+    },
+    "a7efd4734e22ce0e1011055b": {
+      "label": "2026-12-03",
+      "sort": 1796283131000
+    },
     "ad0388981d22a49b6b5b84e0": {
       "label": "2026-12-03",
       "sort": 1796272668000

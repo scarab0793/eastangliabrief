@@ -98,6 +98,20 @@
       "published_at": "2026-12-03T04:37:48Z",
       "state": "published",
       "evidence_sha256": "0841d5b9326ead7a73c00a4343893d9c66990710e31d3fde8bc8358d6365e3a5"
+    },
+    "https://www.bbc.co.uk/news/articles/c6gm32pznerko": {
+      "id": "a78d383d87bf66d7a5737489",
+      "town": "lowestoft",
+      "published_at": "2026-12-03T07:32:11Z",
+      "state": "published",
+      "evidence_sha256": "747dc0741d8e74d27288148819b6aa9030f11e486cf341981a6edb654241d4d8"
+    },
+    "https://www.bbc.co.uk/news/articles/cjr4ge696725o": {
+      "id": "a7efd4734e22ce0e1011055b",
+      "town": "ipswich",
+      "published_at": "2026-12-03T07:32:11Z",
+      "state": "published",
+      "evidence_sha256": "10b0be1e62172ddd12535f43bb0ed7e46efb190a51fe7ad9d56be777ae5bd12f"
     }
   }
 }
