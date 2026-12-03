@@ -132,6 +132,12 @@
       "reason": "Related to the medical inquest already held under the later report URL. Disputed clinical testimony and sensitive details must not enter automatic publication.",
       "checked_at": "2026-12-03T02:16:37Z",
       "retry_after": "2026-12-04T02:16:37Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmwy9p5vrxd0o": {
+      "decision": "hold",
+      "reason": "The traffic change concerns Long Stratton, outside the supported town list. No supported town is explicitly affected in the source; do not assign the bypass story to another town.",
+      "checked_at": "2026-12-03T03:18:21Z",
+      "retry_after": "2026-12-04T03:18:21Z"
     }
   }
 }
