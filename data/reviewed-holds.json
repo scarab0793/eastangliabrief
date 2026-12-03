@@ -90,6 +90,24 @@
       "reason": "Active burglary investigation and unproven criminal allegations; hold for separate editorial review rather than automatic publication.",
       "checked_at": "2026-12-02T23:42:23Z",
       "retry_after": "2026-12-03T23:42:23Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ckge3xyqneggo": {
+      "decision": "hold",
+      "reason": "Temporary beach avoidance warning depends on an animal removal status that is not established as current. The report also contains unconfirmed disease risks; separate editorial verification is required.",
+      "checked_at": "2026-12-03T00:07:33Z",
+      "retry_after": "2026-12-04T00:07:33Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c69w9vzz2epko": {
+      "decision": "hold",
+      "reason": "Fire occurred in Finningham, outside the supported town list. Stowmarket is mentioned only as a nearby place and must not be assigned as the incident location.",
+      "checked_at": "2026-12-03T00:07:33Z",
+      "retry_after": "2026-12-04T00:07:33Z"
+    },
+    "https://www.bbc.co.uk/news/videos/ckp80z38335jo": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the video page because its article publication date was missing or ambiguous. No complete inspect evidence is available for publication.",
+      "checked_at": "2026-12-03T00:07:33Z",
+      "retry_after": "2026-12-04T00:07:33Z"
     }
   }
 }
