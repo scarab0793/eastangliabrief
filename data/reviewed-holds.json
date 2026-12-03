@@ -138,6 +138,18 @@
       "reason": "The traffic change concerns Long Stratton, outside the supported town list. No supported town is explicitly affected in the source; do not assign the bypass story to another town.",
       "checked_at": "2026-12-03T03:18:21Z",
       "retry_after": "2026-12-04T03:18:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c68941djy1j7o": {
+      "decision": "hold",
+      "reason": "Farm location is Thwaite, near Eye; neither is a supported town. Do not assign this local farm story to a different town.",
+      "checked_at": "2026-12-03T04:36:57Z",
+      "retry_after": "2026-12-04T04:36:57Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o": {
+      "decision": "hold",
+      "reason": "Criminal court proceedings, a further suspect and sentencing are involved. Separate editorial review is required; the actual incident location is outside the supported town list.",
+      "checked_at": "2026-12-03T04:36:57Z",
+      "retry_after": "2026-12-04T04:36:57Z"
     }
   }
 }
