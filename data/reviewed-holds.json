@@ -282,6 +282,18 @@
       "reason": "Original-source inspect rejected the canonical identity mismatch. Article identity and original publication date could not be verified.",
       "checked_at": "2026-12-03T14:49:09Z",
       "retry_after": "2026-12-04T14:49:09Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ckn90837rj19o": {
+      "decision": "exclude",
+      "reason": "Crime involving a child, a fatality and sensitive inquest details are excluded from this automatic publication path. Do not retry.",
+      "checked_at": "2026-12-03T15:02:00Z",
+      "retry_after": null
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2126/the_linnets_and_borough_council_urge_everyone_to_tackle_male_violence_against_women_and_girls": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the canonical identity mismatch. Article identity and original publication date could not be verified.",
+      "checked_at": "2026-12-03T15:02:00Z",
+      "retry_after": "2026-12-04T15:02:00Z"
     }
   }
 }
