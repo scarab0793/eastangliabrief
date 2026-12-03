@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T11:32:23Z",
+  "generated_at": "2026-12-03T14:50:30Z",
   "posts": [
+    {
+      "key": "article:af23beb0b9d9957da3193f5b",
+      "kind": "article",
+      "title": "Romanian celebration brings around 200 guests to Ipswich waterfront",
+      "summary": "Ipswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing together guests from different communities in the town.",
+      "url": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
+      "article_ids": [
+        "af23beb0b9d9957da3193f5b"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/729557f759036fba5a93.png",
+      "variants": {
+        "facebook": {
+          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\n\nIpswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing together guests from different communities in the town.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
+          "link": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/"
+        },
+        "x": {
+          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\nhttps://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
+          "link": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/"
+        },
+        "bluesky": {
+          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\nhttps://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
+          "link": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/"
+        },
+        "threads": {
+          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\n\nIpswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing…\nhttps://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
+          "link": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/"
+        },
+        "instagram": {
+          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\n\nIpswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing together guests from different communities in the town.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/729557f759036fba5a93.png",
+          "alt": "Romanian celebration brings around 200 guests to Ipswich waterfront — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-03T14:50:02Z",
+      "content_hash": "bdffba0ea38afbb6ff2c572c569291d19f841fa17cfca48a1f290e38c5175b46"
+    },
     {
       "key": "article:ae0c0bd4bd4b1b4c35727009",
       "kind": "article",
@@ -804,9 +842,10 @@
       "key": "daily:2026-12-03",
       "kind": "daily",
       "title": "Daily Briefing · 03 December 2026",
-      "summary": "Norfolk and Suffolk: 21 new verified briefings. Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine · Norwich collector amasses 1,000 football shirts",
+      "summary": "Norfolk and Suffolk: 22 new verified briefings. Romanian celebration brings around 200 guests to Ipswich waterfront · Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-03/",
       "article_ids": [
+        "af23beb0b9d9957da3193f5b",
         "ae0c0bd4bd4b1b4c35727009",
         "a69cc791dd4342888d4d10e2",
         "a24b0ce59458c3bf29a7de09",
@@ -829,10 +868,10 @@
         "a68675e01939cd07fd049f88",
         "a26c7cc5adb226d23efa6e1f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/444b87bee44536df34da.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/f9a23933a93af1d33c16.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 21 new verified briefings. Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine · Norwich collector amasses 1,000 football shirts\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-03/",
+          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 22 new verified briefings. Romanian celebration brings around 200 guests to Ipswich waterfront · Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-03/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-03/"
         },
         "x": {
@@ -844,27 +883,28 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-03/"
         },
         "threads": {
-          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 21 new verified briefings. Ipswich student helps college team…\nhttps://eastangliabrief.co.uk/briefings/2026-12-03/",
+          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 22 new verified briefings. Romanian celebration brings around 200…\nhttps://eastangliabrief.co.uk/briefings/2026-12-03/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-03/"
         },
         "instagram": {
-          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 21 new verified briefings. Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine · Norwich collector amasses 1,000 football shirts\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-03/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/444b87bee44536df34da.png",
+          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 22 new verified briefings. Romanian celebration brings around 200 guests to Ipswich waterfront · Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-03/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/f9a23933a93af1d33c16.png",
           "alt": "Daily Briefing · 03 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-03T01:21:09Z",
-      "content_hash": "18a468db61a9ea99940057005573de996cba5fa91fc2c68ff09523d3edd74adc"
+      "content_hash": "e77ce0cb62d9f5bcc1c7710adca181a7487aeb73568bdf91009cff501ab8d246"
     },
     {
       "key": "weekly:week-2026-11-30",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 30 November 2026",
-      "summary": "Norfolk and Suffolk: 23 new verified briefings. Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine · Norwich collector amasses 1,000 football shirts",
+      "summary": "Norfolk and Suffolk: 24 new verified briefings. Romanian celebration brings around 200 guests to Ipswich waterfront · Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
       "article_ids": [
+        "af23beb0b9d9957da3193f5b",
         "ae0c0bd4bd4b1b4c35727009",
         "a69cc791dd4342888d4d10e2",
         "a24b0ce59458c3bf29a7de09",
@@ -889,10 +929,10 @@
         "ac956ffceae85ff29857093d",
         "af2b17d106e71169152e0b0e"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/c40b00c495491a425827.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/48af65dc1b948d5865e6.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 23 new verified briefings. Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine · Norwich collector amasses 1,000 football shirts\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 24 new verified briefings. Romanian celebration brings around 200 guests to Ipswich waterfront · Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "x": {
@@ -904,19 +944,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 23 new verified briefings. Ipswich student helps college team…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 24 new verified briefings. Romanian celebration brings around 200…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 23 new verified briefings. Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine · Norwich collector amasses 1,000 football shirts\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/c40b00c495491a425827.png",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 24 new verified briefings. Romanian celebration brings around 200 guests to Ipswich waterfront · Ipswich student helps college team convert horsebox into sauna · Christmas gift convoy scheduled to leave Ipswich for Ukraine\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/48af65dc1b948d5865e6.png",
           "alt": "Weekly Briefing · Week of 30 November 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-11-30T20:57:19Z",
-      "content_hash": "d8a808351d62cf5d4c284547df769f16f315d98bffe4b6ee6e7a16b2adb331b5"
+      "content_hash": "ebb2e5393fbd60eb979b716b08a99c78bc912c9f7944f9a09d76bcf652a5ea0b"
     }
   ]
 }

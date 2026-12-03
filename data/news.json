@@ -2727,6 +2727,55 @@
       ],
       "items": [
         {
+          "id": "af23beb0b9d9957da3193f5b",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T14:50:02Z",
+          "site_published_at": "2026-12-03T14:50:02Z",
+          "collected_at": "2026-12-03T14:50:02Z",
+          "source_published_on": "2026-12-03",
+          "title": "Romanian celebration brings around 200 guests to Ipswich waterfront",
+          "summary": "Ipswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing together guests from different communities in the town.",
+          "body": "Around 200 people attended a celebration organised by Ipswich Romanian Community at The Hold on the waterfront. The programme included traditional drumming and a dancing bear performance, with five people in bear costumes. Deputy Mayor Cathy Frost opened the event. The gathering marked Great Union Day and gave participants an opportunity to share Romanian traditions with other Ipswich communities.",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgml2lg0g5o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "events"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cqkgml2lg0g5o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T14:50:02Z",
+            "evidence_sha256": "a58d9e29e7b85cadd5a0733727a35aa24a8cb6da51bccd1c5e50969957a7f70e",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T14:50:02Z"
+          }
+        },
+        {
           "id": "a69cc791dd4342888d4d10e2",
           "when": "3 Dec",
           "published_at": "2026-12-03T11:31:57Z",
@@ -4545,12 +4594,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-03T11:31:57Z",
+  "collector_last_publication": "2026-12-03T14:50:02Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 96,
+  "archive_total": 97,
   "archive_limit": 300,
   "archive_dates": {
+    "af23beb0b9d9957da3193f5b": {
+      "label": "2026-12-03",
+      "sort": 1796309402000
+    },
     "a69cc791dd4342888d4d10e2": {
       "label": "2026-12-03",
       "sort": 1796297517000
