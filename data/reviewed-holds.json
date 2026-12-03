@@ -270,6 +270,18 @@
       "reason": "Sensitive bereavement and mental health testimony requires separate editorial review. The central location is Stevenage, outside the supported town list; no supported town is explicitly affected.",
       "checked_at": "2026-12-03T13:14:02Z",
       "retry_after": "2026-12-04T13:14:02Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3dx1jn72k05o": {
+      "decision": "hold",
+      "reason": "Original-source inspect failed with a network URLError. The original article could not be read or its publication evidence verified; retry no sooner than the next day.",
+      "checked_at": "2026-12-03T14:49:09Z",
+      "retry_after": "2026-12-04T14:49:09Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2127/future_talent_tech_hackathon_finale": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the canonical identity mismatch. Article identity and original publication date could not be verified.",
+      "checked_at": "2026-12-03T14:49:09Z",
+      "retry_after": "2026-12-04T14:49:09Z"
     }
   }
 }
