@@ -186,6 +186,12 @@
       "reason": "The registered publisher's inspect check rejected the original source as outside the seven-day publication window; do not resubmit stale news.",
       "checked_at": "2026-12-03T06:33:53Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cmly7jdv07wqo": {
+      "decision": "hold",
+      "reason": "Mental health admissions, disputed safety compliance and criticism of clinical provision require separate editorial review; do not publish these sensitive claims automatically.",
+      "checked_at": "2026-12-03T07:31:32Z",
+      "retry_after": "2026-12-04T07:31:32Z"
     }
   }
 }
