@@ -216,6 +216,18 @@
       "reason": "Original-source inspect rejected the canonical identity mismatch. Article identity and original publication date could not be verified.",
       "checked_at": "2026-12-03T09:39:24Z",
       "retry_after": "2026-12-04T09:39:24Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cr930d1p47glo": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the video page because the original publication date was missing or ambiguous; complete evidence is unavailable.",
+      "checked_at": "2026-12-03T10:18:08Z",
+      "retry_after": "2026-12-04T10:18:08Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c5vg2n83rxjgo": {
+      "decision": "hold",
+      "reason": "The filming took place at Billingford Lakes, outside the supported town list. Dereham is mentioned only as a nearby town; do not assign the location to Dereham.",
+      "checked_at": "2026-12-03T10:18:08Z",
+      "retry_after": "2026-12-04T10:18:08Z"
     }
   }
 }
