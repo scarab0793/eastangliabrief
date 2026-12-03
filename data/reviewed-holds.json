@@ -16,8 +16,8 @@
     "https://www.bbc.co.uk/news/articles/cq772zzn7kjko": {
       "decision": "hold",
       "reason": "Disputed claims concerning legal enforcement and site safety require separate editorial review. Main location Bramford is not a supported town; nearby Ipswich does not establish town relevance.",
-      "checked_at": "2026-12-02T18:25:17Z",
-      "retry_after": "2026-12-03T18:25:17Z"
+      "checked_at": "2026-12-03T19:01:13Z",
+      "retry_after": "2026-12-04T19:01:13Z"
     },
     "https://www.west-norfolk.gov.uk/news/article/2128/cil_opens_today": {
       "decision": "hold",
@@ -28,14 +28,14 @@
     "https://www.bbc.co.uk/news/articles/c6zxvp70e4pyo": {
       "decision": "hold",
       "reason": "Museum is in Strumpshaw, outside the supported town list. Nearby Norwich does not establish town relevance; do not assign the closure to Norwich.",
-      "checked_at": "2026-12-02T18:50:53Z",
-      "retry_after": "2026-12-03T18:50:53Z"
+      "checked_at": "2026-12-03T19:01:13Z",
+      "retry_after": "2026-12-04T19:01:13Z"
     },
     "https://www.west-norfolk.gov.uk/news/article/2129/historic_england_co-ceo_visits_kings_lynn_to_see_a_year_of_exciting_transformation_at_guildhall": {
       "decision": "hold",
       "reason": "Original source inspect rejected canonical identity mismatch; article identity and publication date could not be verified.",
-      "checked_at": "2026-12-02T18:50:53Z",
-      "retry_after": "2026-12-03T18:50:53Z"
+      "checked_at": "2026-12-03T19:01:13Z",
+      "retry_after": "2026-12-04T19:01:13Z"
     },
     "https://www.bbc.co.uk/news/articles/cx0538p95d95o": {
       "decision": "hold",
