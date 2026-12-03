@@ -294,6 +294,18 @@
       "reason": "Original-source inspect rejected the canonical identity mismatch. Article identity and original publication date could not be verified.",
       "checked_at": "2026-12-03T15:02:00Z",
       "retry_after": "2026-12-04T15:02:00Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw99ekyz7gp0o": {
+      "decision": "hold",
+      "reason": "Related to the investment report already on hold. The proposed transaction remains unfinished with no confirmed investment amount; financial forecasts and ownership claims require separate verification.",
+      "checked_at": "2026-12-03T16:45:50Z",
+      "retry_after": "2026-12-04T16:45:50Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cxzd9qy100e9o": {
+      "decision": "hold",
+      "reason": "Regional ambulance service update has no explicitly affected supported town. Do not assign a region-wide operational and clinical demand report to a town without evidence.",
+      "checked_at": "2026-12-03T16:45:50Z",
+      "retry_after": "2026-12-04T16:45:50Z"
     }
   }
 }
