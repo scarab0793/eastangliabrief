@@ -75,6 +75,55 @@
       ],
       "items": [
         {
+          "id": "a24b0ce59458c3bf29a7de09",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T10:18:42Z",
+          "site_published_at": "2026-12-03T10:18:42Z",
+          "collected_at": "2026-12-03T10:18:42Z",
+          "source_published_on": "2026-11-29",
+          "title": "Norwich collector amasses 1,000 football shirts",
+          "summary": "Billy Pointer's Norwich City shirt collection spans 55 years and occupies a room at his home.",
+          "body": "Norwich supporter Billy Pointer has built a collection of 1,000 Norwich City shirts. Kept in a room at his Norwich home, they cover 55 years of the club's shirts. His collecting has also brought him into contact with former players, including Tim Krul, Onel Hernandez and Christoph Zimmermann.",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xp70n2x4o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "sport"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5xp70n2x4o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T10:18:42Z",
+            "evidence_sha256": "14a44cf17213eb17422fb163b1bb259c3d939fa7e1c07436f9bc6ff826eb5069",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T10:18:42Z"
+          }
+        },
+        {
           "id": "af2a9391845ba5340d0acb47",
           "when": "2 Dec",
           "published_at": "2026-12-02T23:43:03Z",
@@ -4399,12 +4448,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-03T08:22:03Z",
+  "collector_last_publication": "2026-12-03T10:18:42Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 93,
+  "archive_total": 94,
   "archive_limit": 300,
   "archive_dates": {
+    "a24b0ce59458c3bf29a7de09": {
+      "label": "2026-12-03",
+      "sort": 1796293122000
+    },
     "a35996cdd8fc11d2efb5a29b": {
       "label": "2026-12-03",
       "sort": 1796286123000
