@@ -150,6 +150,24 @@
       "reason": "Criminal court proceedings, a further suspect and sentencing are involved. Separate editorial review is required; the actual incident location is outside the supported town list.",
       "checked_at": "2026-12-03T04:36:57Z",
       "retry_after": "2026-12-04T04:36:57Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqj9m7zkjv8eo": {
+      "decision": "hold",
+      "reason": "Criminal environmental proceedings and negligence claims require separate editorial review. The pollution location is Trowse, not a supported town; the court venue must not substitute for the incident location.",
+      "checked_at": "2026-12-03T05:22:48Z",
+      "retry_after": "2026-12-04T05:22:48Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cwvg27nm299yo": {
+      "decision": "hold",
+      "reason": "Industrial fire occurred in Lakenheath, outside the supported town list. No supported town is explicitly affected in the source; do not assign the fire to another town.",
+      "checked_at": "2026-12-03T05:22:48Z",
+      "retry_after": "2026-12-04T05:22:48Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm0rkp0npp04o": {
+      "decision": "hold",
+      "reason": "Fatal collision and an ongoing police witness appeal require separate editorial review. The incident location is Roydon; nearby King's Lynn must not be substituted for it.",
+      "checked_at": "2026-12-03T05:22:48Z",
+      "retry_after": "2026-12-04T05:22:48Z"
     }
   }
 }
