@@ -77,6 +77,20 @@
       "published_at": "2026-12-03T02:17:11Z",
       "state": "published",
       "evidence_sha256": "b1ab78b1176fc50b2239a8d608e581c4ce71142c45d6e8559a20dabf5fa42596"
+    },
+    "https://www.bbc.co.uk/news/articles/ck4gnjv7x8q8o": {
+      "id": "a10fec720e272a3e8ed2c9e3",
+      "town": "ipswich",
+      "published_at": "2026-12-03T03:18:10Z",
+      "state": "published",
+      "evidence_sha256": "9204ecd71bfde14f1dd4b25b0a98099bf90ec6c72be09445a9555dd304b8f1ac"
+    },
+    "https://www.bbc.co.uk/news/articles/c60mdlw41y0eo": {
+      "id": "a826ed854cf3d9247d445c0e",
+      "town": "dereham",
+      "published_at": "2026-12-03T03:18:10Z",
+      "state": "published",
+      "evidence_sha256": "00d22269e0b51941aacdf62178d61c8951c106089f7e3cedfea122db04d76a23"
     }
   }
 }

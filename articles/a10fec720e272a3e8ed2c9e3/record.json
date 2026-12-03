@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796267890000,
+    "label": "2026-12-03",
+    "verified": true
+  },
+  "item": {
+    "id": "a10fec720e272a3e8ed2c9e3",
+    "when": "3 Dec",
+    "published_at": "2026-12-03T03:18:10Z",
+    "site_published_at": "2026-12-03T03:18:10Z",
+    "collected_at": "2026-12-03T03:18:10Z",
+    "source_published_on": "2026-12-01",
+    "title": "Ipswich rail passengers warned of early Christmas Eve finish",
+    "summary": "Greater Anglia says services serving Ipswich and other East of England stations will end earlier on 24 December. The operator will run no Christmas Day trains, with Boxing Day services restricted to a limited Stansted Express operation.",
+    "body": "Passengers should check the operator's timetable for their individual journey. The announced early finish applies both to journeys from London and to trains towards the capital or between regional stations.\n\nThe company also says work in the Forest Gate area will affect some services between London and Ipswich from 27 December to 3 January.",
+    "url": "https://www.bbc.co.uk/news/articles/ck4gnjv7x8q8o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "travel",
+    "categories": [
+      "travel"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnjv7x8q8o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-03T03:18:10Z",
+      "evidence_sha256": "9204ecd71bfde14f1dd4b25b0a98099bf90ec6c72be09445a9555dd304b8f1ac",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-03T03:18:10Z"
+    }
+  }
+}

@@ -1,7 +1,83 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:17:44Z",
+  "generated_at": "2026-12-03T03:19:05Z",
   "posts": [
+    {
+      "key": "article:a826ed854cf3d9247d445c0e",
+      "kind": "article",
+      "title": "Dereham firefighter turns childhood fire-engine hobby into a career",
+      "summary": "Lewis Cram, now 21, works as a full-time firefighter in Dereham after pursuing a childhood interest in fire engines. A BBC profile describes how he bought a former fire-service vehicle at 13 and later returned to work in Norfolk.",
+      "url": "https://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/",
+      "article_ids": [
+        "a826ed854cf3d9247d445c0e"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/f24c71560a5706dcfeaf.png",
+      "variants": {
+        "facebook": {
+          "text": "Dereham firefighter turns childhood fire-engine hobby into a career\n\nLewis Cram, now 21, works as a full-time firefighter in Dereham after pursuing a childhood interest in fire engines. A BBC profile describes how he bought a former fire-service vehicle at 13 and later returned to work in Norfolk.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/",
+          "link": "https://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/"
+        },
+        "x": {
+          "text": "Dereham firefighter turns childhood fire-engine hobby into a career\nhttps://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/",
+          "link": "https://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/"
+        },
+        "bluesky": {
+          "text": "Dereham firefighter turns childhood fire-engine hobby into a career\nhttps://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/",
+          "link": "https://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/"
+        },
+        "threads": {
+          "text": "Dereham firefighter turns childhood fire-engine hobby into a career\n\nLewis Cram, now 21, works as a full-time firefighter in Dereham after pursuing a…\nhttps://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/",
+          "link": "https://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/"
+        },
+        "instagram": {
+          "text": "Dereham firefighter turns childhood fire-engine hobby into a career\n\nLewis Cram, now 21, works as a full-time firefighter in Dereham after pursuing a childhood interest in fire engines. A BBC profile describes how he bought a former fire-service vehicle at 13 and later returned to work in Norfolk.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a826ed854cf3d9247d445c0e/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/f24c71560a5706dcfeaf.png",
+          "alt": "Dereham firefighter turns childhood fire-engine hobby into a career — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-03T03:18:10Z",
+      "content_hash": "079defef4489510c1a39448f89c8b8177f21da97028c1d12f6c323bd5c860616"
+    },
+    {
+      "key": "article:a10fec720e272a3e8ed2c9e3",
+      "kind": "article",
+      "title": "Ipswich rail passengers warned of early Christmas Eve finish",
+      "summary": "Greater Anglia says services serving Ipswich and other East of England stations will end earlier on 24 December. The operator will run no Christmas Day trains, with Boxing Day services restricted to a limited Stansted Express operation.",
+      "url": "https://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/",
+      "article_ids": [
+        "a10fec720e272a3e8ed2c9e3"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/ef41865d3f1b36194100.png",
+      "variants": {
+        "facebook": {
+          "text": "Ipswich rail passengers warned of early Christmas Eve finish\n\nGreater Anglia says services serving Ipswich and other East of England stations will end earlier on 24 December. The operator will run no Christmas Day trains, with Boxing Day services restricted to a limited Stansted Express operation.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/",
+          "link": "https://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/"
+        },
+        "x": {
+          "text": "Ipswich rail passengers warned of early Christmas Eve finish\nhttps://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/",
+          "link": "https://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/"
+        },
+        "bluesky": {
+          "text": "Ipswich rail passengers warned of early Christmas Eve finish\nhttps://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/",
+          "link": "https://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/"
+        },
+        "threads": {
+          "text": "Ipswich rail passengers warned of early Christmas Eve finish\n\nGreater Anglia says services serving Ipswich and other East of England stations will end…\nhttps://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/",
+          "link": "https://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/"
+        },
+        "instagram": {
+          "text": "Ipswich rail passengers warned of early Christmas Eve finish\n\nGreater Anglia says services serving Ipswich and other East of England stations will end earlier on 24 December. The operator will run no Christmas Day trains, with Boxing Day services restricted to a limited Stansted Express operation.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a10fec720e272a3e8ed2c9e3/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/ef41865d3f1b36194100.png",
+          "alt": "Ipswich rail passengers warned of early Christmas Eve finish — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-03T03:18:10Z",
+      "content_hash": "3b9dbc31d5a99b4d32d777ae4a71c8228c383d60832f3cb0f8484c2d08221114"
+    },
     {
       "key": "article:a9668aaa2ae0f2672e90ca5d",
       "kind": "article",
@@ -424,9 +500,11 @@
       "key": "daily:2026-12-03",
       "kind": "daily",
       "title": "Daily Briefing · 03 December 2026",
-      "summary": "Norfolk and Suffolk: 11 new verified briefings. Thetford golf clubhouse damaged during Monday blaze · Ipswich Theatres releases programme for the first half of 2027 · Chapelfield Gardens bandstand returns to community use after restoration",
+      "summary": "Norfolk and Suffolk: 13 new verified briefings. Dereham firefighter turns childhood fire-engine hobby into a career · Ipswich rail passengers warned of early Christmas Eve finish · Thetford golf clubhouse damaged during Monday blaze",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-03/",
       "article_ids": [
+        "a826ed854cf3d9247d445c0e",
+        "a10fec720e272a3e8ed2c9e3",
         "a9668aaa2ae0f2672e90ca5d",
         "adda23988c8b9d5189876d7c",
         "af2a9391845ba5340d0acb47",
@@ -439,10 +517,10 @@
         "a68675e01939cd07fd049f88",
         "a26c7cc5adb226d23efa6e1f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/58e4a1d44c830872b95b.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/91218a5a4ef213e694b8.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Thetford golf clubhouse damaged during Monday blaze · Ipswich Theatres releases programme for the first half of 2027 · Chapelfield Gardens bandstand returns to community use after restoration\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-03/",
+          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Dereham firefighter turns childhood fire-engine hobby into a career · Ipswich rail passengers warned of early Christmas Eve finish · Thetford golf clubhouse damaged during Monday blaze\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-03/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-03/"
         },
         "x": {
@@ -454,27 +532,29 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-03/"
         },
         "threads": {
-          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Thetford golf clubhouse damaged during…\nhttps://eastangliabrief.co.uk/briefings/2026-12-03/",
+          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Dereham firefighter turns childhood…\nhttps://eastangliabrief.co.uk/briefings/2026-12-03/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-03/"
         },
         "instagram": {
-          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Thetford golf clubhouse damaged during Monday blaze · Ipswich Theatres releases programme for the first half of 2027 · Chapelfield Gardens bandstand returns to community use after restoration\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-03/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/58e4a1d44c830872b95b.png",
+          "text": "Daily Briefing · 03 December 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Dereham firefighter turns childhood fire-engine hobby into a career · Ipswich rail passengers warned of early Christmas Eve finish · Thetford golf clubhouse damaged during Monday blaze\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-03/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/91218a5a4ef213e694b8.png",
           "alt": "Daily Briefing · 03 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-03T01:21:09Z",
-      "content_hash": "d47fe64b7a4c3a440e0ef39743dc7e2057cbb1960d72f4854e848f2dc2552e94"
+      "content_hash": "7549c4d667fcf695c45bcc71546e22960bbe59bca96a3e6faa40f3336e6cbea8"
     },
     {
       "key": "weekly:week-2026-11-30",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 30 November 2026",
-      "summary": "Norfolk and Suffolk: 13 new verified briefings. Thetford golf clubhouse damaged during Monday blaze · Ipswich Theatres releases programme for the first half of 2027 · Chapelfield Gardens bandstand returns to community use after restoration",
+      "summary": "Norfolk and Suffolk: 15 new verified briefings. Dereham firefighter turns childhood fire-engine hobby into a career · Ipswich rail passengers warned of early Christmas Eve finish · Thetford golf clubhouse damaged during Monday blaze",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
       "article_ids": [
+        "a826ed854cf3d9247d445c0e",
+        "a10fec720e272a3e8ed2c9e3",
         "a9668aaa2ae0f2672e90ca5d",
         "adda23988c8b9d5189876d7c",
         "af2a9391845ba5340d0acb47",
@@ -489,10 +569,10 @@
         "ac956ffceae85ff29857093d",
         "af2b17d106e71169152e0b0e"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/ee1cad05c10bb823484d.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/b499e8e702acb74530da.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Thetford golf clubhouse damaged during Monday blaze · Ipswich Theatres releases programme for the first half of 2027 · Chapelfield Gardens bandstand returns to community use after restoration\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 15 new verified briefings. Dereham firefighter turns childhood fire-engine hobby into a career · Ipswich rail passengers warned of early Christmas Eve finish · Thetford golf clubhouse damaged during Monday blaze\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "x": {
@@ -504,19 +584,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Thetford golf clubhouse damaged during…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 15 new verified briefings. Dereham firefighter turns childhood…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Thetford golf clubhouse damaged during Monday blaze · Ipswich Theatres releases programme for the first half of 2027 · Chapelfield Gardens bandstand returns to community use after restoration\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/ee1cad05c10bb823484d.png",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 15 new verified briefings. Dereham firefighter turns childhood fire-engine hobby into a career · Ipswich rail passengers warned of early Christmas Eve finish · Thetford golf clubhouse damaged during Monday blaze\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/b499e8e702acb74530da.png",
           "alt": "Weekly Briefing · Week of 30 November 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-11-30T20:57:19Z",
-      "content_hash": "4163135818faa7cc9a69e8b196ab1191b532b8df0e702bd8470177c7fc4b8d5e"
+      "content_hash": "c89972b2c5fef22c44280a9ebf3265689753683b3aafb2ba77a25d57ac3458b5"
     }
   ]
 }

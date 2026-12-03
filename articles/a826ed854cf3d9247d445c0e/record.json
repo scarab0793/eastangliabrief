@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "dereham",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796267890000,
+    "label": "2026-12-03",
+    "verified": true
+  },
+  "item": {
+    "id": "a826ed854cf3d9247d445c0e",
+    "when": "3 Dec",
+    "published_at": "2026-12-03T03:18:10Z",
+    "site_published_at": "2026-12-03T03:18:10Z",
+    "collected_at": "2026-12-03T03:18:10Z",
+    "source_published_on": "2026-12-01",
+    "title": "Dereham firefighter turns childhood fire-engine hobby into a career",
+    "summary": "Lewis Cram, now 21, works as a full-time firefighter in Dereham after pursuing a childhood interest in fire engines. A BBC profile describes how he bought a former fire-service vehicle at 13 and later returned to work in Norfolk.",
+    "body": "He raised £2,000 through 18 months of odd jobs and lawn mowing to buy the decommissioned truck.\n\nCram was a fire cadet before joining the London Fire Brigade after college. He subsequently moved back to Norfolk and is now an urban search and rescue specialist.",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdlw41y0eo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c60mdlw41y0eo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-03T03:18:10Z",
+      "evidence_sha256": "00d22269e0b51941aacdf62178d61c8951c106089f7e3cedfea122db04d76a23",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-03T03:18:10Z"
+    }
+  }
+}

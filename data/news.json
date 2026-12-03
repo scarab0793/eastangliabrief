@@ -1480,6 +1480,54 @@
       ],
       "items": [
         {
+          "id": "a826ed854cf3d9247d445c0e",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T03:18:10Z",
+          "site_published_at": "2026-12-03T03:18:10Z",
+          "collected_at": "2026-12-03T03:18:10Z",
+          "source_published_on": "2026-12-01",
+          "title": "Dereham firefighter turns childhood fire-engine hobby into a career",
+          "summary": "Lewis Cram, now 21, works as a full-time firefighter in Dereham after pursuing a childhood interest in fire engines. A BBC profile describes how he bought a former fire-service vehicle at 13 and later returned to work in Norfolk.",
+          "body": "He raised £2,000 through 18 months of odd jobs and lawn mowing to buy the decommissioned truck.\n\nCram was a fire cadet before joining the London Fire Brigade after college. He subsequently moved back to Norfolk and is now an urban search and rescue specialist.",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdlw41y0eo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c60mdlw41y0eo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T03:18:10Z",
+            "evidence_sha256": "00d22269e0b51941aacdf62178d61c8951c106089f7e3cedfea122db04d76a23",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T03:18:10Z"
+          }
+        },
+        {
           "id": "a20261118derehamforum",
           "when": "18 Nov",
           "title": "Residents invited to discuss Dereham's priorities",
@@ -2530,6 +2578,54 @@
         }
       ],
       "items": [
+        {
+          "id": "a10fec720e272a3e8ed2c9e3",
+          "when": "3 Dec",
+          "published_at": "2026-12-03T03:18:10Z",
+          "site_published_at": "2026-12-03T03:18:10Z",
+          "collected_at": "2026-12-03T03:18:10Z",
+          "source_published_on": "2026-12-01",
+          "title": "Ipswich rail passengers warned of early Christmas Eve finish",
+          "summary": "Greater Anglia says services serving Ipswich and other East of England stations will end earlier on 24 December. The operator will run no Christmas Day trains, with Boxing Day services restricted to a limited Stansted Express operation.",
+          "body": "Passengers should check the operator's timetable for their individual journey. The announced early finish applies both to journeys from London and to trains towards the capital or between regional stations.\n\nThe company also says work in the Forest Gate area will affect some services between London and Ipswich from 27 December to 3 January.",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnjv7x8q8o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "travel",
+          "categories": [
+            "travel"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/ck4gnjv7x8q8o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-03T03:18:10Z",
+            "evidence_sha256": "9204ecd71bfde14f1dd4b25b0a98099bf90ec6c72be09445a9555dd304b8f1ac",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-03T03:18:10Z"
+          }
+        },
         {
           "id": "adda23988c8b9d5189876d7c",
           "when": "3 Dec",
@@ -4057,12 +4153,20 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-03T02:17:11Z",
+  "collector_last_publication": "2026-12-03T03:18:10Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 86,
+  "archive_total": 88,
   "archive_limit": 300,
   "archive_dates": {
+    "a10fec720e272a3e8ed2c9e3": {
+      "label": "2026-12-03",
+      "sort": 1796267890000
+    },
+    "a826ed854cf3d9247d445c0e": {
+      "label": "2026-12-03",
+      "sort": 1796267890000
+    },
     "a9668aaa2ae0f2672e90ca5d": {
       "label": "2026-12-03",
       "sort": 1796264231000
