@@ -94,14 +94,14 @@
     "https://www.bbc.co.uk/news/articles/ckge3xyqneggo": {
       "decision": "hold",
       "reason": "Temporary beach avoidance warning depends on an animal removal status that is not established as current. The report also contains unconfirmed disease risks; separate editorial verification is required.",
-      "checked_at": "2026-12-03T00:07:33Z",
-      "retry_after": "2026-12-04T00:07:33Z"
+      "checked_at": "2026-12-04T01:07:21Z",
+      "retry_after": "2026-12-05T01:07:21Z"
     },
     "https://www.bbc.co.uk/news/articles/c69w9vzz2epko": {
       "decision": "hold",
       "reason": "Fire occurred in Finningham, outside the supported town list. Stowmarket is mentioned only as a nearby place and must not be assigned as the incident location.",
-      "checked_at": "2026-12-03T00:07:33Z",
-      "retry_after": "2026-12-04T00:07:33Z"
+      "checked_at": "2026-12-04T01:07:21Z",
+      "retry_after": "2026-12-05T01:07:21Z"
     },
     "https://www.bbc.co.uk/news/videos/ckp80z38335jo": {
       "decision": "hold",
