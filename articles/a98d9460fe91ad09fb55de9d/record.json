@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796366338000,
+    "label": "2026-12-04",
+    "verified": true
+  },
+  "item": {
+    "id": "a98d9460fe91ad09fb55de9d",
+    "when": "4 Dec",
+    "published_at": "2026-12-04T06:38:58Z",
+    "site_published_at": "2026-12-04T06:38:58Z",
+    "collected_at": "2026-12-04T06:38:58Z",
+    "source_published_on": "2026-12-04",
+    "title": "Norwich market clothing trader prepares to retire",
+    "summary": "The owner of Andersons is winding down his Norwich Market stall after half a century in the family business; no final closure date has been fixed.",
+    "body": "Richard Anderson is preparing to retire from Andersons, the family clothing business at Norwich Market. He began working for the business after leaving school at 16 and has spent 50 years selling clothes.\n\nA final closing date has not been set. The remaining menswear is being sold at reduced prices as he winds down the stall.",
+    "url": "https://www.bbc.co.uk/news/articles/cxe89qg52yrmo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "business",
+    "categories": [
+      "business",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cxe89qg52yrmo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-04T06:38:58Z",
+      "evidence_sha256": "03f50c65aed12acf7dee0b2690d9a5ba3ceba564cebf5f49e0ec37156bbf0394",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-04T06:38:58Z"
+    }
+  }
+}

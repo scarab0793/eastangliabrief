@@ -1,5 +1,5 @@
 {
-  "updated": "Thursday 3 December 2026",
+  "updated": "Friday 4 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -74,6 +74,55 @@
         }
       ],
       "items": [
+        {
+          "id": "a98d9460fe91ad09fb55de9d",
+          "when": "4 Dec",
+          "published_at": "2026-12-04T06:38:58Z",
+          "site_published_at": "2026-12-04T06:38:58Z",
+          "collected_at": "2026-12-04T06:38:58Z",
+          "source_published_on": "2026-12-04",
+          "title": "Norwich market clothing trader prepares to retire",
+          "summary": "The owner of Andersons is winding down his Norwich Market stall after half a century in the family business; no final closure date has been fixed.",
+          "body": "Richard Anderson is preparing to retire from Andersons, the family clothing business at Norwich Market. He began working for the business after leaving school at 16 and has spent 50 years selling clothes.\n\nA final closing date has not been set. The remaining menswear is being sold at reduced prices as he winds down the stall.",
+          "url": "https://www.bbc.co.uk/news/articles/cxe89qg52yrmo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "business",
+          "categories": [
+            "business",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cxe89qg52yrmo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-04T06:38:58Z",
+            "evidence_sha256": "03f50c65aed12acf7dee0b2690d9a5ba3ceba564cebf5f49e0ec37156bbf0394",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-04T06:38:58Z"
+          }
+        },
         {
           "id": "a24b0ce59458c3bf29a7de09",
           "when": "3 Dec",
@@ -3452,6 +3501,55 @@
       ],
       "items": [
         {
+          "id": "aeaf0d8b817b538b9f6a7e0a",
+          "when": "4 Dec",
+          "published_at": "2026-12-04T06:38:58Z",
+          "site_published_at": "2026-12-04T06:38:58Z",
+          "collected_at": "2026-12-04T06:38:58Z",
+          "source_published_on": "2026-12-04",
+          "title": "New Bishop of Dunwich to be welcomed at Bury cathedral",
+          "summary": "Andrew Beane has been approved for the Suffolk role, with a service planned at St Edmundsbury Cathedral on 26 January.",
+          "body": "Andrew Beane, currently Archdeacon of Exeter, has received approval to become Bishop of Dunwich. He will work alongside Joanne Grenfell, the Bishop of St Edmundsbury & Ipswich.\n\nSt Edmundsbury Cathedral in Bury St Edmunds will host a welcome service on 26 January. Beane previously worked with parishes around Aylsham in Norfolk.",
+          "url": "https://www.bbc.co.uk/news/articles/cxe89gjv2493o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "events"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cxe89gjv2493o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-04T06:38:58Z",
+            "evidence_sha256": "64b8a9c96f1e0710f22e1615b8e9d0a2381b6c75013cc81b7f96c56cecd12407",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-04T06:38:58Z"
+          }
+        },
+        {
           "when": "27 Nov",
           "title": "West Suffolk faces £1.67m financial pressure ahead of next budget",
           "summary": "The council expects to balance its 2027–28 finances but has not yet decided next year's council tax.",
@@ -4642,12 +4740,20 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-03T16:46:49Z",
+  "collector_last_publication": "2026-12-04T06:38:58Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 98,
+  "archive_total": 100,
   "archive_limit": 300,
   "archive_dates": {
+    "a98d9460fe91ad09fb55de9d": {
+      "label": "2026-12-04",
+      "sort": 1796366338000
+    },
+    "aeaf0d8b817b538b9f6a7e0a": {
+      "label": "2026-12-04",
+      "sort": 1796366338000
+    },
     "a3329b9ba086373acb3a2ae4": {
       "label": "2026-12-03",
       "sort": 1796316409000

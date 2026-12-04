@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796366338000,
+    "label": "2026-12-04",
+    "verified": true
+  },
+  "item": {
+    "id": "aeaf0d8b817b538b9f6a7e0a",
+    "when": "4 Dec",
+    "published_at": "2026-12-04T06:38:58Z",
+    "site_published_at": "2026-12-04T06:38:58Z",
+    "collected_at": "2026-12-04T06:38:58Z",
+    "source_published_on": "2026-12-04",
+    "title": "New Bishop of Dunwich to be welcomed at Bury cathedral",
+    "summary": "Andrew Beane has been approved for the Suffolk role, with a service planned at St Edmundsbury Cathedral on 26 January.",
+    "body": "Andrew Beane, currently Archdeacon of Exeter, has received approval to become Bishop of Dunwich. He will work alongside Joanne Grenfell, the Bishop of St Edmundsbury & Ipswich.\n\nSt Edmundsbury Cathedral in Bury St Edmunds will host a welcome service on 26 January. Beane previously worked with parishes around Aylsham in Norfolk.",
+    "url": "https://www.bbc.co.uk/news/articles/cxe89gjv2493o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "events"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cxe89gjv2493o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-04T06:38:58Z",
+      "evidence_sha256": "64b8a9c96f1e0710f22e1615b8e9d0a2381b6c75013cc81b7f96c56cecd12407",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-04T06:38:58Z"
+    }
+  }
+}
