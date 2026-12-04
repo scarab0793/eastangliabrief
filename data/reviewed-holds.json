@@ -318,6 +318,18 @@
       "reason": "Concluded medical inquest contains sensitive clinical findings and testimony requiring separate editorial review. Main locations are outside the supported town list; a former home in Newmarket does not establish the incident location.",
       "checked_at": "2026-12-03T20:17:17Z",
       "retry_after": "2026-12-04T20:17:17Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6lywzjnr0jro": {
+      "decision": "hold",
+      "reason": "Contested planning proposals and political forecasts require separate editorial review. The principal site is near Tilney St Lawrence, outside the supported towns; nearby King's Lynn and another proposed site outside Norwich do not establish a supported town location.",
+      "checked_at": "2026-12-04T07:35:55Z",
+      "retry_after": "2026-12-05T07:35:55Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw0k6eg227edo": {
+      "decision": "hold",
+      "reason": "The rescue took place at Barham Lakes between Barham and Great Blakenham, outside the supported town list, with rehabilitation in Essex. The rescuer's Ipswich connection does not establish Ipswich as the incident location.",
+      "checked_at": "2026-12-04T07:35:55Z",
+      "retry_after": "2026-12-05T07:35:55Z"
     }
   }
 }
