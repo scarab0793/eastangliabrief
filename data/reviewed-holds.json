@@ -160,8 +160,8 @@
     "https://www.bbc.co.uk/news/articles/cwvg27nm299yo": {
       "decision": "hold",
       "reason": "Industrial fire occurred in Lakenheath, outside the supported town list. No supported town is explicitly affected in the source; do not assign the fire to another town.",
-      "checked_at": "2026-12-03T05:22:48Z",
-      "retry_after": "2026-12-04T05:22:48Z"
+      "checked_at": "2026-12-04T06:37:02Z",
+      "retry_after": "2026-12-05T06:37:02Z"
     },
     "https://www.bbc.co.uk/news/articles/cm0rkp0npp04o": {
       "decision": "hold",
