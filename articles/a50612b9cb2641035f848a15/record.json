@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "stowmarket",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796397275000,
+    "label": "2026-12-04",
+    "verified": true
+  },
+  "item": {
+    "id": "a50612b9cb2641035f848a15",
+    "when": "4 Dec",
+    "published_at": "2026-12-04T15:14:35Z",
+    "site_published_at": "2026-12-04T15:14:35Z",
+    "collected_at": "2026-12-04T15:14:35Z",
+    "source_published_on": "2026-12-03",
+    "title": "Bosch confirms Stowmarket research site will close",
+    "summary": "The power tools business says work at its Suffolk lawn and garden operation will be consolidated at existing locations overseas.",
+    "body": "Bosch has confirmed that its lawn and garden research site in Stowmarket is to close by the end of 2027. The company says the work will be consolidated at its existing operations in Germany, Hungary and China.\n\nThe decision affects a research and development site where manufacturing ended in 2019. Bosch says it will offer affected staff outplacement support and retraining or development opportunities where possible.",
+    "url": "https://www.bbc.co.uk/news/articles/c3dx1jn72k05o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "business",
+    "categories": [
+      "business",
+      "jobs"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c3dx1jn72k05o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-04T15:14:35Z",
+      "evidence_sha256": "73fefccc51e74c55026b008bc36abbcdee612b67c1ae9649e5bcff91b73b9c58",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-04T15:14:35Z"
+    }
+  }
+}
