@@ -384,6 +384,24 @@
       "reason": "Ongoing criminal investigation, unproven allegations and extradition proceedings require separate editorial review. Do not publish allegations through this automatic path.",
       "checked_at": "2026-12-04T16:42:45Z",
       "retry_after": "2026-12-05T16:42:45Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cvde1x96p3l8o": {
+      "decision": "hold",
+      "reason": "District-wide enforcement warning identifies no explicitly affected supported town. Penalty and enforcement claims need separate original-order verification before automatic publication.",
+      "checked_at": "2026-12-04T17:48:21Z",
+      "retry_after": "2026-12-05T17:48:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c9p837glmrgno": {
+      "decision": "hold",
+      "reason": "Fatal collision and ongoing police inquiries require separate editorial review. The incident is near Antingham, outside the supported town list; North Walsham is mentioned only as the direction of travel.",
+      "checked_at": "2026-12-04T17:48:21Z",
+      "retry_after": "2026-12-05T17:48:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c64gn51zkr0do": {
+      "decision": "hold",
+      "reason": "Sensitive bereavement reporting requires separate editorial review. The funeral venue is described only as near Bury St Edmunds, while the principal community locations are outside the supported town list.",
+      "checked_at": "2026-12-04T17:48:21Z",
+      "retry_after": "2026-12-05T17:48:21Z"
     }
   }
 }
