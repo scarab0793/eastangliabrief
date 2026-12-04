@@ -316,8 +316,8 @@
     "https://www.bbc.co.uk/news/articles/c5pv97mlzdzro": {
       "decision": "hold",
       "reason": "Concluded medical inquest contains sensitive clinical findings and testimony requiring separate editorial review. Main locations are outside the supported town list; a former home in Newmarket does not establish the incident location.",
-      "checked_at": "2026-12-03T20:17:17Z",
-      "retry_after": "2026-12-04T20:17:17Z"
+      "checked_at": "2026-12-04T21:29:18Z",
+      "retry_after": "2026-12-05T21:29:18Z"
     },
     "https://www.bbc.co.uk/news/articles/c6lywzjnr0jro": {
       "decision": "hold",
@@ -408,6 +408,12 @@
       "reason": "County-wide enforcement report identifies no explicitly affected supported town. Criminal-network allegations, product-safety and legal-enforcement claims require separate editorial review before automatic publication.",
       "checked_at": "2026-12-04T20:35:20Z",
       "retry_after": "2026-12-05T20:35:20Z"
+    },
+    "https://www.bbc.co.uk/news/videos/c6jd7j4dnp8no": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the video page because the original publication date was missing or ambiguous. Complete source evidence is unavailable; do not publish from a video headline alone.",
+      "checked_at": "2026-12-04T21:29:42Z",
+      "retry_after": "2026-12-05T21:29:42Z"
     }
   }
 }
