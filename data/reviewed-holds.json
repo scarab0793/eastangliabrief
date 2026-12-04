@@ -124,8 +124,8 @@
     "https://www.bbc.co.uk/news/articles/c65y19r9jvmvo": {
       "decision": "hold",
       "reason": "Ongoing inquest includes disputed medical evidence and allegations about diagnosis. Findings are not final; separate editorial review is required.",
-      "checked_at": "2026-12-03T02:16:37Z",
-      "retry_after": "2026-12-04T02:16:37Z"
+      "checked_at": "2026-12-04T03:35:10Z",
+      "retry_after": "2026-12-05T03:35:10Z"
     },
     "https://www.bbc.co.uk/news/articles/c8n501egk964o": {
       "decision": "hold",
@@ -136,8 +136,8 @@
     "https://www.bbc.co.uk/news/articles/cmwy9p5vrxd0o": {
       "decision": "hold",
       "reason": "The traffic change concerns Long Stratton, outside the supported town list. No supported town is explicitly affected in the source; do not assign the bypass story to another town.",
-      "checked_at": "2026-12-03T03:18:21Z",
-      "retry_after": "2026-12-04T03:18:21Z"
+      "checked_at": "2026-12-04T03:35:10Z",
+      "retry_after": "2026-12-05T03:35:10Z"
     },
     "https://www.bbc.co.uk/news/articles/c68941djy1j7o": {
       "decision": "hold",
