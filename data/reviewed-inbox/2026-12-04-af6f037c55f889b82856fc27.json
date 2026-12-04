@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "ipswich-council",
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/take-part-ipswichs-first-follow-stars-lantern-parade",
+      "source_date": "2026-12-04",
+      "checked_at": "2026-12-04T12:51:36Z",
+      "evidence_sha256": "7670812e8eec012de4110ba98cbc82fb9d95f2794e79555faca942f8594d12d7",
+      "town": "ipswich",
+      "categories": [
+        "events",
+        "community",
+        "travel"
+      ],
+      "title": "Ipswich lantern procession planned for 19 December",
+      "summary": "A festive lantern parade is due to set off from the Waterfront at 6pm, with workshops available for people who want to make lanterns.",
+      "body": "Ipswich's Follow the Stars lantern parade is scheduled to begin at 6pm on Saturday 19 December. The planned route runs from DanceEast's Jerwood House on the Waterfront to the Cornhill.\n\nIpswich Central is organising the event with the borough council and DanceEast. Lantern-making sessions are being offered ahead of the parade, including free workshops.\n\nRoad closures are planned during the procession. Organisers do not allow naked flames, sky lanterns or glass.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
