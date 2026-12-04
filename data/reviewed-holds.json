@@ -372,6 +372,18 @@
       "reason": "The current school finance issue concerns Reepham, outside the supported town list. Sheringham appears only in historical background; prospective staffing and funding claims require separate editorial verification.",
       "checked_at": "2026-12-04T15:13:45Z",
       "retry_after": "2026-12-05T15:13:45Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2132/kings_lynn_masterplan_agreed_by_borough_council_to_guide_towns_regeneration_over_next_20_years": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected a canonical identity mismatch. The article identity and original publication date could not be verified; do not publish from a feed headline.",
+      "checked_at": "2026-12-04T16:42:45Z",
+      "retry_after": "2026-12-05T16:42:45Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6m2lx7l3xlxo": {
+      "decision": "hold",
+      "reason": "Ongoing criminal investigation, unproven allegations and extradition proceedings require separate editorial review. Do not publish allegations through this automatic path.",
+      "checked_at": "2026-12-04T16:42:45Z",
+      "retry_after": "2026-12-05T16:42:45Z"
     }
   }
 }
