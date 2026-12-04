@@ -88,8 +88,8 @@
     "https://www.bbc.co.uk/news/articles/ck4gnj924x5po": {
       "decision": "hold",
       "reason": "Active burglary investigation and unproven criminal allegations; hold for separate editorial review rather than automatic publication.",
-      "checked_at": "2026-12-02T23:42:23Z",
-      "retry_after": "2026-12-03T23:42:23Z"
+      "checked_at": "2026-12-04T00:01:06Z",
+      "retry_after": "2026-12-05T00:01:06Z"
     },
     "https://www.bbc.co.uk/news/articles/ckge3xyqneggo": {
       "decision": "hold",
