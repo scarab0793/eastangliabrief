@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T12:53:52Z",
+  "generated_at": "2026-12-04T15:12:25Z",
   "posts": [
     {
       "key": "article:af6f037c55f889b82856fc27",
@@ -193,61 +193,22 @@
       "content_hash": "d0f946aa1e3a306920f2681eae3726b862e3220705f075326665b624e7541796"
     },
     {
-      "key": "article:af23beb0b9d9957da3193f5b",
-      "kind": "article",
-      "title": "Romanian celebration brings around 200 guests to Ipswich waterfront",
-      "summary": "Ipswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing together guests from different communities in the town.",
-      "url": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
-      "article_ids": [
-        "af23beb0b9d9957da3193f5b"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/729557f759036fba5a93.png",
-      "variants": {
-        "facebook": {
-          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\n\nIpswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing together guests from different communities in the town.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
-          "link": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/"
-        },
-        "x": {
-          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\nhttps://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
-          "link": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/"
-        },
-        "bluesky": {
-          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\nhttps://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
-          "link": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/"
-        },
-        "threads": {
-          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\n\nIpswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing…\nhttps://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
-          "link": "https://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/"
-        },
-        "instagram": {
-          "text": "Romanian celebration brings around 200 guests to Ipswich waterfront\n\nIpswich Romanian Community hosted a Great Union Day celebration at The Hold, bringing together guests from different communities in the town.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/af23beb0b9d9957da3193f5b/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/729557f759036fba5a93.png",
-          "alt": "Romanian celebration brings around 200 guests to Ipswich waterfront — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-03T14:50:02Z",
-      "content_hash": "bdffba0ea38afbb6ff2c572c569291d19f841fa17cfca48a1f290e38c5175b46"
-    },
-    {
       "key": "daily:2026-12-04",
       "kind": "daily",
       "title": "Daily Briefing · 04 December 2026",
-      "summary": "Norfolk and Suffolk: 6 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral",
+      "summary": "Norfolk and Suffolk: 5 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-04/",
       "article_ids": [
         "af6f037c55f889b82856fc27",
         "aa036d7ce78633daca56cfd3",
         "aeaf0d8b817b538b9f6a7e0a",
         "a98d9460fe91ad09fb55de9d",
-        "a3329b9ba086373acb3a2ae4",
-        "af23beb0b9d9957da3193f5b"
+        "a3329b9ba086373acb3a2ae4"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/132813bbb222aa8b218c.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/ef8cca53521283cae142.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-04/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "x": {
@@ -259,19 +220,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "threads": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Ipswich lantern procession planned for 19…\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Ipswich lantern procession planned for 19…\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "instagram": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/132813bbb222aa8b218c.png",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/ef8cca53521283cae142.png",
           "alt": "Daily Briefing · 04 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-04T01:16:42Z",
-      "content_hash": "5f5e40ee7dddc6ea173f7709527fe4c25b00b56b9bba599d236168808722cc2d"
+      "content_hash": "4295a91f748a8cc54001011c9d64fefaf38c96531345a0e08a5e2977e2b0ef62"
     },
     {
       "key": "weekly:week-2026-11-30",
