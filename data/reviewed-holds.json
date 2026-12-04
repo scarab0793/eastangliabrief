@@ -238,8 +238,8 @@
     "https://www.bbc.co.uk/news/articles/cr62pdjylg8xo": {
       "decision": "hold",
       "reason": "Disputed funding figures, political claims and forecasts of possible service closures require separate verification. Do not present a possible Fakenham leisure centre closure as a decided outcome.",
-      "checked_at": "2026-12-03T12:46:12Z",
-      "retry_after": "2026-12-04T12:46:12Z"
+      "checked_at": "2026-12-04T12:50:25Z",
+      "retry_after": "2026-12-05T12:50:25Z"
     },
     "https://www.ipswich.gov.uk/ipswich-newsroom/2026/better-recycling-success-means-fewer-trips-glass-banks-ipswich-residents": {
       "decision": "skip",
