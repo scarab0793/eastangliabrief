@@ -4,14 +4,14 @@
     "https://www.west-norfolk.gov.uk/news/article/2130/explore_new_career_opportunities_with_the_borough_council_at_upcoming_job_fair": {
       "decision": "hold",
       "reason": "Original source inspect rejected canonical identity mismatch; publication date and article identity could not be verified.",
-      "checked_at": "2026-12-03T17:25:45Z",
-      "retry_after": "2026-12-04T17:25:45Z"
+      "checked_at": "2026-12-04T18:53:20Z",
+      "retry_after": "2026-12-05T18:53:20Z"
     },
     "https://www.bbc.co.uk/news/articles/cxdd1rdj3m47o": {
       "decision": "hold",
       "reason": "Sensitive political allegations and disputed recruitment claims; requires separate interactive editorial review. County-wide story cannot be assigned to a town from incidental mentions.",
-      "checked_at": "2026-12-03T18:28:31Z",
-      "retry_after": "2026-12-04T18:28:31Z"
+      "checked_at": "2026-12-04T18:53:02Z",
+      "retry_after": "2026-12-05T18:53:02Z"
     },
     "https://www.bbc.co.uk/news/articles/cq772zzn7kjko": {
       "decision": "hold",
@@ -310,8 +310,8 @@
     "https://www.bbc.co.uk/news/articles/c6d71zggz55po": {
       "decision": "hold",
       "reason": "A death announcement and associated biographical claims require separate editorial verification before automatic publication. The original identifies no explicitly affected supported Suffolk town.",
-      "checked_at": "2026-12-03T18:28:31Z",
-      "retry_after": "2026-12-04T18:28:31Z"
+      "checked_at": "2026-12-04T18:53:01Z",
+      "retry_after": "2026-12-05T18:53:01Z"
     },
     "https://www.bbc.co.uk/news/articles/c5pv97mlzdzro": {
       "decision": "hold",
