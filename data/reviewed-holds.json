@@ -28,8 +28,8 @@
     "https://www.bbc.co.uk/news/articles/c6zxvp70e4pyo": {
       "decision": "hold",
       "reason": "Museum is in Strumpshaw, outside the supported town list. Nearby Norwich does not establish town relevance; do not assign the closure to Norwich.",
-      "checked_at": "2026-12-03T19:01:13Z",
-      "retry_after": "2026-12-04T19:01:13Z"
+      "checked_at": "2026-12-04T20:35:20Z",
+      "retry_after": "2026-12-05T20:35:20Z"
     },
     "https://www.west-norfolk.gov.uk/news/article/2129/historic_england_co-ceo_visits_kings_lynn_to_see_a_year_of_exciting_transformation_at_guildhall": {
       "decision": "hold",
@@ -40,8 +40,8 @@
     "https://www.bbc.co.uk/news/articles/cx0538p95d95o": {
       "decision": "hold",
       "reason": "County-wide proposed respite funding changes; no supported town is explicitly identified in the original article. Do not assign this policy to a town without evidence.",
-      "checked_at": "2026-12-03T20:17:17Z",
-      "retry_after": "2026-12-04T20:17:17Z"
+      "checked_at": "2026-12-04T20:35:20Z",
+      "retry_after": "2026-12-05T20:35:20Z"
     },
     "https://www.bbc.co.uk/news/articles/ckreg33eppljo": {
       "decision": "hold",
@@ -402,6 +402,12 @@
       "reason": "Sensitive bereavement reporting requires separate editorial review. The funeral venue is described only as near Bury St Edmunds, while the principal community locations are outside the supported town list.",
       "checked_at": "2026-12-04T17:48:21Z",
       "retry_after": "2026-12-05T17:48:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmj4rl7v299no": {
+      "decision": "hold",
+      "reason": "County-wide enforcement report identifies no explicitly affected supported town. Criminal-network allegations, product-safety and legal-enforcement claims require separate editorial review before automatic publication.",
+      "checked_at": "2026-12-04T20:35:20Z",
+      "retry_after": "2026-12-05T20:35:20Z"
     }
   }
 }
