@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "norwich-council",
+      "url": "https://www.norwich.gov.uk/news/2026/updated-images-released-carrow-sites-engagement-continues",
+      "source_date": "2026-12-04",
+      "checked_at": "2026-12-04T11:44:43Z",
+      "evidence_sha256": "798764460ed3f76f043fa564bf15b1aef4bcf26a01871232cf4fb652c375fd40",
+      "town": "norwich",
+      "categories": [
+        "community",
+        "events",
+        "property"
+      ],
+      "title": "Carrow redevelopment designs on show at two Norwich events",
+      "summary": "Revised designs for the former Colman's site are being shown at public sessions in Norwich on 4 and 5 December.",
+      "body": "Norwich residents can view revised images for the proposed redevelopment of the former Colman's factory site at two public sessions on 4 and 5 December.\n\nFriday's event runs from 1pm to 8pm in The Boardroom at Norwich City Football Club, Carrow Road. Saturday's session takes place from 9am to 2pm at Castle Quarter Shopping Centre, outside TK Maxx.\n\nThe council says the updated designs cover homes, landscaping and the refurbishment of the Stables building. The proposals include two walking and cycling connections.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
