@@ -75,6 +75,56 @@
       ],
       "items": [
         {
+          "id": "aa036d7ce78633daca56cfd3",
+          "when": "4 Dec",
+          "published_at": "2026-12-04T11:46:50Z",
+          "site_published_at": "2026-12-04T11:46:50Z",
+          "collected_at": "2026-12-04T11:46:50Z",
+          "source_published_on": "2026-12-04",
+          "title": "Carrow redevelopment designs on show at two Norwich events",
+          "summary": "Revised designs for the former Colman's site are being shown at public sessions in Norwich on 4 and 5 December.",
+          "body": "Norwich residents can view revised images for the proposed redevelopment of the former Colman's factory site at two public sessions on 4 and 5 December.\n\nFriday's event runs from 1pm to 8pm in The Boardroom at Norwich City Football Club, Carrow Road. Saturday's session takes place from 9am to 2pm at Castle Quarter Shopping Centre, outside TK Maxx.\n\nThe council says the updated designs cover homes, landscaping and the refurbishment of the Stables building. The proposals include two walking and cycling connections.",
+          "url": "https://www.norwich.gov.uk/news/2026/updated-images-released-carrow-sites-engagement-continues",
+          "source": "Norwich City Council",
+          "official": true,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "events",
+            "property"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "Norwich City Council — original report",
+              "url": "https://www.norwich.gov.uk/news/2026/updated-images-released-carrow-sites-engagement-continues"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-04T11:46:50Z",
+            "evidence_sha256": "798764460ed3f76f043fa564bf15b1aef4bcf26a01871232cf4fb652c375fd40",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "norwich-council",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-04T11:46:50Z"
+          }
+        },
+        {
           "id": "a98d9460fe91ad09fb55de9d",
           "when": "4 Dec",
           "published_at": "2026-12-04T06:38:58Z",
@@ -4740,12 +4790,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-04T06:38:58Z",
+  "collector_last_publication": "2026-12-04T11:46:50Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 100,
+  "archive_total": 101,
   "archive_limit": 300,
   "archive_dates": {
+    "aa036d7ce78633daca56cfd3": {
+      "label": "2026-12-04",
+      "sort": 1796384810000
+    },
     "a98d9460fe91ad09fb55de9d": {
       "label": "2026-12-04",
       "sort": 1796366338000

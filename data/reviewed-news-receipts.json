@@ -175,6 +175,13 @@
       "published_at": "2026-12-04T06:38:58Z",
       "state": "published",
       "evidence_sha256": "64b8a9c96f1e0710f22e1615b8e9d0a2381b6c75013cc81b7f96c56cecd12407"
+    },
+    "https://www.norwich.gov.uk/news/2026/updated-images-released-carrow-sites-engagement-continues": {
+      "id": "aa036d7ce78633daca56cfd3",
+      "town": "norwich",
+      "published_at": "2026-12-04T11:46:50Z",
+      "state": "published",
+      "evidence_sha256": "798764460ed3f76f043fa564bf15b1aef4bcf26a01871232cf4fb652c375fd40"
     }
   }
 }
