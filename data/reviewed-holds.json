@@ -360,6 +360,18 @@
       "reason": "Road route options are not yet disclosed or approved. Prospective cost and funding estimates and contested political claims require separate editorial verification; do not present a final route, funding commitment or construction decision as established.",
       "checked_at": "2026-12-04T14:02:30Z",
       "retry_after": "2026-12-05T14:02:30Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmwy8101lz6go": {
+      "decision": "hold",
+      "reason": "County-wide committee membership report does not explicitly identify an affected supported town. Do not infer a town from the council's administrative base.",
+      "checked_at": "2026-12-04T15:13:45Z",
+      "retry_after": "2026-12-05T15:13:45Z"
+    },
+    "https://www.bbc.co.uk/news/articles/crq5vypvynp8o": {
+      "decision": "hold",
+      "reason": "The current school finance issue concerns Reepham, outside the supported town list. Sheringham appears only in historical background; prospective staffing and funding claims require separate editorial verification.",
+      "checked_at": "2026-12-04T15:13:45Z",
+      "retry_after": "2026-12-05T15:13:45Z"
     }
   }
 }
