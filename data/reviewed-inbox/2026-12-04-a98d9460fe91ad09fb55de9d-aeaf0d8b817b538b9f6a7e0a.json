@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cxe89qg52yrmo",
+      "source_date": "2026-12-04T06:16:50.941Z",
+      "checked_at": "2026-12-04T06:37:27Z",
+      "evidence_sha256": "03f50c65aed12acf7dee0b2690d9a5ba3ceba564cebf5f49e0ec37156bbf0394",
+      "town": "norwich",
+      "categories": [
+        "business",
+        "community"
+      ],
+      "title": "Norwich market clothing trader prepares to retire",
+      "summary": "The owner of Andersons is winding down his Norwich Market stall after half a century in the family business; no final closure date has been fixed.",
+      "body": "Richard Anderson is preparing to retire from Andersons, the family clothing business at Norwich Market. He began working for the business after leaving school at 16 and has spent 50 years selling clothes.\n\nA final closing date has not been set. The remaining menswear is being sold at reduced prices as he winds down the stall.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cxe89gjv2493o",
+      "source_date": "2026-12-04T06:25:42.665Z",
+      "checked_at": "2026-12-04T06:37:27Z",
+      "evidence_sha256": "64b8a9c96f1e0710f22e1615b8e9d0a2381b6c75013cc81b7f96c56cecd12407",
+      "town": "bury",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "New Bishop of Dunwich to be welcomed at Bury cathedral",
+      "summary": "Andrew Beane has been approved for the Suffolk role, with a service planned at St Edmundsbury Cathedral on 26 January.",
+      "body": "Andrew Beane, currently Archdeacon of Exeter, has received approval to become Bishop of Dunwich. He will work alongside Joanne Grenfell, the Bishop of St Edmundsbury & Ipswich.\n\nSt Edmundsbury Cathedral in Bury St Edmunds will host a welcome service on 26 January. Beane previously worked with parishes around Aylsham in Norfolk.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
