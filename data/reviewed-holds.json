@@ -348,6 +348,12 @@
       "reason": "The archaeological site is at Alpheton, outside the supported town list. No supported town is explicitly affected in the original article; do not assign the discovery to a nearby town.",
       "checked_at": "2026-12-04T12:17:44Z",
       "retry_after": "2026-12-05T12:17:44Z"
+    },
+    "https://www.bbc.co.uk/news/videos/c6ly7n5plxweo": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the video because the original publication date was missing or ambiguous. Complete source evidence could not be verified; do not publish from a video title alone.",
+      "checked_at": "2026-12-04T12:52:46Z",
+      "retry_after": "2026-12-05T12:52:46Z"
     }
   }
 }
