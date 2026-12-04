@@ -330,6 +330,18 @@
       "reason": "The rescue took place at Barham Lakes between Barham and Great Blakenham, outside the supported town list, with rehabilitation in Essex. The rescuer's Ipswich connection does not establish Ipswich as the incident location.",
       "checked_at": "2026-12-04T07:35:55Z",
       "retry_after": "2026-12-05T07:35:55Z"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/new-planning-applications-46": {
+      "decision": "hold",
+      "reason": "The original notice only links to a planning PDF and does not explicitly identify a supported town in its article text. The publisher's identity alone must not substitute for source geography, and individual application details have not been verified.",
+      "checked_at": "2026-12-04T11:46:07Z",
+      "retry_after": "2026-12-05T11:46:07Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c804w1y34lz7o": {
+      "decision": "hold",
+      "reason": "Sensitive suicide and inquest reporting requires separate editorial review. The principal location is Freckenham, outside the supported town list; do not publish automatically.",
+      "checked_at": "2026-12-04T11:46:07Z",
+      "retry_after": "2026-12-05T11:46:07Z"
     }
   }
 }
