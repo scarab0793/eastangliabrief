@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T11:47:24Z",
+  "generated_at": "2026-12-04T12:53:52Z",
   "posts": [
+    {
+      "key": "article:af6f037c55f889b82856fc27",
+      "kind": "article",
+      "title": "Ipswich lantern procession planned for 19 December",
+      "summary": "A festive lantern parade is due to set off from the Waterfront at 6pm, with workshops available for people who want to make lanterns.",
+      "url": "https://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/",
+      "article_ids": [
+        "af6f037c55f889b82856fc27"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/fe511b21631c7df6d2af.png",
+      "variants": {
+        "facebook": {
+          "text": "Ipswich lantern procession planned for 19 December\n\nA festive lantern parade is due to set off from the Waterfront at 6pm, with workshops available for people who want to make lanterns.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/",
+          "link": "https://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/"
+        },
+        "x": {
+          "text": "Ipswich lantern procession planned for 19 December\nhttps://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/",
+          "link": "https://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/"
+        },
+        "bluesky": {
+          "text": "Ipswich lantern procession planned for 19 December\nhttps://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/",
+          "link": "https://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/"
+        },
+        "threads": {
+          "text": "Ipswich lantern procession planned for 19 December\n\nA festive lantern parade is due to set off from the Waterfront at 6pm, with workshops…\nhttps://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/",
+          "link": "https://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/"
+        },
+        "instagram": {
+          "text": "Ipswich lantern procession planned for 19 December\n\nA festive lantern parade is due to set off from the Waterfront at 6pm, with workshops available for people who want to make lanterns.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/af6f037c55f889b82856fc27/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/fe511b21631c7df6d2af.png",
+          "alt": "Ipswich lantern procession planned for 19 December — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-04T12:53:29Z",
+      "content_hash": "8e4a3f7439ea061ba0e0094d6033c721bf2e41cb3355448d6fa5f5e08ba5cefb"
+    },
     {
       "key": "article:aa036d7ce78633daca56cfd3",
       "kind": "article",
@@ -196,19 +234,20 @@
       "key": "daily:2026-12-04",
       "kind": "daily",
       "title": "Daily Briefing · 04 December 2026",
-      "summary": "Norfolk and Suffolk: 5 new verified briefings. Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral · Norwich market clothing trader prepares to retire",
+      "summary": "Norfolk and Suffolk: 6 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-04/",
       "article_ids": [
+        "af6f037c55f889b82856fc27",
         "aa036d7ce78633daca56cfd3",
         "aeaf0d8b817b538b9f6a7e0a",
         "a98d9460fe91ad09fb55de9d",
         "a3329b9ba086373acb3a2ae4",
         "af23beb0b9d9957da3193f5b"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/6849a3fb6d6911642dec.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/132813bbb222aa8b218c.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral · Norwich market clothing trader prepares to retire\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-04/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "x": {
@@ -220,27 +259,28 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "threads": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Carrow redevelopment designs on show at…\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Ipswich lantern procession planned for 19…\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "instagram": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral · Norwich market clothing trader prepares to retire\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/6849a3fb6d6911642dec.png",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/132813bbb222aa8b218c.png",
           "alt": "Daily Briefing · 04 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-04T01:16:42Z",
-      "content_hash": "7b7787a972dcdec4f41d028bfad430f742c19a8c4b76b7ce62a5c723516937fd"
+      "content_hash": "5f5e40ee7dddc6ea173f7709527fe4c25b00b56b9bba599d236168808722cc2d"
     },
     {
       "key": "weekly:week-2026-11-30",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 30 November 2026",
-      "summary": "Norfolk and Suffolk: 28 new verified briefings. Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral · Norwich market clothing trader prepares to retire",
+      "summary": "Norfolk and Suffolk: 29 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
       "article_ids": [
+        "af6f037c55f889b82856fc27",
         "aa036d7ce78633daca56cfd3",
         "aeaf0d8b817b538b9f6a7e0a",
         "a98d9460fe91ad09fb55de9d",
@@ -270,10 +310,10 @@
         "ac956ffceae85ff29857093d",
         "af2b17d106e71169152e0b0e"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/4b9f60fdf5e76d8e6fcd.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/f7e9b8eb372b67dd2241.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 28 new verified briefings. Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral · Norwich market clothing trader prepares to retire\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 29 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "x": {
@@ -285,19 +325,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 28 new verified briefings. Carrow redevelopment designs on show at…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 29 new verified briefings. Ipswich lantern procession planned for…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 28 new verified briefings. Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral · Norwich market clothing trader prepares to retire\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/4b9f60fdf5e76d8e6fcd.png",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 29 new verified briefings. Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events · New Bishop of Dunwich to be welcomed at Bury cathedral\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/f7e9b8eb372b67dd2241.png",
           "alt": "Weekly Briefing · Week of 30 November 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-11-30T20:57:19Z",
-      "content_hash": "2a2ef1127d1cb78ae0860035a850d915350dfd2578c7441ab492e7dcf22d4dd5"
+      "content_hash": "d717fce95d1b9fb1b93b77cf174a3014b84437d70fd942d7b9d9cbc12ef525b4"
     }
   ]
 }

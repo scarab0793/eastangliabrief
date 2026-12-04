@@ -182,6 +182,13 @@
       "published_at": "2026-12-04T11:46:50Z",
       "state": "published",
       "evidence_sha256": "798764460ed3f76f043fa564bf15b1aef4bcf26a01871232cf4fb652c375fd40"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/take-part-ipswichs-first-follow-stars-lantern-parade": {
+      "id": "af6f037c55f889b82856fc27",
+      "town": "ipswich",
+      "published_at": "2026-12-04T12:53:29Z",
+      "state": "published",
+      "evidence_sha256": "7670812e8eec012de4110ba98cbc82fb9d95f2794e79555faca942f8594d12d7"
     }
   }
 }

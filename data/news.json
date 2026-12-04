@@ -2826,6 +2826,56 @@
       ],
       "items": [
         {
+          "id": "af6f037c55f889b82856fc27",
+          "when": "4 Dec",
+          "published_at": "2026-12-04T12:53:29Z",
+          "site_published_at": "2026-12-04T12:53:29Z",
+          "collected_at": "2026-12-04T12:53:29Z",
+          "source_published_on": "2026-12-04",
+          "title": "Ipswich lantern procession planned for 19 December",
+          "summary": "A festive lantern parade is due to set off from the Waterfront at 6pm, with workshops available for people who want to make lanterns.",
+          "body": "Ipswich's Follow the Stars lantern parade is scheduled to begin at 6pm on Saturday 19 December. The planned route runs from DanceEast's Jerwood House on the Waterfront to the Cornhill.\n\nIpswich Central is organising the event with the borough council and DanceEast. Lantern-making sessions are being offered ahead of the parade, including free workshops.\n\nRoad closures are planned during the procession. Organisers do not allow naked flames, sky lanterns or glass.",
+          "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/take-part-ipswichs-first-follow-stars-lantern-parade",
+          "source": "Ipswich Borough Council",
+          "official": true,
+          "paywall": false,
+          "category": "events",
+          "categories": [
+            "events",
+            "community",
+            "travel"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "Ipswich Borough Council — original report",
+              "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/take-part-ipswichs-first-follow-stars-lantern-parade"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-04T12:53:29Z",
+            "evidence_sha256": "7670812e8eec012de4110ba98cbc82fb9d95f2794e79555faca942f8594d12d7",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "ipswich-council",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-04T12:53:29Z"
+          }
+        },
+        {
           "id": "a3329b9ba086373acb3a2ae4",
           "when": "3 Dec",
           "published_at": "2026-12-03T16:46:49Z",
@@ -4790,12 +4840,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-04T11:46:50Z",
+  "collector_last_publication": "2026-12-04T12:53:29Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 101,
+  "archive_total": 102,
   "archive_limit": 300,
   "archive_dates": {
+    "af6f037c55f889b82856fc27": {
+      "label": "2026-12-04",
+      "sort": 1796388809000
+    },
     "aa036d7ce78633daca56cfd3": {
       "label": "2026-12-04",
       "sort": 1796384810000
