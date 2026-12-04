@@ -22,8 +22,8 @@
     "https://www.west-norfolk.gov.uk/news/article/2128/cil_opens_today": {
       "decision": "hold",
       "reason": "Original source inspect rejected canonical identity mismatch; article identity and publication date could not be verified.",
-      "checked_at": "2026-12-03T18:28:31Z",
-      "retry_after": "2026-12-04T18:28:31Z"
+      "checked_at": "2026-12-04T23:31:27Z",
+      "retry_after": "2026-12-05T23:31:27Z"
     },
     "https://www.bbc.co.uk/news/articles/c6zxvp70e4pyo": {
       "decision": "hold",
@@ -34,8 +34,8 @@
     "https://www.west-norfolk.gov.uk/news/article/2129/historic_england_co-ceo_visits_kings_lynn_to_see_a_year_of_exciting_transformation_at_guildhall": {
       "decision": "hold",
       "reason": "Original source inspect rejected canonical identity mismatch; article identity and publication date could not be verified.",
-      "checked_at": "2026-12-03T19:01:13Z",
-      "retry_after": "2026-12-04T19:01:13Z"
+      "checked_at": "2026-12-04T23:31:27Z",
+      "retry_after": "2026-12-05T23:31:27Z"
     },
     "https://www.bbc.co.uk/news/articles/cx0538p95d95o": {
       "decision": "hold",
