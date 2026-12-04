@@ -142,8 +142,8 @@
     "https://www.bbc.co.uk/news/articles/c68941djy1j7o": {
       "decision": "hold",
       "reason": "Farm location is Thwaite, near Eye; neither is a supported town. Do not assign this local farm story to a different town.",
-      "checked_at": "2026-12-03T04:36:57Z",
-      "retry_after": "2026-12-04T04:36:57Z"
+      "checked_at": "2026-12-04T04:39:48Z",
+      "retry_after": "2026-12-05T04:39:48Z"
     },
     "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o": {
       "decision": "hold",
