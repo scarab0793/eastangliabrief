@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T15:15:03Z",
+  "generated_at": "2026-12-04T17:45:51Z",
   "posts": [
     {
       "key": "article:a50612b9cb2641035f848a15",
@@ -193,61 +193,22 @@
       "content_hash": "4d42ee32cd68c9e668edd6d80542f80a8811a77af7506c37576a50a8a483119d"
     },
     {
-      "key": "article:a3329b9ba086373acb3a2ae4",
-      "kind": "article",
-      "title": "Ipswich Witches venue gets track overhaul ahead of new season",
-      "summary": "Foxhall Stadium near Ipswich is undergoing off-season work, including resurfacing, wider bends and drainage improvements, ahead of the next speedway season.",
-      "url": "https://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/",
-      "article_ids": [
-        "a3329b9ba086373acb3a2ae4"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/2d03dabb8376863ace67.png",
-      "variants": {
-        "facebook": {
-          "text": "Ipswich Witches venue gets track overhaul ahead of new season\n\nFoxhall Stadium near Ipswich is undergoing off-season work, including resurfacing, wider bends and drainage improvements, ahead of the next speedway season.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/",
-          "link": "https://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/"
-        },
-        "x": {
-          "text": "Ipswich Witches venue gets track overhaul ahead of new season\nhttps://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/",
-          "link": "https://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/"
-        },
-        "bluesky": {
-          "text": "Ipswich Witches venue gets track overhaul ahead of new season\nhttps://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/",
-          "link": "https://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/"
-        },
-        "threads": {
-          "text": "Ipswich Witches venue gets track overhaul ahead of new season\n\nFoxhall Stadium near Ipswich is undergoing off-season work, including resurfacing, wider…\nhttps://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/",
-          "link": "https://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/"
-        },
-        "instagram": {
-          "text": "Ipswich Witches venue gets track overhaul ahead of new season\n\nFoxhall Stadium near Ipswich is undergoing off-season work, including resurfacing, wider bends and drainage improvements, ahead of the next speedway season.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a3329b9ba086373acb3a2ae4/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/2d03dabb8376863ace67.png",
-          "alt": "Ipswich Witches venue gets track overhaul ahead of new season — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-03T16:46:49Z",
-      "content_hash": "d0f946aa1e3a306920f2681eae3726b862e3220705f075326665b624e7541796"
-    },
-    {
       "key": "daily:2026-12-04",
       "kind": "daily",
       "title": "Daily Briefing · 04 December 2026",
-      "summary": "Norfolk and Suffolk: 6 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events",
+      "summary": "Norfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-04/",
       "article_ids": [
         "a50612b9cb2641035f848a15",
         "af6f037c55f889b82856fc27",
         "aa036d7ce78633daca56cfd3",
         "aeaf0d8b817b538b9f6a7e0a",
-        "a98d9460fe91ad09fb55de9d",
-        "a3329b9ba086373acb3a2ae4"
+        "a98d9460fe91ad09fb55de9d"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/bb34a10089993c9b7bd9.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/c8dcf64c3adaa714b459.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-04/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "x": {
@@ -259,19 +220,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "threads": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Bosch confirms Stowmarket research site…\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site…\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
         },
         "instagram": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/bb34a10089993c9b7bd9.png",
+          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/c8dcf64c3adaa714b459.png",
           "alt": "Daily Briefing · 04 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-04T01:16:42Z",
-      "content_hash": "84c70611206f592b15e022893a7ffa4ac7d9f91f7ec3fe63a8118ce3d46bb0e9"
+      "content_hash": "4b672562a412b56d47d6b353ad3fdccbba1ccd49fd0d8908bb57b51440aafce8"
     },
     {
       "key": "weekly:week-2026-11-30",
