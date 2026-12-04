@@ -46,14 +46,14 @@
     "https://www.bbc.co.uk/news/articles/ckreg33eppljo": {
       "decision": "hold",
       "reason": "Clinical and vaccination advice, illness claims and healthcare triage guidance require separate editorial review; do not publish medical advice through this automatic path.",
-      "checked_at": "2026-12-03T21:36:07Z",
-      "retry_after": "2026-12-04T21:36:07Z"
+      "checked_at": "2026-12-04T22:23:39Z",
+      "retry_after": "2026-12-05T22:23:39Z"
     },
     "https://www.bbc.co.uk/news/articles/c539g09p2887o": {
       "decision": "hold",
       "reason": "The conservation work is at Blickling Hall, outside the supported town list; the original article does not identify a supported town affected by the work.",
-      "checked_at": "2026-12-03T21:36:07Z",
-      "retry_after": "2026-12-04T21:36:07Z"
+      "checked_at": "2026-12-04T22:23:39Z",
+      "retry_after": "2026-12-05T22:23:39Z"
     },
     "https://www.bbc.co.uk/news/articles/cm20v8j5n56vo": {
       "decision": "hold",
