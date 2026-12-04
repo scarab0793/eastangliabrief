@@ -354,6 +354,12 @@
       "reason": "Original-source inspect rejected the video because the original publication date was missing or ambiguous. Complete source evidence could not be verified; do not publish from a video title alone.",
       "checked_at": "2026-12-04T12:52:46Z",
       "retry_after": "2026-12-05T12:52:46Z"
+    },
+    "https://www.bbc.co.uk/news/articles/crd61we7x3yvo": {
+      "decision": "hold",
+      "reason": "Road route options are not yet disclosed or approved. Prospective cost and funding estimates and contested political claims require separate editorial verification; do not present a final route, funding commitment or construction decision as established.",
+      "checked_at": "2026-12-04T14:02:30Z",
+      "retry_after": "2026-12-05T14:02:30Z"
     }
   }
 }
