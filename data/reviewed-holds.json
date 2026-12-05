@@ -414,6 +414,18 @@
       "reason": "Original-source inspect rejected the video page because the original publication date was missing or ambiguous. Complete source evidence is unavailable; do not publish from a video headline alone.",
       "checked_at": "2026-12-04T21:29:42Z",
       "retry_after": "2026-12-05T21:29:42Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmzxv1vy4d2po": {
+      "decision": "hold",
+      "reason": "Sensitive medical inquest findings, clinical diagnosis and treatment claims require separate editorial review. Principal locations are Gorleston-on-Sea and Rollesby; nearby Great Yarmouth must not substitute for the actual locations.",
+      "checked_at": "2026-12-05T06:43:44Z",
+      "retry_after": "2026-12-06T06:43:44Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo": {
+      "decision": "hold",
+      "reason": "Related to the proposed Norwich City investment already on active hold. The transaction remains unfinished; wealth estimates and prospective financial benefits require separate verification before automatic publication.",
+      "checked_at": "2026-12-05T06:43:44Z",
+      "retry_after": "2026-12-06T06:43:44Z"
     }
   }
 }
