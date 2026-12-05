@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T17:45:51Z",
+  "generated_at": "2026-12-05T00:43:41Z",
   "posts": [
     {
       "key": "article:a50612b9cb2641035f848a15",
@@ -193,11 +193,11 @@
       "content_hash": "4d42ee32cd68c9e668edd6d80542f80a8811a77af7506c37576a50a8a483119d"
     },
     {
-      "key": "daily:2026-12-04",
+      "key": "daily:2026-12-05",
       "kind": "daily",
-      "title": "Daily Briefing · 04 December 2026",
+      "title": "Daily Briefing · 05 December 2026",
       "summary": "Norfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-04/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-05/",
       "article_ids": [
         "a50612b9cb2641035f848a15",
         "af6f037c55f889b82856fc27",
@@ -205,34 +205,34 @@
         "aeaf0d8b817b538b9f6a7e0a",
         "a98d9460fe91ad09fb55de9d"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/c8dcf64c3adaa714b459.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/4f5a0e77b4c7db9e576d.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-04/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "x": {
-          "text": "Daily Briefing · 04 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
+          "text": "Daily Briefing · 05 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 04 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
+          "text": "Daily Briefing · 05 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "threads": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site…\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-04/"
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site…\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "instagram": {
-          "text": "Daily Briefing · 04 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-04/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/c8dcf64c3adaa714b459.png",
-          "alt": "Daily Briefing · 04 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December · Carrow redevelopment designs on show at two Norwich events\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/4f5a0e77b4c7db9e576d.png",
+          "alt": "Daily Briefing · 05 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-04T01:16:42Z",
-      "content_hash": "4b672562a412b56d47d6b353ad3fdccbba1ccd49fd0d8908bb57b51440aafce8"
+      "published_at": "2026-12-05T00:43:41Z",
+      "content_hash": "98d08d1fe9b0573ee4b5421984f43cbb320420b5685e33432242e49cf81bb78c"
     },
     {
       "key": "weekly:week-2026-11-30",
