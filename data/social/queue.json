@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T08:58:41Z",
+  "generated_at": "2026-12-05T11:52:36Z",
   "posts": [
     {
       "key": "article:a65714db1ba983cfb79258a7",
@@ -117,59 +117,20 @@
       "content_hash": "8e4a3f7439ea061ba0e0094d6033c721bf2e41cb3355448d6fa5f5e08ba5cefb"
     },
     {
-      "key": "article:aa036d7ce78633daca56cfd3",
-      "kind": "article",
-      "title": "Carrow redevelopment designs on show at two Norwich events",
-      "summary": "Revised designs for the former Colman's site are being shown at public sessions in Norwich on 4 and 5 December.",
-      "url": "https://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/",
-      "article_ids": [
-        "aa036d7ce78633daca56cfd3"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/364b8222a01994dda77d.png",
-      "variants": {
-        "facebook": {
-          "text": "Carrow redevelopment designs on show at two Norwich events\n\nRevised designs for the former Colman's site are being shown at public sessions in Norwich on 4 and 5 December.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/",
-          "link": "https://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/"
-        },
-        "x": {
-          "text": "Carrow redevelopment designs on show at two Norwich events\nhttps://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/",
-          "link": "https://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/"
-        },
-        "bluesky": {
-          "text": "Carrow redevelopment designs on show at two Norwich events\nhttps://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/",
-          "link": "https://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/"
-        },
-        "threads": {
-          "text": "Carrow redevelopment designs on show at two Norwich events\n\nRevised designs for the former Colman's site are being shown at public sessions in…\nhttps://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/",
-          "link": "https://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/"
-        },
-        "instagram": {
-          "text": "Carrow redevelopment designs on show at two Norwich events\n\nRevised designs for the former Colman's site are being shown at public sessions in Norwich on 4 and 5 December.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/aa036d7ce78633daca56cfd3/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/364b8222a01994dda77d.png",
-          "alt": "Carrow redevelopment designs on show at two Norwich events — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-04T11:46:50Z",
-      "content_hash": "f9e3154af45a1455097e687f555dcfd59a5a86b47f31e27bd115bd5183382c0e"
-    },
-    {
       "key": "daily:2026-12-05",
       "kind": "daily",
       "title": "Daily Briefing · 05 December 2026",
-      "summary": "Norfolk and Suffolk: 4 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December",
+      "summary": "Norfolk and Suffolk: 3 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-05/",
       "article_ids": [
         "a65714db1ba983cfb79258a7",
         "a50612b9cb2641035f848a15",
-        "af6f037c55f889b82856fc27",
-        "aa036d7ce78633daca56cfd3"
+        "af6f037c55f889b82856fc27"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/123536d9da1086f33a7f.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/c782f435351954fe05e9.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-05/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "x": {
@@ -181,19 +142,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "threads": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich teacher records Christmas song…\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Ipswich teacher records Christmas song…\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "instagram": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/123536d9da1086f33a7f.png",
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/c782f435351954fe05e9.png",
           "alt": "Daily Briefing · 05 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-05T00:43:41Z",
-      "content_hash": "12fe6a0585d791f20497b7ec95fc71d69e4e399541b926bfedd963ece2f9135a"
+      "content_hash": "14083f5e107690edf5bc90f6d7e3c3de1e5f075e571201345e4694642c7c103b"
     },
     {
       "key": "weekly:week-2026-11-30",
