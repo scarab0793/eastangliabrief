@@ -456,6 +456,12 @@
       "reason": "The proposed data centre is at Keswick, outside the supported town list; nearby Norwich does not establish the site location. Conflicting water-use claims, supply-capacity assertions and the unresolved planning objection require separate editorial verification.",
       "checked_at": "2026-12-05T13:37:34Z",
       "retry_after": "2026-12-06T13:37:34Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq772zdk3k6xo": {
+      "decision": "hold",
+      "reason": "County-wide political analysis includes an ongoing employment investigation, disputed recruitment claims and personal allegations requiring separate editorial verification. Norwich and Great Yarmouth references do not establish a directly affected town for this article.",
+      "checked_at": "2026-12-05T20:44:43Z",
+      "retry_after": "2026-12-06T20:44:43Z"
     }
   }
 }
