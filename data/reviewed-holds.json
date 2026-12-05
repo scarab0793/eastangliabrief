@@ -426,6 +426,12 @@
       "reason": "Related to the proposed Norwich City investment already on active hold. The transaction remains unfinished; wealth estimates and prospective financial benefits require separate verification before automatic publication.",
       "checked_at": "2026-12-05T06:43:44Z",
       "retry_after": "2026-12-06T06:43:44Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq772k00z2ggo": {
+      "decision": "hold",
+      "reason": "Related to the broadcaster death report already on active hold. Bereavement, biographical and medical-memory claims require separate editorial verification; a historical Norwich studio connection does not establish an affected supported Suffolk town.",
+      "checked_at": "2026-12-05T08:12:27Z",
+      "retry_after": "2026-12-06T08:12:27Z"
     }
   }
 }
