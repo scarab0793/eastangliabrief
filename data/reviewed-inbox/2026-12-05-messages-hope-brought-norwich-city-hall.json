@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "norwich-council",
+      "url": "https://www.norwich.gov.uk/news/2026/messages-hope-brought-norwich-city-hall",
+      "source_date": "2026-12-05",
+      "checked_at": "2026-12-05T20:45:23Z",
+      "evidence_sha256": "d0b4ddbea565470919a8cabd76ffa73cb45f153b67d27ad2b6de2ffa70772b58",
+      "town": "norwich",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Norwich City Hall to exhibit residents’ orange-heart messages",
+      "summary": "A selection of messages collected by Norwich City of Sanctuary will be shown at City Hall from Monday 7 December.",
+      "body": "The exhibition will be in the customer contact centre, featuring contributions from the Hope Happens Here campaign. The collection previously appeared at The Forum.\n\nOrganisers gathered more than 1,000 orange hearts during Refugee Week in June. Schools, charities, faith groups and other local organisations were among those invited to contribute. The messages describe experiences of welcome, neighbourly help and volunteering in Norwich.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
