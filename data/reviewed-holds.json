@@ -363,9 +363,9 @@
     },
     "https://www.bbc.co.uk/news/articles/cmwy8101lz6go": {
       "decision": "hold",
-      "reason": "County-wide committee membership report does not explicitly identify an affected supported town. Do not infer a town from the council's administrative base.",
-      "checked_at": "2026-12-04T15:13:45Z",
-      "retry_after": "2026-12-05T15:13:45Z"
+      "reason": "County-wide committee membership report identifies no explicitly affected supported town. Do not infer a town from the council's administrative base.",
+      "checked_at": "2026-12-05T18:55:14Z",
+      "retry_after": "2026-12-06T18:55:14Z"
     },
     "https://www.bbc.co.uk/news/articles/crq5vypvynp8o": {
       "decision": "hold",
@@ -375,9 +375,9 @@
     },
     "https://www.west-norfolk.gov.uk/news/article/2132/kings_lynn_masterplan_agreed_by_borough_council_to_guide_towns_regeneration_over_next_20_years": {
       "decision": "hold",
-      "reason": "Original-source inspect rejected a canonical identity mismatch. The article identity and original publication date could not be verified; do not publish from a feed headline.",
-      "checked_at": "2026-12-04T16:42:45Z",
-      "retry_after": "2026-12-05T16:42:45Z"
+      "reason": "Original-source inspect again rejected a canonical identity mismatch. Article identity and original publication date could not be verified; do not publish from a feed headline.",
+      "checked_at": "2026-12-05T18:55:14Z",
+      "retry_after": "2026-12-06T18:55:14Z"
     },
     "https://www.bbc.co.uk/news/articles/c6m2lx7l3xlxo": {
       "decision": "hold",
@@ -387,9 +387,9 @@
     },
     "https://www.bbc.co.uk/news/articles/cvde1x96p3l8o": {
       "decision": "hold",
-      "reason": "District-wide enforcement warning identifies no explicitly affected supported town. Penalty and enforcement claims need separate original-order verification before automatic publication.",
-      "checked_at": "2026-12-04T17:48:21Z",
-      "retry_after": "2026-12-05T17:48:21Z"
+      "reason": "District-wide play-area enforcement report identifies no explicitly affected supported town. Penalty and legal-enforcement claims require separate original-order verification before automatic publication.",
+      "checked_at": "2026-12-05T18:55:14Z",
+      "retry_after": "2026-12-06T18:55:14Z"
     },
     "https://www.bbc.co.uk/news/articles/c9p837glmrgno": {
       "decision": "hold",
