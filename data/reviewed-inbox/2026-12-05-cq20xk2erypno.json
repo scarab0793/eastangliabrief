@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cq20xk2erypno",
+      "source_date": "2026-12-05T06:28:59.323Z",
+      "checked_at": "2026-12-05T08:56:30Z",
+      "evidence_sha256": "9cf18893bcfabc1c9fbef29769a879eaa2c2187fd50c6649d08cd1b489b45094",
+      "town": "ipswich",
+      "categories": [
+        "education",
+        "community"
+      ],
+      "title": "Ipswich teacher records Christmas song with thousands of pupils",
+      "summary": "Chris Warren, who teaches at two Ipswich schools, has brought together 9,137 young singers for this year's festive recording.",
+      "body": "Warren visited 38 primary schools in Suffolk and Cambridgeshire between September and November. The song is called What Christmas Means To Me, and recordings of the children were also combined into a video.\n\nHe began the annual project in 2012 with a group of 30 pupils. Over the past five years, his Christmas recordings have supported Save the Children, raising about £15,000 for the charity, according to Warren.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
