@@ -196,6 +196,13 @@
       "published_at": "2026-12-04T15:14:35Z",
       "state": "published",
       "evidence_sha256": "73fefccc51e74c55026b008bc36abbcdee612b67c1ae9649e5bcff91b73b9c58"
+    },
+    "https://www.bbc.co.uk/news/articles/cq20xk2erypno": {
+      "id": "a65714db1ba983cfb79258a7",
+      "town": "ipswich",
+      "published_at": "2026-12-05T08:58:10Z",
+      "state": "published",
+      "evidence_sha256": "9cf18893bcfabc1c9fbef29769a879eaa2c2187fd50c6649d08cd1b489b45094"
     }
   }
 }
