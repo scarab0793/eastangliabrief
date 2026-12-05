@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796503599000,
+    "label": "2026-12-05",
+    "verified": true
+  },
+  "item": {
+    "id": "ad144ba86cb49eb545262d7d",
+    "when": "5 Dec",
+    "published_at": "2026-12-05T20:46:39Z",
+    "site_published_at": "2026-12-05T20:46:39Z",
+    "collected_at": "2026-12-05T20:46:39Z",
+    "source_published_on": "2026-12-05",
+    "title": "Norwich City Hall to exhibit residents’ orange-heart messages",
+    "summary": "A selection of messages collected by Norwich City of Sanctuary will be shown at City Hall from Monday 7 December.",
+    "body": "The exhibition will be in the customer contact centre, featuring contributions from the Hope Happens Here campaign. The collection previously appeared at The Forum.\n\nOrganisers gathered more than 1,000 orange hearts during Refugee Week in June. Schools, charities, faith groups and other local organisations were among those invited to contribute. The messages describe experiences of welcome, neighbourly help and volunteering in Norwich.",
+    "url": "https://www.norwich.gov.uk/news/2026/messages-hope-brought-norwich-city-hall",
+    "source": "Norwich City Council",
+    "official": true,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "events"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "Norwich City Council — original report",
+        "url": "https://www.norwich.gov.uk/news/2026/messages-hope-brought-norwich-city-hall"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-05T20:46:39Z",
+      "evidence_sha256": "d0b4ddbea565470919a8cabd76ffa73cb45f153b67d27ad2b6de2ffa70772b58",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "norwich-council",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-05T20:46:39Z"
+    }
+  }
+}

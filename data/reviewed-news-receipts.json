@@ -203,6 +203,13 @@
       "published_at": "2026-12-05T08:58:10Z",
       "state": "published",
       "evidence_sha256": "9cf18893bcfabc1c9fbef29769a879eaa2c2187fd50c6649d08cd1b489b45094"
+    },
+    "https://www.norwich.gov.uk/news/2026/messages-hope-brought-norwich-city-hall": {
+      "id": "ad144ba86cb49eb545262d7d",
+      "town": "norwich",
+      "published_at": "2026-12-05T20:46:39Z",
+      "state": "published",
+      "evidence_sha256": "d0b4ddbea565470919a8cabd76ffa73cb45f153b67d27ad2b6de2ffa70772b58"
     }
   }
 }

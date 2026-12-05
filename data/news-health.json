@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T20:44:49Z",
+  "checked_at": "2026-12-05T20:47:04Z",
   "status": "ok",
   "providers": {
     "bbc-norfolk": {
@@ -43,7 +43,7 @@
       "mode": "independent_facts",
       "discovered": 12,
       "recent_candidates": 6,
-      "review_count": 1,
+      "review_count": 0,
       "new_count": 0,
       "excluded_count": 0
     }
@@ -51,7 +51,7 @@
   "published": [],
   "ai_calls": 0,
   "new_count": 0,
-  "review_count": 76,
+  "review_count": 75,
   "high_priority_reviews": 15,
   "coverage_status": "review_needed"
 }

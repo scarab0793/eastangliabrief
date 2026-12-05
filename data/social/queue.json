@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:47:39Z",
+  "generated_at": "2026-12-05T20:47:16Z",
   "posts": [
+    {
+      "key": "article:ad144ba86cb49eb545262d7d",
+      "kind": "article",
+      "title": "Norwich City Hall to exhibit residents’ orange-heart messages",
+      "summary": "A selection of messages collected by Norwich City of Sanctuary will be shown at City Hall from Monday 7 December.",
+      "url": "https://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/",
+      "article_ids": [
+        "ad144ba86cb49eb545262d7d"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/8e94aab4b2374773daca.png",
+      "variants": {
+        "facebook": {
+          "text": "Norwich City Hall to exhibit residents’ orange-heart messages\n\nA selection of messages collected by Norwich City of Sanctuary will be shown at City Hall from Monday 7 December.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/",
+          "link": "https://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/"
+        },
+        "x": {
+          "text": "Norwich City Hall to exhibit residents’ orange-heart messages\nhttps://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/",
+          "link": "https://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/"
+        },
+        "bluesky": {
+          "text": "Norwich City Hall to exhibit residents’ orange-heart messages\nhttps://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/",
+          "link": "https://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/"
+        },
+        "threads": {
+          "text": "Norwich City Hall to exhibit residents’ orange-heart messages\n\nA selection of messages collected by Norwich City of Sanctuary will be shown at City…\nhttps://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/",
+          "link": "https://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/"
+        },
+        "instagram": {
+          "text": "Norwich City Hall to exhibit residents’ orange-heart messages\n\nA selection of messages collected by Norwich City of Sanctuary will be shown at City Hall from Monday 7 December.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ad144ba86cb49eb545262d7d/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/8e94aab4b2374773daca.png",
+          "alt": "Norwich City Hall to exhibit residents’ orange-heart messages — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-05T20:46:39Z",
+      "content_hash": "0e747bca019a76379cfb713b7564cd246a3a48f79d0098467276371d62f38533"
+    },
     {
       "key": "article:a65714db1ba983cfb79258a7",
       "kind": "article",
@@ -44,15 +82,16 @@
       "key": "daily:2026-12-05",
       "kind": "daily",
       "title": "Daily Briefing · 05 December 2026",
-      "summary": "Norfolk and Suffolk: 1 new verified briefing. Ipswich teacher records Christmas song with thousands of pupils",
+      "summary": "Norfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-05/",
       "article_ids": [
+        "ad144ba86cb49eb545262d7d",
         "a65714db1ba983cfb79258a7"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/43ff439fe2340c76fe44.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/4bfcab0f83b7cb166730.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Ipswich teacher records Christmas song with thousands of pupils\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-05/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "x": {
@@ -64,27 +103,28 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "threads": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Ipswich teacher records Christmas song…\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’…\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
         },
         "instagram": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Ipswich teacher records Christmas song with thousands of pupils\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/43ff439fe2340c76fe44.png",
+          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/4bfcab0f83b7cb166730.png",
           "alt": "Daily Briefing · 05 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-05T00:43:41Z",
-      "content_hash": "94e1ca15a8d0cbff2433ffbe2844cbc0016fb3f56b86d0fbed34ec09a737ba13"
+      "content_hash": "4d985619a72f9c5196539cb5e346c60d853ca2f3727fb16f41db98fff9749421"
     },
     {
       "key": "weekly:week-2026-11-30",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 30 November 2026",
-      "summary": "Norfolk and Suffolk: 31 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December",
+      "summary": "Norfolk and Suffolk: 32 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
       "article_ids": [
+        "ad144ba86cb49eb545262d7d",
         "a65714db1ba983cfb79258a7",
         "a50612b9cb2641035f848a15",
         "af6f037c55f889b82856fc27",
@@ -117,10 +157,10 @@
         "ac956ffceae85ff29857093d",
         "af2b17d106e71169152e0b0e"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/9e4c659c1350e30b1613.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/3faac8dea26c6fac5f93.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 31 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 32 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "x": {
@@ -132,19 +172,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 31 new verified briefings. Ipswich teacher records Christmas song…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 32 new verified briefings. Norwich City Hall to exhibit residents’…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 31 new verified briefings. Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close · Ipswich lantern procession planned for 19 December\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/9e4c659c1350e30b1613.png",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 32 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils · Bosch confirms Stowmarket research site will close\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/3faac8dea26c6fac5f93.png",
           "alt": "Weekly Briefing · Week of 30 November 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-11-30T20:57:19Z",
-      "content_hash": "32c606f7acde8645eefcadab3aba029629665a4eafa46d07f8d0df012fb4f07b"
+      "content_hash": "19b8dae6a28223dc58d275210b2703fe6f3b6c898bf4c08da54a685f33359ba1"
     }
   ]
 }
