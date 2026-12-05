@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-05T13:36:27Z",
+  "checked_at": "2026-12-05T15:47:24Z",
   "status": "ok",
   "providers": {
     "bbc-norfolk": {
       "status": "ok",
       "mode": "discovery",
-      "discovered": 28,
+      "discovered": 29,
       "recent_candidates": 21,
       "review_count": 19,
       "new_count": 0,
