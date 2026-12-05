@@ -58,8 +58,8 @@
     "https://www.bbc.co.uk/news/articles/cm20v8j5n56vo": {
       "decision": "hold",
       "reason": "The report is framed around a public figure death claim that has not been independently corroborated in this review. Hold this sensitive claim for separate editorial verification.",
-      "checked_at": "2026-12-03T21:36:07Z",
-      "retry_after": "2026-12-04T21:36:07Z"
+      "checked_at": "2026-12-05T00:43:26Z",
+      "retry_after": "2026-12-06T00:43:26Z"
     },
     "https://www.norwich.gov.uk/news/2026/rose-lane-car-park-partial-closure": {
       "decision": "skip",
