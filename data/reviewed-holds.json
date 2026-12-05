@@ -432,6 +432,18 @@
       "reason": "Related to the broadcaster death report already on active hold. Bereavement, biographical and medical-memory claims require separate editorial verification; a historical Norwich studio connection does not establish an affected supported Suffolk town.",
       "checked_at": "2026-12-05T08:12:27Z",
       "retry_after": "2026-12-06T08:12:27Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro": {
+      "decision": "hold",
+      "reason": "The feature mainly concerns a Hereford-based creator's European stadium trip. Family origins in Bury St Edmunds and a pre-trip Ipswich trial in May do not establish a current affected supported town for this automatic local-news submission.",
+      "checked_at": "2026-12-05T08:56:30Z",
+      "retry_after": "2026-12-06T08:56:30Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmx20wjg8dzdo": {
+      "decision": "hold",
+      "reason": "Related to the medical inquest already on active hold. Sensitive clinical findings, bereavement testimony and disputed care claims require separate editorial review; Newmarket is only a former home, not the incident location.",
+      "checked_at": "2026-12-05T08:56:30Z",
+      "retry_after": "2026-12-06T08:56:30Z"
     }
   }
 }
