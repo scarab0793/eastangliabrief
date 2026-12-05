@@ -462,6 +462,12 @@
       "reason": "County-wide political analysis includes an ongoing employment investigation, disputed recruitment claims and personal allegations requiring separate editorial verification. Norwich and Great Yarmouth references do not establish a directly affected town for this article.",
       "checked_at": "2026-12-05T20:44:43Z",
       "retry_after": "2026-12-06T20:44:43Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6x29p595n1eo": {
+      "decision": "hold",
+      "reason": "Sensitive medical inquest testimony, disputed clinical decisions and bereavement require separate editorial review. Main incident locations are outside the supported town list; a former home in Newmarket does not establish the incident location.",
+      "checked_at": "2026-12-05T22:47:53Z",
+      "retry_after": "2026-12-06T22:47:53Z"
     }
   }
 }
