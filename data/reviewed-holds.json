@@ -444,6 +444,18 @@
       "reason": "Related to the medical inquest already on active hold. Sensitive clinical findings, bereavement testimony and disputed care claims require separate editorial review; Newmarket is only a former home, not the incident location.",
       "checked_at": "2026-12-05T08:56:30Z",
       "retry_after": "2026-12-06T08:56:30Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm2d915j7p99o": {
+      "decision": "hold",
+      "reason": "The substation site is Great Moulton and the wider scheme concerns villages outside the supported town list. Norwich is only a nearby reference; a replacement substation location is not selected and disputed planning claims require separate editorial review.",
+      "checked_at": "2026-12-05T13:37:34Z",
+      "retry_after": "2026-12-06T13:37:34Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c8g46g1xx1g6o": {
+      "decision": "hold",
+      "reason": "The proposed data centre is at Keswick, outside the supported town list; nearby Norwich does not establish the site location. Conflicting water-use claims, supply-capacity assertions and the unresolved planning objection require separate editorial verification.",
+      "checked_at": "2026-12-05T13:37:34Z",
+      "retry_after": "2026-12-06T13:37:34Z"
     }
   }
 }
