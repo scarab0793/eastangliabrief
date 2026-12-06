@@ -1,5 +1,5 @@
 {
   "schema_version": 1,
-  "requested_at": "2026-12-06T13:32:37Z",
+  "requested_at": "2026-12-06T15:30:19Z",
   "reason": "Source-check cycle overdue by more than 60 minutes; no active Newsroom refresh and no recovery requested in the preceding hour."
 }
