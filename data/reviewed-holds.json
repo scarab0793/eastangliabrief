@@ -486,6 +486,18 @@
       "reason": "The reviewed-publication validator flagged sensitive claims in the proposed auction summary. Hold for separate editorial review; do not bypass the sensitive-content gate.",
       "checked_at": "2026-12-06T07:21:39Z",
       "retry_after": "2026-12-07T07:21:39Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cme87e829y5eo": {
+      "decision": "hold",
+      "reason": "Regional data-centre debate contains contested planning, security, environmental and infrastructure claims requiring separate editorial verification. The proposed sites are described near supported towns, not explicitly within them; do not infer a Suffolk town from regional coverage.",
+      "checked_at": "2026-12-06T08:43:40Z",
+      "retry_after": "2026-12-07T08:43:40Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c699ekdl51yno": {
+      "decision": "hold",
+      "reason": "Regional political analysis contains unproven misconduct allegations, disputed financial and service-cut claims, and sensitive personal matters. Requires separate editorial review; county-level reporting cannot be assigned to a town from incidental references.",
+      "checked_at": "2026-12-06T08:43:40Z",
+      "retry_after": "2026-12-07T08:43:40Z"
     }
   }
 }
