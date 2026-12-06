@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T20:47:16Z",
+  "generated_at": "2026-12-06T00:17:05Z",
   "posts": [
     {
       "key": "article:ad144ba86cb49eb545262d7d",
@@ -79,43 +79,43 @@
       "content_hash": "04b4f94b0d32e07b03dedc23409955288496bc67a4f971cba8fc703ce7328b55"
     },
     {
-      "key": "daily:2026-12-05",
+      "key": "daily:2026-12-06",
       "kind": "daily",
-      "title": "Daily Briefing · 05 December 2026",
+      "title": "Daily Briefing · 06 December 2026",
       "summary": "Norfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-05/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-06/",
       "article_ids": [
         "ad144ba86cb49eb545262d7d",
         "a65714db1ba983cfb79258a7"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/4bfcab0f83b7cb166730.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/cc22fa1dfdea5ce1237a.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-05/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
+          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-06/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-06/"
         },
         "x": {
-          "text": "Daily Briefing · 05 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
+          "text": "Daily Briefing · 06 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-06/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-06/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 05 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
+          "text": "Daily Briefing · 06 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-06/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-06/"
         },
         "threads": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’…\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-05/"
+          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’…\nhttps://eastangliabrief.co.uk/briefings/2026-12-06/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-06/"
         },
         "instagram": {
-          "text": "Daily Briefing · 05 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-05/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/4bfcab0f83b7cb166730.png",
-          "alt": "Daily Briefing · 05 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-06/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/cc22fa1dfdea5ce1237a.png",
+          "alt": "Daily Briefing · 06 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-05T00:43:41Z",
-      "content_hash": "4d985619a72f9c5196539cb5e346c60d853ca2f3727fb16f41db98fff9749421"
+      "published_at": "2026-12-06T00:17:05Z",
+      "content_hash": "fee8671e553650c7360661edc1bae4045965b7d0b43f3db7d83fbb7e08f6b473"
     },
     {
       "key": "weekly:week-2026-11-30",
