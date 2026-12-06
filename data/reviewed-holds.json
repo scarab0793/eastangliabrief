@@ -468,6 +468,12 @@
       "reason": "Sensitive medical inquest testimony, disputed clinical decisions and bereavement require separate editorial review. Main incident locations are outside the supported town list; a former home in Newmarket does not establish the incident location.",
       "checked_at": "2026-12-05T22:47:53Z",
       "retry_after": "2026-12-06T22:47:53Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cj5y1249n5rko": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected the video page because its publication date was missing or ambiguous. Complete source evidence could not be verified; do not publish from a video headline alone.",
+      "checked_at": "2026-12-06T01:06:03Z",
+      "retry_after": "2026-12-07T01:06:03Z"
     }
   }
 }
