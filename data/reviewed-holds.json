@@ -474,6 +474,18 @@
       "reason": "Original-source inspect rejected the video page because its publication date was missing or ambiguous. Complete source evidence could not be verified; do not publish from a video headline alone.",
       "checked_at": "2026-12-06T01:06:03Z",
       "retry_after": "2026-12-07T01:06:03Z"
+    },
+    "https://www.bbc.co.uk/news/articles/crx208g5dg3wo": {
+      "decision": "hold",
+      "reason": "Region-wide gas-network programme identifies no explicitly affected supported town. The original interview location is Huntingdon, outside the supported town list; do not assign regional deployment to a town without evidence.",
+      "checked_at": "2026-12-06T07:21:39Z",
+      "retry_after": "2026-12-07T07:21:39Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw0k61pkpdgko": {
+      "decision": "hold",
+      "reason": "The reviewed-publication validator flagged sensitive claims in the proposed auction summary. Hold for separate editorial review; do not bypass the sensitive-content gate.",
+      "checked_at": "2026-12-06T07:21:39Z",
+      "retry_after": "2026-12-07T07:21:39Z"
     }
   }
 }
