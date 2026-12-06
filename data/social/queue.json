@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:23:24Z",
+  "generated_at": "2026-12-06T08:44:44Z",
   "posts": [
+    {
+      "key": "article:a9ee4d4c4870a4a503471a59",
+      "kind": "article",
+      "title": "Norwich researchers plan search for swallowtail butterfly habitats",
+      "summary": "Researchers at the University of East Anglia in Norwich are working with conservation organisations to identify suitable habitats for swallowtail butterflies and milk parsley.",
+      "url": "https://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/",
+      "article_ids": [
+        "a9ee4d4c4870a4a503471a59"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/e28b02e329869575d9de.png",
+      "variants": {
+        "facebook": {
+          "text": "Norwich researchers plan search for swallowtail butterfly habitats\n\nResearchers at the University of East Anglia in Norwich are working with conservation organisations to identify suitable habitats for swallowtail butterflies and milk parsley.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/",
+          "link": "https://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/"
+        },
+        "x": {
+          "text": "Norwich researchers plan search for swallowtail butterfly habitats\nhttps://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/",
+          "link": "https://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/"
+        },
+        "bluesky": {
+          "text": "Norwich researchers plan search for swallowtail butterfly habitats\nhttps://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/",
+          "link": "https://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/"
+        },
+        "threads": {
+          "text": "Norwich researchers plan search for swallowtail butterfly habitats\n\nResearchers at the University of East Anglia in Norwich are working with conservation…\nhttps://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/",
+          "link": "https://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/"
+        },
+        "instagram": {
+          "text": "Norwich researchers plan search for swallowtail butterfly habitats\n\nResearchers at the University of East Anglia in Norwich are working with conservation organisations to identify suitable habitats for swallowtail butterflies and milk parsley.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a9ee4d4c4870a4a503471a59/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/e28b02e329869575d9de.png",
+          "alt": "Norwich researchers plan search for swallowtail butterfly habitats — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-06T08:44:21Z",
+      "content_hash": "958c90e16812d239a64c5920d8b5947d73bde383d6cd980099e2cf046221f5b0"
+    },
     {
       "key": "article:a79f60368816102b36f70826",
       "kind": "article",
@@ -120,17 +158,18 @@
       "key": "daily:2026-12-06",
       "kind": "daily",
       "title": "Daily Briefing · 06 December 2026",
-      "summary": "Norfolk and Suffolk: 3 new verified briefings. Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils",
+      "summary": "Norfolk and Suffolk: 4 new verified briefings. Norwich researchers plan search for swallowtail butterfly habitats · Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-06/",
       "article_ids": [
+        "a9ee4d4c4870a4a503471a59",
         "a79f60368816102b36f70826",
         "ad144ba86cb49eb545262d7d",
         "a65714db1ba983cfb79258a7"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/120348f476cc2162e673.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/dd2bdbb592e018abf452.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-06/",
+          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Norwich researchers plan search for swallowtail butterfly habitats · Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-06/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-06/"
         },
         "x": {
@@ -142,27 +181,28 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-06/"
         },
         "threads": {
-          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Minister joins backstage team for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-06/",
+          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Norwich researchers plan search for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-06/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-06/"
         },
         "instagram": {
-          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-06/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/120348f476cc2162e673.png",
+          "text": "Daily Briefing · 06 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Norwich researchers plan search for swallowtail butterfly habitats · Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-06/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/dd2bdbb592e018abf452.png",
           "alt": "Daily Briefing · 06 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-06T00:17:05Z",
-      "content_hash": "b8cdc7d3e9cd6a2f802ee0e2bb3e688df6f40d725d303c0112f34fba16b841b0"
+      "content_hash": "4fab44d3e4e4894b5f18b39b0126a65a428726f34a9ef85d8e5924221ac4a969"
     },
     {
       "key": "weekly:week-2026-11-30",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 30 November 2026",
-      "summary": "Norfolk and Suffolk: 33 new verified briefings. Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils",
+      "summary": "Norfolk and Suffolk: 34 new verified briefings. Norwich researchers plan search for swallowtail butterfly habitats · Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
       "article_ids": [
+        "a9ee4d4c4870a4a503471a59",
         "a79f60368816102b36f70826",
         "ad144ba86cb49eb545262d7d",
         "a65714db1ba983cfb79258a7",
@@ -197,10 +237,10 @@
         "ac956ffceae85ff29857093d",
         "af2b17d106e71169152e0b0e"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/2cd8b7f84b7bdc6690c9.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/9d68e6b71588947cff24.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 33 new verified briefings. Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 34 new verified briefings. Norwich researchers plan search for swallowtail butterfly habitats · Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "x": {
@@ -212,19 +252,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 33 new verified briefings. Minister joins backstage team for…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 34 new verified briefings. Norwich researchers plan search for…\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-11-30/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 33 new verified briefings. Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages · Ipswich teacher records Christmas song with thousands of pupils\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/2cd8b7f84b7bdc6690c9.png",
+          "text": "Weekly Briefing · Week of 30 November 2026\n\nNorfolk and Suffolk: 34 new verified briefings. Norwich researchers plan search for swallowtail butterfly habitats · Minister joins backstage team for Lowestoft Christmas pantomime · Norwich City Hall to exhibit residents’ orange-heart messages\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-11-30/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/9d68e6b71588947cff24.png",
           "alt": "Weekly Briefing · Week of 30 November 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-11-30T20:57:19Z",
-      "content_hash": "8e1edd2dc9b2e51f95b1ca6ad67fc0f441a9bdd266b4819853cd0d3b25a5f38b"
+      "content_hash": "120ec8717d9836594e66d32ccb61aa2cdcd297c784a7824b0f11c04cda34fd98"
     }
   ]
 }

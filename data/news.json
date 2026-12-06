@@ -75,6 +75,55 @@
       ],
       "items": [
         {
+          "id": "a9ee4d4c4870a4a503471a59",
+          "when": "6 Dec",
+          "published_at": "2026-12-06T08:44:21Z",
+          "site_published_at": "2026-12-06T08:44:21Z",
+          "collected_at": "2026-12-06T08:44:21Z",
+          "source_published_on": "2026-12-06",
+          "title": "Norwich researchers plan search for swallowtail butterfly habitats",
+          "summary": "Researchers at the University of East Anglia in Norwich are working with conservation organisations to identify suitable habitats for swallowtail butterflies and milk parsley.",
+          "body": "About 20 organisations met at the university on Friday to discuss conservation work. Participants included the National Trust, the Broads Authority and Norfolk Wildlife Trust.\n\nA three-year project will assess possible locations across England for restoring or creating habitats. Local experts will help identify places that could support both the butterflies and milk parsley, the plant eaten by their caterpillars.",
+          "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "environment",
+          "categories": [
+            "environment",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-06T08:44:21Z",
+            "evidence_sha256": "382c04b987cd659108cf32bc4cb7310abdccbe86b99e530d47c3aec30cefb40e",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-06T08:44:21Z"
+          }
+        },
+        {
           "id": "ad144ba86cb49eb545262d7d",
           "when": "5 Dec",
           "published_at": "2026-12-05T20:46:39Z",
@@ -5036,12 +5085,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-06T07:22:58Z",
+  "collector_last_publication": "2026-12-06T08:44:21Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 106,
+  "archive_total": 107,
   "archive_limit": 300,
   "archive_dates": {
+    "a9ee4d4c4870a4a503471a59": {
+      "label": "2026-12-06",
+      "sort": 1796546661000
+    },
     "a79f60368816102b36f70826": {
       "label": "2026-12-06",
       "sort": 1796541778000
