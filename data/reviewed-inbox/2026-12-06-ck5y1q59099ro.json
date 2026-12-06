@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/ck5y1q59099ro",
+      "source_date": "2026-12-06T06:43:22.174Z",
+      "checked_at": "2026-12-06T07:21:12Z",
+      "evidence_sha256": "2356fad58b3c8e9dba50511f88a97f0b2135681c4cad41f27852d5c4f6562b2b",
+      "town": "lowestoft",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Minister joins backstage team for Lowestoft Christmas pantomime",
+      "summary": "Methodist minister Paul Wood is stage-managing Snow White at the Marina Theatre during a sabbatical from his west London church.",
+      "body": "The Lowestoft production opens on 11 December and continues until 1 January. Wood is helping coordinate performers and lighting from behind the scenes.\n\nHis previous theatre work includes amateur stage management and chaplaincy in the West End. The Marina Theatre has welcomed him to the team for part of his break from ministry.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
