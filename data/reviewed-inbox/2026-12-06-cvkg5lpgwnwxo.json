@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo",
+      "source_date": "2026-12-06T06:30:24.781Z",
+      "checked_at": "2026-12-06T08:43:09Z",
+      "evidence_sha256": "382c04b987cd659108cf32bc4cb7310abdccbe86b99e530d47c3aec30cefb40e",
+      "town": "norwich",
+      "categories": [
+        "environment",
+        "community"
+      ],
+      "title": "Norwich researchers plan search for swallowtail butterfly habitats",
+      "summary": "Researchers at the University of East Anglia in Norwich are working with conservation organisations to identify suitable habitats for swallowtail butterflies and milk parsley.",
+      "body": "About 20 organisations met at the university on Friday to discuss conservation work. Participants included the National Trust, the Broads Authority and Norfolk Wildlife Trust.\n\nA three-year project will assess possible locations across England for restoring or creating habitats. Local experts will help identify places that could support both the butterflies and milk parsley, the plant eaten by their caterpillars.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
