@@ -210,6 +210,13 @@
       "published_at": "2026-12-05T20:46:39Z",
       "state": "published",
       "evidence_sha256": "d0b4ddbea565470919a8cabd76ffa73cb45f153b67d27ad2b6de2ffa70772b58"
+    },
+    "https://www.bbc.co.uk/news/articles/ck5y1q59099ro": {
+      "id": "a79f60368816102b36f70826",
+      "town": "lowestoft",
+      "published_at": "2026-12-06T07:22:58Z",
+      "state": "published",
+      "evidence_sha256": "2356fad58b3c8e9dba50511f88a97f0b2135681c4cad41f27852d5c4f6562b2b"
     }
   }
 }

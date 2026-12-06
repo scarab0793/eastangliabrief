@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796541778000,
+    "label": "2026-12-06",
+    "verified": true
+  },
+  "item": {
+    "id": "a79f60368816102b36f70826",
+    "when": "6 Dec",
+    "published_at": "2026-12-06T07:22:58Z",
+    "site_published_at": "2026-12-06T07:22:58Z",
+    "collected_at": "2026-12-06T07:22:58Z",
+    "source_published_on": "2026-12-06",
+    "title": "Minister joins backstage team for Lowestoft Christmas pantomime",
+    "summary": "Methodist minister Paul Wood is stage-managing Snow White at the Marina Theatre during a sabbatical from his west London church.",
+    "body": "The Lowestoft production opens on 11 December and continues until 1 January. Wood is helping coordinate performers and lighting from behind the scenes.\n\nHis previous theatre work includes amateur stage management and chaplaincy in the West End. The Marina Theatre has welcomed him to the team for part of his break from ministry.",
+    "url": "https://www.bbc.co.uk/news/articles/ck5y1q59099ro",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "events"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/ck5y1q59099ro"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-06T07:22:58Z",
+      "evidence_sha256": "2356fad58b3c8e9dba50511f88a97f0b2135681c4cad41f27852d5c4f6562b2b",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-06T07:22:58Z"
+    }
+  }
+}
