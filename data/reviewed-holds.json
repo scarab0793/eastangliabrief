@@ -540,6 +540,18 @@
       "reason": "Excluded subject under the content policy: crimes against children and adult material. Do not retry.",
       "checked_at": "2026-12-07T17:42:20Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/c3j4r0zr4dero": {
+      "decision": "hold",
+      "reason": "Original report concerns convictions and offences mainly in Cambridgeshire, with no explicit supported town connection. Requires separate editorial review for sensitive criminal and police claims; do not assign county-wide coverage to a town.",
+      "checked_at": "2026-12-07T21:09:44Z",
+      "retry_after": "2026-12-08T21:09:44Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cqwy4d87dg88o": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected a missing or ambiguous publication date; source freshness and identity could not be fully verified.",
+      "checked_at": "2026-12-07T21:09:44Z",
+      "retry_after": "2026-12-08T21:09:44Z"
     }
   }
 }
