@@ -504,6 +504,24 @@
       "reason": "Sensitive death and hospitalisation report with an unconfirmed cause, pending substance testing and an ongoing police investigation. Medical advice and uncertain drug-related claims require separate editorial review; do not publish automatically.",
       "checked_at": "2026-12-06T20:42:04Z",
       "retry_after": "2026-12-07T20:42:04Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cr4gnv7n64y4o": {
+      "decision": "hold",
+      "reason": "Sensitive financial report centred on the chairman's assurances about the club's future, debts and disciplinary action; uncertain financial outlook requires separate editorial review before publication.",
+      "checked_at": "2026-12-07T07:08:07Z",
+      "retry_after": "2026-12-08T07:08:07Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cwe9ky78rr3ko": {
+      "decision": "hold",
+      "reason": "Sensitive personal injury, rehabilitation and fundraising account requires separate editorial review. The subject lives outside the supported area; King's Lynn is mentioned only as a past treatment location.",
+      "checked_at": "2026-12-07T07:08:07Z",
+      "retry_after": "2026-12-08T07:08:07Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmlyj5dk04zpo": {
+      "decision": "hold",
+      "reason": "Disputed payment allegations and an active county court claim require separate editorial review; do not publish automatically.",
+      "checked_at": "2026-12-07T07:08:07Z",
+      "retry_after": "2026-12-08T07:08:07Z"
     }
   }
 }
