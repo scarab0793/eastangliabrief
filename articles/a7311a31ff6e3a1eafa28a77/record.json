@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796630721000,
+    "label": "2026-12-07",
+    "verified": true
+  },
+  "item": {
+    "id": "a7311a31ff6e3a1eafa28a77",
+    "when": "7 Dec",
+    "published_at": "2026-12-07T08:05:21Z",
+    "site_published_at": "2026-12-07T08:05:21Z",
+    "collected_at": "2026-12-07T08:05:21Z",
+    "source_published_on": "2026-12-07",
+    "title": "Ipswich card player takes international Pokémon title",
+    "summary": "Oliver, a 15-year-old player from Ipswich, won the Senior Division of the Pokémon Trading Card Game at the Latin America International Championships in São Paulo.",
+    "body": "Oliver finished ahead of 309 other competitors, recording 11 wins and four draws. His prizes included a trophy and an invitation to the world championship.\n\nHe plays with friends at the Mulligan Game Café in Ipswich. His stepfather introduced him to the game, and he has since travelled to tournaments in Europe and the Americas.",
+    "url": "https://www.bbc.co.uk/news/articles/cw4gn51yy17ro",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "events"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cw4gn51yy17ro"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-07T08:05:21Z",
+      "evidence_sha256": "0cf8b6e1a364701e7839a0444542565b67b9c9797609f5e1628fc21252fb58da",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-07T08:05:21Z"
+    }
+  }
+}

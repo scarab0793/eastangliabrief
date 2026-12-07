@@ -224,6 +224,13 @@
       "published_at": "2026-12-06T08:44:21Z",
       "state": "published",
       "evidence_sha256": "382c04b987cd659108cf32bc4cb7310abdccbe86b99e530d47c3aec30cefb40e"
+    },
+    "https://www.bbc.co.uk/news/articles/cw4gn51yy17ro": {
+      "id": "a7311a31ff6e3a1eafa28a77",
+      "town": "ipswich",
+      "published_at": "2026-12-07T08:05:21Z",
+      "state": "published",
+      "evidence_sha256": "0cf8b6e1a364701e7839a0444542565b67b9c9797609f5e1628fc21252fb58da"
     }
   }
 }
