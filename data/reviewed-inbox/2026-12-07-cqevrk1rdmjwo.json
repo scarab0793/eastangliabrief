@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cqevrk1rdmjwo",
+      "source_date": "2026-12-07T15:12:00.586Z",
+      "checked_at": "2026-12-07T16:29:27Z",
+      "evidence_sha256": "019677c493daa4aecaf93f08f88a82fe1b298045d98ee2472ff6f3638baea3b4",
+      "town": "sudbury",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Sudbury to host major Gainsborough anniversary display",
+      "summary": "Gainsborough’s House in Sudbury plans an exhibition of 90 paintings, prints and drawings next year. Running from May to October, it will celebrate the 300th anniversary of Thomas Gainsborough’s birth.",
+      "body": "The exhibition, Gainsborough at Home, will bring Mr and Mrs Andrews back to Sudbury from the National Gallery in London. The display will also include Cornard Wood, which Gainsborough painted in 1748.\n\nThe museum is planning further projects involving contemporary artists, schools and readings of the artist’s letters. Christchurch Mansion in Ipswich will hold a separate exhibition examining the relationship between Gainsborough’s work and fashion.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
