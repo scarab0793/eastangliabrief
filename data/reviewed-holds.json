@@ -528,6 +528,12 @@
       "reason": "The new airbase is near Fulbourn in Cambridgeshire, outside supported towns. General Norfolk and Suffolk service coverage does not establish a supported town connection; the source also gives conflicting site purchase prices.",
       "checked_at": "2026-12-07T08:04:10Z",
       "retry_after": "2026-12-08T08:04:10Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2133/green_heritage_plaque_honours_novelist_frances_burney_in_kings_lynn": {
+      "decision": "hold",
+      "reason": "Original source inspect rejected canonical identity mismatch; original article identity and publication date could not be verified.",
+      "checked_at": "2026-12-07T12:14:59Z",
+      "retry_after": "2026-12-08T12:14:59Z"
     }
   }
 }
