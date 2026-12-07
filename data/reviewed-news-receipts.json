@@ -231,6 +231,13 @@
       "published_at": "2026-12-07T08:05:21Z",
       "state": "published",
       "evidence_sha256": "0cf8b6e1a364701e7839a0444542565b67b9c9797609f5e1628fc21252fb58da"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/festive-season-waste-and-recycling-collection-dates-ipswich": {
+      "id": "afb4c6baea0fa800b8573a01",
+      "town": "ipswich",
+      "published_at": "2026-12-07T14:26:58Z",
+      "state": "published",
+      "evidence_sha256": "221dec590f8f6559846e9209e1621cf4e1f6d6877ac935268125d79c3c6b9813"
     }
   }
 }
