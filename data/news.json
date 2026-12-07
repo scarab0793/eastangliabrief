@@ -4729,6 +4729,55 @@
       ],
       "items": [
         {
+          "id": "a9326c09f6a9d1d51f1db1ea",
+          "when": "7 Dec",
+          "published_at": "2026-12-07T21:10:38Z",
+          "site_published_at": "2026-12-07T21:10:38Z",
+          "collected_at": "2026-12-07T21:10:38Z",
+          "source_published_on": "2026-12-07",
+          "title": "Sudbury shopping centre offer awaits council decision",
+          "summary": "An offer for Borehamgate Shopping Centre and other council properties in Sudbury is awaiting cabinet approval. A council report says the proposed buyer intends to improve the existing buildings.",
+          "body": "The proposed sale includes retail units, offices, homes and part of the land at the bus station. Suffolk County Council owns most of the bus station; only some unadopted land forms part of this deal.\n\nBabergh District Council says existing tenancies would remain in place if the sale proceeds. The bus station land being sold would be leased back to the council so planned improvements could continue.\n\nThe properties went on the market in July after the wider regeneration scheme failed to secure government funding. The potential buyer has not been named.",
+          "url": "https://www.bbc.co.uk/news/articles/crjeq41n950jo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "property",
+          "categories": [
+            "property",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/crjeq41n950jo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-07T21:10:38Z",
+            "evidence_sha256": "78c5fb98522b1e5a8a708fabb8432c05d8d89d5ea0faae286749fae94fae1e88",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-07T21:10:38Z"
+          }
+        },
+        {
           "id": "a211241cfb00407ff5a76982",
           "when": "7 Dec",
           "published_at": "2026-12-07T16:30:58Z",
@@ -5232,12 +5281,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-07T16:30:58Z",
+  "collector_last_publication": "2026-12-07T21:10:38Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 110,
+  "archive_total": 111,
   "archive_limit": 300,
   "archive_dates": {
+    "a9326c09f6a9d1d51f1db1ea": {
+      "label": "2026-12-07",
+      "sort": 1796677838000
+    },
     "a211241cfb00407ff5a76982": {
       "label": "2026-12-07",
       "sort": 1796661058000
