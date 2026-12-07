@@ -534,6 +534,12 @@
       "reason": "Original source inspect rejected canonical identity mismatch; original article identity and publication date could not be verified.",
       "checked_at": "2026-12-07T12:14:59Z",
       "retry_after": "2026-12-08T12:14:59Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmy861y88vj8o": {
+      "decision": "skip",
+      "reason": "Excluded subject under the content policy: crimes against children and adult material. Do not retry.",
+      "checked_at": "2026-12-07T17:42:20Z",
+      "retry_after": null
     }
   }
 }
