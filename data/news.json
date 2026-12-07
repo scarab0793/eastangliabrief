@@ -4729,6 +4729,55 @@
       ],
       "items": [
         {
+          "id": "a211241cfb00407ff5a76982",
+          "when": "7 Dec",
+          "published_at": "2026-12-07T16:30:58Z",
+          "site_published_at": "2026-12-07T16:30:58Z",
+          "collected_at": "2026-12-07T16:30:58Z",
+          "source_published_on": "2026-12-07",
+          "title": "Sudbury to host major Gainsborough anniversary display",
+          "summary": "Gainsborough’s House in Sudbury plans an exhibition of 90 paintings, prints and drawings next year. Running from May to October, it will celebrate the 300th anniversary of Thomas Gainsborough’s birth.",
+          "body": "The exhibition, Gainsborough at Home, will bring Mr and Mrs Andrews back to Sudbury from the National Gallery in London. The display will also include Cornard Wood, which Gainsborough painted in 1748.\n\nThe museum is planning further projects involving contemporary artists, schools and readings of the artist’s letters. Christchurch Mansion in Ipswich will hold a separate exhibition examining the relationship between Gainsborough’s work and fashion.",
+          "url": "https://www.bbc.co.uk/news/articles/cqevrk1rdmjwo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "events"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cqevrk1rdmjwo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-07T16:30:58Z",
+            "evidence_sha256": "019677c493daa4aecaf93f08f88a82fe1b298045d98ee2472ff6f3638baea3b4",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-07T16:30:58Z"
+          }
+        },
+        {
           "id": "a37392s2q39363d17nov",
           "when": "17 Nov",
           "title": "Belle Vue Park improvements due to begin in December",
@@ -5183,12 +5232,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-07T14:26:58Z",
+  "collector_last_publication": "2026-12-07T16:30:58Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 109,
+  "archive_total": 110,
   "archive_limit": 300,
   "archive_dates": {
+    "a211241cfb00407ff5a76982": {
+      "label": "2026-12-07",
+      "sort": 1796661058000
+    },
     "afb4c6baea0fa800b8573a01": {
       "label": "2026-12-07",
       "sort": 1796653618000

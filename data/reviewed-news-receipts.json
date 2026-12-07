@@ -238,6 +238,13 @@
       "published_at": "2026-12-07T14:26:58Z",
       "state": "published",
       "evidence_sha256": "221dec590f8f6559846e9209e1621cf4e1f6d6877ac935268125d79c3c6b9813"
+    },
+    "https://www.bbc.co.uk/news/articles/cqevrk1rdmjwo": {
+      "id": "a211241cfb00407ff5a76982",
+      "town": "sudbury",
+      "published_at": "2026-12-07T16:30:58Z",
+      "state": "published",
+      "evidence_sha256": "019677c493daa4aecaf93f08f88a82fe1b298045d98ee2472ff6f3638baea3b4"
     }
   }
 }
