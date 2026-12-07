@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn51yy17ro",
+      "source_date": "2026-12-07T06:30:13.598Z",
+      "checked_at": "2026-12-07T08:03:30Z",
+      "evidence_sha256": "0cf8b6e1a364701e7839a0444542565b67b9c9797609f5e1628fc21252fb58da",
+      "town": "ipswich",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Ipswich card player takes international Pokémon title",
+      "summary": "Oliver, a 15-year-old player from Ipswich, won the Senior Division of the Pokémon Trading Card Game at the Latin America International Championships in São Paulo.",
+      "body": "Oliver finished ahead of 309 other competitors, recording 11 wins and four draws. His prizes included a trophy and an invitation to the world championship.\n\nHe plays with friends at the Mulligan Game Café in Ipswich. His stepfather introduced him to the game, and he has since travelled to tournaments in Europe and the Americas.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
