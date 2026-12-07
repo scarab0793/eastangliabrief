@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T23:15:29Z",
+  "generated_at": "2026-12-07T04:21:10Z",
   "sources": {
     "warnings": {
       "name": "Met Office",
@@ -10,48 +10,41 @@
       "source_updated_at": "2026-12-04T06:00:51Z",
       "items": [],
       "status": "ok",
-      "last_attempt_at": "2026-12-06T23:15:29Z",
-      "last_success_at": "2026-12-06T23:15:29Z"
+      "last_attempt_at": "2026-12-07T04:21:10Z",
+      "last_success_at": "2026-12-07T04:21:10Z"
     },
     "rail": {
       "name": "Greater Anglia / JourneyCheck",
       "url": "https://www.journeycheck.com/greateranglia/",
       "feed_url": "https://rss.journeycheck.com/greateranglia/",
       "scope": "Greater Anglia network",
-      "source_updated_at": "2026-12-06T23:15:02Z",
+      "source_updated_at": "2026-12-07T04:21:02Z",
       "items": [
         {
-          "id": "journeycheck-13280683031B35P66260061226",
-          "title": "22:28 Stansted Airport to London Liverpool Street due 23:14",
+          "id": "journeycheck-13280683391P05P01210071226",
+          "title": "06:00 Norwich to London Liverpool Street due 07:54",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280683031B35P66260061226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280683031B35P66260061226",
-          "published_at": "2026-12-06T13:11:46Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280683391P05P01210071226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280683391P05P01210071226",
+          "published_at": "2026-12-07T04:16:29Z"
         },
         {
-          "id": "journeycheck-13280683081B44P66313061226",
-          "title": "22:36 London Liverpool Street to Stansted Airport due 23:23",
+          "id": "journeycheck-13280683391P12P01220071226",
+          "title": "08:30 London Liverpool Street to Norwich due 10:18",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280683081B44P66313061226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280683081B44P66313061226",
-          "published_at": "2026-12-06T15:17:21Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280683391P12P01220071226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280683391P12P01220071226",
+          "published_at": "2026-12-07T04:16:29Z"
         },
         {
-          "id": "journeycheck-13280683081B45P66322061226",
-          "title": "23:43 Stansted Airport to London Liverpool Street due 00:30",
+          "id": "journeycheck-13280683391P31P01261071226",
+          "title": "11:00 Norwich to London Liverpool Street due 12:47",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280683081B45P66322061226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280683081B45P66322061226",
-          "published_at": "2026-12-06T15:17:21Z"
-        },
-        {
-          "id": "journeycheck-13280683282O78P77179061226",
-          "title": "22:42 Stratford to Hertford East due 23:39",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280683282O78P77179061226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280683282O78P77179061226",
-          "published_at": "2026-12-06T21:52:29Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280683391P31P01261071226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280683391P31P01261071226",
+          "published_at": "2026-12-07T04:16:29Z"
         }
       ],
       "status": "ok",
-      "last_attempt_at": "2026-12-06T23:15:29Z",
-      "last_success_at": "2026-12-06T23:15:29Z"
+      "last_attempt_at": "2026-12-07T04:21:10Z",
+      "last_success_at": "2026-12-07T04:21:10Z"
     }
   }
 }
