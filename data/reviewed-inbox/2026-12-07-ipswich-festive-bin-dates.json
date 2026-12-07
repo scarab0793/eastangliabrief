@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "ipswich-council",
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/festive-season-waste-and-recycling-collection-dates-ipswich",
+      "source_date": "2026-12-07",
+      "checked_at": "2026-12-07T14:25:32Z",
+      "evidence_sha256": "221dec590f8f6559846e9209e1621cf4e1f6d6877ac935268125d79c3c6b9813",
+      "town": "ipswich",
+      "categories": [
+        "community",
+        "environment"
+      ],
+      "title": "Ipswich sets revised Christmas and New Year bin days",
+      "summary": "Ipswich households with collections scheduled for Christmas Day or New Year’s Day will have different collection dates. Most other household waste and recycling rounds will follow their usual timetable.",
+      "body": "The Christmas Day collection on Friday 25 December moves to Monday 28 December. Rounds scheduled for Friday 1 January will instead run on Saturday 2 January.\n\nGarden waste collections pause from 25 December until 7 January, restarting on Friday 8 January. Garden waste subscribers can also leave undecorated real Christmas trees next to their brown bins for collection, with stands and lights removed.\n\nResidents should put their bins out by 6am. The council’s online collection checker provides dates throughout the year.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
