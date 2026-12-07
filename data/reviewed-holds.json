@@ -522,6 +522,12 @@
       "reason": "Disputed payment allegations and an active county court claim require separate editorial review; do not publish automatically.",
       "checked_at": "2026-12-07T07:08:07Z",
       "retry_after": "2026-12-08T07:08:07Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw20x5y221vjo": {
+      "decision": "hold",
+      "reason": "The new airbase is near Fulbourn in Cambridgeshire, outside supported towns. General Norfolk and Suffolk service coverage does not establish a supported town connection; the source also gives conflicting site purchase prices.",
+      "checked_at": "2026-12-07T08:04:10Z",
+      "retry_after": "2026-12-08T08:04:10Z"
     }
   }
 }
