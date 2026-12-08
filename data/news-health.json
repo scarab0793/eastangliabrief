@@ -1,21 +1,21 @@
 {
-  "checked_at": "2026-12-08T00:33:58Z",
-  "status": "partial",
+  "checked_at": "2026-12-08T07:40:20Z",
+  "status": "ok",
   "providers": {
     "bbc-norfolk": {
       "status": "ok",
       "mode": "discovery",
-      "discovered": 22,
+      "discovered": 21,
       "recent_candidates": 14,
-      "review_count": 12,
+      "review_count": 13,
       "new_count": 0,
       "excluded_count": 1
     },
     "bbc-suffolk": {
       "status": "ok",
       "mode": "discovery",
-      "discovered": 23,
-      "recent_candidates": 14,
+      "discovered": 22,
+      "recent_candidates": 13,
       "review_count": 9,
       "new_count": 0,
       "excluded_count": 0
@@ -39,20 +39,19 @@
       "excluded_count": 0
     },
     "norwich-council": {
-      "status": "unavailable",
+      "status": "ok",
       "mode": "independent_facts",
-      "discovered": 0,
-      "recent_candidates": 0,
+      "discovered": 12,
+      "recent_candidates": 6,
       "review_count": 0,
       "new_count": 0,
-      "excluded_count": 0,
-      "reason": "network error: TimeoutError"
+      "excluded_count": 0
     }
   },
   "published": [],
   "ai_calls": 0,
   "new_count": 0,
-  "review_count": 86,
-  "high_priority_reviews": 15,
+  "review_count": 90,
+  "high_priority_reviews": 16,
   "coverage_status": "review_needed"
 }
