@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:11:05Z",
+  "generated_at": "2026-12-08T00:34:13Z",
   "posts": [
     {
       "key": "article:a9326c09f6a9d1d51f1db1ea",
@@ -155,45 +155,45 @@
       "content_hash": "a73d45578c38111f8681d110e8bcecee67421d6c2807db274cca4b3f6438492c"
     },
     {
-      "key": "daily:2026-12-07",
+      "key": "daily:2026-12-08",
       "kind": "daily",
-      "title": "Daily Briefing · 07 December 2026",
+      "title": "Daily Briefing · 08 December 2026",
       "summary": "Norfolk and Suffolk: 4 new verified briefings. Sudbury shopping centre offer awaits council decision · Sudbury to host major Gainsborough anniversary display · Ipswich sets revised Christmas and New Year bin days",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-07/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-08/",
       "article_ids": [
         "a9326c09f6a9d1d51f1db1ea",
         "a211241cfb00407ff5a76982",
         "afb4c6baea0fa800b8573a01",
         "a7311a31ff6e3a1eafa28a77"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/742d62ac3154078cec8c.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/1a6e41ffd524671e13fa.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 07 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Sudbury shopping centre offer awaits council decision · Sudbury to host major Gainsborough anniversary display · Ipswich sets revised Christmas and New Year bin days\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-07/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-07/"
+          "text": "Daily Briefing · 08 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Sudbury shopping centre offer awaits council decision · Sudbury to host major Gainsborough anniversary display · Ipswich sets revised Christmas and New Year bin days\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-08/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-08/"
         },
         "x": {
-          "text": "Daily Briefing · 07 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-07/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-07/"
+          "text": "Daily Briefing · 08 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-08/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-08/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 07 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-07/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-07/"
+          "text": "Daily Briefing · 08 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-08/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-08/"
         },
         "threads": {
-          "text": "Daily Briefing · 07 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Sudbury shopping centre offer awaits…\nhttps://eastangliabrief.co.uk/briefings/2026-12-07/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-07/"
+          "text": "Daily Briefing · 08 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Sudbury shopping centre offer awaits…\nhttps://eastangliabrief.co.uk/briefings/2026-12-08/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-08/"
         },
         "instagram": {
-          "text": "Daily Briefing · 07 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Sudbury shopping centre offer awaits council decision · Sudbury to host major Gainsborough anniversary display · Ipswich sets revised Christmas and New Year bin days\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-07/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/742d62ac3154078cec8c.png",
-          "alt": "Daily Briefing · 07 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 08 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Sudbury shopping centre offer awaits council decision · Sudbury to host major Gainsborough anniversary display · Ipswich sets revised Christmas and New Year bin days\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-08/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/1a6e41ffd524671e13fa.png",
+          "alt": "Daily Briefing · 08 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-07T00:09:46Z",
-      "content_hash": "77c1754d564677da3b7b65834cc401462e1574385507e331709ce53316f89e41"
+      "published_at": "2026-12-08T00:34:13Z",
+      "content_hash": "dfd0ea5bd50350abfb9254739d4792501ffa8f49aec7b911613a8a5d8038673d"
     },
     {
       "key": "weekly:week-2026-12-07",

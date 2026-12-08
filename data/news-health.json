@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-07T23:04:39Z",
-  "status": "ok",
+  "checked_at": "2026-12-08T00:33:58Z",
+  "status": "partial",
   "providers": {
     "bbc-norfolk": {
       "status": "ok",
@@ -39,13 +39,14 @@
       "excluded_count": 0
     },
     "norwich-council": {
-      "status": "ok",
+      "status": "unavailable",
       "mode": "independent_facts",
-      "discovered": 12,
-      "recent_candidates": 6,
+      "discovered": 0,
+      "recent_candidates": 0,
       "review_count": 0,
       "new_count": 0,
-      "excluded_count": 0
+      "excluded_count": 0,
+      "reason": "network error: TimeoutError"
     }
   },
   "published": [],
