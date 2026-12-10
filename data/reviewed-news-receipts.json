@@ -259,6 +259,13 @@
       "published_at": "2026-12-10T08:36:46Z",
       "state": "published",
       "evidence_sha256": "b611ec1f6d40184c8c1a0a7f8c195b09d90ebd7200235e75bdfbce2ecfd82b0f"
+    },
+    "https://www.bbc.co.uk/news/articles/c804wx1wvx6vo": {
+      "id": "a6bd20c22989c9cde557e6e4",
+      "town": "kings-lynn",
+      "published_at": "2026-12-10T09:39:01Z",
+      "state": "published",
+      "evidence_sha256": "99846d79b72dc89a32a7288034ec160c0cebcd5bb98f248a5900ee1049892972"
     }
   }
 }

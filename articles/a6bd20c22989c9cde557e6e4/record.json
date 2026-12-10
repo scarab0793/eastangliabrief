@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "kings-lynn",
+  "date": {
+    "month": "2026-12",
+    "sort": 1796895541000,
+    "label": "2026-12-10",
+    "verified": true
+  },
+  "item": {
+    "id": "a6bd20c22989c9cde557e6e4",
+    "when": "10 Dec",
+    "published_at": "2026-12-10T09:39:01Z",
+    "site_published_at": "2026-12-10T09:39:01Z",
+    "collected_at": "2026-12-10T09:39:01Z",
+    "source_published_on": "2026-12-10",
+    "title": "King’s Lynn shop cat nominated for community award",
+    "summary": "Dave, a cat based at The Community Shop on King’s Lynn’s Fairstead Estate, has been nominated for recognition for his role in local life.",
+    "body": "The BBC reports that Dave is in the community champion category of its Countryfile Cat of the Year Awards, organised with Cats Protection.\n\nShop manager Emma Brock described the cat as a familiar presence for residents of different ages. She said he regularly accompanies children on their journeys between the estate and school.\n\nThe shop has become Dave’s home. Staff also have to work around his fondness for their boxes and his habit of climbing onto the till.",
+    "url": "https://www.bbc.co.uk/news/articles/c804wx1wvx6vo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c804wx1wvx6vo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-10T09:39:01Z",
+      "evidence_sha256": "99846d79b72dc89a32a7288034ec160c0cebcd5bb98f248a5900ee1049892972",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-10T09:39:01Z"
+    }
+  }
+}
