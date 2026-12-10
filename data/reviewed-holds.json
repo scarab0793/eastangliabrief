@@ -714,6 +714,24 @@
       "reason": "District-wide rural transport funding report does not explicitly identify an affected supported town. Do not assign the schemes to Stowmarket or another town without source evidence; preserve the source correction that services stopped in August.",
       "checked_at": "2026-12-10T18:35:44Z",
       "retry_after": "2026-12-11T18:35:44Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cjvg2eqd65v9o": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected a missing or ambiguous publication date; source freshness and identity could not be fully verified. Do not publish from the video feed title.",
+      "checked_at": "2026-12-10T19:35:21Z",
+      "retry_after": "2026-12-11T19:35:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw4gnv4g6r50o": {
+      "decision": "hold",
+      "reason": "Ongoing police investigation, unproven criminal allegations and sensitive medical injury claims require separate editorial review; do not publish automatically.",
+      "checked_at": "2026-12-10T19:35:21Z",
+      "retry_after": "2026-12-11T19:35:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6702vezgpgvo": {
+      "decision": "hold",
+      "reason": "County-wide flood preparedness analysis identifies Debenham and Needham Market, outside the supported town list. No affected supported town is established; uncertain forecast and safety claims also require separate verification.",
+      "checked_at": "2026-12-10T19:35:21Z",
+      "retry_after": "2026-12-11T19:35:21Z"
     }
   }
 }
