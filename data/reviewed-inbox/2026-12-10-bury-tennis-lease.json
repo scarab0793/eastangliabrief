@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x2kzp19ro",
+      "source_date": "2026-12-09T06:15:16.454Z",
+      "checked_at": "2026-12-10T16:34:46Z",
+      "evidence_sha256": "dde3a1255d833bf7641d4ace38e5086de653a401c99c57ca5a376eded563192d",
+      "town": "bury",
+      "categories": [
+        "sport",
+        "community"
+      ],
+      "title": "Bury St Edmunds tennis club agrees long-term lease",
+      "summary": "Victory Ground Tennis Club in Bury St Edmunds has agreed a 20-year lease with the organisation that manages its sports complex.",
+      "body": "The BBC reports that the agreement followed discussions between the tennis club and Victory Sports Ground CIC, which operates the facility. Both organisations welcomed the outcome.\n\nThe club plays at the Victory Sports Ground Complex in Bury St Edmunds. Membership secretary Steve Daniel said members had been told about the lease in recent weeks.\n\nThe CIC said the arrangement would support the club’s growth and encourage participation. It described itself as a volunteer-run, not-for-profit organisation.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
