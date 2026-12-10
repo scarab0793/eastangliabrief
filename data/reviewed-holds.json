@@ -630,6 +630,24 @@
       "reason": "Sensitive death report and related commemorations require separate editorial corroboration before automatic publication.",
       "checked_at": "2026-12-10T12:35:12Z",
       "retry_after": "2026-12-11T12:35:12Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqrlgpp80x57o": {
+      "decision": "hold",
+      "reason": "Same Vauxhall Holiday Park fire event as an active reviewed hold; do not submit another URL for the event. Ongoing public-safety claims need separate review, and Great Yarmouth is outside this registered Suffolk provider's county.",
+      "checked_at": "2026-12-10T13:35:18Z",
+      "retry_after": "2026-12-11T13:35:18Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmy4925v9qlvo": {
+      "decision": "hold",
+      "reason": "Disputed political, migration-policy and misconduct claims require separate editorial verification. County-level policy and parliamentary commentary must not be assigned to a town from incidental references.",
+      "checked_at": "2026-12-10T13:35:18Z",
+      "retry_after": "2026-12-11T13:35:18Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6kgrplnymkxo": {
+      "decision": "hold",
+      "reason": "National reception in London with county-level Norfolk and Suffolk references; the original report does not establish an affected supported town. Do not assign regional service recognition to a town without evidence.",
+      "checked_at": "2026-12-10T13:35:18Z",
+      "retry_after": "2026-12-11T13:35:18Z"
     }
   }
 }
