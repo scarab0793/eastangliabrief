@@ -678,6 +678,18 @@
       "reason": "Sensitive death and medical claims alongside serious criminal case histories require separate editorial corroboration before automatic publication; do not infer a local event from historical professional links.",
       "checked_at": "2026-12-10T15:35:14Z",
       "retry_after": "2026-12-11T15:35:14Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko": {
+      "decision": "skip",
+      "reason": "Excluded adult material and animal-cruelty details, alongside medical advice and disputed personal allegations. Do not retry.",
+      "checked_at": "2026-12-10T16:35:32Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo": {
+      "decision": "hold",
+      "reason": "National and county-level reorganisation report includes contested financial, political and legal claims requiring separate editorial review. No affected supported town is established; do not infer town geography from district references.",
+      "checked_at": "2026-12-10T16:35:32Z",
+      "retry_after": "2026-12-11T16:35:32Z"
     }
   }
 }
