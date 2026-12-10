@@ -612,6 +612,24 @@
       "reason": "The proposed housing development is in Caister, outside the supported town list. Great Yarmouth is mentioned as the planning authority, not the development location; contested impacts and conditional approval require separate review.",
       "checked_at": "2026-12-10T11:36:00Z",
       "retry_after": "2026-12-11T11:36:00Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6n0lpnq1jwxo": {
+      "decision": "hold",
+      "reason": "The original report focuses on Thurrock and regional homelessness estimates, outside supported Suffolk towns. Great Yarmouth appears only in a regional comparison and is outside this provider's registered county; do not infer a supported local story.",
+      "checked_at": "2026-12-10T12:35:12Z",
+      "retry_after": "2026-12-11T12:35:12Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cwr5gpj983j7o": {
+      "decision": "hold",
+      "reason": "Sensitive death report and tributes require separate editorial corroboration before automatic publication. Constituency references alone do not establish a current supported town event.",
+      "checked_at": "2026-12-10T12:35:12Z",
+      "retry_after": "2026-12-11T12:35:12Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6y4j222m4m8o": {
+      "decision": "hold",
+      "reason": "Sensitive death report and related commemorations require separate editorial corroboration before automatic publication.",
+      "checked_at": "2026-12-10T12:35:12Z",
+      "retry_after": "2026-12-11T12:35:12Z"
     }
   }
 }
