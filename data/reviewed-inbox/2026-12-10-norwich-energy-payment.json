@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "norwich-council",
+      "url": "https://www.norwich.gov.uk/news/2026/switch-direct-debit-get-your-ps100-energy-payment-sooner",
+      "source_date": "2026-12-08",
+      "checked_at": "2026-12-10T08:35:04Z",
+      "evidence_sha256": "b611ec1f6d40184c8c1a0a7f8c195b09d90ebd7200235e75bdfbce2ecfd82b0f",
+      "town": "norwich",
+      "categories": [
+        "community"
+      ],
+      "title": "Norwich outlines automatic winter energy payment process",
+      "summary": "Norwich City Council says eligible households could receive a £100 winter energy payment directly into the bank account used for their Council Tax Direct Debit, once their details have been verified.",
+      "body": "The scheme applies to eligible households with a main residence in Council Tax bands A–D on 4 January 2027. Payments are due to start that day, according to the council.\n\nNo application is needed where an eligible resident already uses their own bank account for Council Tax Direct Debit payments. The council must verify the account information first, including when a resident has recently switched payment method.\n\nWhere it cannot issue the money automatically, the council will explain the claim process to eligible households. Checking the bank details supplied through that route can mean a longer wait.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
