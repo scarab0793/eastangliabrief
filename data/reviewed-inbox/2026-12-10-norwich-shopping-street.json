@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70py22gxyo",
+      "source_date": "2026-12-09T06:22:41.853Z",
+      "checked_at": "2026-12-10T14:34:46Z",
+      "evidence_sha256": "49ab1a339ddc36db1c8bf6d062412d69487ea127a2c34b77ab6783221f0427e1",
+      "town": "norwich",
+      "categories": [
+        "travel",
+        "community"
+      ],
+      "title": "Scaffolding narrows Norwich shopping street",
+      "summary": "Scaffolding at a listed property is restricting pedestrian space on Gentleman’s Walk in Norwich while repairs are planned.",
+      "body": "The BBC reports that scaffolding was installed last week at the building occupied on the ground floor by the iRepair phone shop. Shoppers are continuing to use the street around the temporary structure.\n\nThe property dates from the early nineteenth century and has Grade II listed status. The report says repairs are planned, but gives no confirmed date for completion or for the street to reopen fully.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
