@@ -750,6 +750,18 @@
       "reason": "Unproven harassment and anti-social behaviour allegations involving youths and police contact require separate editorial review; do not publish automatically.",
       "checked_at": "2026-12-10T20:35:11Z",
       "retry_after": "2026-12-11T20:35:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6gm3ee71v24o": {
+      "decision": "hold",
+      "reason": "Regional parliamentary debate contains contested flood-safety, insurance and planning-policy claims requiring separate review. The affected places named are outside supported towns; the Norwich mention is a related-story headline, not article geography.",
+      "checked_at": "2026-12-10T21:35:18Z",
+      "retry_after": "2026-12-11T21:35:18Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq98xjp1p71po": {
+      "decision": "hold",
+      "reason": "The scheme and erosion impacts concern Hemsby, outside the supported town list. Great Yarmouth is the administering authority, not the affected town; do not infer geography. Contested compensation, legal and personal-health claims require separate review.",
+      "checked_at": "2026-12-10T21:35:18Z",
+      "retry_after": "2026-12-11T21:35:18Z"
     }
   }
 }
