@@ -690,6 +690,18 @@
       "reason": "National and county-level reorganisation report includes contested financial, political and legal claims requiring separate editorial review. No affected supported town is established; do not infer town geography from district references.",
       "checked_at": "2026-12-10T16:35:32Z",
       "retry_after": "2026-12-11T16:35:32Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqwy4e0zjereo": {
+      "decision": "hold",
+      "reason": "Proposed investment with undisclosed site, incomplete public business case and unconfirmed financial projections requires separate editorial review. No supported town is explicitly established; do not assign the council-wide proposal to a town.",
+      "checked_at": "2026-12-10T17:36:12Z",
+      "retry_after": "2026-12-11T17:36:12Z"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/new-planning-applications-47": {
+      "decision": "hold",
+      "reason": "The inspected original notice only links to a downloadable application list. It does not establish individual application facts or explicit supported-town geography in the article text; do not infer planning details from the notice alone.",
+      "checked_at": "2026-12-10T17:36:12Z",
+      "retry_after": "2026-12-11T17:36:12Z"
     }
   }
 }
