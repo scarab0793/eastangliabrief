@@ -75,6 +75,55 @@
       ],
       "items": [
         {
+          "id": "ac9af60d8f8999bb13739bac",
+          "when": "10 Dec",
+          "published_at": "2026-12-10T14:35:52Z",
+          "site_published_at": "2026-12-10T14:35:52Z",
+          "collected_at": "2026-12-10T14:35:52Z",
+          "source_published_on": "2026-12-09",
+          "title": "Scaffolding narrows Norwich shopping street",
+          "summary": "Scaffolding at a listed property is restricting pedestrian space on Gentleman’s Walk in Norwich while repairs are planned.",
+          "body": "The BBC reports that scaffolding was installed last week at the building occupied on the ground floor by the iRepair phone shop. Shoppers are continuing to use the street around the temporary structure.\n\nThe property dates from the early nineteenth century and has Grade II listed status. The report says repairs are planned, but gives no confirmed date for completion or for the street to reopen fully.",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70py22gxyo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "travel",
+          "categories": [
+            "travel",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c9n70py22gxyo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-10T14:35:52Z",
+            "evidence_sha256": "49ab1a339ddc36db1c8bf6d062412d69487ea127a2c34b77ab6783221f0427e1",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-10T14:35:52Z"
+          }
+        },
+        {
           "id": "a7e0b7a07d0a61d3ce56805a",
           "when": "10 Dec",
           "published_at": "2026-12-10T08:36:46Z",
@@ -5377,12 +5426,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-10T09:39:01Z",
+  "collector_last_publication": "2026-12-10T14:35:52Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 113,
+  "archive_total": 114,
   "archive_limit": 300,
   "archive_dates": {
+    "ac9af60d8f8999bb13739bac": {
+      "label": "2026-12-10",
+      "sort": 1796913352000
+    },
     "a6bd20c22989c9cde557e6e4": {
       "label": "2026-12-10",
       "sort": 1796895541000

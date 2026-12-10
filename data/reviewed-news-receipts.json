@@ -266,6 +266,13 @@
       "published_at": "2026-12-10T09:39:01Z",
       "state": "published",
       "evidence_sha256": "99846d79b72dc89a32a7288034ec160c0cebcd5bb98f248a5900ee1049892972"
+    },
+    "https://www.bbc.co.uk/news/articles/c9n70py22gxyo": {
+      "id": "ac9af60d8f8999bb13739bac",
+      "town": "norwich",
+      "published_at": "2026-12-10T14:35:52Z",
+      "state": "published",
+      "evidence_sha256": "49ab1a339ddc36db1c8bf6d062412d69487ea127a2c34b77ab6783221f0427e1"
     }
   }
 }
