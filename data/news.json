@@ -4040,6 +4040,55 @@
       ],
       "items": [
         {
+          "id": "abb652d4af6d36b68965d1e8",
+          "when": "10 Dec",
+          "published_at": "2026-12-10T16:36:29Z",
+          "site_published_at": "2026-12-10T16:36:29Z",
+          "collected_at": "2026-12-10T16:36:29Z",
+          "source_published_on": "2026-12-09",
+          "title": "Bury St Edmunds tennis club agrees long-term lease",
+          "summary": "Victory Ground Tennis Club in Bury St Edmunds has agreed a 20-year lease with the organisation that manages its sports complex.",
+          "body": "The BBC reports that the agreement followed discussions between the tennis club and Victory Sports Ground CIC, which operates the facility. Both organisations welcomed the outcome.\n\nThe club plays at the Victory Sports Ground Complex in Bury St Edmunds. Membership secretary Steve Daniel said members had been told about the lease in recent weeks.\n\nThe CIC said the arrangement would support the club’s growth and encourage participation. It described itself as a volunteer-run, not-for-profit organisation.",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5x2kzp19ro",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "sport",
+          "categories": [
+            "sport",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cjy5x2kzp19ro"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-10T16:36:29Z",
+            "evidence_sha256": "dde3a1255d833bf7641d4ace38e5086de653a401c99c57ca5a376eded563192d",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-10T16:36:29Z"
+          }
+        },
+        {
           "id": "aeaf0d8b817b538b9f6a7e0a",
           "when": "4 Dec",
           "published_at": "2026-12-04T06:38:58Z",
@@ -5426,12 +5475,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-10T14:35:52Z",
+  "collector_last_publication": "2026-12-10T16:36:29Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 114,
+  "archive_total": 115,
   "archive_limit": 300,
   "archive_dates": {
+    "abb652d4af6d36b68965d1e8": {
+      "label": "2026-12-10",
+      "sort": 1796920589000
+    },
     "ac9af60d8f8999bb13739bac": {
       "label": "2026-12-10",
       "sort": 1796913352000
