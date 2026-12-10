@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cw77258kz73lo",
+      "source_date": "2026-12-08T18:52:09.960Z",
+      "checked_at": "2026-12-10T17:35:13Z",
+      "evidence_sha256": "a9205aa3ecacb3c20e26350593fc4205c76136bc004669ff38747d020c5a8ffa",
+      "town": "bury",
+      "categories": [
+        "community"
+      ],
+      "title": "Royal collection lots remain unsold at Bury auction",
+      "summary": "Six lots linked to Edward VIII and Wallis Simpson did not find buyers at an auction in Bury St Edmunds, according to the BBC.",
+      "body": "The collection was offered by Lacy Scott & Knight as part of its Fine Art & Antiques sale on Tuesday. The report says the objects had been acquired at the sale of Simpson’s estate held by Sotheby’s in 1987.\n\nThe auctioneer had anticipated interest in the collection’s royal connections. None of the six lots sold during the auction, although later sales remained a possibility when the BBC reported the result.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
