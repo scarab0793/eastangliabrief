@@ -660,6 +660,24 @@
       "reason": "Sensitive disputed political, migration-policy and misconduct claims require separate editorial review. Related county-level leadership and policy coverage is already held; incidental town references do not establish local geography.",
       "checked_at": "2026-12-10T14:35:42Z",
       "retry_after": "2026-12-11T14:35:42Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6205y90w4n4o": {
+      "decision": "hold",
+      "reason": "Fatal incident with unproven criminal allegations and an ongoing police investigation requires separate editorial review. Brancaster is outside the supported town list.",
+      "checked_at": "2026-12-10T15:35:14Z",
+      "retry_after": "2026-12-11T15:35:14Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cr894322yn84o": {
+      "decision": "hold",
+      "reason": "Original-source inspect rejected a missing or ambiguous publication date; source freshness and identity could not be fully verified. Do not publish from a video feed title.",
+      "checked_at": "2026-12-10T15:35:14Z",
+      "retry_after": "2026-12-11T15:35:14Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cj3vg2rpg976o": {
+      "decision": "hold",
+      "reason": "Sensitive death and medical claims alongside serious criminal case histories require separate editorial corroboration before automatic publication; do not infer a local event from historical professional links.",
+      "checked_at": "2026-12-10T15:35:14Z",
+      "retry_after": "2026-12-11T15:35:14Z"
     }
   }
 }
