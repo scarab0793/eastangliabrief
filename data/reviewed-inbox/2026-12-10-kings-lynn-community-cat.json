@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/c804wx1wvx6vo",
+      "source_date": "2026-12-10T06:18:54.197Z",
+      "checked_at": "2026-12-10T09:35:04Z",
+      "evidence_sha256": "99846d79b72dc89a32a7288034ec160c0cebcd5bb98f248a5900ee1049892972",
+      "town": "kings-lynn",
+      "categories": [
+        "community"
+      ],
+      "title": "King’s Lynn shop cat nominated for community award",
+      "summary": "Dave, a cat based at The Community Shop on King’s Lynn’s Fairstead Estate, has been nominated for recognition for his role in local life.",
+      "body": "The BBC reports that Dave is in the community champion category of its Countryfile Cat of the Year Awards, organised with Cats Protection.\n\nShop manager Emma Brock described the cat as a familiar presence for residents of different ages. She said he regularly accompanies children on their journeys between the estate and school.\n\nThe shop has become Dave’s home. Staff also have to work around his fondness for their boxes and his habit of climbing onto the till.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
