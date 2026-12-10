@@ -552,6 +552,18 @@
       "reason": "Original-source inspect rejected a missing or ambiguous publication date; source freshness and identity could not be fully verified.",
       "checked_at": "2026-12-07T21:09:44Z",
       "retry_after": "2026-12-08T21:09:44Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqrmgpgwdglro": {
+      "decision": "hold",
+      "reason": "Sensitive personal medical diagnosis, investigations and recovery expectations require separate editorial review; do not publish automatically.",
+      "checked_at": "2026-12-10T08:35:51Z",
+      "retry_after": "2026-12-11T08:35:51Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c9gklp5gmx6po": {
+      "decision": "hold",
+      "reason": "Sensitive care-home safeguarding, medical harm and disputed regulatory findings require separate editorial review; do not publish automatically.",
+      "checked_at": "2026-12-10T08:35:51Z",
+      "retry_after": "2026-12-11T08:35:51Z"
     }
   }
 }
