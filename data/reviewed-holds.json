@@ -732,6 +732,24 @@
       "reason": "County-wide flood preparedness analysis identifies Debenham and Needham Market, outside the supported town list. No affected supported town is established; uncertain forecast and safety claims also require separate verification.",
       "checked_at": "2026-12-10T19:35:21Z",
       "retry_after": "2026-12-11T19:35:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmvg2zk0p23qo": {
+      "decision": "hold",
+      "reason": "The property is explicitly in Old Hunstanton, outside the supported town list; do not substitute Hunstanton or King's Lynn based on names or the planning authority. Personal and business financial claims require separate editorial review.",
+      "checked_at": "2026-12-10T20:35:11Z",
+      "retry_after": "2026-12-11T20:35:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmkg5xxxxx0po": {
+      "decision": "hold",
+      "reason": "Unproven allegations of repeated unlawful dumping and disputed financial impact require separate editorial review. The actual source concerns a charity, not the queue's council-leadership topic.",
+      "checked_at": "2026-12-10T20:35:11Z",
+      "retry_after": "2026-12-11T20:35:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq4gnvjg3m3xo": {
+      "decision": "hold",
+      "reason": "Unproven harassment and anti-social behaviour allegations involving youths and police contact require separate editorial review; do not publish automatically.",
+      "checked_at": "2026-12-10T20:35:11Z",
+      "retry_after": "2026-12-11T20:35:11Z"
     }
   }
 }
