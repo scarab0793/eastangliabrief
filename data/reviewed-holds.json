@@ -702,6 +702,18 @@
       "reason": "The inspected original notice only links to a downloadable application list. It does not establish individual application facts or explicit supported-town geography in the article text; do not infer planning details from the notice alone.",
       "checked_at": "2026-12-10T17:36:12Z",
       "retry_after": "2026-12-11T17:36:12Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm8792p81qg3o": {
+      "decision": "hold",
+      "reason": "Related to an active held medical-diagnosis story; sensitive personal health, treatment and recovery claims require separate editorial corroboration. Do not publish another URL for that sensitive event automatically.",
+      "checked_at": "2026-12-10T18:35:44Z",
+      "retry_after": "2026-12-11T18:35:44Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6lywpqqgg37o": {
+      "decision": "hold",
+      "reason": "District-wide rural transport funding report does not explicitly identify an affected supported town. Do not assign the schemes to Stowmarket or another town without source evidence; preserve the source correction that services stopped in August.",
+      "checked_at": "2026-12-10T18:35:44Z",
+      "retry_after": "2026-12-11T18:35:44Z"
     }
   }
 }
