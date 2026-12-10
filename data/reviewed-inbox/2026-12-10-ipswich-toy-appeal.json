@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
+      "source_date": "2026-12-08T12:32:47.447Z",
+      "checked_at": "2026-12-10T18:34:46Z",
+      "evidence_sha256": "7c69a91ad0024567f9f0062a5af3b0e123bfe641330694cd3c778d6287f4c7bb",
+      "town": "ipswich",
+      "categories": [
+        "community"
+      ],
+      "title": "Suffolk toy appeal supports festive gift handouts in Ipswich",
+      "summary": "Gifts collected through BBC Radio Suffolk’s Christmas appeal are going to local charities, with one group planning handouts at festive meals in Ipswich and Bury St Edmunds.",
+      "body": "The appeal received 6,007 toys donated by residents and businesses. Suffolk Libraries acted as collection points before the gifts were passed to charities supporting families.\n\nBME Suffolk Support Group founder Funmi Akinriboya told the BBC the organisation would give out toys during festive meals in Ipswich and Bury St Edmunds that week. Families Together Suffolk also received donations from the appeal.\n\nThe campaign began collecting this year’s gifts at the start of November. BBC Radio Suffolk presenter Wayne Bavin thanked the donors, volunteers and others who supported it.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
