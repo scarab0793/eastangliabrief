@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T17:36:48Z",
+  "generated_at": "2026-12-10T18:36:21Z",
   "posts": [
+    {
+      "key": "article:a77177e63538f1120b336560",
+      "kind": "article",
+      "title": "Suffolk toy appeal supports festive gift handouts in Ipswich",
+      "summary": "Gifts collected through BBC Radio Suffolk’s Christmas appeal are going to local charities, with one group planning handouts at festive meals in Ipswich and Bury St Edmunds.",
+      "url": "https://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/",
+      "article_ids": [
+        "a77177e63538f1120b336560"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/b86ac01a3d37bb9cfe30.png",
+      "variants": {
+        "facebook": {
+          "text": "Suffolk toy appeal supports festive gift handouts in Ipswich\n\nGifts collected through BBC Radio Suffolk’s Christmas appeal are going to local charities, with one group planning handouts at festive meals in Ipswich and Bury St Edmunds.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/",
+          "link": "https://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/"
+        },
+        "x": {
+          "text": "Suffolk toy appeal supports festive gift handouts in Ipswich\nhttps://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/",
+          "link": "https://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/"
+        },
+        "bluesky": {
+          "text": "Suffolk toy appeal supports festive gift handouts in Ipswich\nhttps://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/",
+          "link": "https://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/"
+        },
+        "threads": {
+          "text": "Suffolk toy appeal supports festive gift handouts in Ipswich\n\nGifts collected through BBC Radio Suffolk’s Christmas appeal are going to local…\nhttps://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/",
+          "link": "https://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/"
+        },
+        "instagram": {
+          "text": "Suffolk toy appeal supports festive gift handouts in Ipswich\n\nGifts collected through BBC Radio Suffolk’s Christmas appeal are going to local charities, with one group planning handouts at festive meals in Ipswich and Bury St Edmunds.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a77177e63538f1120b336560/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/b86ac01a3d37bb9cfe30.png",
+          "alt": "Suffolk toy appeal supports festive gift handouts in Ipswich — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-10T18:35:58Z",
+      "content_hash": "f29fd7c35d5547392d6e64eb1eed2a0c0367feeb4e394040b998b54c4bb37ea1"
+    },
     {
       "key": "article:a45d3fb91c74c58cf39d063a",
       "kind": "article",
@@ -196,19 +234,20 @@
       "key": "daily:2026-12-10",
       "kind": "daily",
       "title": "Daily Briefing · 10 December 2026",
-      "summary": "Norfolk and Suffolk: 5 new verified briefings. Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease · Scaffolding narrows Norwich shopping street",
+      "summary": "Norfolk and Suffolk: 6 new verified briefings. Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-10/",
       "article_ids": [
+        "a77177e63538f1120b336560",
         "a45d3fb91c74c58cf39d063a",
         "abb652d4af6d36b68965d1e8",
         "ac9af60d8f8999bb13739bac",
         "a6bd20c22989c9cde557e6e4",
         "a7e0b7a07d0a61d3ce56805a"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/b56f28c186a8810bc352.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/7b19dff75702758d3270.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 10 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease · Scaffolding narrows Norwich shopping street\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-10/",
+          "text": "Daily Briefing · 10 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-10/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-10/"
         },
         "x": {
@@ -220,27 +259,28 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-10/"
         },
         "threads": {
-          "text": "Daily Briefing · 10 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Royal collection lots remain unsold at…\nhttps://eastangliabrief.co.uk/briefings/2026-12-10/",
+          "text": "Daily Briefing · 10 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Suffolk toy appeal supports festive gift…\nhttps://eastangliabrief.co.uk/briefings/2026-12-10/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-10/"
         },
         "instagram": {
-          "text": "Daily Briefing · 10 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease · Scaffolding narrows Norwich shopping street\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-10/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/b56f28c186a8810bc352.png",
+          "text": "Daily Briefing · 10 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-10/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/7b19dff75702758d3270.png",
           "alt": "Daily Briefing · 10 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-10T08:37:11Z",
-      "content_hash": "57913e8f2b24134c26543bb24ee57c3c9276c9536f112651014986be8d69874c"
+      "content_hash": "dfa7405f34300e651d1fab8bd0ae538130a780989b01411496672179d8417cd7"
     },
     {
       "key": "weekly:week-2026-12-07",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 07 December 2026",
-      "summary": "Norfolk and Suffolk: 9 new verified briefings. Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease · Scaffolding narrows Norwich shopping street",
+      "summary": "Norfolk and Suffolk: 10 new verified briefings. Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/",
       "article_ids": [
+        "a77177e63538f1120b336560",
         "a45d3fb91c74c58cf39d063a",
         "abb652d4af6d36b68965d1e8",
         "ac9af60d8f8999bb13739bac",
@@ -251,10 +291,10 @@
         "afb4c6baea0fa800b8573a01",
         "a7311a31ff6e3a1eafa28a77"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/4824dcf65b46dcc0dbe0.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/b4764d7bbf12d7d1499e.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 9 new verified briefings. Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease · Scaffolding narrows Norwich shopping street\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-07/",
+          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 10 new verified briefings. Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-07/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
         },
         "x": {
@@ -266,19 +306,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 9 new verified briefings. Royal collection lots remain unsold at…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
+          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 10 new verified briefings. Suffolk toy appeal supports festive gift…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 9 new verified briefings. Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease · Scaffolding narrows Norwich shopping street\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/4824dcf65b46dcc0dbe0.png",
+          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 10 new verified briefings. Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction · Bury St Edmunds tennis club agrees long-term lease\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/b4764d7bbf12d7d1499e.png",
           "alt": "Weekly Briefing · Week of 07 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-07T08:05:48Z",
-      "content_hash": "ab700a01f7d31f4048b3f6f5167fd8587ffab1fa9c9d3ca55d47084541c627d3"
+      "content_hash": "24484d230abb9b570c0d23bf62a66137387ef277805f373c5a66b4cbf2773b37"
     }
   ]
 }

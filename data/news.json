@@ -3118,6 +3118,54 @@
       ],
       "items": [
         {
+          "id": "a77177e63538f1120b336560",
+          "when": "10 Dec",
+          "published_at": "2026-12-10T18:35:58Z",
+          "site_published_at": "2026-12-10T18:35:58Z",
+          "collected_at": "2026-12-10T18:35:58Z",
+          "source_published_on": "2026-12-08",
+          "title": "Suffolk toy appeal supports festive gift handouts in Ipswich",
+          "summary": "Gifts collected through BBC Radio Suffolk’s Christmas appeal are going to local charities, with one group planning handouts at festive meals in Ipswich and Bury St Edmunds.",
+          "body": "The appeal received 6,007 toys donated by residents and businesses. Suffolk Libraries acted as collection points before the gifts were passed to charities supporting families.\n\nBME Suffolk Support Group founder Funmi Akinriboya told the BBC the organisation would give out toys during festive meals in Ipswich and Bury St Edmunds that week. Families Together Suffolk also received donations from the appeal.\n\nThe campaign began collecting this year’s gifts at the start of November. BBC Radio Suffolk presenter Wayne Bavin thanked the donors, volunteers and others who supported it.",
+          "url": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-10T18:35:58Z",
+            "evidence_sha256": "7c69a91ad0024567f9f0062a5af3b0e123bfe641330694cd3c778d6287f4c7bb",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-10T18:35:58Z"
+          }
+        },
+        {
           "id": "afb4c6baea0fa800b8573a01",
           "when": "7 Dec",
           "published_at": "2026-12-07T14:26:58Z",
@@ -5523,12 +5571,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-10T17:36:28Z",
+  "collector_last_publication": "2026-12-10T18:35:58Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 116,
+  "archive_total": 117,
   "archive_limit": 300,
   "archive_dates": {
+    "a77177e63538f1120b336560": {
+      "label": "2026-12-10",
+      "sort": 1796927758000
+    },
     "a45d3fb91c74c58cf39d063a": {
       "label": "2026-12-10",
       "sort": 1796924188000
