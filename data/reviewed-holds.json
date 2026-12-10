@@ -594,6 +594,24 @@
       "reason": "Pending criminal proceedings and unproven allegations require separate editorial review; do not publish automatically.",
       "checked_at": "2026-12-10T10:35:29Z",
       "retry_after": "2026-12-11T10:35:29Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm36g2y3pr7xo": {
+      "decision": "hold",
+      "reason": "The business closure concerns Framlingham, outside the supported town list. Ipswich appears only in a historical anecdote and is not the affected town. Personal medical and financial claims also require separate editorial review.",
+      "checked_at": "2026-12-10T11:36:00Z",
+      "retry_after": "2026-12-11T11:36:00Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq1k92rryy8ko": {
+      "decision": "hold",
+      "reason": "The church repairs concern Brettenham in Suffolk, outside the supported town list. The original article establishes no affected supported town; do not infer a nearby town.",
+      "checked_at": "2026-12-10T11:36:00Z",
+      "retry_after": "2026-12-11T11:36:00Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cvze7204dgj8o": {
+      "decision": "hold",
+      "reason": "The proposed housing development is in Caister, outside the supported town list. Great Yarmouth is mentioned as the planning authority, not the development location; contested impacts and conditional approval require separate review.",
+      "checked_at": "2026-12-10T11:36:00Z",
+      "retry_after": "2026-12-11T11:36:00Z"
     }
   }
 }
