@@ -564,6 +564,18 @@
       "reason": "Sensitive care-home safeguarding, medical harm and disputed regulatory findings require separate editorial review; do not publish automatically.",
       "checked_at": "2026-12-10T08:35:51Z",
       "retry_after": "2026-12-11T08:35:51Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2134/redundant_canopy_to_be_removed_to_help_improve_views_of_south_gate_in_kings_lynn": {
+      "decision": "hold",
+      "reason": "Original-source inspect produced no verifiable article evidence; source identity, publication date and facts could not be confirmed. Hold rather than publish from the feed.",
+      "checked_at": "2026-12-10T09:38:01Z",
+      "retry_after": "2026-12-11T09:38:01Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6dj1pgp1pjdo": {
+      "decision": "hold",
+      "reason": "Sensitive ongoing legal proceedings, disability and disputed employment-related claims require separate editorial review; county-wide coverage does not establish a supported town connection.",
+      "checked_at": "2026-12-10T09:38:01Z",
+      "retry_after": "2026-12-11T09:38:01Z"
     }
   }
 }
