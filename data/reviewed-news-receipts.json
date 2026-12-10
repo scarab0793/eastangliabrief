@@ -252,6 +252,13 @@
       "published_at": "2026-12-07T21:10:38Z",
       "state": "published",
       "evidence_sha256": "78c5fb98522b1e5a8a708fabb8432c05d8d89d5ea0faae286749fae94fae1e88"
+    },
+    "https://www.norwich.gov.uk/news/2026/switch-direct-debit-get-your-ps100-energy-payment-sooner": {
+      "id": "a7e0b7a07d0a61d3ce56805a",
+      "town": "norwich",
+      "published_at": "2026-12-10T08:36:46Z",
+      "state": "published",
+      "evidence_sha256": "b611ec1f6d40184c8c1a0a7f8c195b09d90ebd7200235e75bdfbce2ecfd82b0f"
     }
   }
 }

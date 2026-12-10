@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "total": 111,
+  "total": 112,
   "months": {
     "2026-11": {
       "count": 50,
@@ -24,7 +24,7 @@
       ]
     },
     "2026-12": {
-      "count": 36,
+      "count": 37,
       "pages": 1,
       "sitemaps": [
         "/archive/sitemap-2026-12-1.xml"
@@ -143,6 +143,7 @@
     "b8",
     "b9",
     "bb",
+    "bc",
     "bd",
     "be",
     "c4",
