@@ -648,6 +648,18 @@
       "reason": "National reception in London with county-level Norfolk and Suffolk references; the original report does not establish an affected supported town. Do not assign regional service recognition to a town without evidence.",
       "checked_at": "2026-12-10T13:35:18Z",
       "retry_after": "2026-12-11T13:35:18Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm2l52dwz4j7o": {
+      "decision": "hold",
+      "reason": "Contested defence, infrastructure and environmental impacts of a proposed data centre require separate editorial verification. The site is between King's Lynn and Downham Market near RAF Marham, without an established location in a supported town; do not infer town geography.",
+      "checked_at": "2026-12-10T14:35:42Z",
+      "retry_after": "2026-12-11T14:35:42Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c539g2lln11do": {
+      "decision": "hold",
+      "reason": "Sensitive disputed political, migration-policy and misconduct claims require separate editorial review. Related county-level leadership and policy coverage is already held; incidental town references do not establish local geography.",
+      "checked_at": "2026-12-10T14:35:42Z",
+      "retry_after": "2026-12-11T14:35:42Z"
     }
   }
 }
