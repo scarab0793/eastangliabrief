@@ -4040,6 +4040,54 @@
       ],
       "items": [
         {
+          "id": "a45d3fb91c74c58cf39d063a",
+          "when": "10 Dec",
+          "published_at": "2026-12-10T17:36:28Z",
+          "site_published_at": "2026-12-10T17:36:28Z",
+          "collected_at": "2026-12-10T17:36:28Z",
+          "source_published_on": "2026-12-08",
+          "title": "Royal collection lots remain unsold at Bury auction",
+          "summary": "Six lots linked to Edward VIII and Wallis Simpson did not find buyers at an auction in Bury St Edmunds, according to the BBC.",
+          "body": "The collection was offered by Lacy Scott & Knight as part of its Fine Art & Antiques sale on Tuesday. The report says the objects had been acquired at the sale of Simpson’s estate held by Sotheby’s in 1987.\n\nThe auctioneer had anticipated interest in the collection’s royal connections. None of the six lots sold during the auction, although later sales remained a possibility when the BBC reported the result.",
+          "url": "https://www.bbc.co.uk/news/articles/cw77258kz73lo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cw77258kz73lo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-10T17:36:28Z",
+            "evidence_sha256": "a9205aa3ecacb3c20e26350593fc4205c76136bc004669ff38747d020c5a8ffa",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-10T17:36:28Z"
+          }
+        },
+        {
           "id": "abb652d4af6d36b68965d1e8",
           "when": "10 Dec",
           "published_at": "2026-12-10T16:36:29Z",
@@ -5475,12 +5523,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-10T16:36:29Z",
+  "collector_last_publication": "2026-12-10T17:36:28Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 115,
+  "archive_total": 116,
   "archive_limit": 300,
   "archive_dates": {
+    "a45d3fb91c74c58cf39d063a": {
+      "label": "2026-12-10",
+      "sort": 1796924188000
+    },
     "abb652d4af6d36b68965d1e8": {
       "label": "2026-12-10",
       "sort": 1796920589000

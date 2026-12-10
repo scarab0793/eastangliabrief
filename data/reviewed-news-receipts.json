@@ -280,6 +280,13 @@
       "published_at": "2026-12-10T16:36:29Z",
       "state": "published",
       "evidence_sha256": "dde3a1255d833bf7641d4ace38e5086de653a401c99c57ca5a376eded563192d"
+    },
+    "https://www.bbc.co.uk/news/articles/cw77258kz73lo": {
+      "id": "a45d3fb91c74c58cf39d063a",
+      "town": "bury",
+      "published_at": "2026-12-10T17:36:28Z",
+      "state": "published",
+      "evidence_sha256": "a9205aa3ecacb3c20e26350593fc4205c76136bc004669ff38747d020c5a8ffa"
     }
   }
 }
