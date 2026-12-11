@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "norwich-council",
+      "url": "https://www.norwich.gov.uk/news/2026/carols-and-crafts-bring-neighbours-together-silver-road",
+      "source_date": "2026-12-11",
+      "checked_at": "2026-12-11T11:36:12Z",
+      "evidence_sha256": "c0ce5992ba17632d0f39e42324288473f1bc60bfb0331e65cb35e8d2a3f50293",
+      "town": "norwich",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Norwich neighbours gather for Silver Road Christmas celebration",
+      "summary": "Norwich City Council has reported on a festive gathering at Silver Road Community Centre, where local families joined music and craft activities on 1 December.",
+      "body": "More than 100 people attended the gathering, according to the council’s report published on 11 December. The event was organised by its housing team with support from housing contractors.\n\nChurch musicians provided carols, and a local arts group ran activities for children. Families were offered books to take home, while refreshments and a decorated Christmas tree raffle prize were supplied by contractors.\n\nCouncil staff also gathered food bank donations and discussed the budget consultation with residents. Shoebox Enterprises introduced a project intended to give people a stronger voice in neighbourhood decisions.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
