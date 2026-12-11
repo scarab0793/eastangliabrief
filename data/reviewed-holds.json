@@ -762,6 +762,18 @@
       "reason": "The scheme and erosion impacts concern Hemsby, outside the supported town list. Great Yarmouth is the administering authority, not the affected town; do not infer geography. Contested compensation, legal and personal-health claims require separate review.",
       "checked_at": "2026-12-10T21:35:18Z",
       "retry_after": "2026-12-11T21:35:18Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqkgr87019jlo": {
+      "decision": "hold",
+      "reason": "Contested political, leadership and school-closure claims require separate editorial verification. The affected schools are outside supported towns; do not assign county-wide proceedings to Norwich or another town without evidence.",
+      "checked_at": "2026-12-11T07:37:18Z",
+      "retry_after": "2026-12-12T07:37:18Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqm2jrykvj12o": {
+      "decision": "hold",
+      "reason": "Regional Broads report identifies rivers and waterways but no explicitly affected supported town. Do not infer town geography from river names or county coverage; environmental-risk and vessel-cleaning guidance need separate verification.",
+      "checked_at": "2026-12-11T07:37:18Z",
+      "retry_after": "2026-12-12T07:37:18Z"
     }
   }
 }
