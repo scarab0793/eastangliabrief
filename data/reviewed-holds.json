@@ -774,6 +774,12 @@
       "reason": "Regional Broads report identifies rivers and waterways but no explicitly affected supported town. Do not infer town geography from river names or county coverage; environmental-risk and vessel-cleaning guidance need separate verification.",
       "checked_at": "2026-12-11T07:37:18Z",
       "retry_after": "2026-12-12T07:37:18Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ckzd92ejn55eo": {
+      "decision": "hold",
+      "reason": "Contested and uncertain property-value impacts, private sale and health claims require separate editorial verification. Coverage relates to already-held data-centre and solar-farm proposals; named affected homes are outside supported towns, and Norwich appears only as an estate-agent base.",
+      "checked_at": "2026-12-11T08:35:51Z",
+      "retry_after": "2026-12-12T08:35:51Z"
     }
   }
 }
