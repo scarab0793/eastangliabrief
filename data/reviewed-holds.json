@@ -822,6 +822,12 @@
       "reason": "Disputed road-safety and construction-management allegations require separate editorial review. The affected school and development are in Ixworth, outside supported towns.",
       "checked_at": "2026-12-11T17:36:20Z",
       "retry_after": "2026-12-12T17:36:20Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ckx27x283pylo": {
+      "decision": "skip",
+      "reason": "Excluded: criminal allegations involving sexual offences against children. Do not retry or publish through the automatic editorial path.",
+      "checked_at": "2026-12-11T18:35:15Z",
+      "retry_after": null
     }
   }
 }
