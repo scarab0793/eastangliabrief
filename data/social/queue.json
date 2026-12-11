@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:35:47Z",
+  "generated_at": "2026-12-11T17:35:40Z",
   "posts": [
     {
       "key": "article:a0430f4e1dec3e3a700a5306",
@@ -155,60 +155,21 @@
       "content_hash": "b1df5e55cd206f652fff5556a9ee38f6b12279a4219120b266c4a29bcc73f2d9"
     },
     {
-      "key": "article:abb652d4af6d36b68965d1e8",
-      "kind": "article",
-      "title": "Bury St Edmunds tennis club agrees long-term lease",
-      "summary": "Victory Ground Tennis Club in Bury St Edmunds has agreed a 20-year lease with the organisation that manages its sports complex.",
-      "url": "https://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/",
-      "article_ids": [
-        "abb652d4af6d36b68965d1e8"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/300db6336008e5f4ea51.png",
-      "variants": {
-        "facebook": {
-          "text": "Bury St Edmunds tennis club agrees long-term lease\n\nVictory Ground Tennis Club in Bury St Edmunds has agreed a 20-year lease with the organisation that manages its sports complex.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/",
-          "link": "https://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/"
-        },
-        "x": {
-          "text": "Bury St Edmunds tennis club agrees long-term lease\nhttps://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/",
-          "link": "https://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/"
-        },
-        "bluesky": {
-          "text": "Bury St Edmunds tennis club agrees long-term lease\nhttps://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/",
-          "link": "https://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/"
-        },
-        "threads": {
-          "text": "Bury St Edmunds tennis club agrees long-term lease\n\nVictory Ground Tennis Club in Bury St Edmunds has agreed a 20-year lease with the…\nhttps://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/",
-          "link": "https://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/"
-        },
-        "instagram": {
-          "text": "Bury St Edmunds tennis club agrees long-term lease\n\nVictory Ground Tennis Club in Bury St Edmunds has agreed a 20-year lease with the organisation that manages its sports complex.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/abb652d4af6d36b68965d1e8/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/300db6336008e5f4ea51.png",
-          "alt": "Bury St Edmunds tennis club agrees long-term lease — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-10T16:36:29Z",
-      "content_hash": "a19aabcbb72e667cab4acdb21fdf804d3f5d86ff2a32d21486703408655d8500"
-    },
-    {
       "key": "daily:2026-12-11",
       "kind": "daily",
       "title": "Daily Briefing · 11 December 2026",
-      "summary": "Norfolk and Suffolk: 5 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich",
+      "summary": "Norfolk and Suffolk: 4 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-11/",
       "article_ids": [
         "a0430f4e1dec3e3a700a5306",
         "a5c6105f7d218d53523f00ad",
         "a77177e63538f1120b336560",
-        "a45d3fb91c74c58cf39d063a",
-        "abb652d4af6d36b68965d1e8"
+        "a45d3fb91c74c58cf39d063a"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/5a46bc7de567a8c65541.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/8d37327bd195f59c5a07.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "x": {
@@ -220,19 +181,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "threads": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Norwich neighbours gather for Silver Road…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Norwich neighbours gather for Silver Road…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "instagram": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/5a46bc7de567a8c65541.png",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/8d37327bd195f59c5a07.png",
           "alt": "Daily Briefing · 11 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-11T00:36:08Z",
-      "content_hash": "d539962f03fdc9361474f52db61aa2487c7b62419ab79a2b89b5bcbebe6fe2a4"
+      "content_hash": "abe7794748fcc1d4424f12e55ceaf5560afa0480e6b8a5d273dba8a2bd507a32"
     },
     {
       "key": "weekly:week-2026-12-07",
