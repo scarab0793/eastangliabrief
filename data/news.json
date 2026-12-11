@@ -1,5 +1,5 @@
 {
-  "updated": "Thursday 10 December 2026",
+  "updated": "Friday 11 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -3118,6 +3118,55 @@
       ],
       "items": [
         {
+          "id": "a5c6105f7d218d53523f00ad",
+          "when": "11 Dec",
+          "published_at": "2026-12-11T07:37:29Z",
+          "site_published_at": "2026-12-11T07:37:29Z",
+          "collected_at": "2026-12-11T07:37:29Z",
+          "source_published_on": "2026-12-11",
+          "title": "Minister offers talks on Ipswich traffic options",
+          "summary": "Roads minister Justin Madders has said he is willing to meet local MPs once Suffolk County Council has completed work on options to ease traffic disruption linked to Orwell Bridge closures.",
+          "body": "The BBC reports that the minister gave the response in the House of Commons after Central Suffolk and North Ipswich MP Patrick Spencer asked about government support.\n\nMadders said possible solutions would have to be practical, financially feasible and capable of being delivered. He indicated that the government would consider options being examined by the county council.\n\nThe discussion concerned traffic pressure in and around Ipswich when the A14 crossing is shut. The minister’s comments did not announce approval or funding for a second crossing.",
+          "url": "https://www.bbc.co.uk/news/articles/c6d01m2el73po",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "travel",
+          "categories": [
+            "travel",
+            "politics"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c6d01m2el73po"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-11T07:37:29Z",
+            "evidence_sha256": "a88ab3865bb6572ad2e396f199192eba4a86fdda62e620da1c56be506657dd16",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-11T07:37:29Z"
+          }
+        },
+        {
           "id": "a77177e63538f1120b336560",
           "when": "10 Dec",
           "published_at": "2026-12-10T18:35:58Z",
@@ -5571,12 +5620,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-10T18:35:58Z",
+  "collector_last_publication": "2026-12-11T07:37:29Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 117,
+  "archive_total": 118,
   "archive_limit": 300,
   "archive_dates": {
+    "a5c6105f7d218d53523f00ad": {
+      "label": "2026-12-11",
+      "sort": 1796974649000
+    },
     "a77177e63538f1120b336560": {
       "label": "2026-12-10",
       "sort": 1796927758000
