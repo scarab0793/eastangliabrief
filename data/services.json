@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:03:07Z",
+  "generated_at": "2026-12-11T10:52:46Z",
   "sources": {
     "warnings": {
       "name": "Met Office",
@@ -10,139 +10,209 @@
       "source_updated_at": "2026-12-04T06:00:51Z",
       "items": [],
       "status": "ok",
-      "last_attempt_at": "2026-12-10T21:03:07Z",
-      "last_success_at": "2026-12-10T21:03:07Z"
+      "last_attempt_at": "2026-12-11T10:52:46Z",
+      "last_success_at": "2026-12-11T10:52:46Z"
     },
     "rail": {
       "name": "Greater Anglia / JourneyCheck",
       "url": "https://www.journeycheck.com/greateranglia/",
       "feed_url": "https://rss.journeycheck.com/greateranglia/",
       "scope": "Greater Anglia network",
-      "source_updated_at": "2026-12-10T21:03:00Z",
+      "source_updated_at": "2026-12-11T10:51:39Z",
       "items": [
         {
-          "id": "journeycheck-13280686561P62P01318101226",
-          "title": "20:00 London Liverpool Street to Norwich due 21:49",
+          "id": "journeycheck-13280688581K90P01179111226",
+          "title": "17:10 Cambridge to Norwich due 18:26",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280686561P62P01318101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280686561P62P01318101226",
-          "published_at": "2026-12-10T11:53:12Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688581K90P01179111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688581K90P01179111226",
+          "published_at": "2026-12-11T04:48:02Z"
         },
         {
-          "id": "journeycheck-13280687671P60P01313101226",
-          "title": "19:30 London Liverpool Street to Norwich due 21:18",
+          "id": "journeycheck-13280688592E74P01500111226",
+          "title": "10:00 Ipswich to Peterborough due 11:39",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280687671P60P01313101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280687671P60P01313101226",
-          "published_at": "2026-12-10T16:17:45Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688592E74P01500111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688592E74P01500111226",
+          "published_at": "2026-12-11T04:49:45Z"
         },
         {
-          "id": "journeycheck-13280687971P73P02946101226",
-          "title": "22:02 Norwich to London Liverpool Street due 23:57",
+          "id": "journeycheck-13280688592L75P01774111226",
+          "title": "11:52 Peterborough to Ipswich due 13:28",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280687971P73P02946101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280687971P73P02946101226",
-          "published_at": "2026-12-10T18:53:53Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688592L75P01774111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688592L75P01774111226",
+          "published_at": "2026-12-11T04:49:45Z"
         },
         {
-          "id": "journeycheck-13280688071B17P66154101226",
-          "title": "20:11 Stansted Airport to London Liverpool Street due 20:59",
+          "id": "journeycheck-13280688592E78P01505111226",
+          "title": "14:00 Ipswich to Peterborough due 15:39",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688071B17P66154101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688071B17P66154101226",
-          "published_at": "2026-12-10T19:07:26Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688592E78P01505111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688592E78P01505111226",
+          "published_at": "2026-12-11T04:49:45Z"
         },
         {
-          "id": "journeycheck-13280688071B34P66252101226",
-          "title": "21:21 London Liverpool Street to Stansted Airport due 22:07",
+          "id": "journeycheck-13280688592L79P01780111226",
+          "title": "15:52 Peterborough to Ipswich due 17:28",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688071B34P66252101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688071B34P66252101226",
-          "published_at": "2026-12-10T19:07:26Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688592L79P01780111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688592L79P01780111226",
+          "published_at": "2026-12-11T04:49:45Z"
         },
         {
-          "id": "journeycheck-13280688071B35P66258101226",
-          "title": "22:28 Stansted Airport to London Liverpool Street due 23:14",
+          "id": "journeycheck-13280688592E82P01511111226",
+          "title": "17:49 Ipswich to Peterborough due 19:40",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688071B35P66258101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688071B35P66258101226",
-          "published_at": "2026-12-10T19:07:26Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688592E82P01511111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688592E82P01511111226",
+          "published_at": "2026-12-11T04:49:45Z"
         },
         {
-          "id": "journeycheck-13280688082L85P01789101226",
-          "title": "21:46 Peterborough to Colchester due 23:40",
+          "id": "journeycheck-13280688601B44P66308111226",
+          "title": "10:06 London Liverpool Street to Stansted Airport due 10:55",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688082L85P01789101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688082L85P01789101226",
-          "published_at": "2026-12-10T19:08:53Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688601B44P66308111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688601B44P66308111226",
+          "published_at": "2026-12-11T04:52:00Z"
         },
         {
-          "id": "journeycheck-13280688122H63P76407101226",
-          "title": "19:58 Ely to London Liverpool Street due 21:42",
+          "id": "journeycheck-13280688601B45P66314111226",
+          "title": "11:11 Stansted Airport to London Liverpool Street due 11:59",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688601B45P66314111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688601B45P66314111226",
+          "published_at": "2026-12-11T04:52:00Z"
+        },
+        {
+          "id": "journeycheck-13280688621P31P01261111226",
+          "title": "11:00 Norwich to London Liverpool Street due 12:47",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688621P31P01261111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688621P31P01261111226",
+          "published_at": "2026-12-11T05:21:30Z"
+        },
+        {
+          "id": "journeycheck-13280689032K30P76740111226",
+          "title": "10:13 London Liverpool Street to Southend Victoria due 11:15",
+          "status": "cancelled",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689032K30P76740111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689032K30P76740111226",
+          "published_at": "2026-12-11T09:12:34Z"
+        },
+        {
+          "id": "journeycheck-13280689191P35P01270111226",
+          "title": "12:00 Norwich to London Liverpool Street due 13:47",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689191P35P01270111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689191P35P01270111226",
+          "published_at": "2026-12-11T09:58:52Z"
+        },
+        {
+          "id": "journeycheck-13280689171F14P66522111226",
+          "title": "09:48 London Liverpool Street to Braintree due 10:51",
           "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688122H63P76407101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688122H63P76407101226",
-          "published_at": "2026-12-10T19:33:57Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689171F14P66522111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689171F14P66522111226",
+          "published_at": "2026-12-11T10:19:13Z"
         },
         {
-          "id": "journeycheck-13280688142H61P76401101226",
-          "title": "19:52 Cambridge North to London Liverpool Street due 21:12",
-          "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688142H61P76401101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688142H61P76401101226",
-          "published_at": "2026-12-10T19:38:50Z"
-        },
-        {
-          "id": "journeycheck-13280688171J96P01136101226",
-          "title": "20:46 Stansted Airport to Lowestoft due 23:33",
-          "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688171J96P01136101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688171J96P01136101226",
-          "published_at": "2026-12-10T19:47:24Z"
-        },
-        {
-          "id": "journeycheck-13280688151K88P01177101226",
-          "title": "20:20 Cambridge to Norwich due 21:38",
-          "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688151K88P01177101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688151K88P01177101226",
-          "published_at": "2026-12-10T19:48:00Z"
-        },
-        {
-          "id": "journeycheck-13280688201K93P01183101226",
-          "title": "19:27 Norwich to Stansted Airport due 21:20",
+          "id": "journeycheck-13280689211P18P01233111226",
+          "title": "10:00 London Liverpool Street to Norwich due 11:47",
           "status": "delayed",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688201K93P01183101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688201K93P01183101226",
-          "published_at": "2026-12-10T20:26:09Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689211P18P01233111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689211P18P01233111226",
+          "published_at": "2026-12-11T10:20:13Z"
         },
         {
-          "id": "journeycheck-13280688241H90P66667101226",
-          "title": "19:08 London Liverpool Street to Ely due 20:44",
+          "id": "journeycheck-13280689151K26P66758111226",
+          "title": "09:33 London Liverpool Street to Southend Victoria due 10:32",
           "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688241H90P66667101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688241H90P66667101226",
-          "published_at": "2026-12-10T20:38:29Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689151K26P66758111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689151K26P66758111226",
+          "published_at": "2026-12-11T10:31:30Z"
         },
         {
-          "id": "journeycheck-13280688252L83P01786101226",
+          "id": "journeycheck-13280689202K28P76730111226",
+          "title": "09:50 London Liverpool Street to Southend Victoria due 10:55",
+          "status": "service-update",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689202K28P76730111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689202K28P76730111226",
+          "published_at": "2026-12-11T10:40:53Z"
+        },
+        {
+          "id": "journeycheck-13280689231K51P66787111226",
+          "title": "10:29 Southend Victoria to London Liverpool Street due 11:28",
+          "status": "delayed",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689231K51P66787111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689231K51P66787111226",
+          "published_at": "2026-12-11T10:44:10Z"
+        },
+        {
+          "id": "journeycheck-13280689091N16C04649111226",
+          "title": "09:18 London Liverpool Street to Clacton-On-Sea due 10:44",
+          "status": "service-update",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689091N16C04649111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689091N16C04649111226",
+          "published_at": "2026-12-11T10:44:46Z"
+        },
+        {
+          "id": "journeycheck-13280688991P14P01226111226",
+          "title": "09:00 London Liverpool Street to Norwich due 10:47",
+          "status": "service-update",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688991P14P01226111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688991P14P01226111226",
+          "published_at": "2026-12-11T10:45:23Z"
+        },
+        {
+          "id": "journeycheck-13280689161F12P01079111226",
+          "title": "09:36 London Liverpool Street to Colchester Town due 10:47",
+          "status": "service-update",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689161F12P01079111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689161F12P01079111226",
+          "published_at": "2026-12-11T10:46:09Z"
+        },
+        {
+          "id": "journeycheck-13280689252L83P01786111226",
           "title": "19:52 Peterborough to Colchester due 21:51",
-          "status": "delayed",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688252L83P01786101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688252L83P01786101226",
-          "published_at": "2026-12-10T20:41:02Z"
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689252L83P01786111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689252L83P01786111226",
+          "published_at": "2026-12-11T10:49:17Z"
         },
         {
-          "id": "journeycheck-13280688262E84P76025101226",
-          "title": "20:01 Ipswich to Peterborough due 21:40",
-          "status": "delayed",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280688262E84P76025101226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280688262E84P76025101226",
-          "published_at": "2026-12-10T20:43:26Z"
-        },
-        {
-          "id": "journeycheck-1328068818",
-          "title": "Delays to services between Stansted Airport and Cambridge",
+          "id": "journeycheck-13280689141P16P01230111226",
+          "title": "09:30 London Liverpool Street to Norwich due 11:19",
           "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=1328068818&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Line Updates&formTubeUpdatePeriod=#1328068818",
-          "published_at": "2026-12-10T20:09:49Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689141P16P01230111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689141P16P01230111226",
+          "published_at": "2026-12-11T10:49:33Z"
         },
         {
-          "id": "journeycheck-1328068813",
-          "title": "Cancellations to services between Ely and Cambridge",
+          "id": "journeycheck-13280689261B62P66390111226",
+          "title": "12:21 London Liverpool Street to Stansted Airport due 13:07",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689261B62P66390111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689261B62P66390111226",
+          "published_at": "2026-12-11T10:50:28Z"
+        },
+        {
+          "id": "journeycheck-13280689261B63P66393111226",
+          "title": "13:28 Stansted Airport to London Liverpool Street due 14:14",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689261B63P66393111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689261B63P66393111226",
+          "published_at": "2026-12-11T10:50:28Z"
+        },
+        {
+          "id": "journeycheck-13280689261B80P66444111226",
+          "title": "14:36 London Liverpool Street to Stansted Airport due 15:23",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689261B80P66444111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689261B80P66444111226",
+          "published_at": "2026-12-11T10:50:28Z"
+        },
+        {
+          "id": "journeycheck-13280689261B81P66447111226",
+          "title": "15:43 Stansted Airport to London Liverpool Street due 16:29",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689261B81P66447111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689261B81P66447111226",
+          "published_at": "2026-12-11T10:50:28Z"
+        },
+        {
+          "id": "journeycheck-13280689241Y12P67207111226",
+          "title": "10:02 London Liverpool Street to Ipswich due 11:24",
           "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=1328068813&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Line Updates&formTubeUpdatePeriod=#1328068813",
-          "published_at": "2026-12-10T20:24:23Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280689241Y12P67207111226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280689241Y12P67207111226",
+          "published_at": "2026-12-11T10:50:46Z"
+        },
+        {
+          "id": "journeycheck-1328068896",
+          "title": "Cancellations to services between Bethnal Green and Stratford",
+          "status": "service-update",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=1328068896&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Line Updates&formTubeUpdatePeriod=#1328068896",
+          "published_at": "2026-12-11T10:42:45Z"
         }
       ],
       "status": "ok",
-      "last_attempt_at": "2026-12-10T21:03:07Z",
-      "last_success_at": "2026-12-10T21:03:07Z"
+      "last_attempt_at": "2026-12-11T10:52:46Z",
+      "last_success_at": "2026-12-11T10:52:46Z"
     }
   }
 }
