@@ -804,6 +804,12 @@
       "reason": "Unverified identification of a deceased person and a possible historical employment link require separate sensitive editorial review. The holiday park is in Caister-on-Sea, outside supported towns; nearby Great Yarmouth does not establish town relevance.",
       "checked_at": "2026-12-11T13:36:53Z",
       "retry_after": "2026-12-12T13:36:53Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cv5y1znn9rx3o": {
+      "decision": "hold",
+      "reason": "Follow-up to the already-held Philippe Clement health and fundraising story. Personal medical and treatment details require separate sensitive editorial review; do not automatically publish a new URL covering the same event.",
+      "checked_at": "2026-12-11T15:36:19Z",
+      "retry_after": "2026-12-12T15:36:19Z"
     }
   }
 }
