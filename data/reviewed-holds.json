@@ -810,6 +810,18 @@
       "reason": "Follow-up to the already-held Philippe Clement health and fundraising story. Personal medical and treatment details require separate sensitive editorial review; do not automatically publish a new URL covering the same event.",
       "checked_at": "2026-12-11T15:36:19Z",
       "retry_after": "2026-12-12T15:36:19Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2136/plans_progress_for_2_million_interim_coastal_defence_works_in_hunstanton": {
+      "decision": "hold",
+      "reason": "Original source inspect rejected canonical identity mismatch; article identity and publication date could not be verified.",
+      "checked_at": "2026-12-11T17:36:20Z",
+      "retry_after": "2026-12-12T17:36:20Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ck98727n050jo": {
+      "decision": "hold",
+      "reason": "Disputed road-safety and construction-management allegations require separate editorial review. The affected school and development are in Ixworth, outside supported towns.",
+      "checked_at": "2026-12-11T17:36:20Z",
+      "retry_after": "2026-12-12T17:36:20Z"
     }
   }
 }
