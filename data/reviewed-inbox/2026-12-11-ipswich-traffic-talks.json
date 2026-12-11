@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/c6d01m2el73po",
+      "source_date": "2026-12-11T05:56:56.421Z",
+      "checked_at": "2026-12-11T07:36:14Z",
+      "evidence_sha256": "a88ab3865bb6572ad2e396f199192eba4a86fdda62e620da1c56be506657dd16",
+      "town": "ipswich",
+      "categories": [
+        "travel",
+        "politics"
+      ],
+      "title": "Minister offers talks on Ipswich traffic options",
+      "summary": "Roads minister Justin Madders has said he is willing to meet local MPs once Suffolk County Council has completed work on options to ease traffic disruption linked to Orwell Bridge closures.",
+      "body": "The BBC reports that the minister gave the response in the House of Commons after Central Suffolk and North Ipswich MP Patrick Spencer asked about government support.\n\nMadders said possible solutions would have to be practical, financially feasible and capable of being delivered. He indicated that the government would consider options being examined by the county council.\n\nThe discussion concerned traffic pressure in and around Ipswich when the A14 crossing is shut. The minister’s comments did not announce approval or funding for a second crossing.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
