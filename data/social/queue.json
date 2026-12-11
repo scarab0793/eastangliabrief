@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T09:37:43Z",
+  "generated_at": "2026-12-11T11:35:45Z",
   "posts": [
     {
       "key": "article:a5c6105f7d218d53523f00ad",
@@ -193,61 +193,22 @@
       "content_hash": "98204887a62121ccc8371beb7ef16886fb953a77753714e5a700df5e19e4147a"
     },
     {
-      "key": "article:a6bd20c22989c9cde557e6e4",
-      "kind": "article",
-      "title": "King’s Lynn shop cat nominated for community award",
-      "summary": "Dave, a cat based at The Community Shop on King’s Lynn’s Fairstead Estate, has been nominated for recognition for his role in local life.",
-      "url": "https://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/",
-      "article_ids": [
-        "a6bd20c22989c9cde557e6e4"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/bf64a809f9c7bc1a6884.png",
-      "variants": {
-        "facebook": {
-          "text": "King’s Lynn shop cat nominated for community award\n\nDave, a cat based at The Community Shop on King’s Lynn’s Fairstead Estate, has been nominated for recognition for his role in local life.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/",
-          "link": "https://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/"
-        },
-        "x": {
-          "text": "King’s Lynn shop cat nominated for community award\nhttps://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/",
-          "link": "https://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/"
-        },
-        "bluesky": {
-          "text": "King’s Lynn shop cat nominated for community award\nhttps://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/",
-          "link": "https://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/"
-        },
-        "threads": {
-          "text": "King’s Lynn shop cat nominated for community award\n\nDave, a cat based at The Community Shop on King’s Lynn’s Fairstead Estate, has been…\nhttps://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/",
-          "link": "https://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/"
-        },
-        "instagram": {
-          "text": "King’s Lynn shop cat nominated for community award\n\nDave, a cat based at The Community Shop on King’s Lynn’s Fairstead Estate, has been nominated for recognition for his role in local life.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a6bd20c22989c9cde557e6e4/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/bf64a809f9c7bc1a6884.png",
-          "alt": "King’s Lynn shop cat nominated for community award — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-10T09:39:01Z",
-      "content_hash": "7e4eae4d019c821923b9c2e3036a01ca3a11e8356c7f02b045119c3ec0d17668"
-    },
-    {
       "key": "daily:2026-12-11",
       "kind": "daily",
       "title": "Daily Briefing · 11 December 2026",
-      "summary": "Norfolk and Suffolk: 6 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction",
+      "summary": "Norfolk and Suffolk: 5 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-11/",
       "article_ids": [
         "a5c6105f7d218d53523f00ad",
         "a77177e63538f1120b336560",
         "a45d3fb91c74c58cf39d063a",
         "abb652d4af6d36b68965d1e8",
-        "ac9af60d8f8999bb13739bac",
-        "a6bd20c22989c9cde557e6e4"
+        "ac9af60d8f8999bb13739bac"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/2b032e57e1aa1ec5451f.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/37f918042c253e4253a4.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "x": {
@@ -259,19 +220,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "threads": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Minister offers talks on Ipswich traffic…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Minister offers talks on Ipswich traffic…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "instagram": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/2b032e57e1aa1ec5451f.png",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/37f918042c253e4253a4.png",
           "alt": "Daily Briefing · 11 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-11T00:36:08Z",
-      "content_hash": "06bc80c40ccae73bd5540d07c014adf0415b70b27297c07889eaa969dd79f96e"
+      "content_hash": "20abd50104f811d73ae9f5401d0a1bf913d15489b6e3632a16e6a334bdd499f0"
     },
     {
       "key": "weekly:week-2026-12-07",
