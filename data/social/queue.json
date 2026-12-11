@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T11:37:44Z",
+  "generated_at": "2026-12-11T15:35:47Z",
   "posts": [
     {
       "key": "article:a0430f4e1dec3e3a700a5306",
@@ -193,61 +193,22 @@
       "content_hash": "a19aabcbb72e667cab4acdb21fdf804d3f5d86ff2a32d21486703408655d8500"
     },
     {
-      "key": "article:ac9af60d8f8999bb13739bac",
-      "kind": "article",
-      "title": "Scaffolding narrows Norwich shopping street",
-      "summary": "Scaffolding at a listed property is restricting pedestrian space on Gentleman’s Walk in Norwich while repairs are planned.",
-      "url": "https://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/",
-      "article_ids": [
-        "ac9af60d8f8999bb13739bac"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/a61834629b5aa29ea761.png",
-      "variants": {
-        "facebook": {
-          "text": "Scaffolding narrows Norwich shopping street\n\nScaffolding at a listed property is restricting pedestrian space on Gentleman’s Walk in Norwich while repairs are planned.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/",
-          "link": "https://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/"
-        },
-        "x": {
-          "text": "Scaffolding narrows Norwich shopping street\nhttps://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/",
-          "link": "https://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/"
-        },
-        "bluesky": {
-          "text": "Scaffolding narrows Norwich shopping street\nhttps://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/",
-          "link": "https://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/"
-        },
-        "threads": {
-          "text": "Scaffolding narrows Norwich shopping street\n\nScaffolding at a listed property is restricting pedestrian space on Gentleman’s Walk in…\nhttps://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/",
-          "link": "https://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/"
-        },
-        "instagram": {
-          "text": "Scaffolding narrows Norwich shopping street\n\nScaffolding at a listed property is restricting pedestrian space on Gentleman’s Walk in Norwich while repairs are planned.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ac9af60d8f8999bb13739bac/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/a61834629b5aa29ea761.png",
-          "alt": "Scaffolding narrows Norwich shopping street — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-10T14:35:52Z",
-      "content_hash": "98204887a62121ccc8371beb7ef16886fb953a77753714e5a700df5e19e4147a"
-    },
-    {
       "key": "daily:2026-12-11",
       "kind": "daily",
       "title": "Daily Briefing · 11 December 2026",
-      "summary": "Norfolk and Suffolk: 6 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich",
+      "summary": "Norfolk and Suffolk: 5 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-11/",
       "article_ids": [
         "a0430f4e1dec3e3a700a5306",
         "a5c6105f7d218d53523f00ad",
         "a77177e63538f1120b336560",
         "a45d3fb91c74c58cf39d063a",
-        "abb652d4af6d36b68965d1e8",
-        "ac9af60d8f8999bb13739bac"
+        "abb652d4af6d36b68965d1e8"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/76f3daf77bdf04ac97be.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/5a46bc7de567a8c65541.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "x": {
@@ -259,19 +220,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "threads": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Norwich neighbours gather for Silver Road…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Norwich neighbours gather for Silver Road…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "instagram": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/76f3daf77bdf04ac97be.png",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/5a46bc7de567a8c65541.png",
           "alt": "Daily Briefing · 11 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-11T00:36:08Z",
-      "content_hash": "8cbd17f8741e36b421da2d6331c4e6283eeddf705115e7ddf35e66e38404f75f"
+      "content_hash": "d539962f03fdc9361474f52db61aa2487c7b62419ab79a2b89b5bcbebe6fe2a4"
     },
     {
       "key": "weekly:week-2026-12-07",
