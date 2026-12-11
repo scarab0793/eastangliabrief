@@ -75,6 +75,55 @@
       ],
       "items": [
         {
+          "id": "a0430f4e1dec3e3a700a5306",
+          "when": "11 Dec",
+          "published_at": "2026-12-11T11:37:10Z",
+          "site_published_at": "2026-12-11T11:37:10Z",
+          "collected_at": "2026-12-11T11:37:10Z",
+          "source_published_on": "2026-12-11",
+          "title": "Norwich neighbours gather for Silver Road Christmas celebration",
+          "summary": "Norwich City Council has reported on a festive gathering at Silver Road Community Centre, where local families joined music and craft activities on 1 December.",
+          "body": "More than 100 people attended the gathering, according to the council’s report published on 11 December. The event was organised by its housing team with support from housing contractors.\n\nChurch musicians provided carols, and a local arts group ran activities for children. Families were offered books to take home, while refreshments and a decorated Christmas tree raffle prize were supplied by contractors.\n\nCouncil staff also gathered food bank donations and discussed the budget consultation with residents. Shoebox Enterprises introduced a project intended to give people a stronger voice in neighbourhood decisions.",
+          "url": "https://www.norwich.gov.uk/news/2026/carols-and-crafts-bring-neighbours-together-silver-road",
+          "source": "Norwich City Council",
+          "official": true,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "events"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "Norwich City Council — original report",
+              "url": "https://www.norwich.gov.uk/news/2026/carols-and-crafts-bring-neighbours-together-silver-road"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-11T11:37:10Z",
+            "evidence_sha256": "c0ce5992ba17632d0f39e42324288473f1bc60bfb0331e65cb35e8d2a3f50293",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "norwich-council",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-11T11:37:10Z"
+          }
+        },
+        {
           "id": "ac9af60d8f8999bb13739bac",
           "when": "10 Dec",
           "published_at": "2026-12-10T14:35:52Z",
@@ -5620,12 +5669,16 @@
       "items": []
     }
   ],
-  "collector_last_publication": "2026-12-11T07:37:29Z",
+  "collector_last_publication": "2026-12-11T11:37:10Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 118,
+  "archive_total": 119,
   "archive_limit": 300,
   "archive_dates": {
+    "a0430f4e1dec3e3a700a5306": {
+      "label": "2026-12-11",
+      "sort": 1796989030000
+    },
     "a5c6105f7d218d53523f00ad": {
       "label": "2026-12-11",
       "sort": 1796974649000

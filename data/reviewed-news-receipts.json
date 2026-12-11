@@ -301,6 +301,13 @@
       "published_at": "2026-12-11T07:37:29Z",
       "state": "published",
       "evidence_sha256": "a88ab3865bb6572ad2e396f199192eba4a86fdda62e620da1c56be506657dd16"
+    },
+    "https://www.norwich.gov.uk/news/2026/carols-and-crafts-bring-neighbours-together-silver-road": {
+      "id": "a0430f4e1dec3e3a700a5306",
+      "town": "norwich",
+      "published_at": "2026-12-11T11:37:10Z",
+      "state": "published",
+      "evidence_sha256": "c0ce5992ba17632d0f39e42324288473f1bc60bfb0331e65cb35e8d2a3f50293"
     }
   }
 }
