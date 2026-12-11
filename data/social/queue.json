@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T07:37:47Z",
+  "generated_at": "2026-12-11T09:37:43Z",
   "posts": [
     {
       "key": "article:a5c6105f7d218d53523f00ad",
@@ -231,48 +231,10 @@
       "content_hash": "7e4eae4d019c821923b9c2e3036a01ca3a11e8356c7f02b045119c3ec0d17668"
     },
     {
-      "key": "article:a7e0b7a07d0a61d3ce56805a",
-      "kind": "article",
-      "title": "Norwich outlines automatic winter energy payment process",
-      "summary": "Norwich City Council says eligible households could receive a £100 winter energy payment directly into the bank account used for their Council Tax Direct Debit, once their details have been verified.",
-      "url": "https://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/",
-      "article_ids": [
-        "a7e0b7a07d0a61d3ce56805a"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/e88ba5ef9856f0cb030c.png",
-      "variants": {
-        "facebook": {
-          "text": "Norwich outlines automatic winter energy payment process\n\nNorwich City Council says eligible households could receive a £100 winter energy payment directly into the bank account used for their Council Tax Direct Debit, once their details have been verified.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/",
-          "link": "https://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/"
-        },
-        "x": {
-          "text": "Norwich outlines automatic winter energy payment process\nhttps://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/",
-          "link": "https://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/"
-        },
-        "bluesky": {
-          "text": "Norwich outlines automatic winter energy payment process\nhttps://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/",
-          "link": "https://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/"
-        },
-        "threads": {
-          "text": "Norwich outlines automatic winter energy payment process\n\nNorwich City Council says eligible households could receive a £100 winter energy payment…\nhttps://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/",
-          "link": "https://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/"
-        },
-        "instagram": {
-          "text": "Norwich outlines automatic winter energy payment process\n\nNorwich City Council says eligible households could receive a £100 winter energy payment directly into the bank account used for their Council Tax Direct Debit, once their details have been verified.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a7e0b7a07d0a61d3ce56805a/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/e88ba5ef9856f0cb030c.png",
-          "alt": "Norwich outlines automatic winter energy payment process — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-10T08:36:46Z",
-      "content_hash": "80f2778407f0f1cb50c0a6d7e92e1c8566d6baa979d9c47789301a8e32e3d71f"
-    },
-    {
       "key": "daily:2026-12-11",
       "kind": "daily",
       "title": "Daily Briefing · 11 December 2026",
-      "summary": "Norfolk and Suffolk: 7 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction",
+      "summary": "Norfolk and Suffolk: 6 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-11/",
       "article_ids": [
         "a5c6105f7d218d53523f00ad",
@@ -280,13 +242,12 @@
         "a45d3fb91c74c58cf39d063a",
         "abb652d4af6d36b68965d1e8",
         "ac9af60d8f8999bb13739bac",
-        "a6bd20c22989c9cde557e6e4",
-        "a7e0b7a07d0a61d3ce56805a"
+        "a6bd20c22989c9cde557e6e4"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/c97c33c103a8647c7d1e.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/2b032e57e1aa1ec5451f.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "x": {
@@ -298,19 +259,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "threads": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Minister offers talks on Ipswich traffic…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Minister offers talks on Ipswich traffic…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
         },
         "instagram": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/c97c33c103a8647c7d1e.png",
+          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich · Royal collection lots remain unsold at Bury auction\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/2b032e57e1aa1ec5451f.png",
           "alt": "Daily Briefing · 11 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-11T00:36:08Z",
-      "content_hash": "1d278537082db8361cdc420ede2de8a0df424dff33de33e56a8bac44e9845a2c"
+      "content_hash": "06bc80c40ccae73bd5540d07c014adf0415b70b27297c07889eaa969dd79f96e"
     },
     {
       "key": "weekly:week-2026-12-07",
