@@ -780,6 +780,24 @@
       "reason": "Contested and uncertain property-value impacts, private sale and health claims require separate editorial verification. Coverage relates to already-held data-centre and solar-farm proposals; named affected homes are outside supported towns, and Norwich appears only as an estate-agent base.",
       "checked_at": "2026-12-11T08:35:51Z",
       "retry_after": "2026-12-12T08:35:51Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2135/landlords_start_early_to_make_sure_youre_ready_for_the_new_national_database": {
+      "decision": "hold",
+      "reason": "Original source inspect rejected canonical identity mismatch; article identity and publication date could not be verified.",
+      "checked_at": "2026-12-11T09:38:47Z",
+      "retry_after": "2026-12-12T09:38:47Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3x29nv59w07o": {
+      "decision": "skip",
+      "reason": "Allegations of commercial wrongdoing and graphic injury details fall outside the automatic publication policy.",
+      "checked_at": "2026-12-11T09:38:47Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o": {
+      "decision": "hold",
+      "reason": "Medical risk research, uncertain causal explanations and personal health details require separate editorial review. Ipswich is a former club affiliation rather than the location of the research.",
+      "checked_at": "2026-12-11T09:38:47Z",
+      "retry_after": "2026-12-12T09:38:47Z"
     }
   }
 }
