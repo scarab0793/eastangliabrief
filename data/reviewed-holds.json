@@ -828,6 +828,18 @@
       "reason": "Excluded: criminal allegations involving sexual offences against children. Do not retry or publish through the automatic editorial path.",
       "checked_at": "2026-12-11T18:35:15Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cjlydr0227y4o": {
+      "decision": "hold",
+      "reason": "Personal medical diagnosis and disability details concerning a minor require separate sensitive editorial review; do not automatically publish this profile.",
+      "checked_at": "2026-12-12T07:37:47Z",
+      "retry_after": "2026-12-13T07:37:47Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cwm2jryl4rm6o": {
+      "decision": "hold",
+      "reason": "Contentious immigration policies, disputed political characterisations and legal interpretations require separate editorial verification. County-wide analysis should not be forced into a town from incidental mentions.",
+      "checked_at": "2026-12-12T07:37:47Z",
+      "retry_after": "2026-12-13T07:37:47Z"
     }
   }
 }
