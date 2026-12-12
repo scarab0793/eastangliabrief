@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:38:58Z",
+  "generated_at": "2026-12-12T12:35:50Z",
   "posts": [
     {
       "key": "article:a30305b9cdc21deb178a2b67",
@@ -41,57 +41,18 @@
       "content_hash": "e0c25007677fdf7f80d1b3916b66215e4819332a2a306d7923b430ec0a358050"
     },
     {
-      "key": "article:a0430f4e1dec3e3a700a5306",
-      "kind": "article",
-      "title": "Norwich neighbours gather for Silver Road Christmas celebration",
-      "summary": "Norwich City Council has reported on a festive gathering at Silver Road Community Centre, where local families joined music and craft activities on 1 December.",
-      "url": "https://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/",
-      "article_ids": [
-        "a0430f4e1dec3e3a700a5306"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/a20b16a1a2065155f198.png",
-      "variants": {
-        "facebook": {
-          "text": "Norwich neighbours gather for Silver Road Christmas celebration\n\nNorwich City Council has reported on a festive gathering at Silver Road Community Centre, where local families joined music and craft activities on 1 December.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/",
-          "link": "https://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/"
-        },
-        "x": {
-          "text": "Norwich neighbours gather for Silver Road Christmas celebration\nhttps://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/",
-          "link": "https://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/"
-        },
-        "bluesky": {
-          "text": "Norwich neighbours gather for Silver Road Christmas celebration\nhttps://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/",
-          "link": "https://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/"
-        },
-        "threads": {
-          "text": "Norwich neighbours gather for Silver Road Christmas celebration\n\nNorwich City Council has reported on a festive gathering at Silver Road Community…\nhttps://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/",
-          "link": "https://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/"
-        },
-        "instagram": {
-          "text": "Norwich neighbours gather for Silver Road Christmas celebration\n\nNorwich City Council has reported on a festive gathering at Silver Road Community Centre, where local families joined music and craft activities on 1 December.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a0430f4e1dec3e3a700a5306/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/a20b16a1a2065155f198.png",
-          "alt": "Norwich neighbours gather for Silver Road Christmas celebration — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-11T11:37:10Z",
-      "content_hash": "407325ac17b5c810204cbdd7f6ebce759d673774bdbe98a834149d4e12baaf05"
-    },
-    {
       "key": "daily:2026-12-12",
       "kind": "daily",
       "title": "Daily Briefing · 12 December 2026",
-      "summary": "Norfolk and Suffolk: 2 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston Abbey’s move inland",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-12/",
       "article_ids": [
-        "a30305b9cdc21deb178a2b67",
-        "a0430f4e1dec3e3a700a5306"
+        "a30305b9cdc21deb178a2b67"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/bee9fe4f74b6583278fc.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/348576d02868081a856f.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston Abbey’s move inland\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-12/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "x": {
@@ -103,19 +64,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "threads": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Coastal history study traces Leiston…\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston…\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "instagram": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/bee9fe4f74b6583278fc.png",
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston Abbey’s move inland\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/348576d02868081a856f.png",
           "alt": "Daily Briefing · 12 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-12T01:23:52Z",
-      "content_hash": "ef9fd872163619eea066610127e075960d80bf9161a871b96576b9bfc277f321"
+      "content_hash": "f1363ae833462a5595afa5f3398bd13aa79d34b65ffe0f7c52e9ac82ffde80e5"
     },
     {
       "key": "weekly:week-2026-12-07",
