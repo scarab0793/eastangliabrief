@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T10:52:46Z",
+  "generated_at": "2026-12-12T04:06:46Z",
   "sources": {
     "warnings": {
       "name": "Met Office",
@@ -10,14 +10,17 @@
       "source_updated_at": "2026-12-04T06:00:51Z",
       "items": [],
       "status": "ok",
-      "last_attempt_at": "2026-12-11T10:52:46Z",
-      "last_success_at": "2026-12-11T10:52:46Z"
+      "last_attempt_at": "2026-12-12T04:06:46Z",
+      "last_success_at": "2026-12-12T04:06:46Z"
     },
     "rail": {
       "name": "Greater Anglia / JourneyCheck",
       "url": "https://www.journeycheck.com/greateranglia/",
       "feed_url": "https://rss.journeycheck.com/greateranglia/",
       "scope": "Greater Anglia network",
+      "status": "unavailable",
+      "last_attempt_at": "2026-12-12T04:06:46Z",
+      "last_success_at": "2026-12-11T10:52:46Z",
       "source_updated_at": "2026-12-11T10:51:39Z",
       "items": [
         {
@@ -210,9 +213,7 @@
           "published_at": "2026-12-11T10:42:45Z"
         }
       ],
-      "status": "ok",
-      "last_attempt_at": "2026-12-11T10:52:46Z",
-      "last_success_at": "2026-12-11T10:52:46Z"
+      "error": "The source could not be checked. Last successful information may be out of date."
     }
   }
 }
