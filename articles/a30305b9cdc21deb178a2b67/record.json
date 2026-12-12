@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "leiston",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797061105000,
+    "label": "2026-12-12",
+    "verified": true
+  },
+  "item": {
+    "id": "a30305b9cdc21deb178a2b67",
+    "when": "12 Dec",
+    "published_at": "2026-12-12T07:38:25Z",
+    "site_published_at": "2026-12-12T07:38:25Z",
+    "collected_at": "2026-12-12T07:38:25Z",
+    "source_published_on": "2026-12-12",
+    "title": "Coastal history study traces Leiston Abbey’s move inland",
+    "summary": "Researchers have examined how centuries of flooding and erosion changed the Suffolk coast, including the relocation of Leiston Abbey away from its original estuary site.",
+    "body": "The BBC reports that the University of East Anglia study brought together historical documents and environmental evidence to examine coastal change over 800 years. The sources included tax records, maps, church documents and sediment data.\n\nThe research describes land losses around Leiston and the difficulties faced by the abbey after storms in the late 1200s. Records indicate that it sought permission to acquire more property in the 1340s before relocating inland amid further flooding concerns.\n\nThe study also examined changes affecting Sizewell, Minsmere and Theberton. The journal carrying the findings is the Proceedings of the Suffolk Institute of Archaeology and History.",
+    "url": "https://www.bbc.co.uk/news/articles/cw5y1z6dypnmo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "environment",
+    "categories": [
+      "environment",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y1z6dypnmo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-12T07:38:25Z",
+      "evidence_sha256": "421f76370f7198fb8132ff5519cb5a08f8e9c6e3a85cd1f28670b10b8ac30023",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-12T07:38:25Z"
+    }
+  }
+}

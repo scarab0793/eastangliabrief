@@ -308,6 +308,13 @@
       "published_at": "2026-12-11T11:37:10Z",
       "state": "published",
       "evidence_sha256": "c0ce5992ba17632d0f39e42324288473f1bc60bfb0331e65cb35e8d2a3f50293"
+    },
+    "https://www.bbc.co.uk/news/articles/cw5y1z6dypnmo": {
+      "id": "a30305b9cdc21deb178a2b67",
+      "town": "leiston",
+      "published_at": "2026-12-12T07:38:25Z",
+      "state": "published",
+      "evidence_sha256": "421f76370f7198fb8132ff5519cb5a08f8e9c6e3a85cd1f28670b10b8ac30023"
     }
   }
 }

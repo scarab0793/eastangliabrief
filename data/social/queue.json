@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T01:23:52Z",
+  "generated_at": "2026-12-12T07:38:58Z",
   "posts": [
+    {
+      "key": "article:a30305b9cdc21deb178a2b67",
+      "kind": "article",
+      "title": "Coastal history study traces Leiston Abbey’s move inland",
+      "summary": "Researchers have examined how centuries of flooding and erosion changed the Suffolk coast, including the relocation of Leiston Abbey away from its original estuary site.",
+      "url": "https://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/",
+      "article_ids": [
+        "a30305b9cdc21deb178a2b67"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/ed9682462bc09b1ac7b7.png",
+      "variants": {
+        "facebook": {
+          "text": "Coastal history study traces Leiston Abbey’s move inland\n\nResearchers have examined how centuries of flooding and erosion changed the Suffolk coast, including the relocation of Leiston Abbey away from its original estuary site.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/",
+          "link": "https://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/"
+        },
+        "x": {
+          "text": "Coastal history study traces Leiston Abbey’s move inland\nhttps://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/",
+          "link": "https://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/"
+        },
+        "bluesky": {
+          "text": "Coastal history study traces Leiston Abbey’s move inland\nhttps://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/",
+          "link": "https://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/"
+        },
+        "threads": {
+          "text": "Coastal history study traces Leiston Abbey’s move inland\n\nResearchers have examined how centuries of flooding and erosion changed the Suffolk…\nhttps://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/",
+          "link": "https://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/"
+        },
+        "instagram": {
+          "text": "Coastal history study traces Leiston Abbey’s move inland\n\nResearchers have examined how centuries of flooding and erosion changed the Suffolk coast, including the relocation of Leiston Abbey away from its original estuary site.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a30305b9cdc21deb178a2b67/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/ed9682462bc09b1ac7b7.png",
+          "alt": "Coastal history study traces Leiston Abbey’s move inland — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-12T07:38:25Z",
+      "content_hash": "e0c25007677fdf7f80d1b3916b66215e4819332a2a306d7923b430ec0a358050"
+    },
     {
       "key": "article:a0430f4e1dec3e3a700a5306",
       "kind": "article",
@@ -41,57 +79,19 @@
       "content_hash": "407325ac17b5c810204cbdd7f6ebce759d673774bdbe98a834149d4e12baaf05"
     },
     {
-      "key": "article:a5c6105f7d218d53523f00ad",
-      "kind": "article",
-      "title": "Minister offers talks on Ipswich traffic options",
-      "summary": "Roads minister Justin Madders has said he is willing to meet local MPs once Suffolk County Council has completed work on options to ease traffic disruption linked to Orwell Bridge closures.",
-      "url": "https://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/",
-      "article_ids": [
-        "a5c6105f7d218d53523f00ad"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/85255a1c348ff2c337d0.png",
-      "variants": {
-        "facebook": {
-          "text": "Minister offers talks on Ipswich traffic options\n\nRoads minister Justin Madders has said he is willing to meet local MPs once Suffolk County Council has completed work on options to ease traffic disruption linked to Orwell Bridge closures.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/",
-          "link": "https://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/"
-        },
-        "x": {
-          "text": "Minister offers talks on Ipswich traffic options\nhttps://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/",
-          "link": "https://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/"
-        },
-        "bluesky": {
-          "text": "Minister offers talks on Ipswich traffic options\nhttps://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/",
-          "link": "https://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/"
-        },
-        "threads": {
-          "text": "Minister offers talks on Ipswich traffic options\n\nRoads minister Justin Madders has said he is willing to meet local MPs once Suffolk…\nhttps://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/",
-          "link": "https://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/"
-        },
-        "instagram": {
-          "text": "Minister offers talks on Ipswich traffic options\n\nRoads minister Justin Madders has said he is willing to meet local MPs once Suffolk County Council has completed work on options to ease traffic disruption linked to Orwell Bridge closures.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a5c6105f7d218d53523f00ad/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/85255a1c348ff2c337d0.png",
-          "alt": "Minister offers talks on Ipswich traffic options — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-11T07:37:29Z",
-      "content_hash": "0370d8b0751bd26ba0d19631f96a2252ab46a9a5eab8574fba95df1e1a58c39c"
-    },
-    {
       "key": "daily:2026-12-12",
       "kind": "daily",
       "title": "Daily Briefing · 12 December 2026",
-      "summary": "Norfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options",
+      "summary": "Norfolk and Suffolk: 2 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-12/",
       "article_ids": [
-        "a0430f4e1dec3e3a700a5306",
-        "a5c6105f7d218d53523f00ad"
+        "a30305b9cdc21deb178a2b67",
+        "a0430f4e1dec3e3a700a5306"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/d5aa2261b45a5275a6e8.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/bee9fe4f74b6583278fc.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-12/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "x": {
@@ -103,27 +103,28 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "threads": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road…\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Coastal history study traces Leiston…\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "instagram": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/d5aa2261b45a5275a6e8.png",
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/bee9fe4f74b6583278fc.png",
           "alt": "Daily Briefing · 12 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-12T01:23:52Z",
-      "content_hash": "559041c17f396a8e71ac995a01a5ce35fc2aff2021e956ffd03bf111696ae768"
+      "content_hash": "ef9fd872163619eea066610127e075960d80bf9161a871b96576b9bfc277f321"
     },
     {
       "key": "weekly:week-2026-12-07",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 07 December 2026",
-      "summary": "Norfolk and Suffolk: 12 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich",
+      "summary": "Norfolk and Suffolk: 13 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/",
       "article_ids": [
+        "a30305b9cdc21deb178a2b67",
         "a0430f4e1dec3e3a700a5306",
         "a5c6105f7d218d53523f00ad",
         "a77177e63538f1120b336560",
@@ -137,10 +138,10 @@
         "afb4c6baea0fa800b8573a01",
         "a7311a31ff6e3a1eafa28a77"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/7c0828a829a9e53017a7.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/e505815f822b104df52e.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 12 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-07/",
+          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-07/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
         },
         "x": {
@@ -152,19 +153,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 12 new verified briefings. Norwich neighbours gather for Silver…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
+          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Coastal history study traces Leiston…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 12 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options · Suffolk toy appeal supports festive gift handouts in Ipswich\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/7c0828a829a9e53017a7.png",
+          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 13 new verified briefings. Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/e505815f822b104df52e.png",
           "alt": "Weekly Briefing · Week of 07 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-07T08:05:48Z",
-      "content_hash": "3f8b85adda79b816e9c52cbbd3f5a76c9b032dfad2fe0013d856667d1d02ca71"
+      "content_hash": "b2f6f997b5f9c6af0c402feea88ea9b3fc9eeabbdca032edd429e36d06007d42"
     }
   ]
 }
