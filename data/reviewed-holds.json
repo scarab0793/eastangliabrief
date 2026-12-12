@@ -840,6 +840,18 @@
       "reason": "Contentious immigration policies, disputed political characterisations and legal interpretations require separate editorial verification. County-wide analysis should not be forced into a town from incidental mentions.",
       "checked_at": "2026-12-12T07:37:47Z",
       "retry_after": "2026-12-13T07:37:47Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq36gy959e99o": {
+      "decision": "hold",
+      "reason": "Same Hunstanton interim coastal-defence project as an active reviewed hold. Avoid publishing the same held event under a different source URL; planning approval and the proposed timetable remain conditional.",
+      "checked_at": "2026-12-12T08:35:21Z",
+      "retry_after": "2026-12-13T08:35:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o": {
+      "decision": "hold",
+      "reason": "Perioperative drinking, nutrition and mobility recommendations are medical advice requiring separate specialist editorial review. The national story does not explicitly establish a supported town.",
+      "checked_at": "2026-12-12T08:35:21Z",
+      "retry_after": "2026-12-13T08:35:21Z"
     }
   }
 }
