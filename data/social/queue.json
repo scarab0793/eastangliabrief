@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:35:32Z",
+  "generated_at": "2026-12-12T01:23:52Z",
   "posts": [
     {
       "key": "article:a0430f4e1dec3e3a700a5306",
@@ -79,43 +79,43 @@
       "content_hash": "0370d8b0751bd26ba0d19631f96a2252ab46a9a5eab8574fba95df1e1a58c39c"
     },
     {
-      "key": "daily:2026-12-11",
+      "key": "daily:2026-12-12",
       "kind": "daily",
-      "title": "Daily Briefing · 11 December 2026",
+      "title": "Daily Briefing · 12 December 2026",
       "summary": "Norfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-11/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-12/",
       "article_ids": [
         "a0430f4e1dec3e3a700a5306",
         "a5c6105f7d218d53523f00ad"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/083b3a62bcdbbdd0f4f6.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/d5aa2261b45a5275a6e8.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "x": {
-          "text": "Daily Briefing · 11 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
+          "text": "Daily Briefing · 12 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 11 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
+          "text": "Daily Briefing · 12 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "threads": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road…\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-11/"
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road…\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
         },
         "instagram": {
-          "text": "Daily Briefing · 11 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-11/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/083b3a62bcdbbdd0f4f6.png",
-          "alt": "Daily Briefing · 11 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich neighbours gather for Silver Road Christmas celebration · Minister offers talks on Ipswich traffic options\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/d5aa2261b45a5275a6e8.png",
+          "alt": "Daily Briefing · 12 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-11T00:36:08Z",
-      "content_hash": "8397f49e7a9d1915df07c181f24d51ba4e1ed8e00b503dd01370457f1934f113"
+      "published_at": "2026-12-12T01:23:52Z",
+      "content_hash": "559041c17f396a8e71ac995a01a5ce35fc2aff2021e956ffd03bf111696ae768"
     },
     {
       "key": "weekly:week-2026-12-07",
