@@ -852,6 +852,12 @@
       "reason": "Perioperative drinking, nutrition and mobility recommendations are medical advice requiring separate specialist editorial review. The national story does not explicitly establish a supported town.",
       "checked_at": "2026-12-12T08:35:21Z",
       "retry_after": "2026-12-13T08:35:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqly4xzvdg0eo": {
+      "decision": "hold",
+      "reason": "Pending drink-driving and drug-possession charges are criminal allegations requiring separate editorial review; do not automatically publish before the court process is resolved.",
+      "checked_at": "2026-12-12T14:36:31Z",
+      "retry_after": "2026-12-13T14:36:31Z"
     }
   }
 }
