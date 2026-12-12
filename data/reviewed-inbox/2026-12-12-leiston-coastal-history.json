@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y1z6dypnmo",
+      "source_date": "2026-12-12T06:19:26.581Z",
+      "checked_at": "2026-12-12T07:36:46Z",
+      "evidence_sha256": "421f76370f7198fb8132ff5519cb5a08f8e9c6e3a85cd1f28670b10b8ac30023",
+      "town": "leiston",
+      "categories": [
+        "environment",
+        "community"
+      ],
+      "title": "Coastal history study traces Leiston Abbey’s move inland",
+      "summary": "Researchers have examined how centuries of flooding and erosion changed the Suffolk coast, including the relocation of Leiston Abbey away from its original estuary site.",
+      "body": "The BBC reports that the University of East Anglia study brought together historical documents and environmental evidence to examine coastal change over 800 years. The sources included tax records, maps, church documents and sediment data.\n\nThe research describes land losses around Leiston and the difficulties faced by the abbey after storms in the late 1200s. Records indicate that it sought permission to acquire more property in the 1340s before relocating inland amid further flooding concerns.\n\nThe study also examined changes affecting Sizewell, Minsmere and Theberton. The journal carrying the findings is the Proceedings of the Suffolk Institute of Archaeology and History.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
