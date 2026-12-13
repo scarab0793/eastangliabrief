@@ -888,6 +888,12 @@
       "reason": "The original video page did not provide an unambiguous original publication date through the required inspect command; source evidence is incomplete. Do not publish from a feed timestamp or video title alone.",
       "checked_at": "2026-12-13T18:36:30Z",
       "retry_after": "2026-12-14T18:36:30Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cw98704q1l8zo": {
+      "decision": "hold",
+      "reason": "The original video page did not provide an unambiguous original publication date through the required inspect command; source evidence is incomplete. Do not publish from a feed timestamp or video title alone.",
+      "checked_at": "2026-12-13T20:36:37Z",
+      "retry_after": "2026-12-14T20:36:37Z"
     }
   }
 }
