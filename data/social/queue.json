@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:35:50Z",
+  "generated_at": "2026-12-13T00:36:24Z",
   "posts": [
     {
       "key": "article:a30305b9cdc21deb178a2b67",
@@ -41,42 +41,42 @@
       "content_hash": "e0c25007677fdf7f80d1b3916b66215e4819332a2a306d7923b430ec0a358050"
     },
     {
-      "key": "daily:2026-12-12",
+      "key": "daily:2026-12-13",
       "kind": "daily",
-      "title": "Daily Briefing · 12 December 2026",
+      "title": "Daily Briefing · 13 December 2026",
       "summary": "Norfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston Abbey’s move inland",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-12/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-13/",
       "article_ids": [
         "a30305b9cdc21deb178a2b67"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/348576d02868081a856f.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/bf8330de895cfafd4101.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston Abbey’s move inland\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-12/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
+          "text": "Daily Briefing · 13 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston Abbey’s move inland\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-13/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-13/"
         },
         "x": {
-          "text": "Daily Briefing · 12 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
+          "text": "Daily Briefing · 13 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-13/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-13/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 12 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
+          "text": "Daily Briefing · 13 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-13/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-13/"
         },
         "threads": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston…\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-12/"
+          "text": "Daily Briefing · 13 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston…\nhttps://eastangliabrief.co.uk/briefings/2026-12-13/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-13/"
         },
         "instagram": {
-          "text": "Daily Briefing · 12 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston Abbey’s move inland\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-12/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/348576d02868081a856f.png",
-          "alt": "Daily Briefing · 12 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 13 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal history study traces Leiston Abbey’s move inland\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-13/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/bf8330de895cfafd4101.png",
+          "alt": "Daily Briefing · 13 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-12T01:23:52Z",
-      "content_hash": "f1363ae833462a5595afa5f3398bd13aa79d34b65ffe0f7c52e9ac82ffde80e5"
+      "published_at": "2026-12-13T00:36:24Z",
+      "content_hash": "9dd1434ffb79284916ea8f591175a99472f36773c1eb960b2c032bdcceb1c90a"
     },
     {
       "key": "weekly:week-2026-12-07",
