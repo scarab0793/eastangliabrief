@@ -870,6 +870,12 @@
       "reason": "Regional recognition event at Buckingham Palace; no explicitly affected supported town in the original report.",
       "checked_at": "2026-12-13T06:36:12Z",
       "retry_after": "2026-12-14T06:36:12Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6evrl312l1po": {
+      "decision": "hold",
+      "reason": "The report concerns Hadleigh, which is outside the supported town registry. No supported town is explicitly affected; do not assign it to a nearby town.",
+      "checked_at": "2026-12-13T07:34:46Z",
+      "retry_after": "2026-12-14T07:34:46Z"
     }
   }
 }
