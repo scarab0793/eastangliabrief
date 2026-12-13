@@ -858,6 +858,18 @@
       "reason": "Pending drink-driving and drug-possession charges are criminal allegations requiring separate editorial review; do not automatically publish before the court process is resolved.",
       "checked_at": "2026-12-12T14:36:31Z",
       "retry_after": "2026-12-13T14:36:31Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o": {
+      "decision": "hold",
+      "reason": "County-wide subsidy report includes disputed political claims and personal financial circumstances; the resident is in Croxton, not a supported town. Separate editorial review required.",
+      "checked_at": "2026-12-13T06:36:11Z",
+      "retry_after": "2026-12-14T06:36:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqkgm31rnvnno": {
+      "decision": "hold",
+      "reason": "Regional recognition event at Buckingham Palace; no explicitly affected supported town in the original report.",
+      "checked_at": "2026-12-13T06:36:12Z",
+      "retry_after": "2026-12-14T06:36:12Z"
     }
   }
 }
