@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cxnv494dmynro",
+      "source_date": "2026-12-13T06:07:27.862Z",
+      "checked_at": "2026-12-13T06:36:13Z",
+      "evidence_sha256": "7310ad6a5edcb7bcecc99312209dfca5525e6925d38bd243093aea82c2f2a387",
+      "town": "felixstowe",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Felixstowe dockside stories inspire regional theatre tour",
+      "summary": "A play by Karen Goddard draws on the experiences of people who worked at Felixstowe port. It is due to visit venues across Suffolk, Norfolk and Essex next year.",
+      "body": "Karen Goddard is preparing to tour Don’t Knock The Dock, a play centred on two friends starting work at the docks after leaving school. She began developing it in 2025 and sought accounts from people with experience of working at the Port of Felixstowe.\n\nThe production has support from organisations including Eastern Angles and Arts Council England. Its tour is planned for May and June, with Felixstowe, Ipswich, Great Yarmouth and Lowestoft among the places on the route. Audiences are being invited to contribute photographs of Felixstowe docks to an exhibition travelling with the show.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
