@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "felixstowe",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797143841000,
+    "label": "2026-12-13",
+    "verified": true
+  },
+  "item": {
+    "id": "a048b048bf726cdf4b5fc129",
+    "when": "13 Dec",
+    "published_at": "2026-12-13T06:37:21Z",
+    "site_published_at": "2026-12-13T06:37:21Z",
+    "collected_at": "2026-12-13T06:37:21Z",
+    "source_published_on": "2026-12-13",
+    "title": "Felixstowe dockside stories inspire regional theatre tour",
+    "summary": "A play by Karen Goddard draws on the experiences of people who worked at Felixstowe port. It is due to visit venues across Suffolk, Norfolk and Essex next year.",
+    "body": "Karen Goddard is preparing to tour Don’t Knock The Dock, a play centred on two friends starting work at the docks after leaving school. She began developing it in 2025 and sought accounts from people with experience of working at the Port of Felixstowe.\n\nThe production has support from organisations including Eastern Angles and Arts Council England. Its tour is planned for May and June, with Felixstowe, Ipswich, Great Yarmouth and Lowestoft among the places on the route. Audiences are being invited to contribute photographs of Felixstowe docks to an exhibition travelling with the show.",
+    "url": "https://www.bbc.co.uk/news/articles/cxnv494dmynro",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "events"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cxnv494dmynro"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-13T06:37:21Z",
+      "evidence_sha256": "7310ad6a5edcb7bcecc99312209dfca5525e6925d38bd243093aea82c2f2a387",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-13T06:37:21Z"
+    }
+  }
+}

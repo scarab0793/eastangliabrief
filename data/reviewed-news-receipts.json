@@ -315,6 +315,13 @@
       "published_at": "2026-12-12T07:38:25Z",
       "state": "published",
       "evidence_sha256": "421f76370f7198fb8132ff5519cb5a08f8e9c6e3a85cd1f28670b10b8ac30023"
+    },
+    "https://www.bbc.co.uk/news/articles/cxnv494dmynro": {
+      "id": "a048b048bf726cdf4b5fc129",
+      "town": "felixstowe",
+      "published_at": "2026-12-13T06:37:21Z",
+      "state": "published",
+      "evidence_sha256": "7310ad6a5edcb7bcecc99312209dfca5525e6925d38bd243093aea82c2f2a387"
     }
   }
 }
