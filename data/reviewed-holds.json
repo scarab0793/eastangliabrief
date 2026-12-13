@@ -876,6 +876,12 @@
       "reason": "The report concerns Hadleigh, which is outside the supported town registry. No supported town is explicitly affected; do not assign it to a nearby town.",
       "checked_at": "2026-12-13T07:34:46Z",
       "retry_after": "2026-12-14T07:34:46Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ck0jx3pj4zvqo": {
+      "decision": "hold",
+      "reason": "The cancelled event is in Mundesley, outside the supported town registry. Do not assign the village to another town; the report also contains unrelated fatal-incident context.",
+      "checked_at": "2026-12-13T14:36:51Z",
+      "retry_after": "2026-12-14T14:36:51Z"
     }
   }
 }
