@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "total": 124,
+  "total": 125,
   "months": {
     "2026-11": {
       "count": 50,
@@ -24,7 +24,7 @@
       ]
     },
     "2026-12": {
-      "count": 49,
+      "count": 50,
       "pages": 1,
       "sitemaps": [
         "/archive/sitemap-2026-12-1.xml"
@@ -76,6 +76,7 @@
     "3d",
     "3e",
     "3f",
+    "40",
     "41",
     "42",
     "43",

@@ -3266,6 +3266,56 @@
       ],
       "items": [
         {
+          "id": "a2fd2463448807f70391eddb",
+          "when": "14 Dec",
+          "published_at": "2026-12-14T17:37:36Z",
+          "site_published_at": "2026-12-14T17:37:36Z",
+          "collected_at": "2026-12-14T17:37:36Z",
+          "source_published_on": "2026-12-14",
+          "title": "Ipswich arena proposal heads towards planning application",
+          "summary": "Ipswich Town and a consortium involving Ed Sheeran have proposed an indoor arena at Portman Road. A planning application is expected in mid-January, with public consultation on Wednesday.",
+          "body": "An indoor arena with a proposed capacity of 6,000 is being planned for part of the FanZone at Portman Road in Ipswich. The football club is working with a consortium that includes Ed Sheeran and investors from Gamechanger 20 Ltd.\n\nThe scheme would need planning permission. The consortium intends to apply in mid-January and hopes for a decision in the spring. The venue is intended to accommodate concerts, sports, conferences and exhibitions.\n\nPeople can view the proposals and give feedback at a public consultation in the Three Lions Lounge at Portman Road on Wednesday, from 14:00 to 20:00 GMT.",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3142q58o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "property",
+          "categories": [
+            "property",
+            "business",
+            "events"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6e3142q58o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-14T17:37:36Z",
+            "evidence_sha256": "d830ef63b174feb871ad52d5d2c5e58abadd074f146203a5ba5f2b47fd64b0ae",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-14T17:37:36Z"
+          }
+        },
+        {
           "id": "a5c6105f7d218d53523f00ad",
           "when": "11 Dec",
           "published_at": "2026-12-11T07:37:29Z",
@@ -5917,12 +5967,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-14T15:38:33Z",
+  "collector_last_publication": "2026-12-14T17:37:36Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 124,
+  "archive_total": 125,
   "archive_limit": 300,
   "archive_dates": {
+    "a2fd2463448807f70391eddb": {
+      "label": "2026-12-14",
+      "sort": 1797269856000
+    },
     "a362b84c3fec9f1742f3bb09": {
       "label": "2026-12-14",
       "sort": 1797262713000
