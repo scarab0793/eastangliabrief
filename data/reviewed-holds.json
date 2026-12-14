@@ -918,6 +918,24 @@
       "reason": "The proposal and planning appeal concern Kirtling in Cambridgeshire, outside the supported town registry and the Suffolk provider county. Nearby Newmarket is not the project location; do not force the story into that town.",
       "checked_at": "2026-12-14T08:35:05Z",
       "retry_after": "2026-12-15T08:35:05Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmqj51jyg4kjo": {
+      "decision": "hold",
+      "reason": "The original concerns disputed claims about county-wide council reports and AI use, with no explicit supported town. Allegations require separate editorial review; do not assign a county-wide story to an arbitrary town.",
+      "checked_at": "2026-12-14T14:37:07Z",
+      "retry_after": "2026-12-15T14:37:07Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2137/west_norfolk_winter_returns_to_help_residents_stay_informed_and_prepared": {
+      "decision": "hold",
+      "reason": "Required inspect rejected the original canonical URL identity (original canonical mismatch). Publisher identity and publication evidence could not be verified through the approved path; no bypass.",
+      "checked_at": "2026-12-14T14:37:07Z",
+      "retry_after": "2026-12-15T14:37:07Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw053rvljj9lo": {
+      "decision": "hold",
+      "reason": "County-wide consultation on respite support for children and carers has no explicit supported town. Sensitive care-policy impacts and contested claims require separate editorial review; do not force county-wide coverage into a town.",
+      "checked_at": "2026-12-14T14:37:07Z",
+      "retry_after": "2026-12-15T14:37:07Z"
     }
   }
 }
