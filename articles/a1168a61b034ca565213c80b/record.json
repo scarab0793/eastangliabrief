@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "north-walsham",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797262582000,
+    "label": "2026-12-14",
+    "verified": true
+  },
+  "item": {
+    "id": "a1168a61b034ca565213c80b",
+    "when": "14 Dec",
+    "published_at": "2026-12-14T15:36:22Z",
+    "site_published_at": "2026-12-14T15:36:22Z",
+    "collected_at": "2026-12-14T15:36:22Z",
+    "source_published_on": "2026-12-14",
+    "title": "Whitbread drops North Walsham hotel project",
+    "summary": "Whitbread has abandoned its proposed Premier Inn in North Walsham after receiving planning approval last month. The company says the site cannot accommodate a larger hotel.",
+    "body": "Whitbread will no longer proceed with its proposed hotel at the former Crane Fruehauf factory site off Cromer Road in North Walsham. The Premier Inn owner had secured permission for an 81-bed development last month.\n\nThe company told the BBC that the location and local market would not allow it to develop a larger hotel. It said the smaller project offered limited scope to absorb higher costs.\n\nWhitbread also confirmed that its planned refurbishment of the Nelson hotel in Norwich would continue.",
+    "url": "https://www.bbc.co.uk/news/articles/cwrkgv6vy8y3o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "business",
+    "categories": [
+      "business",
+      "property"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cwrkgv6vy8y3o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-14T15:36:22Z",
+      "evidence_sha256": "826d5e7a1d2294df566c5348477015108ca4cdbdc464e67c449cc7de5e4e888e",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-14T15:36:22Z"
+    }
+  }
+}

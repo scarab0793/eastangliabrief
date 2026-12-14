@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T08:37:04Z",
+  "generated_at": "2026-12-14T15:36:48Z",
   "posts": [
+    {
+      "key": "article:a1168a61b034ca565213c80b",
+      "kind": "article",
+      "title": "Whitbread drops North Walsham hotel project",
+      "summary": "Whitbread has abandoned its proposed Premier Inn in North Walsham after receiving planning approval last month. The company says the site cannot accommodate a larger hotel.",
+      "url": "https://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/",
+      "article_ids": [
+        "a1168a61b034ca565213c80b"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/4f1aae56aa4c83a44917.png",
+      "variants": {
+        "facebook": {
+          "text": "Whitbread drops North Walsham hotel project\n\nWhitbread has abandoned its proposed Premier Inn in North Walsham after receiving planning approval last month. The company says the site cannot accommodate a larger hotel.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/",
+          "link": "https://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/"
+        },
+        "x": {
+          "text": "Whitbread drops North Walsham hotel project\nhttps://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/",
+          "link": "https://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/"
+        },
+        "bluesky": {
+          "text": "Whitbread drops North Walsham hotel project\nhttps://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/",
+          "link": "https://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/"
+        },
+        "threads": {
+          "text": "Whitbread drops North Walsham hotel project\n\nWhitbread has abandoned its proposed Premier Inn in North Walsham after receiving…\nhttps://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/",
+          "link": "https://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/"
+        },
+        "instagram": {
+          "text": "Whitbread drops North Walsham hotel project\n\nWhitbread has abandoned its proposed Premier Inn in North Walsham after receiving planning approval last month. The company says the site cannot accommodate a larger hotel.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a1168a61b034ca565213c80b/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/4f1aae56aa4c83a44917.png",
+          "alt": "Whitbread drops North Walsham hotel project — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-14T15:36:22Z",
+      "content_hash": "3c621a494893dfd238996dc5bf7b2e53a0cd45a58bafa61586d3624d786a42a5"
+    },
     {
       "key": "article:a98fce4dcb739198f86b7a0f",
       "kind": "article",
@@ -44,15 +82,16 @@
       "key": "daily:2026-12-14",
       "kind": "daily",
       "title": "Daily Briefing · 14 December 2026",
-      "summary": "Norfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover",
+      "summary": "Norfolk and Suffolk: 2 new verified briefings. Whitbread drops North Walsham hotel project · Anglian Water plans March repairs to Wymondham cover",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-14/",
       "article_ids": [
+        "a1168a61b034ca565213c80b",
         "a98fce4dcb739198f86b7a0f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/7211c3ab5fa65b998f34.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/907c673ceb138d2032f8.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Whitbread drops North Walsham hotel project · Anglian Water plans March repairs to Wymondham cover\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
         },
         "x": {
@@ -64,33 +103,34 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
         },
         "threads": {
-          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to…\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Whitbread drops North Walsham hotel…\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
         },
         "instagram": {
-          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/7211c3ab5fa65b998f34.png",
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Whitbread drops North Walsham hotel project · Anglian Water plans March repairs to Wymondham cover\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/907c673ceb138d2032f8.png",
           "alt": "Daily Briefing · 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-14T08:37:04Z",
-      "content_hash": "95f700220d419089583a613e3b1a5d205839c0037dd00b8061aa69afa4ae7498"
+      "content_hash": "bdbe7913ef568f0ccd1d9e898b812e77bab277da2a42125cd2d9462a4b53c6f0"
     },
     {
       "key": "weekly:week-2026-12-14",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 14 December 2026",
-      "summary": "Norfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover",
+      "summary": "Norfolk and Suffolk: 2 new verified briefings. Whitbread drops North Walsham hotel project · Anglian Water plans March repairs to Wymondham cover",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
       "article_ids": [
+        "a1168a61b034ca565213c80b",
         "a98fce4dcb739198f86b7a0f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/82ea349327c1d97d6276.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/42a8204088cedb5025f3.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Whitbread drops North Walsham hotel project · Anglian Water plans March repairs to Wymondham cover\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "x": {
@@ -102,19 +142,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Whitbread drops North Walsham hotel…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/82ea349327c1d97d6276.png",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Whitbread drops North Walsham hotel project · Anglian Water plans March repairs to Wymondham cover\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/42a8204088cedb5025f3.png",
           "alt": "Weekly Briefing · Week of 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-14T08:37:04Z",
-      "content_hash": "7ba44d9b4c7a5d30a968aebea8627dfc7a6f5e6668f59c45d4ca7078bbc8e702"
+      "content_hash": "922bca29aaec89e63a249c7afdc96f53a3934a45d552a01aba9ba8b4ee7a21b2"
     }
   ]
 }
