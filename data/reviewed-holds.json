@@ -960,6 +960,12 @@
       "reason": "Required inspect could not establish an unambiguous original NewsArticle publication date for this video page. Feed timestamps are insufficient evidence; no publication without the required source identity and date checks.",
       "checked_at": "2026-12-14T18:35:11Z",
       "retry_after": "2026-12-15T18:35:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cx8dv3335y0eo": {
+      "decision": "hold",
+      "reason": "Follow-up to the previously held Vauxhall Holiday Park fire event. The source explicitly says the investigation remains ongoing and the cause is provisional; uncertain incident and public-safety claims require separate editorial review.",
+      "checked_at": "2026-12-14T23:35:15Z",
+      "retry_after": "2026-12-15T23:35:15Z"
     }
   }
 }
