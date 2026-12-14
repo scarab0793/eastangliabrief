@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3142q58o",
+      "source_date": "2026-12-14T17:10:20.409Z",
+      "checked_at": "2026-12-14T17:36:36Z",
+      "evidence_sha256": "d830ef63b174feb871ad52d5d2c5e58abadd074f146203a5ba5f2b47fd64b0ae",
+      "town": "ipswich",
+      "categories": [
+        "property",
+        "business",
+        "events"
+      ],
+      "title": "Ipswich arena proposal heads towards planning application",
+      "summary": "Ipswich Town and a consortium involving Ed Sheeran have proposed an indoor arena at Portman Road. A planning application is expected in mid-January, with public consultation on Wednesday.",
+      "body": "An indoor arena with a proposed capacity of 6,000 is being planned for part of the FanZone at Portman Road in Ipswich. The football club is working with a consortium that includes Ed Sheeran and investors from Gamechanger 20 Ltd.\n\nThe scheme would need planning permission. The consortium intends to apply in mid-January and hopes for a decision in the spring. The venue is intended to accommodate concerts, sports, conferences and exhibitions.\n\nPeople can view the proposals and give feedback at a public consultation in the Three Lions Lounge at Portman Road on Wednesday, from 14:00 to 20:00 GMT.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
