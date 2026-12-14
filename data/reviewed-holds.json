@@ -954,6 +954,12 @@
       "reason": "The original describes an ongoing company investigation and a witness theory about the cause of a delivery-van incident. Cause and responsibility remain uncertain; requires separate editorial review rather than automatic publication.",
       "checked_at": "2026-12-14T17:39:16Z",
       "retry_after": "2026-12-15T17:39:16Z"
+    },
+    "https://www.bbc.co.uk/news/videos/ckz6qz277d4no": {
+      "decision": "hold",
+      "reason": "Required inspect could not establish an unambiguous original NewsArticle publication date for this video page. Feed timestamps are insufficient evidence; no publication without the required source identity and date checks.",
+      "checked_at": "2026-12-14T18:35:11Z",
+      "retry_after": "2026-12-15T18:35:11Z"
     }
   }
 }
