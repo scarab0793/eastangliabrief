@@ -1,12 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T08:37:04Z",
-  "last_successful_cycle": "2026-12-14T08:37:04Z",
+  "checked_at": "2026-12-14T09:38:09Z",
+  "last_successful_cycle": "2026-12-14T09:38:09Z",
   "cycle_status": "ok",
-  "new_count": 1,
-  "published_ids": [
-    "a98fce4dcb739198f86b7a0f"
-  ],
+  "new_count": 0,
+  "published_ids": [],
   "awaiting_review": 88,
   "high_priority_reviews": 9,
   "errors": {},
