@@ -912,6 +912,12 @@
       "reason": "The required inspect command could not access the original source (network error: URLError). Original content, publisher date and evidence could not be verified; no publication from feed metadata.",
       "checked_at": "2026-12-14T07:54:10Z",
       "retry_after": "2026-12-15T07:54:10Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ckwy8jwev302o": {
+      "decision": "hold",
+      "reason": "The proposal and planning appeal concern Kirtling in Cambridgeshire, outside the supported town registry and the Suffolk provider county. Nearby Newmarket is not the project location; do not force the story into that town.",
+      "checked_at": "2026-12-14T08:35:05Z",
+      "retry_after": "2026-12-15T08:35:05Z"
     }
   }
 }
