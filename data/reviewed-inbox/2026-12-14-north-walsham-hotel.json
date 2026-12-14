@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgv6vy8y3o",
+      "source_date": "2026-12-14T12:00:54.648Z",
+      "checked_at": "2026-12-14T15:35:08Z",
+      "evidence_sha256": "826d5e7a1d2294df566c5348477015108ca4cdbdc464e67c449cc7de5e4e888e",
+      "town": "north-walsham",
+      "categories": [
+        "business",
+        "property"
+      ],
+      "title": "Whitbread drops North Walsham hotel project",
+      "summary": "Whitbread has abandoned its proposed Premier Inn in North Walsham after receiving planning approval last month. The company says the site cannot accommodate a larger hotel.",
+      "body": "Whitbread will no longer proceed with its proposed hotel at the former Crane Fruehauf factory site off Cromer Road in North Walsham. The Premier Inn owner had secured permission for an 81-bed development last month.\n\nThe company told the BBC that the location and local market would not allow it to develop a larger hotel. It said the smaller project offered limited scope to absorb higher costs.\n\nWhitbread also confirmed that its planned refurbishment of the Nelson hotel in Norwich would continue.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
