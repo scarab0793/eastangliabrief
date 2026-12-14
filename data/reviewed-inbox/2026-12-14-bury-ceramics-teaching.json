@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5xz735v2xo",
+      "source_date": "2026-12-14T14:58:57.359Z",
+      "checked_at": "2026-12-14T15:37:29Z",
+      "evidence_sha256": "03cab66faa95333bf145e198c5773b17b361f284b37626f6abce16a208cbb9fa",
+      "town": "bury",
+      "categories": [
+        "education",
+        "community"
+      ],
+      "title": "Bury ceramicist Henry Moore prepares for teaching role",
+      "summary": "Henry Moore, a ceramicist from Bury St Edmunds, is set to lead ceramics courses for Eastern Education Group in January. He previously appeared on The Great Pottery Throw Down.",
+      "body": "Bury St Edmunds ceramicist Henry Moore will lead a series of ceramics courses at Eastern Education Group\u2019s University Professional Development Centre from January.\n\nMoore previously studied at One Sixth Form College before continuing his education at Falmouth University. He later competed in The Great Pottery Throw Down.\n\nHe told the BBC that he wanted to share his skills and encourage more people to try ceramics. He also hopes to develop full-time courses.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
