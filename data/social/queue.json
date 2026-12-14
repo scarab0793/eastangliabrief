@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T08:35:51Z",
+  "generated_at": "2026-12-14T00:35:55Z",
   "posts": [
     {
       "key": "article:a048b048bf726cdf4b5fc129",
@@ -41,93 +41,42 @@
       "content_hash": "2a721a5da359591d273f6711fc89c4ed1e5bf0448b434a3d7e04f32ec3584c19"
     },
     {
-      "key": "daily:2026-12-13",
+      "key": "daily:2026-12-14",
       "kind": "daily",
-      "title": "Daily Briefing · 13 December 2026",
+      "title": "Daily Briefing · 14 December 2026",
       "summary": "Norfolk and Suffolk: 1 new verified briefing. Felixstowe dockside stories inspire regional theatre tour",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-13/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-14/",
       "article_ids": [
         "a048b048bf726cdf4b5fc129"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/83240c436dbd579f18ef.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/15e2ee4c17e6c8fc32a7.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 13 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Felixstowe dockside stories inspire regional theatre tour\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-13/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-13/"
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Felixstowe dockside stories inspire regional theatre tour\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
         },
         "x": {
-          "text": "Daily Briefing · 13 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-13/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-13/"
+          "text": "Daily Briefing · 14 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 13 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-13/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-13/"
+          "text": "Daily Briefing · 14 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
         },
         "threads": {
-          "text": "Daily Briefing · 13 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Felixstowe dockside stories inspire…\nhttps://eastangliabrief.co.uk/briefings/2026-12-13/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-13/"
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Felixstowe dockside stories inspire…\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
         },
         "instagram": {
-          "text": "Daily Briefing · 13 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Felixstowe dockside stories inspire regional theatre tour\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-13/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/83240c436dbd579f18ef.png",
-          "alt": "Daily Briefing · 13 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Felixstowe dockside stories inspire regional theatre tour\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/15e2ee4c17e6c8fc32a7.png",
+          "alt": "Daily Briefing · 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-13T00:36:24Z",
-      "content_hash": "3f64b53edd000ff1d1e4781294856398be53e1ec0a21a4c98620c6452345853d"
-    },
-    {
-      "key": "weekly:week-2026-12-07",
-      "kind": "weekly",
-      "title": "Weekly Briefing · Week of 07 December 2026",
-      "summary": "Norfolk and Suffolk: 14 new verified briefings. Felixstowe dockside stories inspire regional theatre tour · Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration",
-      "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/",
-      "article_ids": [
-        "a048b048bf726cdf4b5fc129",
-        "a30305b9cdc21deb178a2b67",
-        "a0430f4e1dec3e3a700a5306",
-        "a5c6105f7d218d53523f00ad",
-        "a77177e63538f1120b336560",
-        "a45d3fb91c74c58cf39d063a",
-        "abb652d4af6d36b68965d1e8",
-        "ac9af60d8f8999bb13739bac",
-        "a6bd20c22989c9cde557e6e4",
-        "a7e0b7a07d0a61d3ce56805a",
-        "a9326c09f6a9d1d51f1db1ea",
-        "a211241cfb00407ff5a76982",
-        "afb4c6baea0fa800b8573a01",
-        "a7311a31ff6e3a1eafa28a77"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/f7753a43335c778a1c7d.png",
-      "variants": {
-        "facebook": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 14 new verified briefings. Felixstowe dockside stories inspire regional theatre tour · Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-07/",
-          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
-        },
-        "x": {
-          "text": "Weekly Briefing · Week of 07 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
-          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
-        },
-        "bluesky": {
-          "text": "Weekly Briefing · Week of 07 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
-          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
-        },
-        "threads": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 14 new verified briefings. Felixstowe dockside stories inspire…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
-          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-07/"
-        },
-        "instagram": {
-          "text": "Weekly Briefing · Week of 07 December 2026\n\nNorfolk and Suffolk: 14 new verified briefings. Felixstowe dockside stories inspire regional theatre tour · Coastal history study traces Leiston Abbey’s move inland · Norwich neighbours gather for Silver Road Christmas celebration\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-07/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/f7753a43335c778a1c7d.png",
-          "alt": "Weekly Briefing · Week of 07 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-07T08:05:48Z",
-      "content_hash": "ee2d02087b3de251a75327819e0d8e48c027733c3737ca08a68d8734c91af923"
+      "published_at": "2026-12-14T00:35:55Z",
+      "content_hash": "378f3c55a39468886dcc993dad5df73be4ec524c7ae6b5760b9a38f545c105d8"
     }
   ]
 }
