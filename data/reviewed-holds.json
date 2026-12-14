@@ -936,6 +936,12 @@
       "reason": "County-wide consultation on respite support for children and carers has no explicit supported town. Sensitive care-policy impacts and contested claims require separate editorial review; do not force county-wide coverage into a town.",
       "checked_at": "2026-12-14T14:37:07Z",
       "retry_after": "2026-12-15T14:37:07Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c60qjx2evjzgo": {
+      "decision": "hold",
+      "reason": "Original report concerns arrests and suspected drug-driving offences with an investigation ongoing. Unproven criminal allegations require separate editorial review; no automatic publication.",
+      "checked_at": "2026-12-14T15:40:15Z",
+      "retry_after": "2026-12-15T15:40:15Z"
     }
   }
 }
