@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797262713000,
+    "label": "2026-12-14",
+    "verified": true
+  },
+  "item": {
+    "id": "a362b84c3fec9f1742f3bb09",
+    "when": "14 Dec",
+    "published_at": "2026-12-14T15:38:33Z",
+    "site_published_at": "2026-12-14T15:38:33Z",
+    "collected_at": "2026-12-14T15:38:33Z",
+    "source_published_on": "2026-12-14",
+    "title": "Bury ceramicist Henry Moore prepares for teaching role",
+    "summary": "Henry Moore, a ceramicist from Bury St Edmunds, is set to lead ceramics courses for Eastern Education Group in January. He previously appeared on The Great Pottery Throw Down.",
+    "body": "Bury St Edmunds ceramicist Henry Moore will lead a series of ceramics courses at Eastern Education Group’s University Professional Development Centre from January.\n\nMoore previously studied at One Sixth Form College before continuing his education at Falmouth University. He later competed in The Great Pottery Throw Down.\n\nHe told the BBC that he wanted to share his skills and encourage more people to try ceramics. He also hopes to develop full-time courses.",
+    "url": "https://www.bbc.co.uk/news/articles/c8y5xz735v2xo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "education",
+    "categories": [
+      "education",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c8y5xz735v2xo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-14T15:38:33Z",
+      "evidence_sha256": "03cab66faa95333bf145e198c5773b17b361f284b37626f6abce16a208cbb9fa",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-14T15:38:33Z"
+    }
+  }
+}

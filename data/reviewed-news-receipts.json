@@ -336,6 +336,13 @@
       "published_at": "2026-12-14T15:36:22Z",
       "state": "published",
       "evidence_sha256": "826d5e7a1d2294df566c5348477015108ca4cdbdc464e67c449cc7de5e4e888e"
+    },
+    "https://www.bbc.co.uk/news/articles/c8y5xz735v2xo": {
+      "id": "a362b84c3fec9f1742f3bb09",
+      "town": "bury",
+      "published_at": "2026-12-14T15:38:33Z",
+      "state": "published",
+      "evidence_sha256": "03cab66faa95333bf145e198c5773b17b361f284b37626f6abce16a208cbb9fa"
     }
   }
 }
