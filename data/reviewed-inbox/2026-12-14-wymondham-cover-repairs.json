@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx514vjw4qo",
+      "source_date": "2026-12-14T06:44:08.317Z",
+      "checked_at": "2026-12-14T08:35:05Z",
+      "evidence_sha256": "41efac96a1f4849ebd1426a7cbc498298c7db39c29679b67b09cd8161ae7848b",
+      "town": "wymondham",
+      "categories": [
+        "community",
+        "travel"
+      ],
+      "title": "Anglian Water plans March repairs to Wymondham cover",
+      "summary": "Anglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The company has requested a road closure for the work.",
+      "body": "Anglian Water has outlined plans to repair a manhole cover in Market Street, Wymondham. The company told the BBC that work was scheduled for March and that it had asked the highways authority for a road closure so its team could carry out the repairs.\n\nThe water company apologised for the disturbance to people living nearby and said it was monitoring the site.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
