@@ -894,6 +894,24 @@
       "reason": "The original video page did not provide an unambiguous original publication date through the required inspect command; source evidence is incomplete. Do not publish from a feed timestamp or video title alone.",
       "checked_at": "2026-12-13T20:36:37Z",
       "retry_after": "2026-12-14T20:36:37Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqe85pj27zvyo": {
+      "decision": "hold",
+      "reason": "The required inspect command could not access the original source (network error: URLError). Original content, publisher date and evidence could not be verified; no publication from feed metadata.",
+      "checked_at": "2026-12-14T07:54:10Z",
+      "retry_after": "2026-12-15T07:54:10Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cjn50d15lnn1o": {
+      "decision": "hold",
+      "reason": "The required inspect command could not access the original source (network error: URLError). Original content, publisher date and evidence could not be verified; no publication from feed metadata.",
+      "checked_at": "2026-12-14T07:54:10Z",
+      "retry_after": "2026-12-15T07:54:10Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmx2rw5x0kxqo": {
+      "decision": "hold",
+      "reason": "The required inspect command could not access the original source (network error: URLError). Original content, publisher date and evidence could not be verified; no publication from feed metadata.",
+      "checked_at": "2026-12-14T07:54:10Z",
+      "retry_after": "2026-12-15T07:54:10Z"
     }
   }
 }
