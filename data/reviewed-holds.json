@@ -942,6 +942,18 @@
       "reason": "Original report concerns arrests and suspected drug-driving offences with an investigation ongoing. Unproven criminal allegations require separate editorial review; no automatic publication.",
       "checked_at": "2026-12-14T15:40:15Z",
       "retry_after": "2026-12-15T15:40:15Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c893rv6g3eypo": {
+      "decision": "hold",
+      "reason": "The original concerns a crematorium in Kettering, Northamptonshire. The recipient charity is described only as Norfolk-based, with no explicit supported town; do not assign this out-of-area event to an arbitrary Norfolk town.",
+      "checked_at": "2026-12-14T17:39:16Z",
+      "retry_after": "2026-12-15T17:39:16Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cvwy0zkxg6z5o": {
+      "decision": "hold",
+      "reason": "The original describes an ongoing company investigation and a witness theory about the cause of a delivery-van incident. Cause and responsibility remain uncertain; requires separate editorial review rather than automatic publication.",
+      "checked_at": "2026-12-14T17:39:16Z",
+      "retry_after": "2026-12-15T17:39:16Z"
     }
   }
 }
