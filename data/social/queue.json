@@ -1,5 +1,120 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T07:47:56Z",
-  "posts": []
+  "generated_at": "2026-12-14T08:37:04Z",
+  "posts": [
+    {
+      "key": "article:a98fce4dcb739198f86b7a0f",
+      "kind": "article",
+      "title": "Anglian Water plans March repairs to Wymondham cover",
+      "summary": "Anglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The company has requested a road closure for the work.",
+      "url": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
+      "article_ids": [
+        "a98fce4dcb739198f86b7a0f"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/2c2aa25357bd7b6ecaa7.png",
+      "variants": {
+        "facebook": {
+          "text": "Anglian Water plans March repairs to Wymondham cover\n\nAnglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The company has requested a road closure for the work.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
+          "link": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/"
+        },
+        "x": {
+          "text": "Anglian Water plans March repairs to Wymondham cover\nhttps://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
+          "link": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/"
+        },
+        "bluesky": {
+          "text": "Anglian Water plans March repairs to Wymondham cover\nhttps://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
+          "link": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/"
+        },
+        "threads": {
+          "text": "Anglian Water plans March repairs to Wymondham cover\n\nAnglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The…\nhttps://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
+          "link": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/"
+        },
+        "instagram": {
+          "text": "Anglian Water plans March repairs to Wymondham cover\n\nAnglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The company has requested a road closure for the work.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/2c2aa25357bd7b6ecaa7.png",
+          "alt": "Anglian Water plans March repairs to Wymondham cover — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-14T08:36:44Z",
+      "content_hash": "ef533e98fd4fd091143ed4578f386d3676a00504772d3ec16554a817c56d0b7e"
+    },
+    {
+      "key": "daily:2026-12-14",
+      "kind": "daily",
+      "title": "Daily Briefing · 14 December 2026",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-14/",
+      "article_ids": [
+        "a98fce4dcb739198f86b7a0f"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/7211c3ab5fa65b998f34.png",
+      "variants": {
+        "facebook": {
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
+        },
+        "x": {
+          "text": "Daily Briefing · 14 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
+        },
+        "bluesky": {
+          "text": "Daily Briefing · 14 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
+        },
+        "threads": {
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to…\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
+        },
+        "instagram": {
+          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/7211c3ab5fa65b998f34.png",
+          "alt": "Daily Briefing · 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-14T08:37:04Z",
+      "content_hash": "95f700220d419089583a613e3b1a5d205839c0037dd00b8061aa69afa4ae7498"
+    },
+    {
+      "key": "weekly:week-2026-12-14",
+      "kind": "weekly",
+      "title": "Weekly Briefing · Week of 14 December 2026",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover",
+      "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+      "article_ids": [
+        "a98fce4dcb739198f86b7a0f"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/82ea349327c1d97d6276.png",
+      "variants": {
+        "facebook": {
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
+        },
+        "x": {
+          "text": "Weekly Briefing · Week of 14 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
+        },
+        "bluesky": {
+          "text": "Weekly Briefing · Week of 14 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
+        },
+        "threads": {
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
+        },
+        "instagram": {
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Anglian Water plans March repairs to Wymondham cover\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/82ea349327c1d97d6276.png",
+          "alt": "Weekly Briefing · Week of 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-14T08:37:04Z",
+      "content_hash": "7ba44d9b4c7a5d30a968aebea8627dfc7a6f5e6668f59c45d4ca7078bbc8e702"
+    }
+  ]
 }

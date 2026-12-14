@@ -1,5 +1,5 @@
 {
-  "updated": "Sunday 13 December 2026",
+  "updated": "Monday 14 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -2533,6 +2533,55 @@
         }
       ],
       "items": [
+        {
+          "id": "a98fce4dcb739198f86b7a0f",
+          "when": "14 Dec",
+          "published_at": "2026-12-14T08:36:44Z",
+          "site_published_at": "2026-12-14T08:36:44Z",
+          "collected_at": "2026-12-14T08:36:44Z",
+          "source_published_on": "2026-12-14",
+          "title": "Anglian Water plans March repairs to Wymondham cover",
+          "summary": "Anglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The company has requested a road closure for the work.",
+          "body": "Anglian Water has outlined plans to repair a manhole cover in Market Street, Wymondham. The company told the BBC that work was scheduled for March and that it had asked the highways authority for a road closure so its team could carry out the repairs.\n\nThe water company apologised for the disturbance to people living nearby and said it was monitoring the site.",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx514vjw4qo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "travel"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/ckqx514vjw4qo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-14T08:36:44Z",
+            "evidence_sha256": "41efac96a1f4849ebd1426a7cbc498298c7db39c29679b67b09cd8161ae7848b",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-14T08:36:44Z"
+          }
+        },
         {
           "id": "a3b3d3133322s2w2p3124nov",
           "when": "1 Nov",
@@ -5769,12 +5818,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-13T06:37:21Z",
+  "collector_last_publication": "2026-12-14T08:36:44Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 121,
+  "archive_total": 122,
   "archive_limit": 300,
   "archive_dates": {
+    "a98fce4dcb739198f86b7a0f": {
+      "label": "2026-12-14",
+      "sort": 1797237404000
+    },
     "a048b048bf726cdf4b5fc129": {
       "label": "2026-12-13",
       "sort": 1797143841000
