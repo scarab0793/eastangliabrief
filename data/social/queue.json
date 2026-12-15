@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T06:38:25Z",
+  "generated_at": "2026-12-15T08:38:21Z",
   "posts": [
+    {
+      "key": "article:a6bfc90fe73fa26bed154d33",
+      "kind": "article",
+      "title": "Woodbridge’s Bill Kober receives Guinness recognition",
+      "summary": "Woodbridge resident Bill Kober has received a Guinness World Records certificate after completing a press-up challenge in November at the age of 98.",
+      "url": "https://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/",
+      "article_ids": [
+        "a6bfc90fe73fa26bed154d33"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/fc044bc732d9e373794c.png",
+      "variants": {
+        "facebook": {
+          "text": "Woodbridge’s Bill Kober receives Guinness recognition\n\nWoodbridge resident Bill Kober has received a Guinness World Records certificate after completing a press-up challenge in November at the age of 98.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/",
+          "link": "https://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/"
+        },
+        "x": {
+          "text": "Woodbridge’s Bill Kober receives Guinness recognition\nhttps://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/",
+          "link": "https://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/"
+        },
+        "bluesky": {
+          "text": "Woodbridge’s Bill Kober receives Guinness recognition\nhttps://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/",
+          "link": "https://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/"
+        },
+        "threads": {
+          "text": "Woodbridge’s Bill Kober receives Guinness recognition\n\nWoodbridge resident Bill Kober has received a Guinness World Records certificate after…\nhttps://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/",
+          "link": "https://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/"
+        },
+        "instagram": {
+          "text": "Woodbridge’s Bill Kober receives Guinness recognition\n\nWoodbridge resident Bill Kober has received a Guinness World Records certificate after completing a press-up challenge in November at the age of 98.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a6bfc90fe73fa26bed154d33/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/fc044bc732d9e373794c.png",
+          "alt": "Woodbridge’s Bill Kober receives Guinness recognition — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-15T08:38:02Z",
+      "content_hash": "8b9ae0ea2b4026589d53e26a4195517e02c19197e37494da7dda4ddf7d1e5891"
+    },
     {
       "key": "article:a7fa963833f45eb04e1f2a1f",
       "kind": "article",
@@ -155,60 +193,22 @@
       "content_hash": "3c621a494893dfd238996dc5bf7b2e53a0cd45a58bafa61586d3624d786a42a5"
     },
     {
-      "key": "article:a98fce4dcb739198f86b7a0f",
-      "kind": "article",
-      "title": "Anglian Water plans March repairs to Wymondham cover",
-      "summary": "Anglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The company has requested a road closure for the work.",
-      "url": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
-      "article_ids": [
-        "a98fce4dcb739198f86b7a0f"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/2c2aa25357bd7b6ecaa7.png",
-      "variants": {
-        "facebook": {
-          "text": "Anglian Water plans March repairs to Wymondham cover\n\nAnglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The company has requested a road closure for the work.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
-          "link": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/"
-        },
-        "x": {
-          "text": "Anglian Water plans March repairs to Wymondham cover\nhttps://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
-          "link": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/"
-        },
-        "bluesky": {
-          "text": "Anglian Water plans March repairs to Wymondham cover\nhttps://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
-          "link": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/"
-        },
-        "threads": {
-          "text": "Anglian Water plans March repairs to Wymondham cover\n\nAnglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The…\nhttps://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
-          "link": "https://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/"
-        },
-        "instagram": {
-          "text": "Anglian Water plans March repairs to Wymondham cover\n\nAnglian Water says repairs to a manhole cover in Wymondham are scheduled for March. The company has requested a road closure for the work.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a98fce4dcb739198f86b7a0f/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/2c2aa25357bd7b6ecaa7.png",
-          "alt": "Anglian Water plans March repairs to Wymondham cover — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-14T08:36:44Z",
-      "content_hash": "ef533e98fd4fd091143ed4578f386d3676a00504772d3ec16554a817c56d0b7e"
-    },
-    {
       "key": "daily:2026-12-15",
       "kind": "daily",
       "title": "Daily Briefing · 15 December 2026",
-      "summary": "Norfolk and Suffolk: 5 new verified briefings. February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role",
+      "summary": "Norfolk and Suffolk: 5 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-15/",
       "article_ids": [
+        "a6bfc90fe73fa26bed154d33",
         "a7fa963833f45eb04e1f2a1f",
         "a2fd2463448807f70391eddb",
         "a362b84c3fec9f1742f3bb09",
-        "a1168a61b034ca565213c80b",
-        "a98fce4dcb739198f86b7a0f"
+        "a1168a61b034ca565213c80b"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/53937484c2bd62260f3a.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/5be210063ec45531f042.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-15/",
+          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-15/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
         },
         "x": {
@@ -220,37 +220,38 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
         },
         "threads": {
-          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. February consultation planned for Norwich…\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
+          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Woodbridge’s Bill Kober receives Guinness…\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
         },
         "instagram": {
-          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/53937484c2bd62260f3a.png",
+          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/5be210063ec45531f042.png",
           "alt": "Daily Briefing · 15 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-15T00:49:45Z",
-      "content_hash": "acfa10ba2b11a170b36348defe96bb307f819700117603320e88c87a7643219d"
+      "content_hash": "d1f83ecbee0659bd07c260e4ceae6e5695e9c18275ebf7621f2444fa6f38b002"
     },
     {
       "key": "weekly:week-2026-12-14",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 14 December 2026",
-      "summary": "Norfolk and Suffolk: 5 new verified briefings. February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role",
+      "summary": "Norfolk and Suffolk: 6 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
       "article_ids": [
+        "a6bfc90fe73fa26bed154d33",
         "a7fa963833f45eb04e1f2a1f",
         "a2fd2463448807f70391eddb",
         "a362b84c3fec9f1742f3bb09",
         "a1168a61b034ca565213c80b",
         "a98fce4dcb739198f86b7a0f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/640e90248681e03cb4b0.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/623b33ca810124196a85.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "x": {
@@ -262,19 +263,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. February consultation planned for Norwich…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Woodbridge’s Bill Kober receives Guinness…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/640e90248681e03cb4b0.png",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/623b33ca810124196a85.png",
           "alt": "Weekly Briefing · Week of 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-14T08:37:04Z",
-      "content_hash": "b63bd33bf930f5940e49233232fc05b1f19a7d6f0fa6154b6ff98187eb04eba9"
+      "content_hash": "416dc8c891e051ed35e5f7cb63cdddf6b60e2756ce191f405f18742fed671ab8"
     }
   ]
 }

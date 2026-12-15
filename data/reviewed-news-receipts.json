@@ -357,6 +357,13 @@
       "published_at": "2026-12-15T06:38:02Z",
       "state": "published",
       "evidence_sha256": "145acbf1043c5929b2bc255356958569d26cf32128d0f358e24f95a2f0456ceb"
+    },
+    "https://www.bbc.co.uk/news/articles/cq4gn74288r0o": {
+      "id": "a6bfc90fe73fa26bed154d33",
+      "town": "woodbridge",
+      "published_at": "2026-12-15T08:38:02Z",
+      "state": "published",
+      "evidence_sha256": "bbaab4f60cc4b5ea9f7f39d80e7a6fea98ce34b078155ab02c2a4f3c1c43d02f"
     }
   }
 }

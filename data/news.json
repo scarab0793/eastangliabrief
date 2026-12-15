@@ -5801,7 +5801,57 @@
           "url": "https://data.police.uk/docs/"
         }
       ],
-      "items": []
+      "items": [
+        {
+          "id": "a6bfc90fe73fa26bed154d33",
+          "when": "15 Dec",
+          "published_at": "2026-12-15T08:38:02Z",
+          "site_published_at": "2026-12-15T08:38:02Z",
+          "collected_at": "2026-12-15T08:38:02Z",
+          "source_published_on": "2026-12-15",
+          "title": "Woodbridge’s Bill Kober receives Guinness recognition",
+          "summary": "Woodbridge resident Bill Kober has received a Guinness World Records certificate after completing a press-up challenge in November at the age of 98.",
+          "body": "Bill Kober of Woodbridge has been recognised by Guinness World Records as the oldest person to perform 25 consecutive press-ups. His November attempt at Martlesham Leisure has now been ratified, the BBC reports.\n\nKober was 98 years and 165 days old when he completed the challenge. The former engineer has received his record certificate.\n\nHe also volunteers with the Woodbridge Riverside Trust, making wooden chessboards and bookmarks.",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "sport"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-15T08:38:02Z",
+            "evidence_sha256": "bbaab4f60cc4b5ea9f7f39d80e7a6fea98ce34b078155ab02c2a4f3c1c43d02f",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-15T08:38:02Z"
+          }
+        }
+      ]
     },
     {
       "id": "aldeburgh",
@@ -6016,12 +6066,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-15T06:38:02Z",
+  "collector_last_publication": "2026-12-15T08:38:02Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 126,
+  "archive_total": 127,
   "archive_limit": 300,
   "archive_dates": {
+    "a6bfc90fe73fa26bed154d33": {
+      "label": "2026-12-15",
+      "sort": 1797323882000
+    },
     "a7fa963833f45eb04e1f2a1f": {
       "label": "2026-12-15",
       "sort": 1797316682000
