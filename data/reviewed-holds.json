@@ -972,6 +972,18 @@
       "reason": "The report concerns a contested private residential-management dispute and disputed permission and health-and-safety claims. Requires separate editorial review; no automatic publication of allegations about a resident or management company.",
       "checked_at": "2026-12-15T06:39:31Z",
       "retry_after": "2026-12-16T06:39:31Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ckpqr0yjrwrlo": {
+      "decision": "hold",
+      "reason": "Contains an individual's serious medical history and prognosis, alongside contested home-adaptation delays and care-policy claims. Sensitive personal health and disputed allegations require separate editorial review; no automatic publication.",
+      "checked_at": "2026-12-15T08:39:44Z",
+      "retry_after": "2026-12-16T08:39:44Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3wy0z25d84no": {
+      "decision": "hold",
+      "reason": "The substantive incident and cost estimate concern Dunwich Heath, outside the supported town registry. Nearby Leiston and a separate Bury St Edmunds service do not establish the incident as occurring in a supported town; do not force a geographic assignment.",
+      "checked_at": "2026-12-15T08:39:44Z",
+      "retry_after": "2026-12-16T08:39:44Z"
     }
   }
 }
