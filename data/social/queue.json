@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T17:38:08Z",
+  "generated_at": "2026-12-15T00:49:45Z",
   "posts": [
     {
       "key": "article:a2fd2463448807f70391eddb",
@@ -155,45 +155,45 @@
       "content_hash": "ef533e98fd4fd091143ed4578f386d3676a00504772d3ec16554a817c56d0b7e"
     },
     {
-      "key": "daily:2026-12-14",
+      "key": "daily:2026-12-15",
       "kind": "daily",
-      "title": "Daily Briefing · 14 December 2026",
+      "title": "Daily Briefing · 15 December 2026",
       "summary": "Norfolk and Suffolk: 4 new verified briefings. Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role · Whitbread drops North Walsham hotel project",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-14/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-15/",
       "article_ids": [
         "a2fd2463448807f70391eddb",
         "a362b84c3fec9f1742f3bb09",
         "a1168a61b034ca565213c80b",
         "a98fce4dcb739198f86b7a0f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/dfedd07f782ba1c680e6.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/446b2b195f2e99c28869.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role · Whitbread drops North Walsham hotel project\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-14/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
+          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role · Whitbread drops North Walsham hotel project\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-15/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
         },
         "x": {
-          "text": "Daily Briefing · 14 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
+          "text": "Daily Briefing · 15 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 14 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
+          "text": "Daily Briefing · 15 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
         },
         "threads": {
-          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich arena proposal heads towards…\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-14/"
+          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich arena proposal heads towards…\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
         },
         "instagram": {
-          "text": "Daily Briefing · 14 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role · Whitbread drops North Walsham hotel project\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-14/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/dfedd07f782ba1c680e6.png",
-          "alt": "Daily Briefing · 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich arena proposal heads towards planning application · Bury ceramicist Henry Moore prepares for teaching role · Whitbread drops North Walsham hotel project\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/446b2b195f2e99c28869.png",
+          "alt": "Daily Briefing · 15 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-14T08:37:04Z",
-      "content_hash": "74c842284954cebdcd288f49939c405839df21646e7e08f2af9aa0c3a9181097"
+      "published_at": "2026-12-15T00:49:45Z",
+      "content_hash": "49008365aba667734745eb63d6ce7fa5b7a24134d6d254540ab2079e4f69edcd"
     },
     {
       "key": "weekly:week-2026-12-14",
