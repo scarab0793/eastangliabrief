@@ -996,6 +996,24 @@
       "reason": "Preliminary small-study findings concern possible medical or rehabilitation benefits, with self-reported outcomes and substantial uncertainty. Uncertain therapeutic claims require separate editorial review; the source also lacks an explicit supported town for the study.",
       "checked_at": "2026-12-15T14:37:08Z",
       "retry_after": "2026-12-16T14:37:08Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw0743zyg3p7o": {
+      "decision": "hold",
+      "reason": "Personal serious medical history and bereavement are central to this fundraising story. Sensitive health and family details require separate editorial review; no automatic publication.",
+      "checked_at": "2026-12-15T19:37:05Z",
+      "retry_after": "2026-12-16T19:37:05Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm98xz1jp58ko": {
+      "decision": "hold",
+      "reason": "Report concerns a minor's fatal collision and an ongoing inquest with the cause of the vehicle leaving the road unknown. Sensitive death and uncertain incident facts require separate editorial review; the location is also outside the supported town registry.",
+      "checked_at": "2026-12-15T19:37:05Z",
+      "retry_after": "2026-12-16T19:37:05Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmlywe7wg1vjo": {
+      "decision": "hold",
+      "reason": "The road project concerns the Ely-Cambridge corridor in Cambridgeshire, outside the supported town registry and Suffolk provider county. A Lowestoft MP's comment does not establish a Lowestoft event; do not force a geographic assignment.",
+      "checked_at": "2026-12-15T19:37:05Z",
+      "retry_after": "2026-12-16T19:37:05Z"
     }
   }
 }
