@@ -990,6 +990,12 @@
       "reason": "Original report concerns an ongoing police investigation, an arrest and unproven criminal allegations. Requires separate editorial review; no automatic publication of accusations.",
       "checked_at": "2026-12-15T10:36:42Z",
       "retry_after": "2026-12-16T10:36:42Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqm254ydv2reo": {
+      "decision": "hold",
+      "reason": "Preliminary small-study findings concern possible medical or rehabilitation benefits, with self-reported outcomes and substantial uncertainty. Uncertain therapeutic claims require separate editorial review; the source also lacks an explicit supported town for the study.",
+      "checked_at": "2026-12-15T14:37:08Z",
+      "retry_after": "2026-12-16T14:37:08Z"
     }
   }
 }
