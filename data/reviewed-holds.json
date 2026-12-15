@@ -966,6 +966,12 @@
       "reason": "Follow-up to the previously held Vauxhall Holiday Park fire event. The source explicitly says the investigation remains ongoing and the cause is provisional; uncertain incident and public-safety claims require separate editorial review.",
       "checked_at": "2026-12-14T23:35:15Z",
       "retry_after": "2026-12-15T23:35:15Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6jd7vp4d823o": {
+      "decision": "hold",
+      "reason": "The report concerns a contested private residential-management dispute and disputed permission and health-and-safety claims. Requires separate editorial review; no automatic publication of allegations about a resident or management company.",
+      "checked_at": "2026-12-15T06:39:31Z",
+      "retry_after": "2026-12-16T06:39:31Z"
     }
   }
 }
