@@ -1,5 +1,5 @@
 {
-  "updated": "Monday 14 December 2026",
+  "updated": "Tuesday 15 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -74,6 +74,55 @@
         }
       ],
       "items": [
+        {
+          "id": "a7fa963833f45eb04e1f2a1f",
+          "when": "15 Dec",
+          "published_at": "2026-12-15T06:38:02Z",
+          "site_published_at": "2026-12-15T06:38:02Z",
+          "collected_at": "2026-12-15T06:38:02Z",
+          "source_published_on": "2026-12-15",
+          "title": "February consultation planned for Norwich Western Link options",
+          "summary": "Norfolk County Council plans to consult in February on three possible routes for a single-carriageway Norwich Western Link. A preferred option is expected to be chosen by the autumn.",
+          "body": "Norfolk County Council is developing three possible routes for a single-carriageway Norwich Western Link. Cabinet members agreed last week to investigate the options.\n\nThe council plans to open a consultation in February and expects to select a preferred route by the autumn. The shortlisted routes have yet to be announced.\n\nThe plans follow the abandonment of an earlier dual-carriageway proposal between the A47 and the Northern Distributor Road.",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrx4w5wl8o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "travel",
+          "categories": [
+            "travel",
+            "politics"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c61wrx4w5wl8o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-15T06:38:02Z",
+            "evidence_sha256": "145acbf1043c5929b2bc255356958569d26cf32128d0f358e24f95a2f0456ceb",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-15T06:38:02Z"
+          }
+        },
         {
           "id": "a0430f4e1dec3e3a700a5306",
           "when": "11 Dec",
@@ -5967,12 +6016,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-14T17:37:36Z",
+  "collector_last_publication": "2026-12-15T06:38:02Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 125,
+  "archive_total": 126,
   "archive_limit": 300,
   "archive_dates": {
+    "a7fa963833f45eb04e1f2a1f": {
+      "label": "2026-12-15",
+      "sort": 1797316682000
+    },
     "a2fd2463448807f70391eddb": {
       "label": "2026-12-14",
       "sort": 1797269856000

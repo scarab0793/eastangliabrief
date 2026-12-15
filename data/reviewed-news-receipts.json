@@ -350,6 +350,13 @@
       "published_at": "2026-12-14T17:37:36Z",
       "state": "published",
       "evidence_sha256": "d830ef63b174feb871ad52d5d2c5e58abadd074f146203a5ba5f2b47fd64b0ae"
+    },
+    "https://www.bbc.co.uk/news/articles/c61wrx4w5wl8o": {
+      "id": "a7fa963833f45eb04e1f2a1f",
+      "town": "norwich",
+      "published_at": "2026-12-15T06:38:02Z",
+      "state": "published",
+      "evidence_sha256": "145acbf1043c5929b2bc255356958569d26cf32128d0f358e24f95a2f0456ceb"
     }
   }
 }
