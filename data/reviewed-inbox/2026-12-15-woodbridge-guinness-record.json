@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o",
+      "source_date": "2026-12-15T06:57:18.839Z",
+      "checked_at": "2026-12-15T08:36:37Z",
+      "evidence_sha256": "bbaab4f60cc4b5ea9f7f39d80e7a6fea98ce34b078155ab02c2a4f3c1c43d02f",
+      "town": "woodbridge",
+      "categories": [
+        "community",
+        "sport"
+      ],
+      "title": "Woodbridge\u2019s Bill Kober receives Guinness recognition",
+      "summary": "Woodbridge resident Bill Kober has received a Guinness World Records certificate after completing a press-up challenge in November at the age of 98.",
+      "body": "Bill Kober of Woodbridge has been recognised by Guinness World Records as the oldest person to perform 25 consecutive press-ups. His November attempt at Martlesham Leisure has now been ratified, the BBC reports.\n\nKober was 98 years and 165 days old when he completed the challenge. The former engineer has received his record certificate.\n\nHe also volunteers with the Woodbridge Riverside Trust, making wooden chessboards and bookmarks.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
