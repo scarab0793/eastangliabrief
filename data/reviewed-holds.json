@@ -1050,6 +1050,12 @@
       "reason": "Unresolved planning dispute between businesses in Wells-next-the-Sea, outside the supported towns; contested impact claims are unsuitable for automatic publication.",
       "checked_at": "2026-12-16T09:36:59Z",
       "retry_after": "2026-12-17T09:36:59Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6d91351kwz4o": {
+      "decision": "hold",
+      "reason": "Fatal collision report with an ongoing police witness appeal; sensitive death and circumstances are unsuitable for automatic publication.",
+      "checked_at": "2026-12-16T11:39:01Z",
+      "retry_after": "2026-12-17T11:39:01Z"
     }
   }
 }
