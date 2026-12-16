@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T19:35:52Z",
+  "generated_at": "2026-12-16T01:37:21Z",
   "posts": [
     {
       "key": "article:a6bfc90fe73fa26bed154d33",
@@ -79,43 +79,43 @@
       "content_hash": "0e79b8aa1bd6ce74a194a8d8e2cd63c7137af790a4413bbe7bae8df7b75df0a1"
     },
     {
-      "key": "daily:2026-12-15",
+      "key": "daily:2026-12-16",
       "kind": "daily",
-      "title": "Daily Briefing · 15 December 2026",
+      "title": "Daily Briefing · 16 December 2026",
       "summary": "Norfolk and Suffolk: 2 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-15/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-16/",
       "article_ids": [
         "a6bfc90fe73fa26bed154d33",
         "a7fa963833f45eb04e1f2a1f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/1e4c26dbe1eaef5e1247.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/7fa871b8f3520c49e38e.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-15/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
+          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
         },
         "x": {
-          "text": "Daily Briefing · 15 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
+          "text": "Daily Briefing · 16 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 15 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
+          "text": "Daily Briefing · 16 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
         },
         "threads": {
-          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Woodbridge’s Bill Kober receives Guinness…\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-15/"
+          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Woodbridge’s Bill Kober receives Guinness…\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
         },
         "instagram": {
-          "text": "Daily Briefing · 15 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-15/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/1e4c26dbe1eaef5e1247.png",
-          "alt": "Daily Briefing · 15 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/7fa871b8f3520c49e38e.png",
+          "alt": "Daily Briefing · 16 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-15T00:49:45Z",
-      "content_hash": "0dd5770a8ad767c9eccf3e2dd5f9fe792470788e5f9b22b8189b93676b86ce2e"
+      "published_at": "2026-12-16T01:37:21Z",
+      "content_hash": "958049360a503c32e42a6b0b4af20db3f17c72e57871a1a0bc80551d1c4c9985"
     },
     {
       "key": "weekly:week-2026-12-14",
