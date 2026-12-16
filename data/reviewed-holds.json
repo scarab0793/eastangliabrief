@@ -1038,6 +1038,18 @@
       "reason": "Original source unavailable: reviewed_news.py inspect returned network error URLError; publisher, publication date and article facts could not be verified.",
       "checked_at": "2026-12-16T08:35:20Z",
       "retry_after": "2026-12-17T08:35:20Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cr9d7zqxy52wo": {
+      "decision": "skip",
+      "reason": "Duplicate Ipswich arena proposal and public consultation already published under article a2fd2463448807f70391eddb; this follow-up adds stakeholder opinions and projected benefits rather than a new confirmed event.",
+      "checked_at": "2026-12-16T09:36:59Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cm1dvwrdx720o": {
+      "decision": "hold",
+      "reason": "Unresolved planning dispute between businesses in Wells-next-the-Sea, outside the supported towns; contested impact claims are unsuitable for automatic publication.",
+      "checked_at": "2026-12-16T09:36:59Z",
+      "retry_after": "2026-12-17T09:36:59Z"
     }
   }
 }
