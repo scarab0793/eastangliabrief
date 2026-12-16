@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797435450000,
+    "label": "2026-12-16",
+    "verified": true
+  },
+  "item": {
+    "id": "a3b5ac8badeb4729829a6dec",
+    "when": "16 Dec",
+    "published_at": "2026-12-16T15:37:30Z",
+    "site_published_at": "2026-12-16T15:37:30Z",
+    "collected_at": "2026-12-16T15:37:30Z",
+    "source_published_on": "2026-12-16",
+    "title": "Ipswich Town acquires Humber Doucy Sports Centre",
+    "summary": "Ipswich Town has bought the Humber Doucy Sports Centre, including the GBS Stadium used by Ipswich Wanderers. Wanderers will retain day-to-day control of the ground.",
+    "body": "Ipswich Town has purchased the Humber Doucy Sports Centre near its training ground. The site includes the GBS Stadium, which had been leased by Ipswich Wanderers.\n\nWanderers will continue to manage the stadium day to day. Ipswich Town plans to upgrade the facilities and could also stage academy fixtures there.\n\nThe club described the acquisition as part of its support for grassroots football in Suffolk.",
+    "url": "https://www.bbc.co.uk/news/articles/c6y973rwqqr7o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "sport",
+    "categories": [
+      "sport",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c6y973rwqqr7o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-16T15:37:30Z",
+      "evidence_sha256": "a441251f52f877f14a4498085f3908dba29e4e3ab5b06d02c0ada791b9100457",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-16T15:37:30Z"
+    }
+  }
+}
