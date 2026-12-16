@@ -1062,6 +1062,12 @@
       "reason": "Excluded child-abuse allegation and sexual-violence threats in the original report; no explicit supported local town. Do not retry.",
       "checked_at": "2026-12-16T13:37:10Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cxm2m3qyve85o": {
+      "decision": "skip",
+      "reason": "Excluded crimes against a child. Do not retry.",
+      "checked_at": "2026-12-16T15:39:20Z",
+      "retry_after": null
     }
   }
 }
