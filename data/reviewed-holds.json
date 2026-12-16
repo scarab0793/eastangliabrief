@@ -1032,6 +1032,12 @@
       "reason": "Sea-defence repairs concern Overstrand, which is outside the supported towns; do not assign this event to a neighbouring town.",
       "checked_at": "2026-12-16T07:36:42Z",
       "retry_after": "2026-12-17T07:36:42Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqkgr501d4dno": {
+      "decision": "hold",
+      "reason": "Original source unavailable: reviewed_news.py inspect returned network error URLError; publisher, publication date and article facts could not be verified.",
+      "checked_at": "2026-12-16T08:35:20Z",
+      "retry_after": "2026-12-17T08:35:20Z"
     }
   }
 }
