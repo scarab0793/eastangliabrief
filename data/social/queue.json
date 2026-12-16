@@ -1,14 +1,91 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:35:48Z",
+  "generated_at": "2026-12-16T11:37:50Z",
   "posts": [
+    {
+      "key": "article:ac70c215e8c2ff5a3f27e43f",
+      "kind": "article",
+      "title": "Ipswich council receives improved C2 housing rating",
+      "summary": "Ipswich Borough Council says its social housing consumer standards grade has risen from C3 to C2 following a programme of service improvements.",
+      "url": "https://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/",
+      "article_ids": [
+        "ac70c215e8c2ff5a3f27e43f"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/267d09c4bf94dc3de762.png",
+      "variants": {
+        "facebook": {
+          "text": "Ipswich council receives improved C2 housing rating\n\nIpswich Borough Council says its social housing consumer standards grade has risen from C3 to C2 following a programme of service improvements.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/",
+          "link": "https://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/"
+        },
+        "x": {
+          "text": "Ipswich council receives improved C2 housing rating\nhttps://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/",
+          "link": "https://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/"
+        },
+        "bluesky": {
+          "text": "Ipswich council receives improved C2 housing rating\nhttps://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/",
+          "link": "https://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/"
+        },
+        "threads": {
+          "text": "Ipswich council receives improved C2 housing rating\n\nIpswich Borough Council says its social housing consumer standards grade has risen from…\nhttps://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/",
+          "link": "https://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/"
+        },
+        "instagram": {
+          "text": "Ipswich council receives improved C2 housing rating\n\nIpswich Borough Council says its social housing consumer standards grade has risen from C3 to C2 following a programme of service improvements.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ac70c215e8c2ff5a3f27e43f/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/267d09c4bf94dc3de762.png",
+          "alt": "Ipswich council receives improved C2 housing rating — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-16T11:37:29Z",
+      "content_hash": "402596062b265a4fedcd4c78ed8368dc4070846568917005ff2757b1c23d4207"
+    },
+    {
+      "key": "daily:2026-12-16",
+      "kind": "daily",
+      "title": "Daily Briefing · 16 December 2026",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Ipswich council receives improved C2 housing rating",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-16/",
+      "article_ids": [
+        "ac70c215e8c2ff5a3f27e43f"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/8a88905a0eccdd7c726c.png",
+      "variants": {
+        "facebook": {
+          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Ipswich council receives improved C2 housing rating\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
+        },
+        "x": {
+          "text": "Daily Briefing · 16 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
+        },
+        "bluesky": {
+          "text": "Daily Briefing · 16 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
+        },
+        "threads": {
+          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Ipswich council receives improved C2…\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
+        },
+        "instagram": {
+          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Ipswich council receives improved C2 housing rating\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/8a88905a0eccdd7c726c.png",
+          "alt": "Daily Briefing · 16 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-16T11:37:50Z",
+      "content_hash": "29f0dc7ac98de4783939debe33a143fa10eb0b389533890af3e2ebd308e635af"
+    },
     {
       "key": "weekly:week-2026-12-14",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 14 December 2026",
-      "summary": "Norfolk and Suffolk: 6 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application",
+      "summary": "Norfolk and Suffolk: 7 new verified briefings. Ipswich council receives improved C2 housing rating · Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
       "article_ids": [
+        "ac70c215e8c2ff5a3f27e43f",
         "a6bfc90fe73fa26bed154d33",
         "a7fa963833f45eb04e1f2a1f",
         "a2fd2463448807f70391eddb",
@@ -16,10 +93,10 @@
         "a1168a61b034ca565213c80b",
         "a98fce4dcb739198f86b7a0f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/623b33ca810124196a85.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/b789242b07c285c494dd.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Ipswich council receives improved C2 housing rating · Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "x": {
@@ -31,19 +108,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Woodbridge’s Bill Kober receives Guinness…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Ipswich council receives improved C2…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options · Ipswich arena proposal heads towards planning application\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/623b33ca810124196a85.png",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Ipswich council receives improved C2 housing rating · Woodbridge’s Bill Kober receives Guinness recognition · February consultation planned for Norwich Western Link options\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/b789242b07c285c494dd.png",
           "alt": "Weekly Briefing · Week of 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-14T08:37:04Z",
-      "content_hash": "416dc8c891e051ed35e5f7cb63cdddf6b60e2756ce191f405f18742fed671ab8"
+      "content_hash": "8dc3af4927dd18b776f2c63e85a133daf531abffc31087e22a9e7fb175e8af70"
     }
   ]
 }

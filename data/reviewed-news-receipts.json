@@ -364,6 +364,13 @@
       "published_at": "2026-12-15T08:38:02Z",
       "state": "published",
       "evidence_sha256": "bbaab4f60cc4b5ea9f7f39d80e7a6fea98ce34b078155ab02c2a4f3c1c43d02f"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/ipswich-borough-councils-housing-services-move-c2-judgement-regulator-social": {
+      "id": "ac70c215e8c2ff5a3f27e43f",
+      "town": "ipswich",
+      "published_at": "2026-12-16T11:37:29Z",
+      "state": "published",
+      "evidence_sha256": "b1c649c05d6000de49e688f819c238af302f23bb1243667aed59e0c1ba396ce7"
     }
   }
 }

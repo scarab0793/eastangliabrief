@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797421049000,
+    "label": "2026-12-16",
+    "verified": true
+  },
+  "item": {
+    "id": "ac70c215e8c2ff5a3f27e43f",
+    "when": "16 Dec",
+    "published_at": "2026-12-16T11:37:29Z",
+    "site_published_at": "2026-12-16T11:37:29Z",
+    "collected_at": "2026-12-16T11:37:29Z",
+    "source_published_on": "2026-12-16",
+    "title": "Ipswich council receives improved C2 housing rating",
+    "summary": "Ipswich Borough Council says its social housing consumer standards grade has risen from C3 to C2 following a programme of service improvements.",
+    "body": "Ipswich Borough Council has announced that the Regulator of Social Housing has raised its consumer standards grade to C2. The previous C3 assessment followed an inspection in July 2025.\n\nThe council says it has since carried out more property inspections, improved its monitoring of housing safety and expanded opportunities for tenants to influence services. It requested a further review of its grade after this work.\n\nImprovement work is continuing, with the council aiming to reach C1, the highest grade. The announcement does not mean that its improvement programme has finished.",
+    "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/ipswich-borough-councils-housing-services-move-c2-judgement-regulator-social",
+    "source": "Ipswich Borough Council",
+    "official": true,
+    "paywall": false,
+    "category": "property",
+    "categories": [
+      "property",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "Ipswich Borough Council — original report",
+        "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/ipswich-borough-councils-housing-services-move-c2-judgement-regulator-social"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-16T11:37:29Z",
+      "evidence_sha256": "b1c649c05d6000de49e688f819c238af302f23bb1243667aed59e0c1ba396ce7",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "ipswich-council",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-16T11:37:29Z"
+    }
+  }
+}
