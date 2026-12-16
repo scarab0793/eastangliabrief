@@ -1068,6 +1068,18 @@
       "reason": "Excluded crimes against a child. Do not retry.",
       "checked_at": "2026-12-16T15:39:20Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cw987z7e3268o": {
+      "decision": "hold",
+      "reason": "Hospital training restrictions involve discrimination allegations, institutional conduct and patient-safety concerns; sensitive claims require separate editorial review.",
+      "checked_at": "2026-12-16T21:37:21Z",
+      "retry_after": "2026-12-17T21:37:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6y973w59exgo": {
+      "decision": "hold",
+      "reason": "Report combines contested political claims about asylum housing, public disorder, violence and minority residents' safety; unsuitable for automatic publication.",
+      "checked_at": "2026-12-16T21:37:21Z",
+      "retry_after": "2026-12-17T21:37:21Z"
     }
   }
 }
