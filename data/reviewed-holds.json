@@ -1014,6 +1014,24 @@
       "reason": "The road project concerns the Ely-Cambridge corridor in Cambridgeshire, outside the supported town registry and Suffolk provider county. A Lowestoft MP's comment does not establish a Lowestoft event; do not force a geographic assignment.",
       "checked_at": "2026-12-15T19:37:05Z",
       "retry_after": "2026-12-16T19:37:05Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq8e0de7n02eo": {
+      "decision": "hold",
+      "reason": "Personal insurance and habitability dispute with contested claims; Easton is outside the supported towns.",
+      "checked_at": "2026-12-16T07:36:42Z",
+      "retry_after": "2026-12-17T07:36:42Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmj6lj5gd0x9o": {
+      "decision": "hold",
+      "reason": "County-wide health-board finances are not attributed to a supported town; hospital review proposals remain undecided and do not establish a local financial event.",
+      "checked_at": "2026-12-16T07:36:42Z",
+      "retry_after": "2026-12-17T07:36:42Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmy5x6kwdpr0o": {
+      "decision": "hold",
+      "reason": "Sea-defence repairs concern Overstrand, which is outside the supported towns; do not assign this event to a neighbouring town.",
+      "checked_at": "2026-12-16T07:36:42Z",
+      "retry_after": "2026-12-17T07:36:42Z"
     }
   }
 }
