@@ -1056,6 +1056,12 @@
       "reason": "Fatal collision report with an ongoing police witness appeal; sensitive death and circumstances are unsuitable for automatic publication.",
       "checked_at": "2026-12-16T11:39:01Z",
       "retry_after": "2026-12-17T11:39:01Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo": {
+      "decision": "skip",
+      "reason": "Excluded child-abuse allegation and sexual-violence threats in the original report; no explicit supported local town. Do not retry.",
+      "checked_at": "2026-12-16T13:37:10Z",
+      "retry_after": null
     }
   }
 }
