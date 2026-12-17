@@ -1,15 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T23:35:51Z",
-  "last_successful_cycle": "2026-12-16T23:35:51Z",
-  "cycle_status": "partial",
+  "checked_at": "2026-12-17T00:55:08Z",
+  "last_successful_cycle": "2026-12-17T00:55:08Z",
+  "cycle_status": "ok",
   "new_count": 0,
   "published_ids": [],
   "awaiting_review": 79,
   "high_priority_reviews": 9,
-  "errors": {
-    "regional_sources": "Some regional sources could not be checked"
-  },
+  "errors": {},
   "last_publication_at": "2026-12-16T15:37:50Z",
   "recovery": "GitHub schedule plus an independent hourly supervisor; no guaranteed exact delivery interval"
 }

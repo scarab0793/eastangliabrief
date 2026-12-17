@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T15:37:50Z",
+  "generated_at": "2026-12-17T00:55:07Z",
   "posts": [
     {
       "key": "article:a3b5ac8badeb4729829a6dec",
@@ -79,43 +79,43 @@
       "content_hash": "402596062b265a4fedcd4c78ed8368dc4070846568917005ff2757b1c23d4207"
     },
     {
-      "key": "daily:2026-12-16",
+      "key": "daily:2026-12-17",
       "kind": "daily",
-      "title": "Daily Briefing · 16 December 2026",
+      "title": "Daily Briefing · 17 December 2026",
       "summary": "Norfolk and Suffolk: 2 new verified briefings. Ipswich Town acquires Humber Doucy Sports Centre · Ipswich council receives improved C2 housing rating",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-16/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-17/",
       "article_ids": [
         "a3b5ac8badeb4729829a6dec",
         "ac70c215e8c2ff5a3f27e43f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/a568209184219f6bda5e.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/ba3e2c3789a11d3e069a.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Ipswich Town acquires Humber Doucy Sports Centre · Ipswich council receives improved C2 housing rating\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-16/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
+          "text": "Daily Briefing · 17 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Ipswich Town acquires Humber Doucy Sports Centre · Ipswich council receives improved C2 housing rating\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-17/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-17/"
         },
         "x": {
-          "text": "Daily Briefing · 16 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
+          "text": "Daily Briefing · 17 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-17/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-17/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 16 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
+          "text": "Daily Briefing · 17 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-17/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-17/"
         },
         "threads": {
-          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Ipswich Town acquires Humber Doucy Sports…\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-16/"
+          "text": "Daily Briefing · 17 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Ipswich Town acquires Humber Doucy Sports…\nhttps://eastangliabrief.co.uk/briefings/2026-12-17/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-17/"
         },
         "instagram": {
-          "text": "Daily Briefing · 16 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Ipswich Town acquires Humber Doucy Sports Centre · Ipswich council receives improved C2 housing rating\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-16/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/a568209184219f6bda5e.png",
-          "alt": "Daily Briefing · 16 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 17 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Ipswich Town acquires Humber Doucy Sports Centre · Ipswich council receives improved C2 housing rating\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-17/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/ba3e2c3789a11d3e069a.png",
+          "alt": "Daily Briefing · 17 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-16T11:37:50Z",
-      "content_hash": "d707381a15b19127457e79cb73a8fa8fdf626b8ceb262b036d3f5a21fd9a9281"
+      "published_at": "2026-12-17T00:55:07Z",
+      "content_hash": "60046b46c456ee14e0de978d260ba7922c30211a40e9e178549e8958f720c273"
     },
     {
       "key": "weekly:week-2026-12-14",
