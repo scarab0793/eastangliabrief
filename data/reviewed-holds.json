@@ -1104,6 +1104,24 @@
       "reason": "Story centres on competitive alcohol consumption, venue-reported drinking totals and medical-risk advice. Consumption and comparative claims are unsuitable for this automatic publication path.",
       "checked_at": "2026-12-17T07:35:03Z",
       "retry_after": "2026-12-18T07:35:03Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2138/check_your_bin_collection_dates_this_christmas_and_new_year": {
+      "decision": "hold",
+      "reason": "Original-source identity could not be verified: reviewed_news.py inspect rejected an original canonical mismatch. Do not publish from the feed title.",
+      "checked_at": "2026-12-17T10:37:16Z",
+      "retry_after": "2026-12-18T10:37:16Z"
+    },
+    "https://www.bbc.co.uk/news/videos/crx2007dxedpo": {
+      "decision": "hold",
+      "reason": "Original video lacks an unambiguous publication date required by reviewed_news.py inspect; original article evidence is incomplete.",
+      "checked_at": "2026-12-17T10:37:16Z",
+      "retry_after": "2026-12-18T10:37:16Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c8lyd0dg7xyzo": {
+      "decision": "hold",
+      "reason": "Personal cardiac-arrest, treatment and family-bereavement account contains sensitive private medical details unsuitable for automatic publication.",
+      "checked_at": "2026-12-17T10:37:16Z",
+      "retry_after": "2026-12-18T10:37:16Z"
     }
   }
 }
