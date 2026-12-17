@@ -1092,6 +1092,18 @@
       "reason": "The reported event is at Kirby Hall in Corby, Northamptonshire. Suffolk towns appear only in a performer's family background, not as event locations; sensitive biographical claims are unnecessary to republish.",
       "checked_at": "2026-12-17T06:36:43Z",
       "retry_after": "2026-12-18T06:36:43Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c34gn1xql9yvo": {
+      "decision": "hold",
+      "reason": "County-wide urgent dental capacity has no explicit supported town or named local service location; do not assign regional figures to a town. Clinical triage and medical advice are outside automatic publication.",
+      "checked_at": "2026-12-17T07:35:03Z",
+      "retry_after": "2026-12-18T07:35:03Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw772pp7xk0lo": {
+      "decision": "hold",
+      "reason": "Story centres on competitive alcohol consumption, venue-reported drinking totals and medical-risk advice. Consumption and comparative claims are unsuitable for this automatic publication path.",
+      "checked_at": "2026-12-17T07:35:03Z",
+      "retry_after": "2026-12-18T07:35:03Z"
     }
   }
 }
