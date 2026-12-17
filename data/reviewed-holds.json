@@ -1134,6 +1134,12 @@
       "reason": "Housing development concerns Caister-on-Sea, outside the supported towns. Great Yarmouth appears as the borough planning authority, not the development's location; final approval also retains conditions.",
       "checked_at": "2026-12-17T12:37:04Z",
       "retry_after": "2026-12-18T12:37:04Z"
+    },
+    "https://www.norwich.gov.uk/news/2026/city-councils-first-prosecution-unlicensed-private-hire-driving": {
+      "decision": "hold",
+      "reason": "Original council report combines a named person's prosecution with an unspecified serious police allegation and public-safety claims; requires human editorial review of sensitive legal context.",
+      "checked_at": "2026-12-17T16:37:37Z",
+      "retry_after": "2026-12-18T16:37:37Z"
     }
   }
 }
