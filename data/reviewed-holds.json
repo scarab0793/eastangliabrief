@@ -1140,6 +1140,12 @@
       "reason": "Original council report combines a named person's prosecution with an unspecified serious police allegation and public-safety claims; requires human editorial review of sensitive legal context.",
       "checked_at": "2026-12-17T16:37:37Z",
       "retry_after": "2026-12-18T16:37:37Z"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/new-planning-applications-48": {
+      "decision": "hold",
+      "reason": "The inspected original notice only links to a downloadable application list. Its article text does not establish individual application facts or explicit supported-town geography; do not infer planning details from the notice alone.",
+      "checked_at": "2026-12-17T18:37:20Z",
+      "retry_after": "2026-12-18T18:37:20Z"
     }
   }
 }
