@@ -1122,6 +1122,18 @@
       "reason": "Personal cardiac-arrest, treatment and family-bereavement account contains sensitive private medical details unsuitable for automatic publication.",
       "checked_at": "2026-12-17T10:37:16Z",
       "retry_after": "2026-12-18T10:37:16Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c8wy590q5v9eo": {
+      "decision": "hold",
+      "reason": "Proposed solar-farm location is undisclosed and outside West Suffolk; no explicit supported town. Unanswered financial and legal questions and political criticism require separate review.",
+      "checked_at": "2026-12-17T12:37:04Z",
+      "retry_after": "2026-12-18T12:37:04Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqx2wwekrjk2o": {
+      "decision": "hold",
+      "reason": "Housing development concerns Caister-on-Sea, outside the supported towns. Great Yarmouth appears as the borough planning authority, not the development's location; final approval also retains conditions.",
+      "checked_at": "2026-12-17T12:37:04Z",
+      "retry_after": "2026-12-18T12:37:04Z"
     }
   }
 }
