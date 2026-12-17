@@ -1080,6 +1080,18 @@
       "reason": "Report combines contested political claims about asylum housing, public disorder, violence and minority residents' safety; unsuitable for automatic publication.",
       "checked_at": "2026-12-16T21:37:21Z",
       "retry_after": "2026-12-17T21:37:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cwn83m71y2lpo": {
+      "decision": "hold",
+      "reason": "Road and housing proposals concern West Winch, outside the supported towns. Nearby King's Lynn and the borough council's name do not establish an event within the supported town; funding and start dates remain conditional.",
+      "checked_at": "2026-12-17T06:36:43Z",
+      "retry_after": "2026-12-18T06:36:43Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6grep7212nwo": {
+      "decision": "hold",
+      "reason": "The reported event is at Kirby Hall in Corby, Northamptonshire. Suffolk towns appear only in a performer's family background, not as event locations; sensitive biographical claims are unnecessary to republish.",
+      "checked_at": "2026-12-17T06:36:43Z",
+      "retry_after": "2026-12-18T06:36:43Z"
     }
   }
 }
