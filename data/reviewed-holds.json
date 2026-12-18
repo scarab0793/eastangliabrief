@@ -1164,6 +1164,18 @@
       "reason": "Registered publisher inspect could not read the original page: network error URLError, including one retry. Publication date, original content and claims remain unverified.",
       "checked_at": "2026-12-18T07:37:08Z",
       "retry_after": "2026-12-19T07:37:08Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6j9mmv1jp1no": {
+      "decision": "hold",
+      "reason": "Original report includes sensitive patient-safety findings, waiting-list risks, staff health and discrimination claims. Requires human editorial review; not suitable for automatic publication.",
+      "checked_at": "2026-12-18T08:35:33Z",
+      "retry_after": "2026-12-19T08:35:33Z"
+    },
+    "https://www.bbc.co.uk/news/videos/c9ly44dyrn11o": {
+      "decision": "hold",
+      "reason": "Registered publisher inspect rejected the original page because its original publication date is missing or ambiguous. Do not infer the source date from RSS.",
+      "checked_at": "2026-12-18T08:35:33Z",
+      "retry_after": "2026-12-19T08:35:33Z"
     }
   }
 }
