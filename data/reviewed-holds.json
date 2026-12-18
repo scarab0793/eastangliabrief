@@ -1176,6 +1176,12 @@
       "reason": "Registered publisher inspect rejected the original page because its original publication date is missing or ambiguous. Do not infer the source date from RSS.",
       "checked_at": "2026-12-18T08:35:33Z",
       "retry_after": "2026-12-19T08:35:33Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c9e8553k3701o": {
+      "decision": "hold",
+      "reason": "Original report concerns an individual patient's death, detailed medical history and disputed care failures in a coroner's report. Requires human editorial review of sensitive medical and legal context; not suitable for automatic publication.",
+      "checked_at": "2026-12-18T08:37:48Z",
+      "retry_after": "2026-12-19T08:37:48Z"
     }
   }
 }
