@@ -1182,6 +1182,12 @@
       "reason": "Original report concerns an individual patient's death, detailed medical history and disputed care failures in a coroner's report. Requires human editorial review of sensitive medical and legal context; not suitable for automatic publication.",
       "checked_at": "2026-12-18T08:37:48Z",
       "retry_after": "2026-12-19T08:37:48Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3wy00vrpvr2o": {
+      "decision": "hold",
+      "reason": "Original fraud warning identifies only Mid Suffolk, east Suffolk and county-wide statistics, with no explicit supported town. It also concerns private victims' financial losses and suspected organised crime; do not force a town or automatically publish sensitive allegations.",
+      "checked_at": "2026-12-18T10:36:44Z",
+      "retry_after": "2026-12-19T10:36:44Z"
     }
   }
 }
