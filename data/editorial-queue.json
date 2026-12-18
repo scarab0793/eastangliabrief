@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T10:35:17Z",
+  "checked_at": "2026-12-18T12:35:19Z",
   "items": [
     {
       "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo",
@@ -10,7 +10,7 @@
       "feed_timestamp": "2026-12-16T16:56:12Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-16T13:35:36Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -23,7 +23,7 @@
       "feed_timestamp": "2026-12-16T17:47:29Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-16T18:54:08Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -36,7 +36,7 @@
       "feed_timestamp": "2026-12-17T11:16:45Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T12:35:48Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -49,9 +49,39 @@
       "feed_timestamp": null,
       "topic": "local_news",
       "first_seen_at": "2026-12-17T16:36:01Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "high",
       "reason": "sensitive_or_complex"
+    },
+    {
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-remuneration-panel-members-sought",
+      "source_id": "ipswich-council",
+      "county": "suffolk",
+      "towns": [
+        "ipswich"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-18T12:00:00Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-18T12:35:19Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
+      "priority": "high",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/access-range-our-services-over-christmas-and-new-year",
+      "source_id": "ipswich-council",
+      "county": "suffolk",
+      "towns": [
+        "ipswich"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-18T10:01:00Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-18T12:35:19Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
+      "priority": "high",
+      "reason": "editorial_review"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cmqj51jyg4kjo",
@@ -144,7 +174,7 @@
       "feed_timestamp": "2026-12-11T17:01:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-11T17:35:34Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -159,7 +189,7 @@
       "feed_timestamp": "2026-12-13T18:38:10Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-13T18:35:40Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -172,7 +202,7 @@
       "feed_timestamp": "2026-12-14T12:15:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-14T14:35:45Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -185,7 +215,7 @@
       "feed_timestamp": "2026-12-16T06:44:50Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-16T07:35:30Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -198,7 +228,7 @@
       "feed_timestamp": "2026-12-16T06:42:54Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-16T07:35:30Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -211,7 +241,7 @@
       "feed_timestamp": "2026-12-16T06:19:25Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-16T09:35:40Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -224,7 +254,7 @@
       "feed_timestamp": "2026-12-16T11:36:23Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-16T11:35:43Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -239,7 +269,7 @@
       "feed_timestamp": "2026-12-16T18:13:59Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-16T18:54:08Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -252,7 +282,7 @@
       "feed_timestamp": "2026-12-17T06:21:34Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T06:35:26Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -265,7 +295,7 @@
       "feed_timestamp": "2026-12-17T06:24:19Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T06:35:26Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -278,7 +308,7 @@
       "feed_timestamp": "2026-12-17T06:36:30Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T07:12:21Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -293,7 +323,7 @@
       "feed_timestamp": "2026-12-17T07:05:53Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T07:12:21Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -306,7 +336,7 @@
       "feed_timestamp": "2026-12-17T09:09:50Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T10:36:02Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -319,7 +349,7 @@
       "feed_timestamp": "2026-12-17T08:53:53Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T10:36:02Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -332,7 +362,7 @@
       "feed_timestamp": "2026-12-17T07:15:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T10:36:02Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -345,7 +375,7 @@
       "feed_timestamp": "2026-12-17T11:01:41Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T12:35:48Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -358,7 +388,7 @@
       "feed_timestamp": "2026-12-18T07:23:03Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T07:35:33Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -371,7 +401,7 @@
       "feed_timestamp": "2026-12-18T06:26:10Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T07:35:33Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -384,7 +414,7 @@
       "feed_timestamp": "2026-12-18T06:20:45Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T07:35:33Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -399,7 +429,7 @@
       "feed_timestamp": "2026-12-18T06:35:09Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T07:35:33Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -414,7 +444,7 @@
       "feed_timestamp": "2026-12-18T07:09:41Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T07:35:33Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -427,7 +457,7 @@
       "feed_timestamp": "2026-12-18T07:46:18Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T08:36:22Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -440,7 +470,7 @@
       "feed_timestamp": "2026-12-17T17:59:01Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T18:35:32Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -453,7 +483,7 @@
       "feed_timestamp": "2026-12-18T09:57:17Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T10:35:17Z",
-      "last_seen_at": "2026-12-18T10:35:17Z",
+      "last_seen_at": "2026-12-18T12:35:19Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -1189,19 +1219,6 @@
       "topic": "local_news",
       "first_seen_at": "2026-12-10T17:36:42Z",
       "last_seen_at": "2026-12-11T13:35:57Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqrlgpp80x57o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-09T17:45:01Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-09T18:54:03Z",
-      "last_seen_at": "2026-12-11T11:37:36Z",
       "priority": "normal",
       "reason": "editorial_review"
     }
