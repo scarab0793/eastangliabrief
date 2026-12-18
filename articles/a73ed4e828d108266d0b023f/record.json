@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "lowestoft",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797604629000,
+    "label": "2026-12-18",
+    "verified": true
+  },
+  "item": {
+    "id": "a73ed4e828d108266d0b023f",
+    "when": "18 Dec",
+    "published_at": "2026-12-18T14:37:09Z",
+    "site_published_at": "2026-12-18T14:37:09Z",
+    "collected_at": "2026-12-18T14:37:09Z",
+    "source_published_on": "2026-12-18",
+    "title": "Lowestoft Town scholars raise £1,000 for festive hospital gifts",
+    "summary": "Lowestoft Town's scholarship players delivered more than 100 presents to children at a Gorleston hospital after raising £1,000 with community support.",
+    "body": "Players on Lowestoft Town's scholarship programme took festive gifts to James Paget University Hospital in Gorleston on Thursday.\n\nThe group raised £1,000 through contributions from businesses and individuals. They delivered more than 100 presents during visits to The Cove Children's Clinic and the paediatric emergency department.\n\nThe club says community activities form part of its scholars' programme throughout the year.",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy007p11z4o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "sport"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy007p11z4o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-18T14:37:09Z",
+      "evidence_sha256": "314ea6b1d901e64ad1b7bd28569656897e4b5b3549febdb8bb9b12955f302d69",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-18T14:37:09Z"
+    }
+  }
+}
