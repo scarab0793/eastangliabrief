@@ -1188,6 +1188,12 @@
       "reason": "Original fraud warning identifies only Mid Suffolk, east Suffolk and county-wide statistics, with no explicit supported town. It also concerns private victims' financial losses and suspected organised crime; do not force a town or automatically publish sensitive allegations.",
       "checked_at": "2026-12-18T10:36:44Z",
       "retry_after": "2026-12-19T10:36:44Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2139/christmas_carol_service_brings_festive_cheer_to_mintlyn_crematorium": {
+      "decision": "hold",
+      "reason": "Registered publisher inspect rejected the original page because its canonical URL did not match the queued source URL. Original source identity and article facts could not be verified; do not publish from the feed title.",
+      "checked_at": "2026-12-18T14:38:52Z",
+      "retry_after": "2026-12-19T14:38:52Z"
     }
   }
 }
