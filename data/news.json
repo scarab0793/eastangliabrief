@@ -1,5 +1,5 @@
 {
-  "updated": "Wednesday 16 December 2026",
+  "updated": "Friday 18 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -3315,6 +3315,103 @@
       ],
       "items": [
         {
+          "id": "a24c91d0ddb31307d835a0ca",
+          "when": "18 Dec",
+          "published_at": "2026-12-18T12:38:01Z",
+          "site_published_at": "2026-12-18T12:38:01Z",
+          "collected_at": "2026-12-18T12:38:01Z",
+          "source_published_on": "2026-12-18",
+          "title": "Ipswich seeks three members for councillor allowances panel",
+          "summary": "Three independent panel members are being recruited to recommend allowances for councillors on the new Ipswich Town Council. The work is expected to finish by early March 2027.",
+          "body": "Ipswich Borough Council is recruiting three people to advise on the allowances scheme for the new town council.\n\nThe panel is expected to hold two or three meetings, probably online, and finish its recommendations by the start of March 2027. Successful applicants will receive £300 once the council adopts the scheme.\n\nIpswich residents are due to elect 17 town councillors in May 2027 as preparations for local government reorganisation continue. Details of the panel roles are available through the borough council's recruitment page.",
+          "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-remuneration-panel-members-sought",
+          "source": "Ipswich Borough Council",
+          "official": true,
+          "paywall": false,
+          "category": "politics",
+          "categories": [
+            "politics",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "Ipswich Borough Council — original report",
+              "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-remuneration-panel-members-sought"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-18T12:38:01Z",
+            "evidence_sha256": "097631a3184caed032704697f5db1829fc93acecfab14ae6ab197a12f0b8f1f4",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "ipswich-council",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-18T12:38:01Z"
+          }
+        },
+        {
+          "id": "a90e0c0565953d45a22e81ae",
+          "when": "18 Dec",
+          "published_at": "2026-12-18T12:38:01Z",
+          "site_published_at": "2026-12-18T12:38:01Z",
+          "collected_at": "2026-12-18T12:38:01Z",
+          "source_published_on": "2026-12-18",
+          "title": "Ipswich council confirms festive Contact Centre hours",
+          "summary": "Ipswich Borough Council has set out its Christmas and New Year Contact Centre hours. My Ipswich will continue to accept online reports, payments and enquiries.",
+          "body": "The Contact Centre will close from 25 to 28 December and on both 1 and 2 January.\n\nOpening hours are 8.30am to 5pm from 21 to 23 December, with an earlier 4pm finish on 24 December. It will reopen from 8.30am to 5pm on 29 and 30 December, then operate from 9am to 4pm on 31 December.\n\nResidents can use My Ipswich online to report issues, make payments and send enquiries during the holiday period.",
+          "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/access-range-our-services-over-christmas-and-new-year",
+          "source": "Ipswich Borough Council",
+          "official": true,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "Ipswich Borough Council — original report",
+              "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/access-range-our-services-over-christmas-and-new-year"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-18T12:38:01Z",
+            "evidence_sha256": "630c17f5ceff7df8dfbea8fc1e08678051dd2a0dbee5f5b04c90227dcfbad2ed",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "ipswich-council",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-18T12:38:01Z"
+          }
+        },
+        {
           "id": "a3b5ac8badeb4729829a6dec",
           "when": "16 Dec",
           "published_at": "2026-12-16T15:37:30Z",
@@ -6164,12 +6261,20 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-16T15:37:30Z",
+  "collector_last_publication": "2026-12-18T12:38:01Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 129,
+  "archive_total": 131,
   "archive_limit": 300,
   "archive_dates": {
+    "a24c91d0ddb31307d835a0ca": {
+      "label": "2026-12-18",
+      "sort": 1797597481000
+    },
+    "a90e0c0565953d45a22e81ae": {
+      "label": "2026-12-18",
+      "sort": 1797597481000
+    },
     "a3b5ac8badeb4729829a6dec": {
       "label": "2026-12-16",
       "sort": 1797435450000

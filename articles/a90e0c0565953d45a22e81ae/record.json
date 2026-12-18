@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797597481000,
+    "label": "2026-12-18",
+    "verified": true
+  },
+  "item": {
+    "id": "a90e0c0565953d45a22e81ae",
+    "when": "18 Dec",
+    "published_at": "2026-12-18T12:38:01Z",
+    "site_published_at": "2026-12-18T12:38:01Z",
+    "collected_at": "2026-12-18T12:38:01Z",
+    "source_published_on": "2026-12-18",
+    "title": "Ipswich council confirms festive Contact Centre hours",
+    "summary": "Ipswich Borough Council has set out its Christmas and New Year Contact Centre hours. My Ipswich will continue to accept online reports, payments and enquiries.",
+    "body": "The Contact Centre will close from 25 to 28 December and on both 1 and 2 January.\n\nOpening hours are 8.30am to 5pm from 21 to 23 December, with an earlier 4pm finish on 24 December. It will reopen from 8.30am to 5pm on 29 and 30 December, then operate from 9am to 4pm on 31 December.\n\nResidents can use My Ipswich online to report issues, make payments and send enquiries during the holiday period.",
+    "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/access-range-our-services-over-christmas-and-new-year",
+    "source": "Ipswich Borough Council",
+    "official": true,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "Ipswich Borough Council — original report",
+        "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/access-range-our-services-over-christmas-and-new-year"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-18T12:38:01Z",
+      "evidence_sha256": "630c17f5ceff7df8dfbea8fc1e08678051dd2a0dbee5f5b04c90227dcfbad2ed",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "ipswich-council",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-18T12:38:01Z"
+    }
+  }
+}

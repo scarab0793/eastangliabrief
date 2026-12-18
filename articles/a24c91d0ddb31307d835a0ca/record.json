@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797597481000,
+    "label": "2026-12-18",
+    "verified": true
+  },
+  "item": {
+    "id": "a24c91d0ddb31307d835a0ca",
+    "when": "18 Dec",
+    "published_at": "2026-12-18T12:38:01Z",
+    "site_published_at": "2026-12-18T12:38:01Z",
+    "collected_at": "2026-12-18T12:38:01Z",
+    "source_published_on": "2026-12-18",
+    "title": "Ipswich seeks three members for councillor allowances panel",
+    "summary": "Three independent panel members are being recruited to recommend allowances for councillors on the new Ipswich Town Council. The work is expected to finish by early March 2027.",
+    "body": "Ipswich Borough Council is recruiting three people to advise on the allowances scheme for the new town council.\n\nThe panel is expected to hold two or three meetings, probably online, and finish its recommendations by the start of March 2027. Successful applicants will receive £300 once the council adopts the scheme.\n\nIpswich residents are due to elect 17 town councillors in May 2027 as preparations for local government reorganisation continue. Details of the panel roles are available through the borough council's recruitment page.",
+    "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-remuneration-panel-members-sought",
+    "source": "Ipswich Borough Council",
+    "official": true,
+    "paywall": false,
+    "category": "politics",
+    "categories": [
+      "politics",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "Ipswich Borough Council — original report",
+        "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-remuneration-panel-members-sought"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-18T12:38:01Z",
+      "evidence_sha256": "097631a3184caed032704697f5db1829fc93acecfab14ae6ab197a12f0b8f1f4",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "ipswich-council",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-18T12:38:01Z"
+    }
+  }
+}

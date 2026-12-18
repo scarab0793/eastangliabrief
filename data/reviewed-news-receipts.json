@@ -378,6 +378,20 @@
       "published_at": "2026-12-16T15:37:30Z",
       "state": "published",
       "evidence_sha256": "a441251f52f877f14a4498085f3908dba29e4e3ab5b06d02c0ada791b9100457"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-remuneration-panel-members-sought": {
+      "id": "a24c91d0ddb31307d835a0ca",
+      "town": "ipswich",
+      "published_at": "2026-12-18T12:38:01Z",
+      "state": "published",
+      "evidence_sha256": "097631a3184caed032704697f5db1829fc93acecfab14ae6ab197a12f0b8f1f4"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/access-range-our-services-over-christmas-and-new-year": {
+      "id": "a90e0c0565953d45a22e81ae",
+      "town": "ipswich",
+      "published_at": "2026-12-18T12:38:01Z",
+      "state": "published",
+      "evidence_sha256": "630c17f5ceff7df8dfbea8fc1e08678051dd2a0dbee5f5b04c90227dcfbad2ed"
     }
   }
 }
