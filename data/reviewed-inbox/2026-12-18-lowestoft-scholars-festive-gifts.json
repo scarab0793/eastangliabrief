@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy007p11z4o",
+      "source_date": "2026-12-18T13:09:38.345Z",
+      "checked_at": "2026-12-18T14:36:02Z",
+      "evidence_sha256": "314ea6b1d901e64ad1b7bd28569656897e4b5b3549febdb8bb9b12955f302d69",
+      "town": "lowestoft",
+      "categories": [
+        "community",
+        "sport"
+      ],
+      "title": "Lowestoft Town scholars raise £1,000 for festive hospital gifts",
+      "summary": "Lowestoft Town's scholarship players delivered more than 100 presents to children at a Gorleston hospital after raising £1,000 with community support.",
+      "body": "Players on Lowestoft Town's scholarship programme took festive gifts to James Paget University Hospital in Gorleston on Thursday.\n\nThe group raised £1,000 through contributions from businesses and individuals. They delivered more than 100 presents during visits to The Cove Children's Clinic and the paediatric emergency department.\n\nThe club says community activities form part of its scholars' programme throughout the year.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
