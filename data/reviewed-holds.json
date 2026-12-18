@@ -1146,6 +1146,24 @@
       "reason": "The inspected original notice only links to a downloadable application list. Its article text does not establish individual application facts or explicit supported-town geography; do not infer planning details from the notice alone.",
       "checked_at": "2026-12-17T18:37:20Z",
       "retry_after": "2026-12-18T18:37:20Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqe9kllpz1elo": {
+      "decision": "hold",
+      "reason": "Registered publisher inspect could not read the original page: network error URLError, including one retry. Publication date, original content and claims remain unverified.",
+      "checked_at": "2026-12-18T07:37:08Z",
+      "retry_after": "2026-12-19T07:37:08Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm0l336kk1zzo": {
+      "decision": "hold",
+      "reason": "Registered publisher inspect could not read the original page: network error URLError, including one retry. Publication date, original content and claims remain unverified.",
+      "checked_at": "2026-12-18T07:37:08Z",
+      "retry_after": "2026-12-19T07:37:08Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cx24eerr4e31o": {
+      "decision": "hold",
+      "reason": "Registered publisher inspect could not read the original page: network error URLError, including one retry. Publication date, original content and claims remain unverified.",
+      "checked_at": "2026-12-18T07:37:08Z",
+      "retry_after": "2026-12-19T07:37:08Z"
     }
   }
 }
