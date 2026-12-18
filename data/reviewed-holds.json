@@ -1194,6 +1194,12 @@
       "reason": "Registered publisher inspect rejected the original page because its canonical URL did not match the queued source URL. Original source identity and article facts could not be verified; do not publish from the feed title.",
       "checked_at": "2026-12-18T14:38:52Z",
       "retry_after": "2026-12-19T14:38:52Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cr4gngzp33ydo": {
+      "decision": "hold",
+      "reason": "Registered publisher inspect rejected the original page because its original publication date is missing or ambiguous. Do not infer the source date from RSS or publish from a video title alone.",
+      "checked_at": "2026-12-18T20:37:23Z",
+      "retry_after": "2026-12-19T20:37:23Z"
     }
   }
 }
