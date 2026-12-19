@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T14:37:28Z",
+  "generated_at": "2026-12-19T01:09:23Z",
   "posts": [
     {
       "key": "article:a73ed4e828d108266d0b023f",
@@ -117,44 +117,44 @@
       "content_hash": "fd6bf651e39c16d9ff78750033920184ccec1304a7997aae2145ba4cef2f942e"
     },
     {
-      "key": "daily:2026-12-18",
+      "key": "daily:2026-12-19",
       "kind": "daily",
-      "title": "Daily Briefing · 18 December 2026",
+      "title": "Daily Briefing · 19 December 2026",
       "summary": "Norfolk and Suffolk: 3 new verified briefings. Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours · Ipswich seeks three members for councillor allowances panel",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-18/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-19/",
       "article_ids": [
         "a73ed4e828d108266d0b023f",
         "a90e0c0565953d45a22e81ae",
         "a24c91d0ddb31307d835a0ca"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/f49138896e363e0b88ca.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/93ec4523b5f7d796389a.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 18 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours · Ipswich seeks three members for councillor allowances panel\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-18/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-18/"
+          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours · Ipswich seeks three members for councillor allowances panel\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
         },
         "x": {
-          "text": "Daily Briefing · 18 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-18/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-18/"
+          "text": "Daily Briefing · 19 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 18 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-18/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-18/"
+          "text": "Daily Briefing · 19 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
         },
         "threads": {
-          "text": "Daily Briefing · 18 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Lowestoft Town scholars raise £1,000 for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-18/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-18/"
+          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Lowestoft Town scholars raise £1,000 for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
         },
         "instagram": {
-          "text": "Daily Briefing · 18 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours · Ipswich seeks three members for councillor allowances panel\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-18/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/f49138896e363e0b88ca.png",
-          "alt": "Daily Briefing · 18 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours · Ipswich seeks three members for councillor allowances panel\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/93ec4523b5f7d796389a.png",
+          "alt": "Daily Briefing · 19 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-18T12:38:22Z",
-      "content_hash": "2d20ab2d23f5e4e9b771262eb5077591e6616e534c4d63be5bc50fa4faf50130"
+      "published_at": "2026-12-19T01:09:23Z",
+      "content_hash": "cdecf9ddce73478e2722719778c9f5e811174da159e45f316374321e08787b68"
     },
     {
       "key": "weekly:week-2026-12-14",
