@@ -1,5 +1,5 @@
 {
-  "updated": "Friday 18 December 2026",
+  "updated": "Saturday 19 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -1060,6 +1060,55 @@
         }
       ],
       "items": [
+        {
+          "id": "a2a002681c82f1d51c43110a",
+          "when": "19 Dec",
+          "published_at": "2026-12-19T16:35:33Z",
+          "site_published_at": "2026-12-19T16:35:33Z",
+          "collected_at": "2026-12-19T16:35:33Z",
+          "source_published_on": "2026-12-19",
+          "title": "Great Yarmouth council offers help with holiday park rebuild",
+          "summary": "Great Yarmouth Borough Council says it will help speed up rebuilding at Vauxhall Holiday Park, which remains closed following the December fire.",
+          "body": "The council has pledged to support the rebuilding of Vauxhall Holiday Park on Acle New Road in Great Yarmouth.\n\nParkdean Resorts says it intends to begin rebuilding as soon as possible. The park remains closed for the foreseeable future after its main building was destroyed on 9 December.\n\nCouncil leader Carl Smith said the authority had contacted the operator about help for staff who lost their jobs, including local vacancies and hardship funds.",
+          "url": "https://www.bbc.co.uk/news/articles/cvp86grzgplgo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "business",
+          "categories": [
+            "business",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cvp86grzgplgo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-19T16:35:33Z",
+            "evidence_sha256": "47c156a7085d12e6ee0eb2af8c39b46e71f3119db4e1977085da3df33b93a19c",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-19T16:35:33Z"
+          }
+        },
         {
           "id": "a77f7840b264ea0d24b0ac75",
           "when": "3 Dec",
@@ -6310,12 +6359,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-18T14:37:09Z",
+  "collector_last_publication": "2026-12-19T16:35:33Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 132,
+  "archive_total": 133,
   "archive_limit": 300,
   "archive_dates": {
+    "a2a002681c82f1d51c43110a": {
+      "label": "2026-12-19",
+      "sort": 1797698133000
+    },
     "a73ed4e828d108266d0b023f": {
       "label": "2026-12-18",
       "sort": 1797604629000

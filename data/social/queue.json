@@ -1,14 +1,91 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T15:52:18Z",
+  "generated_at": "2026-12-19T16:35:59Z",
   "posts": [
+    {
+      "key": "article:a2a002681c82f1d51c43110a",
+      "kind": "article",
+      "title": "Great Yarmouth council offers help with holiday park rebuild",
+      "summary": "Great Yarmouth Borough Council says it will help speed up rebuilding at Vauxhall Holiday Park, which remains closed following the December fire.",
+      "url": "https://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/",
+      "article_ids": [
+        "a2a002681c82f1d51c43110a"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/c4abfd5e682a78ff51aa.png",
+      "variants": {
+        "facebook": {
+          "text": "Great Yarmouth council offers help with holiday park rebuild\n\nGreat Yarmouth Borough Council says it will help speed up rebuilding at Vauxhall Holiday Park, which remains closed following the December fire.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/",
+          "link": "https://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/"
+        },
+        "x": {
+          "text": "Great Yarmouth council offers help with holiday park rebuild\nhttps://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/",
+          "link": "https://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/"
+        },
+        "bluesky": {
+          "text": "Great Yarmouth council offers help with holiday park rebuild\nhttps://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/",
+          "link": "https://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/"
+        },
+        "threads": {
+          "text": "Great Yarmouth council offers help with holiday park rebuild\n\nGreat Yarmouth Borough Council says it will help speed up rebuilding at Vauxhall Holiday…\nhttps://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/",
+          "link": "https://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/"
+        },
+        "instagram": {
+          "text": "Great Yarmouth council offers help with holiday park rebuild\n\nGreat Yarmouth Borough Council says it will help speed up rebuilding at Vauxhall Holiday Park, which remains closed following the December fire.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a2a002681c82f1d51c43110a/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/c4abfd5e682a78ff51aa.png",
+          "alt": "Great Yarmouth council offers help with holiday park rebuild — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-19T16:35:33Z",
+      "content_hash": "30e5005d903855fae1c8ba96259d455e00ed6cc84b74fbe385cd0e6e1a346c8d"
+    },
+    {
+      "key": "daily:2026-12-19",
+      "kind": "daily",
+      "title": "Daily Briefing · 19 December 2026",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Great Yarmouth council offers help with holiday park rebuild",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-19/",
+      "article_ids": [
+        "a2a002681c82f1d51c43110a"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/ffa39f24f890bad65b8a.png",
+      "variants": {
+        "facebook": {
+          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Great Yarmouth council offers help with holiday park rebuild\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
+        },
+        "x": {
+          "text": "Daily Briefing · 19 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
+        },
+        "bluesky": {
+          "text": "Daily Briefing · 19 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
+        },
+        "threads": {
+          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Great Yarmouth council offers help with…\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
+        },
+        "instagram": {
+          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Great Yarmouth council offers help with holiday park rebuild\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/ffa39f24f890bad65b8a.png",
+          "alt": "Daily Briefing · 19 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-19T16:35:59Z",
+      "content_hash": "f13e3e8e62b42928a37531bf78ed1d00e81133b09ed8535bc789eb18d7134aef"
+    },
     {
       "key": "weekly:week-2026-12-14",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 14 December 2026",
-      "summary": "Norfolk and Suffolk: 11 new verified briefings. Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours · Ipswich seeks three members for councillor allowances panel",
+      "summary": "Norfolk and Suffolk: 12 new verified briefings. Great Yarmouth council offers help with holiday park rebuild · Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
       "article_ids": [
+        "a2a002681c82f1d51c43110a",
         "a73ed4e828d108266d0b023f",
         "a90e0c0565953d45a22e81ae",
         "a24c91d0ddb31307d835a0ca",
@@ -21,10 +98,10 @@
         "a1168a61b034ca565213c80b",
         "a98fce4dcb739198f86b7a0f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/f521ac409c04e8c5b64d.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/8e044c3d81df963dfb3d.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours · Ipswich seeks three members for councillor allowances panel\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 12 new verified briefings. Great Yarmouth council offers help with holiday park rebuild · Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "x": {
@@ -36,19 +113,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Lowestoft Town scholars raise £1,000 for…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 12 new verified briefings. Great Yarmouth council offers help with…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours · Ipswich seeks three members for councillor allowances panel\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/f521ac409c04e8c5b64d.png",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 12 new verified briefings. Great Yarmouth council offers help with holiday park rebuild · Lowestoft Town scholars raise £1,000 for festive hospital gifts · Ipswich council confirms festive Contact Centre hours\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/8e044c3d81df963dfb3d.png",
           "alt": "Weekly Briefing · Week of 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-14T08:37:04Z",
-      "content_hash": "0a6f2570ebb30e0e1950487f00ca2532c7b7243bffeebcc0f45fb955bf664e6b"
+      "content_hash": "ce2a28bc9c7a704fc22dd9b1dccdd97dea2287b8e7f17a75326563fe9b3532ad"
     }
   ]
 }

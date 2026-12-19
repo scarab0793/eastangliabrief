@@ -399,6 +399,13 @@
       "published_at": "2026-12-18T14:37:09Z",
       "state": "published",
       "evidence_sha256": "314ea6b1d901e64ad1b7bd28569656897e4b5b3549febdb8bb9b12955f302d69"
+    },
+    "https://www.bbc.co.uk/news/articles/cvp86grzgplgo": {
+      "id": "a2a002681c82f1d51c43110a",
+      "town": "great-yarmouth",
+      "published_at": "2026-12-19T16:35:33Z",
+      "state": "published",
+      "evidence_sha256": "47c156a7085d12e6ee0eb2af8c39b46e71f3119db4e1977085da3df33b93a19c"
     }
   }
 }
