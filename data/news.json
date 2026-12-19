@@ -5610,6 +5610,55 @@
       ],
       "items": [
         {
+          "id": "a57365b37f09391c49c7db5e",
+          "when": "19 Dec",
+          "published_at": "2026-12-19T17:35:46Z",
+          "site_published_at": "2026-12-19T17:35:46Z",
+          "collected_at": "2026-12-19T17:35:46Z",
+          "source_published_on": "2026-12-19",
+          "title": "Haverhill toy maker builds business ambitions through market sales",
+          "summary": "A teenage maker from Haverhill says selling her handmade plush toys has encouraged her to pursue a future in business.",
+          "body": "Ellie, from Haverhill in Suffolk, sold £360 of handmade toys at a Young Business Showcase event in Cambridge. She also learned about revenue and profit and loss during the experience.\n\nShe uses amigurumi, a Japanese craft she learned at summer school, to make stuffed animals and other small toys. Her creations include bees and giraffes.\n\nThe showcase provides young sellers with equipment for their stalls. Ellie said she had previously given her creations away and now uses social media to help promote her work.",
+          "url": "https://www.bbc.co.uk/news/articles/cqd019pxx518o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "business",
+          "categories": [
+            "business",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cqd019pxx518o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-19T17:35:46Z",
+            "evidence_sha256": "5ef81e7aa1d41c46bc40cc6ce306149f9feff0292c2b54d2eb25d03adb720b7f",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-19T17:35:46Z"
+          }
+        },
+        {
           "id": "a2w2p3a2t362w2x303020nov",
           "when": "20 Nov",
           "title": "Thousands of bulbs planted at St Mary's churchyard",
@@ -6096,6 +6145,55 @@
       ],
       "items": [
         {
+          "id": "a556e81648fed3ce3d5bc790",
+          "when": "19 Dec",
+          "published_at": "2026-12-19T17:35:46Z",
+          "site_published_at": "2026-12-19T17:35:46Z",
+          "collected_at": "2026-12-19T17:35:46Z",
+          "source_published_on": "2026-12-19",
+          "title": "Woodbridge sauce maker weighs in on festive ketchup debate",
+          "summary": "Staff at Stokes Sauces in Woodbridge have joined a Christmas dinner debate over ketchup, while shoppers in Stowmarket described their own festive preferences.",
+          "body": "The Suffolk sauce producer has been discussing whether tomato ketchup belongs alongside a traditional Christmas meal.\n\nMachine operator Ruby Sheepshanks, whose father Rick founded Stokes Sauces, said she includes it with her own Christmas dinner. The company said a staff survey found that only 5% preferred ketchup to cranberry sauce for the meal.\n\nShoppers interviewed in Stowmarket offered different views, with cranberry sauce, gravy and bread sauce among their preferred accompaniments.",
+          "url": "https://www.bbc.co.uk/news/articles/c933gg6m30nvo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "business",
+          "categories": [
+            "business",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c933gg6m30nvo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-19T17:35:46Z",
+            "evidence_sha256": "fd3b336d5fdcda999178da77606e26353e5aacf9e946e1489b5593d7d2c3e58b",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-19T17:35:46Z"
+          }
+        },
+        {
           "id": "a6bfc90fe73fa26bed154d33",
           "when": "15 Dec",
           "published_at": "2026-12-15T08:38:02Z",
@@ -6359,12 +6457,20 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-19T16:35:33Z",
+  "collector_last_publication": "2026-12-19T17:35:46Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 133,
+  "archive_total": 135,
   "archive_limit": 300,
   "archive_dates": {
+    "a556e81648fed3ce3d5bc790": {
+      "label": "2026-12-19",
+      "sort": 1797701746000
+    },
+    "a57365b37f09391c49c7db5e": {
+      "label": "2026-12-19",
+      "sort": 1797701746000
+    },
     "a2a002681c82f1d51c43110a": {
       "label": "2026-12-19",
       "sort": 1797698133000

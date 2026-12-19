@@ -406,6 +406,20 @@
       "published_at": "2026-12-19T16:35:33Z",
       "state": "published",
       "evidence_sha256": "47c156a7085d12e6ee0eb2af8c39b46e71f3119db4e1977085da3df33b93a19c"
+    },
+    "https://www.bbc.co.uk/news/articles/c933gg6m30nvo": {
+      "id": "a556e81648fed3ce3d5bc790",
+      "town": "woodbridge",
+      "published_at": "2026-12-19T17:35:46Z",
+      "state": "published",
+      "evidence_sha256": "fd3b336d5fdcda999178da77606e26353e5aacf9e946e1489b5593d7d2c3e58b"
+    },
+    "https://www.bbc.co.uk/news/articles/cqd019pxx518o": {
+      "id": "a57365b37f09391c49c7db5e",
+      "town": "haverhill",
+      "published_at": "2026-12-19T17:35:46Z",
+      "state": "published",
+      "evidence_sha256": "5ef81e7aa1d41c46bc40cc6ce306149f9feff0292c2b54d2eb25d03adb720b7f"
     }
   }
 }

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "woodbridge",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797701746000,
+    "label": "2026-12-19",
+    "verified": true
+  },
+  "item": {
+    "id": "a556e81648fed3ce3d5bc790",
+    "when": "19 Dec",
+    "published_at": "2026-12-19T17:35:46Z",
+    "site_published_at": "2026-12-19T17:35:46Z",
+    "collected_at": "2026-12-19T17:35:46Z",
+    "source_published_on": "2026-12-19",
+    "title": "Woodbridge sauce maker weighs in on festive ketchup debate",
+    "summary": "Staff at Stokes Sauces in Woodbridge have joined a Christmas dinner debate over ketchup, while shoppers in Stowmarket described their own festive preferences.",
+    "body": "The Suffolk sauce producer has been discussing whether tomato ketchup belongs alongside a traditional Christmas meal.\n\nMachine operator Ruby Sheepshanks, whose father Rick founded Stokes Sauces, said she includes it with her own Christmas dinner. The company said a staff survey found that only 5% preferred ketchup to cranberry sauce for the meal.\n\nShoppers interviewed in Stowmarket offered different views, with cranberry sauce, gravy and bread sauce among their preferred accompaniments.",
+    "url": "https://www.bbc.co.uk/news/articles/c933gg6m30nvo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "business",
+    "categories": [
+      "business",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c933gg6m30nvo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-19T17:35:46Z",
+      "evidence_sha256": "fd3b336d5fdcda999178da77606e26353e5aacf9e946e1489b5593d7d2c3e58b",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-19T17:35:46Z"
+    }
+  }
+}
