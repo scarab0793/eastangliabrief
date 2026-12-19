@@ -1218,6 +1218,18 @@
       "reason": "Sensitive personal medical diagnosis and treatment claims; requires separate interactive editorial review.",
       "checked_at": "2026-12-19T17:37:28Z",
       "retry_after": "2026-12-20T17:37:28Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cklyey5dl378o": {
+      "decision": "hold",
+      "reason": "Original source inspect could not verify an unambiguous original publication date; insufficient verified article evidence.",
+      "checked_at": "2026-12-19T18:34:58Z",
+      "retry_after": "2026-12-20T18:34:58Z"
+    },
+    "https://www.bbc.co.uk/news/videos/c64gnge0zn17o": {
+      "decision": "hold",
+      "reason": "Original source inspect could not verify an unambiguous original publication date; insufficient verified article evidence.",
+      "checked_at": "2026-12-19T18:34:58Z",
+      "retry_after": "2026-12-20T18:34:58Z"
     }
   }
 }
