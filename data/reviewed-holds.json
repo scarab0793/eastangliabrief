@@ -1200,6 +1200,18 @@
       "reason": "Registered publisher inspect rejected the original page because its original publication date is missing or ambiguous. Do not infer the source date from RSS or publish from a video title alone.",
       "checked_at": "2026-12-18T20:37:23Z",
       "retry_after": "2026-12-19T20:37:23Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c9ly44y785nro": {
+      "decision": "hold",
+      "reason": "Sensitive disputed political and financial allegations; requires separate interactive editorial review.",
+      "checked_at": "2026-12-19T16:38:24Z",
+      "retry_after": "2026-12-20T16:38:24Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmd616794yp6o": {
+      "decision": "hold",
+      "reason": "Sensitive personal security allegations; the reported event occurred in Glasgow and lacks an affected supported local town.",
+      "checked_at": "2026-12-19T16:38:24Z",
+      "retry_after": "2026-12-20T16:38:24Z"
     }
   }
 }
