@@ -420,6 +420,13 @@
       "published_at": "2026-12-19T17:35:46Z",
       "state": "published",
       "evidence_sha256": "5ef81e7aa1d41c46bc40cc6ce306149f9feff0292c2b54d2eb25d03adb720b7f"
+    },
+    "https://www.bbc.co.uk/news/articles/cm62pp036y75o": {
+      "id": "a2051c3db9dae4f33f42f5e2",
+      "town": "cromer",
+      "published_at": "2026-12-20T07:37:09Z",
+      "state": "published",
+      "evidence_sha256": "1e887419b4b145c75461ad84e941bbbd6b0c1ee6d3d9b2507928ee62b722c168"
     }
   }
 }

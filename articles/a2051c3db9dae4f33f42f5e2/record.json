@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "cromer",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797752229000,
+    "label": "2026-12-20",
+    "verified": true
+  },
+  "item": {
+    "id": "a2051c3db9dae4f33f42f5e2",
+    "when": "20 Dec",
+    "published_at": "2026-12-20T07:37:09Z",
+    "site_published_at": "2026-12-20T07:37:09Z",
+    "collected_at": "2026-12-20T07:37:09Z",
+    "source_published_on": "2026-12-20",
+    "title": "Cromer Pavilion Theatre set for £2.4m upgrade",
+    "summary": "Approved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation and replacement flooring and upholstery, with work due to start in January.",
+    "body": "A £2.4m refurbishment of the Pavilion Theatre on Cromer Pier has been approved. The project aims to improve comfort for audiences and performers by addressing temperature conditions inside the venue.\n\nThe work includes insulation, new flooring and upholstery, and improvements around the stage. Repairs are also planned to steel supports beneath the theatre.\n\nNorth Norfolk District Council leader Tim Adams said the structural work made this a suitable time to improve the theatre itself. Work is due to begin in January, with completion needed before the summer season starts in May.",
+    "url": "https://www.bbc.co.uk/news/articles/cm62pp036y75o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "business"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pp036y75o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-20T07:37:09Z",
+      "evidence_sha256": "1e887419b4b145c75461ad84e941bbbd6b0c1ee6d3d9b2507928ee62b722c168",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-20T07:37:09Z"
+    }
+  }
+}

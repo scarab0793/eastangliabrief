@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T01:52:22Z",
+  "generated_at": "2026-12-20T07:37:28Z",
   "posts": [
+    {
+      "key": "article:a2051c3db9dae4f33f42f5e2",
+      "kind": "article",
+      "title": "Cromer Pavilion Theatre set for £2.4m upgrade",
+      "summary": "Approved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation and replacement flooring and upholstery, with work due to start in January.",
+      "url": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
+      "article_ids": [
+        "a2051c3db9dae4f33f42f5e2"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/1483d8d429cb561eb216.png",
+      "variants": {
+        "facebook": {
+          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\n\nApproved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation and replacement flooring and upholstery, with work due to start in January.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
+          "link": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/"
+        },
+        "x": {
+          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\nhttps://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
+          "link": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/"
+        },
+        "bluesky": {
+          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\nhttps://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
+          "link": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/"
+        },
+        "threads": {
+          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\n\nApproved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation…\nhttps://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
+          "link": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/"
+        },
+        "instagram": {
+          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\n\nApproved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation and replacement flooring and upholstery, with work due to start in January.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/1483d8d429cb561eb216.png",
+          "alt": "Cromer Pavilion Theatre set for £2.4m upgrade — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-20T07:37:09Z",
+      "content_hash": "8b8892d507096af62f174a67041d7cfcb2ee6cb0660b8947f308c5240c5aae9b"
+    },
     {
       "key": "article:a57365b37f09391c49c7db5e",
       "kind": "article",
@@ -120,17 +158,18 @@
       "key": "daily:2026-12-20",
       "kind": "daily",
       "title": "Daily Briefing · 20 December 2026",
-      "summary": "Norfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild",
+      "summary": "Norfolk and Suffolk: 4 new verified briefings. Cromer Pavilion Theatre set for £2.4m upgrade · Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-20/",
       "article_ids": [
+        "a2051c3db9dae4f33f42f5e2",
         "a57365b37f09391c49c7db5e",
         "a556e81648fed3ce3d5bc790",
         "a2a002681c82f1d51c43110a"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/8f477ec94dcf1cec998a.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/aad92fd45e18bf2fcd2a.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-20/",
+          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Cromer Pavilion Theatre set for £2.4m upgrade · Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-20/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-20/"
         },
         "x": {
@@ -142,27 +181,28 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-20/"
         },
         "threads": {
-          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business…\nhttps://eastangliabrief.co.uk/briefings/2026-12-20/",
+          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Cromer Pavilion Theatre set for £2.4m…\nhttps://eastangliabrief.co.uk/briefings/2026-12-20/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-20/"
         },
         "instagram": {
-          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-20/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/8f477ec94dcf1cec998a.png",
+          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Cromer Pavilion Theatre set for £2.4m upgrade · Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-20/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/aad92fd45e18bf2fcd2a.png",
           "alt": "Daily Briefing · 20 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-20T01:52:22Z",
-      "content_hash": "812d8ac226fbbbabc9c734922847723c3cf92000c2da8b294d65091db8cd807d"
+      "content_hash": "3f5c9e681b125b11a8d4b05d9b4c1a172202cfd715fb1d49fa95f50fc2881d1a"
     },
     {
       "key": "weekly:week-2026-12-14",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 14 December 2026",
-      "summary": "Norfolk and Suffolk: 14 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild",
+      "summary": "Norfolk and Suffolk: 15 new verified briefings. Cromer Pavilion Theatre set for £2.4m upgrade · Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
       "article_ids": [
+        "a2051c3db9dae4f33f42f5e2",
         "a57365b37f09391c49c7db5e",
         "a556e81648fed3ce3d5bc790",
         "a2a002681c82f1d51c43110a",
@@ -178,10 +218,10 @@
         "a1168a61b034ca565213c80b",
         "a98fce4dcb739198f86b7a0f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/1c230341d2da68f49197.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/59095ce0f2638b001f23.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 14 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 15 new verified briefings. Cromer Pavilion Theatre set for £2.4m upgrade · Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "x": {
@@ -193,19 +233,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 14 new verified briefings. Haverhill toy maker builds business…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 15 new verified briefings. Cromer Pavilion Theatre set for £2.4m…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-14/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 14 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/1c230341d2da68f49197.png",
+          "text": "Weekly Briefing · Week of 14 December 2026\n\nNorfolk and Suffolk: 15 new verified briefings. Cromer Pavilion Theatre set for £2.4m upgrade · Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-14/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/59095ce0f2638b001f23.png",
           "alt": "Weekly Briefing · Week of 14 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-14T08:37:04Z",
-      "content_hash": "ffb19ec8687c77f02132a40ebd359e4bf4bcc22269891466811a2d101a9b1d0a"
+      "content_hash": "3e40284e57b6d7a497d8a539302c412256fcce18d57a70ecff416fe8660c2ce6"
     }
   ]
 }
