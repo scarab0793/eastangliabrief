@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:36:15Z",
+  "generated_at": "2026-12-20T01:52:22Z",
   "posts": [
     {
       "key": "article:a57365b37f09391c49c7db5e",
@@ -117,44 +117,44 @@
       "content_hash": "30e5005d903855fae1c8ba96259d455e00ed6cc84b74fbe385cd0e6e1a346c8d"
     },
     {
-      "key": "daily:2026-12-19",
+      "key": "daily:2026-12-20",
       "kind": "daily",
-      "title": "Daily Briefing · 19 December 2026",
+      "title": "Daily Briefing · 20 December 2026",
       "summary": "Norfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-19/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-20/",
       "article_ids": [
         "a57365b37f09391c49c7db5e",
         "a556e81648fed3ce3d5bc790",
         "a2a002681c82f1d51c43110a"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/2e4c05f2d67c8d3bbf9d.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/8f477ec94dcf1cec998a.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-19/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
+          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-20/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-20/"
         },
         "x": {
-          "text": "Daily Briefing · 19 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
+          "text": "Daily Briefing · 20 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-20/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-20/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 19 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
+          "text": "Daily Briefing · 20 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-20/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-20/"
         },
         "threads": {
-          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business…\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-19/"
+          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business…\nhttps://eastangliabrief.co.uk/briefings/2026-12-20/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-20/"
         },
         "instagram": {
-          "text": "Daily Briefing · 19 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-19/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/2e4c05f2d67c8d3bbf9d.png",
-          "alt": "Daily Briefing · 19 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 20 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Haverhill toy maker builds business ambitions through market sales · Woodbridge sauce maker weighs in on festive ketchup debate · Great Yarmouth council offers help with holiday park rebuild\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-20/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/8f477ec94dcf1cec998a.png",
+          "alt": "Daily Briefing · 20 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-19T16:35:59Z",
-      "content_hash": "8e82686e90e929b1913ba268d4fc2bc9c56f6a0ec15da3177f41f0c31adb68b9"
+      "published_at": "2026-12-20T01:52:22Z",
+      "content_hash": "812d8ac226fbbbabc9c734922847723c3cf92000c2da8b294d65091db8cd807d"
     },
     {
       "key": "weekly:week-2026-12-14",
