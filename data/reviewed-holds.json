@@ -1230,6 +1230,18 @@
       "reason": "Original source inspect could not verify an unambiguous original publication date; insufficient verified article evidence.",
       "checked_at": "2026-12-19T18:34:58Z",
       "retry_after": "2026-12-20T18:34:58Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cr0qjq2x71xzo": {
+      "decision": "hold",
+      "reason": "Sensitive personal medical diagnosis and treatment claims; requires separate interactive editorial review.",
+      "checked_at": "2026-12-20T07:38:55Z",
+      "retry_after": "2026-12-21T07:38:55Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6z0kv32x4epo": {
+      "decision": "hold",
+      "reason": "Contested service-failure allegations and unclear repair timing; Wymondham repair event already published. Requires separate editorial review.",
+      "checked_at": "2026-12-20T07:38:55Z",
+      "retry_after": "2026-12-21T07:38:55Z"
     }
   }
 }
