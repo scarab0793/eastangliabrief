@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pp036y75o",
+      "source_date": "2026-12-20T06:44:41.089Z",
+      "checked_at": "2026-12-20T07:35:58Z",
+      "evidence_sha256": "1e887419b4b145c75461ad84e941bbbd6b0c1ee6d3d9b2507928ee62b722c168",
+      "town": "cromer",
+      "categories": [
+        "community",
+        "business"
+      ],
+      "title": "Cromer Pavilion Theatre set for £2.4m upgrade",
+      "summary": "Approved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation and replacement flooring and upholstery, with work due to start in January.",
+      "body": "A £2.4m refurbishment of the Pavilion Theatre on Cromer Pier has been approved. The project aims to improve comfort for audiences and performers by addressing temperature conditions inside the venue.\n\nThe work includes insulation, new flooring and upholstery, and improvements around the stage. Repairs are also planned to steel supports beneath the theatre.\n\nNorth Norfolk District Council leader Tim Adams said the structural work made this a suitable time to improve the theatre itself. Work is due to begin in January, with completion needed before the summer season starts in May.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
