@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/c95y1y0738pno",
+      "source_date": "2026-12-20T06:40:14.162Z",
+      "checked_at": "2026-12-20T08:34:30Z",
+      "evidence_sha256": "3bb883ba65f64e3b609dffbadb5ca82ecd51b95025dc6b70a0f11d40784a9b05",
+      "town": "ipswich",
+      "categories": [
+        "education",
+        "community"
+      ],
+      "title": "Ipswich council approves New Skills Centre building conversion",
+      "summary": "Ipswich Borough Council has granted retrospective permission for two industrial buildings used by the New Skills Centre near Ransomes Industrial Estate.",
+      "body": "Councillors unanimously approved the conversion of two industrial buildings at The Drift for the New Skills Centre. The decision allows the existing educational use to continue.\n\nCouncil papers describe a centre serving more than 70 pupils aged 11 to 19. Activities include woodworking, cooking, art, pottery, floristry and IT.\n\nThe planning decision recognised the practical activities offered by the centre and their role in helping pupils develop greater independence.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg222gw210o",
+      "source_date": "2026-12-20T06:36:32.190Z",
+      "checked_at": "2026-12-20T08:34:30Z",
+      "evidence_sha256": "dd82538705fcc618d4d9ff65a72b0f8dd2075e79e4cced3f9f3d486fe1ffe176",
+      "town": "felixstowe",
+      "categories": [
+        "events",
+        "community"
+      ],
+      "title": "Felixstowe Christmas Day dip to support hospice appeal",
+      "summary": "St Elizabeth Hospice is holding its Christmas Day sea dip in Felixstowe at 10:00 GMT, opposite Mannings Amusements.",
+      "body": "The festive fundraiser will support St Elizabeth Hospice’s Christmas appeal. The annual dip takes place on Christmas Day on the Felixstowe seafront opposite Mannings Amusements.\n\nOnline tickets cost £17 until 23 December. Tickets purchased on the day cost £25.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
