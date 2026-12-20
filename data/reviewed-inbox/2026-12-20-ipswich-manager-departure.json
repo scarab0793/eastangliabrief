@@ -5,8 +5,8 @@
       "provider_id": "bbc-suffolk",
       "url": "https://www.bbc.co.uk/news/articles/c8r440z3kl72o",
       "source_date": "2026-12-20T22:12:53.391Z",
-      "checked_at": "2026-12-20T22:34:47Z",
-      "evidence_sha256": "e95464ef9b16ee4d8348c2f4f55279b097118f0ad5c80c1ac2d71c45461371f4",
+      "checked_at": "2026-12-20T22:36:41Z",
+      "evidence_sha256": "126960e2163c81a9ebc075886ed971b54c66abd41a1d3662bb4c54b3a74e273f",
       "town": "ipswich",
       "categories": [
         "sport"
