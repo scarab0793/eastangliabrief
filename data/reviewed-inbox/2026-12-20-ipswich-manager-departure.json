@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/c8r440z3kl72o",
+      "source_date": "2026-12-20T22:12:53.391Z",
+      "checked_at": "2026-12-20T22:34:47Z",
+      "evidence_sha256": "e95464ef9b16ee4d8348c2f4f55279b097118f0ad5c80c1ac2d71c45461371f4",
+      "town": "ipswich",
+      "categories": [
+        "sport"
+      ],
+      "title": "Ipswich Town dismiss Gary O’Neil after ten-game winless run",
+      "summary": "Ipswich Town have dismissed Gary O’Neil with the club 19th in the Premier League after ten games without a win.",
+      "body": "Gary O’Neil has been dismissed as Ipswich Town manager after six months in charge. Town are 19th in the Premier League and have gone ten games without a victory.\n\nHis final match was an away defeat to Brighton, who won 4-0.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
