@@ -427,6 +427,20 @@
       "published_at": "2026-12-20T07:37:09Z",
       "state": "published",
       "evidence_sha256": "1e887419b4b145c75461ad84e941bbbd6b0c1ee6d3d9b2507928ee62b722c168"
+    },
+    "https://www.bbc.co.uk/news/articles/c95y1y0738pno": {
+      "id": "a339bbc8267f37d4406f5ba7",
+      "town": "ipswich",
+      "published_at": "2026-12-20T08:35:40Z",
+      "state": "published",
+      "evidence_sha256": "3bb883ba65f64e3b609dffbadb5ca82ecd51b95025dc6b70a0f11d40784a9b05"
+    },
+    "https://www.bbc.co.uk/news/articles/cqvg222gw210o": {
+      "id": "a1f0972df1515f057645c9cb",
+      "town": "felixstowe",
+      "published_at": "2026-12-20T08:35:40Z",
+      "state": "published",
+      "evidence_sha256": "dd82538705fcc618d4d9ff65a72b0f8dd2075e79e4cced3f9f3d486fe1ffe176"
     }
   }
 }

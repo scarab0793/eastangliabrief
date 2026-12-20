@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "felixstowe",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797755740000,
+    "label": "2026-12-20",
+    "verified": true
+  },
+  "item": {
+    "id": "a1f0972df1515f057645c9cb",
+    "when": "20 Dec",
+    "published_at": "2026-12-20T08:35:40Z",
+    "site_published_at": "2026-12-20T08:35:40Z",
+    "collected_at": "2026-12-20T08:35:40Z",
+    "source_published_on": "2026-12-20",
+    "title": "Felixstowe Christmas Day dip to support hospice appeal",
+    "summary": "St Elizabeth Hospice is holding its Christmas Day sea dip in Felixstowe at 10:00 GMT, opposite Mannings Amusements.",
+    "body": "The festive fundraiser will support St Elizabeth Hospice’s Christmas appeal. The annual dip takes place on Christmas Day on the Felixstowe seafront opposite Mannings Amusements.\n\nOnline tickets cost £17 until 23 December. Tickets purchased on the day cost £25.",
+    "url": "https://www.bbc.co.uk/news/articles/cqvg222gw210o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "events",
+    "categories": [
+      "events",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cqvg222gw210o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-20T08:35:40Z",
+      "evidence_sha256": "dd82538705fcc618d4d9ff65a72b0f8dd2075e79e4cced3f9f3d486fe1ffe176",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-20T08:35:40Z"
+    }
+  }
+}

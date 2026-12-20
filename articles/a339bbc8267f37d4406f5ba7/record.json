@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797755740000,
+    "label": "2026-12-20",
+    "verified": true
+  },
+  "item": {
+    "id": "a339bbc8267f37d4406f5ba7",
+    "when": "20 Dec",
+    "published_at": "2026-12-20T08:35:40Z",
+    "site_published_at": "2026-12-20T08:35:40Z",
+    "collected_at": "2026-12-20T08:35:40Z",
+    "source_published_on": "2026-12-20",
+    "title": "Ipswich council approves New Skills Centre building conversion",
+    "summary": "Ipswich Borough Council has granted retrospective permission for two industrial buildings used by the New Skills Centre near Ransomes Industrial Estate.",
+    "body": "Councillors unanimously approved the conversion of two industrial buildings at The Drift for the New Skills Centre. The decision allows the existing educational use to continue.\n\nCouncil papers describe a centre serving more than 70 pupils aged 11 to 19. Activities include woodworking, cooking, art, pottery, floristry and IT.\n\nThe planning decision recognised the practical activities offered by the centre and their role in helping pupils develop greater independence.",
+    "url": "https://www.bbc.co.uk/news/articles/c95y1y0738pno",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "education",
+    "categories": [
+      "education",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c95y1y0738pno"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-20T08:35:40Z",
+      "evidence_sha256": "3bb883ba65f64e3b609dffbadb5ca82ecd51b95025dc6b70a0f11d40784a9b05",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-20T08:35:40Z"
+    }
+  }
+}
