@@ -3462,6 +3462,54 @@
       ],
       "items": [
         {
+          "id": "abd4b91ea7f28dbf680f82ed",
+          "when": "20 Dec",
+          "published_at": "2026-12-20T22:37:38Z",
+          "site_published_at": "2026-12-20T22:37:38Z",
+          "collected_at": "2026-12-20T22:37:38Z",
+          "source_published_on": "2026-12-20",
+          "title": "Ipswich Town dismiss Gary O’Neil after ten-game winless run",
+          "summary": "Ipswich Town have dismissed Gary O’Neil with the club 19th in the Premier League after ten games without a win.",
+          "body": "Gary O’Neil has been dismissed as Ipswich Town manager after six months in charge. Town are 19th in the Premier League and have gone ten games without a victory.\n\nHis final match was an away defeat to Brighton, who won 4-0.",
+          "url": "https://www.bbc.co.uk/news/articles/c8r440z3kl72o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "sport",
+          "categories": [
+            "sport"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/c8r440z3kl72o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-20T22:37:38Z",
+            "evidence_sha256": "126960e2163c81a9ebc075886ed971b54c66abd41a1d3662bb4c54b3a74e273f",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-20T22:37:38Z"
+          }
+        },
+        {
           "id": "a339bbc8267f37d4406f5ba7",
           "when": "20 Dec",
           "published_at": "2026-12-20T08:35:40Z",
@@ -6604,12 +6652,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-20T08:35:40Z",
+  "collector_last_publication": "2026-12-20T22:37:38Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 138,
+  "archive_total": 139,
   "archive_limit": 300,
   "archive_dates": {
+    "abd4b91ea7f28dbf680f82ed": {
+      "label": "2026-12-20",
+      "sort": 1797806258000
+    },
     "a1f0972df1515f057645c9cb": {
       "label": "2026-12-20",
       "sort": 1797755740000
