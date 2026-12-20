@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T22:19:48Z",
-  "last_successful_cycle": "2026-12-20T22:19:48Z",
-  "cycle_status": "ok",
+  "checked_at": "2026-12-20T22:36:03Z",
+  "last_successful_cycle": "2026-12-20T22:36:03Z",
+  "cycle_status": "partial",
   "new_count": 0,
   "published_ids": [],
   "awaiting_review": 85,
   "high_priority_reviews": 9,
-  "errors": {},
+  "errors": {
+    "individual_reviews": "Stage returned exit status 1"
+  },
   "last_publication_at": "2026-12-20T08:36:08Z",
   "recovery": "GitHub schedule plus an independent hourly supervisor; no guaranteed exact delivery interval"
 }
