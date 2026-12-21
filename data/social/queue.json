@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T06:37:26Z",
+  "generated_at": "2026-12-21T07:52:55Z",
   "posts": [
     {
       "key": "article:aba018d11d3c23ce0a3a2d55",
@@ -155,60 +155,21 @@
       "content_hash": "a8041eadc077cd612bffe37b12fb264e0a8bf0bc4d254d66206385def2bb578f"
     },
     {
-      "key": "article:a2051c3db9dae4f33f42f5e2",
-      "kind": "article",
-      "title": "Cromer Pavilion Theatre set for £2.4m upgrade",
-      "summary": "Approved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation and replacement flooring and upholstery, with work due to start in January.",
-      "url": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
-      "article_ids": [
-        "a2051c3db9dae4f33f42f5e2"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/1483d8d429cb561eb216.png",
-      "variants": {
-        "facebook": {
-          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\n\nApproved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation and replacement flooring and upholstery, with work due to start in January.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
-          "link": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/"
-        },
-        "x": {
-          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\nhttps://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
-          "link": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/"
-        },
-        "bluesky": {
-          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\nhttps://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
-          "link": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/"
-        },
-        "threads": {
-          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\n\nApproved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation…\nhttps://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
-          "link": "https://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/"
-        },
-        "instagram": {
-          "text": "Cromer Pavilion Theatre set for £2.4m upgrade\n\nApproved refurbishment plans for the Pavilion Theatre on Cromer Pier include insulation and replacement flooring and upholstery, with work due to start in January.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a2051c3db9dae4f33f42f5e2/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/1483d8d429cb561eb216.png",
-          "alt": "Cromer Pavilion Theatre set for £2.4m upgrade — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-20T07:37:09Z",
-      "content_hash": "8b8892d507096af62f174a67041d7cfcb2ee6cb0660b8947f308c5240c5aae9b"
-    },
-    {
       "key": "daily:2026-12-21",
       "kind": "daily",
       "title": "Daily Briefing · 21 December 2026",
-      "summary": "Norfolk and Suffolk: 5 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion",
+      "summary": "Norfolk and Suffolk: 4 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-21/",
       "article_ids": [
         "aba018d11d3c23ce0a3a2d55",
         "abd4b91ea7f28dbf680f82ed",
         "a339bbc8267f37d4406f5ba7",
-        "a1f0972df1515f057645c9cb",
-        "a2051c3db9dae4f33f42f5e2"
+        "a1f0972df1515f057645c9cb"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/91ca0c674ee42f511b8a.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/da762d388674dfb4e1d0.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-21/",
+          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-21/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
         },
         "x": {
@@ -220,19 +181,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
         },
         "threads": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. German student teachers support language…\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
+          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. German student teachers support language…\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
         },
         "instagram": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/91ca0c674ee42f511b8a.png",
+          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/da762d388674dfb4e1d0.png",
           "alt": "Daily Briefing · 21 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-21T00:35:24Z",
-      "content_hash": "b1ae423c3f119266ab41daf984ea836693f7d4355007ce8cac9dba8e02eea9e3"
+      "content_hash": "20ff345b3de4cb3f772821c7a74f45fbc473d75f2cceadb97a7d3c0bb39238a7"
     },
     {
       "key": "weekly:week-2026-12-21",
