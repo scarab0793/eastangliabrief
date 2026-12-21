@@ -448,6 +448,13 @@
       "published_at": "2026-12-20T22:37:38Z",
       "state": "published",
       "evidence_sha256": "126960e2163c81a9ebc075886ed971b54c66abd41a1d3662bb4c54b3a74e273f"
+    },
+    "https://www.bbc.co.uk/news/articles/cmx294r1l5gvo": {
+      "id": "aba018d11d3c23ce0a3a2d55",
+      "town": "woodbridge",
+      "published_at": "2026-12-21T06:37:06Z",
+      "state": "published",
+      "evidence_sha256": "03bd41e738c5f21db442b10fb22747cb70c7432895cf0f7589aa39b8920c344a"
     }
   }
 }

@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T00:35:24Z",
+  "generated_at": "2026-12-21T06:37:26Z",
   "posts": [
+    {
+      "key": "article:aba018d11d3c23ce0a3a2d55",
+      "kind": "article",
+      "title": "German student teachers support language learning at Farlingaye",
+      "summary": "Two teaching students from Aachen have been helping pupils practise German at Farlingaye High School in Woodbridge through an international school partnership.",
+      "url": "https://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/",
+      "article_ids": [
+        "aba018d11d3c23ce0a3a2d55"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/92f0f50faf9480433659.png",
+      "variants": {
+        "facebook": {
+          "text": "German student teachers support language learning at Farlingaye\n\nTwo teaching students from Aachen have been helping pupils practise German at Farlingaye High School in Woodbridge through an international school partnership.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/",
+          "link": "https://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/"
+        },
+        "x": {
+          "text": "German student teachers support language learning at Farlingaye\nhttps://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/",
+          "link": "https://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/"
+        },
+        "bluesky": {
+          "text": "German student teachers support language learning at Farlingaye\nhttps://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/",
+          "link": "https://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/"
+        },
+        "threads": {
+          "text": "German student teachers support language learning at Farlingaye\n\nTwo teaching students from Aachen have been helping pupils practise German at Farlingaye…\nhttps://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/",
+          "link": "https://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/"
+        },
+        "instagram": {
+          "text": "German student teachers support language learning at Farlingaye\n\nTwo teaching students from Aachen have been helping pupils practise German at Farlingaye High School in Woodbridge through an international school partnership.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/aba018d11d3c23ce0a3a2d55/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/92f0f50faf9480433659.png",
+          "alt": "German student teachers support language learning at Farlingaye — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-21T06:37:06Z",
+      "content_hash": "944aed93496b858c7242ad52fbf11682dd3056fbe5eab1f69ebd61fc54e64d5d"
+    },
     {
       "key": "article:abd4b91ea7f28dbf680f82ed",
       "kind": "article",
@@ -158,18 +196,19 @@
       "key": "daily:2026-12-21",
       "kind": "daily",
       "title": "Daily Briefing · 21 December 2026",
-      "summary": "Norfolk and Suffolk: 4 new verified briefings. Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion · Felixstowe Christmas Day dip to support hospice appeal",
+      "summary": "Norfolk and Suffolk: 5 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-21/",
       "article_ids": [
+        "aba018d11d3c23ce0a3a2d55",
         "abd4b91ea7f28dbf680f82ed",
         "a339bbc8267f37d4406f5ba7",
         "a1f0972df1515f057645c9cb",
         "a2051c3db9dae4f33f42f5e2"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/34954ce30e88442f3b9c.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/91ca0c674ee42f511b8a.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion · Felixstowe Christmas Day dip to support hospice appeal\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-21/",
+          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-21/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
         },
         "x": {
@@ -181,19 +220,57 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
         },
         "threads": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich Town dismiss Gary O’Neil after…\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
+          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. German student teachers support language…\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
         },
         "instagram": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 4 new verified briefings. Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion · Felixstowe Christmas Day dip to support hospice appeal\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/34954ce30e88442f3b9c.png",
+          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. German student teachers support language learning at Farlingaye · Ipswich Town dismiss Gary O’Neil after ten-game winless run · Ipswich council approves New Skills Centre building conversion\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/91ca0c674ee42f511b8a.png",
           "alt": "Daily Briefing · 21 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-21T00:35:24Z",
-      "content_hash": "dbeeb039309cc476a3db135ac7e6bb2f2e3c39c1e902c2d2be84e7260be6b794"
+      "content_hash": "b1ae423c3f119266ab41daf984ea836693f7d4355007ce8cac9dba8e02eea9e3"
+    },
+    {
+      "key": "weekly:week-2026-12-21",
+      "kind": "weekly",
+      "title": "Weekly Briefing · Week of 21 December 2026",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. German student teachers support language learning at Farlingaye",
+      "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+      "article_ids": [
+        "aba018d11d3c23ce0a3a2d55"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/fdef03820c9e2ab937e3.png",
+      "variants": {
+        "facebook": {
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. German student teachers support language learning at Farlingaye\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
+        },
+        "x": {
+          "text": "Weekly Briefing · Week of 21 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
+        },
+        "bluesky": {
+          "text": "Weekly Briefing · Week of 21 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
+        },
+        "threads": {
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. German student teachers support language…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
+        },
+        "instagram": {
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. German student teachers support language learning at Farlingaye\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/fdef03820c9e2ab937e3.png",
+          "alt": "Weekly Briefing · Week of 21 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-21T06:37:26Z",
+      "content_hash": "8f046dbbe97257cd164e527c7784be2f81d8775ad14491b8d35554f5591dfc5f"
     }
   ]
 }

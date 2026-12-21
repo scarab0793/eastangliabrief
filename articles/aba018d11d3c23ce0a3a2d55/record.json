@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "woodbridge",
+  "date": {
+    "month": "2026-12",
+    "sort": 1797835026000,
+    "label": "2026-12-21",
+    "verified": true
+  },
+  "item": {
+    "id": "aba018d11d3c23ce0a3a2d55",
+    "when": "21 Dec",
+    "published_at": "2026-12-21T06:37:06Z",
+    "site_published_at": "2026-12-21T06:37:06Z",
+    "collected_at": "2026-12-21T06:37:06Z",
+    "source_published_on": "2026-12-21",
+    "title": "German student teachers support language learning at Farlingaye",
+    "summary": "Two teaching students from Aachen have been helping pupils practise German at Farlingaye High School in Woodbridge through an international school partnership.",
+    "body": "Auron Lahu and Youssef Assla have been assisting German lessons at Farlingaye High School since September. They work with small groups and individual pupils, supporting learners from Year 8 to A-level.\n\nTheir placement was arranged through PASCH, an international school network coordinated by the German Federal Foreign Office. The programme promotes German learning and cultural exchange.\n\nFarlingaye also offers a German food-tasting club and school exchanges. The two assistants are due to return home at Christmas as they continue their studies towards teacher training.",
+    "url": "https://www.bbc.co.uk/news/articles/cmx294r1l5gvo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "education",
+    "categories": [
+      "education",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cmx294r1l5gvo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-21T06:37:06Z",
+      "evidence_sha256": "03bd41e738c5f21db442b10fb22747cb70c7432895cf0f7589aa39b8920c344a",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-21T06:37:06Z"
+    }
+  }
+}
