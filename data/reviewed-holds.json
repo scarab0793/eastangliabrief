@@ -1272,6 +1272,12 @@
       "reason": "The development is at Brundall roundabout, affecting Brundall and Blofield rather than a supported publication town; nearby Norwich is not the project location.",
       "checked_at": "2026-12-21T06:38:44Z",
       "retry_after": "2026-12-22T06:38:44Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cj5y111dk3gdo": {
+      "decision": "hold",
+      "reason": "County-wide wildlife disease and handling advice needs separate editorial review; Thetford is only the organisation's headquarters, not an established affected locality.",
+      "checked_at": "2026-12-21T07:35:23Z",
+      "retry_after": "2026-12-22T07:35:23Z"
     }
   }
 }
