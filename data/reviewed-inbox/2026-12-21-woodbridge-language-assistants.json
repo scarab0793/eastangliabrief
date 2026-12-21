@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cmx294r1l5gvo",
+      "source_date": "2026-12-21T05:51:06.617Z",
+      "checked_at": "2026-12-21T06:35:59Z",
+      "evidence_sha256": "03bd41e738c5f21db442b10fb22747cb70c7432895cf0f7589aa39b8920c344a",
+      "town": "woodbridge",
+      "categories": [
+        "education",
+        "community"
+      ],
+      "title": "German student teachers support language learning at Farlingaye",
+      "summary": "Two teaching students from Aachen have been helping pupils practise German at Farlingaye High School in Woodbridge through an international school partnership.",
+      "body": "Auron Lahu and Youssef Assla have been assisting German lessons at Farlingaye High School since September. They work with small groups and individual pupils, supporting learners from Year 8 to A-level.\n\nTheir placement was arranged through PASCH, an international school network coordinated by the German Federal Foreign Office. The programme promotes German learning and cultural exchange.\n\nFarlingaye also offers a German food-tasting club and school exchanges. The two assistants are due to return home at Christmas as they continue their studies towards teacher training.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
