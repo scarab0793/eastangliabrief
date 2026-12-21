@@ -75,6 +75,55 @@
       ],
       "items": [
         {
+          "id": "aa09eebe894151a4060a3dee",
+          "when": "21 Dec",
+          "published_at": "2026-12-21T10:38:24Z",
+          "site_published_at": "2026-12-21T10:38:24Z",
+          "collected_at": "2026-12-21T10:38:24Z",
+          "source_published_on": "2026-12-21",
+          "title": "Norwich seeks views on woodland planting in 12 green spaces",
+          "summary": "A consultation on new woodland areas in Norwich parks runs until 17 January 2027. The city council says funding is secured for about 7,000 trees next year.",
+          "body": "Norwich City Council has opened a consultation on woodland planting at 12 parks and open spaces. Residents, community groups and park users can review the designs through Get Talking Norwich and comment on individual sites until 17 January 2027.\n\nThe council says £114,000 has been secured for approximately 7,000 trees in 2027. The proposals begin its Forest of Norwich programme, which seeks to raise canopy cover from 25.1% to 30% over five years.\n\nFeedback will guide the layout of planting alongside existing park facilities and activities. Final designs require council approval. Planting is expected during February and March 2027 and from November 2027 to January 2028, subject to approvals and funding.",
+          "url": "https://www.norwich.gov.uk/news/2026/help-shape-ambitious-tree-planting-plans",
+          "source": "Norwich City Council",
+          "official": true,
+          "paywall": false,
+          "category": "environment",
+          "categories": [
+            "environment",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "Norwich City Council — original report",
+              "url": "https://www.norwich.gov.uk/news/2026/help-shape-ambitious-tree-planting-plans"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-21T10:38:24Z",
+            "evidence_sha256": "849c7edb67829e389d54c453c3acd2074666f853636d236c8123bf5fe3f9e9e2",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "norwich-council",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-21T10:38:24Z"
+          }
+        },
+        {
           "id": "a7fa963833f45eb04e1f2a1f",
           "when": "15 Dec",
           "published_at": "2026-12-15T06:38:02Z",
@@ -6701,12 +6750,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-21T06:37:06Z",
+  "collector_last_publication": "2026-12-21T10:38:24Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 140,
+  "archive_total": 141,
   "archive_limit": 300,
   "archive_dates": {
+    "aa09eebe894151a4060a3dee": {
+      "label": "2026-12-21",
+      "sort": 1797849504000
+    },
     "aba018d11d3c23ce0a3a2d55": {
       "label": "2026-12-21",
       "sort": 1797835026000

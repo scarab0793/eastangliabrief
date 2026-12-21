@@ -455,6 +455,13 @@
       "published_at": "2026-12-21T06:37:06Z",
       "state": "published",
       "evidence_sha256": "03bd41e738c5f21db442b10fb22747cb70c7432895cf0f7589aa39b8920c344a"
+    },
+    "https://www.norwich.gov.uk/news/2026/help-shape-ambitious-tree-planting-plans": {
+      "id": "aa09eebe894151a4060a3dee",
+      "town": "norwich",
+      "published_at": "2026-12-21T10:38:24Z",
+      "state": "published",
+      "evidence_sha256": "849c7edb67829e389d54c453c3acd2074666f853636d236c8123bf5fe3f9e9e2"
     }
   }
 }
