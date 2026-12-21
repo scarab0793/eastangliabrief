@@ -1260,6 +1260,18 @@
       "reason": "Original source inspect could not verify an unambiguous original publication date; insufficient verified article evidence.",
       "checked_at": "2026-12-20T20:36:47Z",
       "retry_after": "2026-12-21T20:36:47Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ckq5vv56n3x6o": {
+      "decision": "hold",
+      "reason": "County-wide policing proposal has no explicit affected supported town and contains sensitive enforcement claims; requires separate editorial review.",
+      "checked_at": "2026-12-21T06:38:44Z",
+      "retry_after": "2026-12-22T06:38:44Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ck9d7d1z08jzo": {
+      "decision": "hold",
+      "reason": "The development is at Brundall roundabout, affecting Brundall and Blofield rather than a supported publication town; nearby Norwich is not the project location.",
+      "checked_at": "2026-12-21T06:38:44Z",
+      "retry_after": "2026-12-22T06:38:44Z"
     }
   }
 }
