@@ -1296,6 +1296,24 @@
       "reason": "Duplicate event: the same Forest of Norwich consultation, sites, funding and dates are already published as article aa09eebe894151a4060a3dee under the earlier council URL.",
       "checked_at": "2026-12-21T12:36:24Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/videos/cm4ggd47pw57o": {
+      "decision": "hold",
+      "reason": "The required inspect command could not establish an unambiguous original publication date.",
+      "checked_at": "2026-12-21T14:36:11Z",
+      "retry_after": "2026-12-22T14:36:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq9vv8pn2wv9o": {
+      "decision": "hold",
+      "reason": "Sensitive violent-crime and sentencing report requiring separate editorial review; the incident is in Brandon, outside supported towns, while other towns are court or address references.",
+      "checked_at": "2026-12-21T14:36:11Z",
+      "retry_after": "2026-12-22T14:36:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo": {
+      "decision": "hold",
+      "reason": "Ongoing criminal proceedings with disputed allegations and private health information require separate editorial review; the named supported town is an address reference rather than the event location.",
+      "checked_at": "2026-12-21T14:36:11Z",
+      "retry_after": "2026-12-22T14:36:11Z"
     }
   }
 }
