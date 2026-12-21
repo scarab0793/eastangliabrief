@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T10:38:37Z",
+  "checked_at": "2026-12-21T12:35:14Z",
   "items": [
     {
       "url": "https://www.norwich.gov.uk/news/2026/city-councils-first-prosecution-unlicensed-private-hire-driving",
@@ -10,7 +10,7 @@
       "feed_timestamp": null,
       "topic": "local_news",
       "first_seen_at": "2026-12-17T16:36:01Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "high",
       "reason": "sensitive_or_complex"
     },
@@ -23,7 +23,20 @@
       "feed_timestamp": "2026-12-19T06:40:47Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-19T10:42:52Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
+      "priority": "high",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-members-audit-and-governance-committee-sought",
+      "source_id": "ipswich-council",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T10:55:05Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T12:35:14Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -106,32 +119,6 @@
       "reason": "editorial_review"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr87019jlo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-11T05:52:38Z",
-      "topic": "council_leadership",
-      "first_seen_at": "2026-12-11T07:35:40Z",
-      "last_seen_at": "2026-12-14T11:35:37Z",
-      "priority": "high",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.west-norfolk.gov.uk/news/article/2137/west_norfolk_winter_returns_to_help_residents_stay_informed_and_prepared",
-      "source_id": "west-norfolk-council",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-14T12:15:00Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-14T14:35:45Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
       "url": "https://www.west-norfolk.gov.uk/news/article/2138/check_your_bin_collection_dates_this_christmas_and_new_year",
       "source_id": "west-norfolk-council",
       "county": "norfolk",
@@ -140,7 +127,7 @@
       "feed_timestamp": "2026-12-17T07:15:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T10:36:02Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -153,7 +140,7 @@
       "feed_timestamp": "2026-12-17T17:59:01Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T18:35:32Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -166,7 +153,7 @@
       "feed_timestamp": "2026-12-18T12:36:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T14:35:24Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -179,7 +166,7 @@
       "feed_timestamp": "2026-12-19T06:22:35Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-19T10:42:52Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -192,7 +179,7 @@
       "feed_timestamp": "2026-12-19T13:45:40Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-19T15:52:11Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -205,7 +192,7 @@
       "feed_timestamp": "2026-12-19T19:16:53Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-19T16:35:52Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -218,7 +205,7 @@
       "feed_timestamp": "2026-12-20T09:27:05Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-20T07:35:21Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -231,7 +218,7 @@
       "feed_timestamp": "2026-12-20T06:45:45Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-20T07:35:21Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -244,7 +231,7 @@
       "feed_timestamp": "2026-12-20T08:09:51Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-20T08:35:57Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -257,7 +244,7 @@
       "feed_timestamp": "2026-12-20T20:16:45Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-20T14:27:45Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -270,7 +257,7 @@
       "feed_timestamp": "2026-12-20T18:06:46Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-20T18:49:26Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -283,7 +270,7 @@
       "feed_timestamp": "2026-12-21T05:48:25Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-21T06:35:25Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -296,7 +283,7 @@
       "feed_timestamp": "2026-12-21T05:46:47Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-21T06:35:25Z",
-      "last_seen_at": "2026-12-21T10:38:37Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -309,6 +296,45 @@
       "feed_timestamp": "2026-12-21T05:51:42Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-21T06:35:25Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3wyy4kj5y74o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T10:51:58Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T12:35:14Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.norwich.gov.uk/news/2026/have-your-say-ambitious-tree-planting-plans",
+      "source_id": "norwich-council",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": "2026-12-21",
+      "feed_timestamp": null,
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T12:35:14Z",
+      "last_seen_at": "2026-12-21T12:35:14Z",
+      "priority": "normal",
+      "reason": "headline_outside_approved_grammar"
+    },
+    {
+      "url": "https://www.west-norfolk.gov.uk/news/article/2137/west_norfolk_winter_returns_to_help_residents_stay_informed_and_prepared",
+      "source_id": "west-norfolk-council",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-14T12:15:00Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-14T14:35:45Z",
       "last_seen_at": "2026-12-21T10:38:37Z",
       "priority": "normal",
       "reason": "editorial_review"
@@ -1051,97 +1077,6 @@
       "topic": "local_news",
       "first_seen_at": "2026-12-12T14:35:38Z",
       "last_seen_at": "2026-12-14T14:35:45Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-11T00:18:04Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-11T09:37:34Z",
-      "last_seen_at": "2026-12-14T11:35:37Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6zxv5zjrvq7o",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-11T12:57:58Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-11T13:35:57Z",
-      "last_seen_at": "2026-12-14T11:35:37Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck98727n050jo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-11T16:12:02Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-11T17:35:34Z",
-      "last_seen_at": "2026-12-14T11:35:37Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckx27x283pylo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-11T17:56:06Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-11T18:03:26Z",
-      "last_seen_at": "2026-12-14T11:35:37Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cwm2jryl4rm6o",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-12T06:17:13Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-12T07:36:10Z",
-      "last_seen_at": "2026-12-14T11:35:37Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cq36gy959e99o",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-12T06:16:50Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-12T07:36:10Z",
-      "last_seen_at": "2026-12-14T11:35:37Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-12T00:11:39Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-12T07:36:10Z",
-      "last_seen_at": "2026-12-14T11:35:37Z",
       "priority": "normal",
       "reason": "editorial_review"
     }
