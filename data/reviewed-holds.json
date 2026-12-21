@@ -1278,6 +1278,24 @@
       "reason": "County-wide wildlife disease and handling advice needs separate editorial review; Thetford is only the organisation's headquarters, not an established affected locality.",
       "checked_at": "2026-12-21T07:35:23Z",
       "retry_after": "2026-12-22T07:35:23Z"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-members-audit-and-governance-committee-sought": {
+      "decision": "hold",
+      "reason": "Inspection confirms the council publisher and date, but the article text does not explicitly name a supported town; the required geography validation rejects publication.",
+      "checked_at": "2026-12-21T12:36:24Z",
+      "retry_after": "2026-12-22T12:36:24Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3wyy4kj5y74o": {
+      "decision": "hold",
+      "reason": "The proposal concerns Brome near Eye, outside the supported towns, and includes sensitive health and care details involving vulnerable children.",
+      "checked_at": "2026-12-21T12:36:24Z",
+      "retry_after": "2026-12-22T12:36:24Z"
+    },
+    "https://www.norwich.gov.uk/news/2026/have-your-say-ambitious-tree-planting-plans": {
+      "decision": "skip",
+      "reason": "Duplicate event: the same Forest of Norwich consultation, sites, funding and dates are already published as article aa09eebe894151a4060a3dee under the earlier council URL.",
+      "checked_at": "2026-12-21T12:36:24Z",
+      "retry_after": null
     }
   }
 }
