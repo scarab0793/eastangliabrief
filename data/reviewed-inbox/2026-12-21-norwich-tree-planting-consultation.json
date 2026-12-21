@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "norwich-council",
+      "url": "https://www.norwich.gov.uk/news/2026/help-shape-ambitious-tree-planting-plans",
+      "source_date": "2026-12-21",
+      "checked_at": "2026-12-21T10:37:33Z",
+      "evidence_sha256": "849c7edb67829e389d54c453c3acd2074666f853636d236c8123bf5fe3f9e9e2",
+      "town": "norwich",
+      "categories": [
+        "environment",
+        "community"
+      ],
+      "title": "Norwich seeks views on woodland planting in 12 green spaces",
+      "summary": "A consultation on new woodland areas in Norwich parks runs until 17 January 2027. The city council says funding is secured for about 7,000 trees next year.",
+      "body": "Norwich City Council has opened a consultation on woodland planting at 12 parks and open spaces. Residents, community groups and park users can review the designs through Get Talking Norwich and comment on individual sites until 17 January 2027.\n\nThe council says £114,000 has been secured for approximately 7,000 trees in 2027. The proposals begin its Forest of Norwich programme, which seeks to raise canopy cover from 25.1% to 30% over five years.\n\nFeedback will guide the layout of planting alongside existing park facilities and activities. Final designs require council approval. Planting is expected during February and March 2027 and from November 2027 to January 2028, subject to approvals and funding.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
