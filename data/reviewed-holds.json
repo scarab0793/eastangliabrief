@@ -1320,6 +1320,12 @@
       "reason": "The required inspect command could not establish an unambiguous original publication date.",
       "checked_at": "2026-12-21T15:35:14Z",
       "retry_after": "2026-12-22T15:35:14Z"
+    },
+    "https://www.bbc.co.uk/news/videos/c59vv8307yeeo": {
+      "decision": "hold",
+      "reason": "The required inspect command could not establish an unambiguous original publication date.",
+      "checked_at": "2026-12-21T15:37:24Z",
+      "retry_after": "2026-12-22T15:37:24Z"
     }
   }
 }
