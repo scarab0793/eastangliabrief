@@ -1326,6 +1326,24 @@
       "reason": "The required inspect command could not establish an unambiguous original publication date.",
       "checked_at": "2026-12-21T15:37:24Z",
       "retry_after": "2026-12-22T15:37:24Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cjy554vg3l57o": {
+      "decision": "skip",
+      "reason": "Same event as the Ipswich lantern procession already covered in article af6f037c55f889b82856fc27; do not create a second article for the event.",
+      "checked_at": "2026-12-22T07:35:04Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cwnvvyp3nd19o": {
+      "decision": "hold",
+      "reason": "The model maker is in Silver End near Witham; the depicted park is described as near Ipswich. No supported town is established as the actual location of the activity.",
+      "checked_at": "2026-12-22T07:35:04Z",
+      "retry_after": "2026-12-23T07:35:04Z"
+    },
+    "https://www.bbc.co.uk/news/articles/crgqxq29e5vqo": {
+      "decision": "hold",
+      "reason": "Sensitive theft and police-investigation claims require separate editorial review; the farm is in Depden, described as near Bury St Edmunds rather than in a supported town.",
+      "checked_at": "2026-12-22T07:35:04Z",
+      "retry_after": "2026-12-23T07:35:04Z"
     }
   }
 }
