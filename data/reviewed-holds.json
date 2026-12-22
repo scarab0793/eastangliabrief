@@ -1344,6 +1344,24 @@
       "reason": "Sensitive theft and police-investigation claims require separate editorial review; the farm is in Depden, described as near Bury St Edmunds rather than in a supported town.",
       "checked_at": "2026-12-22T07:35:04Z",
       "retry_after": "2026-12-23T07:35:04Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cjkggwrxevepo": {
+      "decision": "skip",
+      "reason": "Excluded subject: crime against a child. Do not retry.",
+      "checked_at": "2026-12-22T08:35:06Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/c5lyygwpw33po": {
+      "decision": "skip",
+      "reason": "Excluded subject: graphic injury details; the report also concerns disputed maintenance responsibility and private medical information. Do not retry.",
+      "checked_at": "2026-12-22T08:35:06Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/c3j44xg7r7wzo": {
+      "decision": "hold",
+      "reason": "Regional choir feature and London concert with participants in Hertfordshire; no supported Norfolk or Suffolk town is established as the affected location.",
+      "checked_at": "2026-12-22T08:35:06Z",
+      "retry_after": "2026-12-23T08:35:06Z"
     }
   }
 }
