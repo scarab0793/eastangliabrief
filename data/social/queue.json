@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T23:35:25Z",
+  "generated_at": "2026-12-22T00:27:47Z",
   "posts": [
     {
       "key": "article:aa09eebe894151a4060a3dee",
@@ -79,43 +79,43 @@
       "content_hash": "944aed93496b858c7242ad52fbf11682dd3056fbe5eab1f69ebd61fc54e64d5d"
     },
     {
-      "key": "daily:2026-12-21",
+      "key": "daily:2026-12-22",
       "kind": "daily",
-      "title": "Daily Briefing · 21 December 2026",
+      "title": "Daily Briefing · 22 December 2026",
       "summary": "Norfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-21/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-22/",
       "article_ids": [
         "aa09eebe894151a4060a3dee",
         "aba018d11d3c23ce0a3a2d55"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/5ce88365cdfa3562df0d.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/da01a98a24b308159682.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-21/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
+          "text": "Daily Briefing · 22 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-22/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-22/"
         },
         "x": {
-          "text": "Daily Briefing · 21 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
+          "text": "Daily Briefing · 22 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-22/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-22/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 21 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
+          "text": "Daily Briefing · 22 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-22/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-22/"
         },
         "threads": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting…\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-21/"
+          "text": "Daily Briefing · 22 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting…\nhttps://eastangliabrief.co.uk/briefings/2026-12-22/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-22/"
         },
         "instagram": {
-          "text": "Daily Briefing · 21 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-21/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/5ce88365cdfa3562df0d.png",
-          "alt": "Daily Briefing · 21 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 22 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-22/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/da01a98a24b308159682.png",
+          "alt": "Daily Briefing · 22 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-21T00:35:24Z",
-      "content_hash": "00202f9305a07086751449a8cf3d5f78e00463b06d741d4512a73c0944a0c572"
+      "published_at": "2026-12-22T00:27:47Z",
+      "content_hash": "61674aa3747e1a87d7dbb42cf0c01f5cb3f2d295d8bae9cf7b734f9deb8b118d"
     },
     {
       "key": "weekly:week-2026-12-21",
