@@ -1,19 +1,6 @@
 {
-  "checked_at": "2026-12-22T05:35:06Z",
+  "checked_at": "2026-12-22T07:01:46Z",
   "items": [
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-19T06:40:47Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-19T10:42:52Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "high",
-      "reason": "editorial_review"
-    },
     {
       "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/independent-members-audit-and-governance-committee-sought",
       "source_id": "ipswich-council",
@@ -23,7 +10,7 @@
       "feed_timestamp": "2026-12-21T10:55:05Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-21T12:35:14Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -36,9 +23,22 @@
       "feed_timestamp": null,
       "topic": "local_news",
       "first_seen_at": "2026-12-17T16:36:01Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
       "priority": "high",
       "reason": "sensitive_or_complex"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-19T06:40:47Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-19T10:42:52Z",
+      "last_seen_at": "2026-12-22T05:35:06Z",
+      "priority": "high",
+      "reason": "editorial_review"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c8wy590q5v9eo",
@@ -114,7 +114,7 @@
       "feed_timestamp": "2026-12-17T07:15:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T10:36:02Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -127,7 +127,7 @@
       "feed_timestamp": "2026-12-17T17:59:01Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-17T18:35:32Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -140,7 +140,277 @@
       "feed_timestamp": "2026-12-18T12:36:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-18T14:35:24Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c679229vyw9lo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-19T19:16:53Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-19T16:35:52Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjq2x71xzo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-20T09:27:05Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-20T07:35:21Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6z0kv32x4epo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-20T06:45:45Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-20T07:35:21Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6799wz7ww2xo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-20T20:16:45Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-20T14:27:45Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ck9d7d1z08jzo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T05:48:25Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T06:35:25Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cj5y111dk3gdo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T05:46:47Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T06:35:25Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckq5vv56n3x6o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T05:51:42Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T06:35:25Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3wyy4kj5y74o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T10:51:58Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T12:35:14Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [
+        "stowmarket"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T21:13:41Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T14:35:25Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq9vv8pn2wv9o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T13:17:40Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T14:35:25Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/cm4ggd47pw57o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [
+        "ipswich"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T13:40:16Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T14:35:25Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/cwn88lp8xe7mo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [
+        "ipswich"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T12:43:49Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T14:35:25Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c59vv8307yeeo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [
+        "ipswich"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-21T14:45:22Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T15:36:34Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.norwich.gov.uk/news/2026/have-your-say-ambitious-tree-planting-plans",
+      "source_id": "norwich-council",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": "2026-12-21",
+      "feed_timestamp": null,
+      "topic": "local_news",
+      "first_seen_at": "2026-12-21T12:35:14Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "headline_outside_approved_grammar"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cjkggwrxevepo",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-22T05:40:26Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-22T07:01:46Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5lyygwpw33po",
+      "source_id": "bbc-norfolk",
+      "county": "norfolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-22T05:41:04Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-22T07:01:46Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crgqxq29e5vqo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [
+        "bury"
+      ],
+      "source_date": null,
+      "feed_timestamp": "2026-12-22T05:43:57Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-22T07:01:46Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwnvvyp3nd19o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-22T05:44:38Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-22T07:01:46Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cjy554vg3l57o",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-22T05:45:30Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-22T07:01:46Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
+      "priority": "normal",
+      "reason": "editorial_review"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3j44xg7r7wzo",
+      "source_id": "bbc-suffolk",
+      "county": "suffolk",
+      "towns": [],
+      "source_date": null,
+      "feed_timestamp": "2026-12-22T05:36:19Z",
+      "topic": "local_news",
+      "first_seen_at": "2026-12-22T07:01:46Z",
+      "last_seen_at": "2026-12-22T07:01:46Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -171,45 +441,6 @@
       "reason": "editorial_review"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/c679229vyw9lo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-19T19:16:53Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-19T16:35:52Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjq2x71xzo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-20T09:27:05Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-20T07:35:21Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6z0kv32x4epo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-20T06:45:45Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-20T07:35:21Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cmjwjejd4670o",
       "source_id": "bbc-suffolk",
       "county": "suffolk",
@@ -221,157 +452,6 @@
       "last_seen_at": "2026-12-22T05:35:06Z",
       "priority": "normal",
       "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6799wz7ww2xo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-20T20:16:45Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-20T14:27:45Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck9d7d1z08jzo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T05:48:25Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T06:35:25Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cj5y111dk3gdo",
-      "source_id": "bbc-norfolk",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T05:46:47Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T06:35:25Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckq5vv56n3x6o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T05:51:42Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T06:35:25Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c3wyy4kj5y74o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T10:51:58Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T12:35:14Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [
-        "stowmarket"
-      ],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T21:13:41Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T14:35:25Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cq9vv8pn2wv9o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T13:17:40Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T14:35:25Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/cm4ggd47pw57o",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [
-        "ipswich"
-      ],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T13:40:16Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T14:35:25Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/cwn88lp8xe7mo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [
-        "ipswich"
-      ],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T12:43:49Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T14:35:25Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/c59vv8307yeeo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [
-        "ipswich"
-      ],
-      "source_date": null,
-      "feed_timestamp": "2026-12-21T14:45:22Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T15:36:34Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.norwich.gov.uk/news/2026/have-your-say-ambitious-tree-planting-plans",
-      "source_id": "norwich-council",
-      "county": "norfolk",
-      "towns": [],
-      "source_date": "2026-12-21",
-      "feed_timestamp": null,
-      "topic": "local_news",
-      "first_seen_at": "2026-12-21T12:35:14Z",
-      "last_seen_at": "2026-12-22T05:35:06Z",
-      "priority": "normal",
-      "reason": "headline_outside_approved_grammar"
     },
     {
       "url": "https://www.bbc.co.uk/news/videos/cqvgg5p802p8o",
@@ -1057,45 +1137,6 @@
       "topic": "local_news",
       "first_seen_at": "2026-12-14T07:47:48Z",
       "last_seen_at": "2026-12-15T14:36:00Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqkgm31rnvnno",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-13T06:13:17Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-13T06:35:27Z",
-      "last_seen_at": "2026-12-15T06:38:15Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6evrl312l1po",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-13T06:06:29Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-13T06:35:27Z",
-      "last_seen_at": "2026-12-15T06:38:15Z",
-      "priority": "normal",
-      "reason": "editorial_review"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/videos/cw98704q1l8zo",
-      "source_id": "bbc-suffolk",
-      "county": "suffolk",
-      "towns": [],
-      "source_date": null,
-      "feed_timestamp": "2026-12-13T19:58:33Z",
-      "topic": "local_news",
-      "first_seen_at": "2026-12-13T20:35:37Z",
-      "last_seen_at": "2026-12-15T06:38:15Z",
       "priority": "normal",
       "reason": "editorial_review"
     }
