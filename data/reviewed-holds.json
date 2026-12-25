@@ -1362,6 +1362,18 @@
       "reason": "Regional choir feature and London concert with participants in Hertfordshire; no supported Norfolk or Suffolk town is established as the affected location.",
       "checked_at": "2026-12-22T08:35:06Z",
       "retry_after": "2026-12-23T08:35:06Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2143/christmas_opening_hours_waste_collections_and_advice_for_west_norfolk_residents": {
+      "decision": "hold",
+      "reason": "Inspection failed the required original canonical identity check; do not publish service information without verified source identity.",
+      "checked_at": "2026-12-25T23:35:34Z",
+      "retry_after": "2026-12-26T23:35:34Z"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/christmas-message-ipswich-borough-council-leader-councillor-neil-macdonald": {
+      "decision": "hold",
+      "reason": "Year-end political message combines opinion with numerous retrospective achievement and spending claims; separate verification of current status and overlap with existing coverage is needed before a factual news submission.",
+      "checked_at": "2026-12-25T23:35:34Z",
+      "retry_after": "2026-12-26T23:35:34Z"
     }
   }
 }
