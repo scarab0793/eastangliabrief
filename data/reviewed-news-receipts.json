@@ -462,6 +462,13 @@
       "published_at": "2026-12-21T10:38:24Z",
       "state": "published",
       "evidence_sha256": "849c7edb67829e389d54c453c3acd2074666f853636d236c8123bf5fe3f9e9e2"
+    },
+    "https://www.norwich.gov.uk/news/2026/100-offers-shelter-city": {
+      "id": "a491eabc074f7634c38254a6",
+      "town": "norwich",
+      "published_at": "2026-12-25T23:35:59Z",
+      "state": "published",
+      "evidence_sha256": "87bfe393d3af1cb6aea552e0d2eecff160d4b371739ba113cac60ea3537119fa"
     }
   }
 }

@@ -1,21 +1,98 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T14:57:22Z",
+  "generated_at": "2026-12-25T23:36:24Z",
   "posts": [
+    {
+      "key": "article:a491eabc074f7634c38254a6",
+      "kind": "article",
+      "title": "Norwich reports 98 accommodation offers through rough sleeping programme",
+      "summary": "Norwich City Council says its rough sleeping programme has made 98 accommodation offers. The wider initiative forms part of a three-year government funding package worth £1.7 million.",
+      "url": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
+      "article_ids": [
+        "a491eabc074f7634c38254a6"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/45699ba430d72a05b51b.png",
+      "variants": {
+        "facebook": {
+          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\n\nNorwich City Council says its rough sleeping programme has made 98 accommodation offers. The wider initiative forms part of a three-year government funding package worth £1.7 million.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
+          "link": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/"
+        },
+        "x": {
+          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\nhttps://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
+          "link": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/"
+        },
+        "bluesky": {
+          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\nhttps://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
+          "link": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/"
+        },
+        "threads": {
+          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\n\nNorwich City Council says its rough sleeping programme has made 98 accommodation offers.…\nhttps://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
+          "link": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/"
+        },
+        "instagram": {
+          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\n\nNorwich City Council says its rough sleeping programme has made 98 accommodation offers. The wider initiative forms part of a three-year government funding package worth £1.7 million.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/45699ba430d72a05b51b.png",
+          "alt": "Norwich reports 98 accommodation offers through rough sleeping programme — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-25T23:35:59Z",
+      "content_hash": "9d5491cd6360bece05dc983f2e830a30e806b772aa6a880c18f9ae4de504e2b4"
+    },
+    {
+      "key": "daily:2026-12-25",
+      "kind": "daily",
+      "title": "Daily Briefing · 25 December 2026",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Norwich reports 98 accommodation offers through rough sleeping programme",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-25/",
+      "article_ids": [
+        "a491eabc074f7634c38254a6"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/6704025a3b7b6f0c7b74.png",
+      "variants": {
+        "facebook": {
+          "text": "Daily Briefing · 25 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Norwich reports 98 accommodation offers through rough sleeping programme\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-25/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-25/"
+        },
+        "x": {
+          "text": "Daily Briefing · 25 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-25/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-25/"
+        },
+        "bluesky": {
+          "text": "Daily Briefing · 25 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-25/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-25/"
+        },
+        "threads": {
+          "text": "Daily Briefing · 25 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Norwich reports 98 accommodation offers…\nhttps://eastangliabrief.co.uk/briefings/2026-12-25/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-25/"
+        },
+        "instagram": {
+          "text": "Daily Briefing · 25 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Norwich reports 98 accommodation offers through rough sleeping programme\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-25/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/6704025a3b7b6f0c7b74.png",
+          "alt": "Daily Briefing · 25 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-25T23:36:24Z",
+      "content_hash": "cba785d830e5757c2789f0e593b5cf30f5be6f282d5a198fc4e23a0bbabdb2a0"
+    },
     {
       "key": "weekly:week-2026-12-21",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 21 December 2026",
-      "summary": "Norfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye",
+      "summary": "Norfolk and Suffolk: 3 new verified briefings. Norwich reports 98 accommodation offers through rough sleeping programme · Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
       "article_ids": [
+        "a491eabc074f7634c38254a6",
         "aa09eebe894151a4060a3dee",
         "aba018d11d3c23ce0a3a2d55"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/9bd8f90c493ad0ec7e8b.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/38090c3d0e2409cf7851.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Norwich reports 98 accommodation offers through rough sleeping programme · Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
         },
         "x": {
@@ -27,19 +104,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Norwich reports 98 accommodation offers…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/9bd8f90c493ad0ec7e8b.png",
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Norwich reports 98 accommodation offers through rough sleeping programme · Norwich seeks views on woodland planting in 12 green spaces · German student teachers support language learning at Farlingaye\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/38090c3d0e2409cf7851.png",
           "alt": "Weekly Briefing · Week of 21 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-21T06:37:26Z",
-      "content_hash": "6b36d95ff95560c111848ed224cfc42317b080b7caa92dcfc148dc64b947f3a3"
+      "content_hash": "7f0e02d94cb8426008e0dec40289acb30069c31e88e94eb95c1998a2b1243fff"
     }
   ]
 }

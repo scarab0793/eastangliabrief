@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1798241759000,
+    "label": "2026-12-25",
+    "verified": true
+  },
+  "item": {
+    "id": "a491eabc074f7634c38254a6",
+    "when": "25 Dec",
+    "published_at": "2026-12-25T23:35:59Z",
+    "site_published_at": "2026-12-25T23:35:59Z",
+    "collected_at": "2026-12-25T23:35:59Z",
+    "source_published_on": "2026-12-24",
+    "title": "Norwich reports 98 accommodation offers through rough sleeping programme",
+    "summary": "Norwich City Council says its rough sleeping programme has made 98 accommodation offers. The wider initiative forms part of a three-year government funding package worth £1.7 million.",
+    "body": "Norwich City Council says 98 offers of accommodation have been arranged through outreach based at St Martins and the wider Pathways Norwich service. The offers are for people facing homelessness or sleeping rough, and recipients can choose whether to accept them.\n\nThe council announced the figures on 24 December. Its Rough Sleeping Programme forms part of a £1.7 million government package over three years, supporting additional accommodation and other support options. The council says the work will address gaps while complementing existing services.",
+    "url": "https://www.norwich.gov.uk/news/2026/100-offers-shelter-city",
+    "source": "Norwich City Council",
+    "official": true,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "property"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "Norwich City Council — original report",
+        "url": "https://www.norwich.gov.uk/news/2026/100-offers-shelter-city"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-25T23:35:59Z",
+      "evidence_sha256": "87bfe393d3af1cb6aea552e0d2eecff160d4b371739ba113cac60ea3537119fa",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "norwich-council",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-25T23:35:59Z"
+    }
+  }
+}
