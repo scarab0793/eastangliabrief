@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T08:36:31Z",
+  "generated_at": "2026-12-26T23:38:52Z",
   "posts": [
     {
       "key": "article:afafc201a0020d93018d518b",
@@ -269,48 +269,10 @@
       "content_hash": "9d2e68baf3e18b7754c8ced5a9bb5a4c567a1239024ec74ad12b73d56d7cf2cf"
     },
     {
-      "key": "article:a491eabc074f7634c38254a6",
-      "kind": "article",
-      "title": "Norwich reports 98 accommodation offers through rough sleeping programme",
-      "summary": "Norwich City Council says its rough sleeping programme has made 98 accommodation offers. The wider initiative forms part of a three-year government funding package worth £1.7 million.",
-      "url": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
-      "article_ids": [
-        "a491eabc074f7634c38254a6"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/45699ba430d72a05b51b.png",
-      "variants": {
-        "facebook": {
-          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\n\nNorwich City Council says its rough sleeping programme has made 98 accommodation offers. The wider initiative forms part of a three-year government funding package worth £1.7 million.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
-          "link": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/"
-        },
-        "x": {
-          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\nhttps://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
-          "link": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/"
-        },
-        "bluesky": {
-          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\nhttps://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
-          "link": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/"
-        },
-        "threads": {
-          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\n\nNorwich City Council says its rough sleeping programme has made 98 accommodation offers.…\nhttps://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
-          "link": "https://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/"
-        },
-        "instagram": {
-          "text": "Norwich reports 98 accommodation offers through rough sleeping programme\n\nNorwich City Council says its rough sleeping programme has made 98 accommodation offers. The wider initiative forms part of a three-year government funding package worth £1.7 million.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/a491eabc074f7634c38254a6/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/45699ba430d72a05b51b.png",
-          "alt": "Norwich reports 98 accommodation offers through rough sleeping programme — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-25T23:35:59Z",
-      "content_hash": "9d5491cd6360bece05dc983f2e830a30e806b772aa6a880c18f9ae4de504e2b4"
-    },
-    {
       "key": "daily:2026-12-26",
       "kind": "daily",
       "title": "Daily Briefing · 26 December 2026",
-      "summary": "Norfolk and Suffolk: 8 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning",
+      "summary": "Norfolk and Suffolk: 7 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-26/",
       "article_ids": [
         "afafc201a0020d93018d518b",
@@ -319,13 +281,12 @@
         "a5012e83ffa3894b9e4b05dd",
         "af62f0b476d564f9da39d9c4",
         "acc60db73f007630189dce0a",
-        "ae1bcaa3dbca4862d057c153",
-        "a491eabc074f7634c38254a6"
+        "ae1bcaa3dbca4862d057c153"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/0bdd4a14c4c83217ec59.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/abae16fa57a41423c468.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 8 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-26/",
+          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-26/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
         },
         "x": {
@@ -337,19 +298,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
         },
         "threads": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 8 new verified briefings. Stowmarket athlete selected for Special…\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
+          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Stowmarket athlete selected for Special…\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
         },
         "instagram": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 8 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/0bdd4a14c4c83217ec59.png",
+          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/abae16fa57a41423c468.png",
           "alt": "Daily Briefing · 26 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-26T00:36:12Z",
-      "content_hash": "1e77416e535dab8830e9fae28afed0cedb62f8176d28943618e7df62ad664fc4"
+      "content_hash": "6592d7f4e4fa83479c4f6863449c11d81e9967cbee9be27736ac1ae782ddbcf3"
     },
     {
       "key": "weekly:week-2026-12-21",
