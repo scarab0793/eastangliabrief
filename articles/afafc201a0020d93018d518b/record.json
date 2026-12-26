@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "stowmarket",
+  "date": {
+    "month": "2026-12",
+    "sort": 1798274166000,
+    "label": "2026-12-26",
+    "verified": true
+  },
+  "item": {
+    "id": "afafc201a0020d93018d518b",
+    "when": "26 Dec",
+    "published_at": "2026-12-26T08:36:06Z",
+    "site_published_at": "2026-12-26T08:36:06Z",
+    "collected_at": "2026-12-26T08:36:06Z",
+    "source_published_on": "2026-12-26",
+    "title": "Stowmarket athlete selected for Special Olympics in Chile",
+    "summary": "Alfie Glanville, 22, from Stowmarket has been selected to represent Great Britain at the Special Olympics World Games in Santiago in 2027.",
+    "body": "Glanville is due to compete in the 100m, the 4x100m relay and shot put. He trains with Orwell Panthers and Ipswich Harriers Athletics Club.\n\nThe games in Chile are scheduled for 16 to 24 October 2027. Glanville told the BBC he was excited about his selection and was preparing for the competition.",
+    "url": "https://www.bbc.co.uk/news/articles/cr894z2e145po",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "sport",
+    "categories": [
+      "sport",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cr894z2e145po"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-26T08:36:06Z",
+      "evidence_sha256": "ce77524798bc33afcb4a075e6a16058c2b1fbaf6374a0166f8925ab23a08d85d",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-26T08:36:06Z"
+    }
+  }
+}

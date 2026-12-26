@@ -504,6 +504,20 @@
       "published_at": "2026-12-26T07:35:57Z",
       "state": "published",
       "evidence_sha256": "a110e007b2e1b67052999b98dddc6a67feb3d202b1520a824177de0b627123f6"
+    },
+    "https://www.bbc.co.uk/news/articles/cr894z2e145po": {
+      "id": "afafc201a0020d93018d518b",
+      "town": "stowmarket",
+      "published_at": "2026-12-26T08:36:06Z",
+      "state": "published",
+      "evidence_sha256": "ce77524798bc33afcb4a075e6a16058c2b1fbaf6374a0166f8925ab23a08d85d"
+    },
+    "https://www.bbc.co.uk/news/articles/cwr5gq91453do": {
+      "id": "a058617686c9357cb006d470",
+      "town": "bury",
+      "published_at": "2026-12-26T08:36:06Z",
+      "state": "published",
+      "evidence_sha256": "b407f27957398e067c2c592c42b18a5b861d130c1d762faeb2e0e240eb3fe8a1"
     }
   }
 }

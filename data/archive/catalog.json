@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "total": 147,
+  "total": 149,
   "months": {
     "2026-11": {
       "count": 50,
@@ -24,7 +24,7 @@
       ]
     },
     "2026-12": {
-      "count": 72,
+      "count": 74,
       "pages": 1,
       "sitemaps": [
         "/archive/sitemap-2026-12-1.xml"
@@ -198,6 +198,7 @@
     "f4",
     "f5",
     "f7",
+    "f8",
     "f9",
     "fb",
     "fc",
