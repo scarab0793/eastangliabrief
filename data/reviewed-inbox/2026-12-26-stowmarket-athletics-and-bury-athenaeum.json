@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cr894z2e145po",
+      "source_date": "2026-12-26T06:27:12.401Z",
+      "checked_at": "2026-12-26T08:34:51Z",
+      "evidence_sha256": "ce77524798bc33afcb4a075e6a16058c2b1fbaf6374a0166f8925ab23a08d85d",
+      "town": "stowmarket",
+      "categories": [
+        "sport",
+        "community"
+      ],
+      "title": "Stowmarket athlete selected for Special Olympics in Chile",
+      "summary": "Alfie Glanville, 22, from Stowmarket has been selected to represent Great Britain at the Special Olympics World Games in Santiago in 2027.",
+      "body": "Glanville is due to compete in the 100m, the 4x100m relay and shot put. He trains with Orwell Panthers and Ipswich Harriers Athletics Club.\n\nThe games in Chile are scheduled for 16 to 24 October 2027. Glanville told the BBC he was excited about his selection and was preparing for the competition.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cwr5gq91453do",
+      "source_date": "2026-12-26T06:26:49.949Z",
+      "checked_at": "2026-12-26T08:34:51Z",
+      "evidence_sha256": "b407f27957398e067c2c592c42b18a5b861d130c1d762faeb2e0e240eb3fe8a1",
+      "town": "bury",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Book explores the history of Bury St Edmunds Athenaeum",
+      "summary": "Local archaeologist Adrian Tindall has written a history of the Athenaeum in Bury St Edmunds, tracing the Grade I-listed building through its changing uses.",
+      "body": "Tindall chairs the Bury St Edmunds Association of Registered Tour Guides. His book, The Story of Bury St Edmunds' Athenaeum, draws on years of research into the venue and its visitors.\n\nThe building became the Athenaeum Literary Institute in 1854 and is now owned by West Suffolk Council. It hosts weddings, private functions and live events. Tindall is due to give a free talk about its history on 11 February.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
