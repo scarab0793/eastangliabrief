@@ -1494,6 +1494,24 @@
       "reason": "The report concerns Gressenhall Farm and Workhouse and pupils from Beetley, outside supported towns; nearby Dereham is only a location reference.",
       "checked_at": "2026-12-26T08:35:32Z",
       "retry_after": "2026-12-27T08:35:32Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3vg2x424997o": {
+      "decision": "skip",
+      "reason": "Excluded graphic wartime violence and civilian suffering; the research is not a current local story about an affected supported town.",
+      "checked_at": "2026-12-26T09:34:54Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo": {
+      "decision": "hold",
+      "reason": "Inspect could not establish an unambiguous original publication date; no verified dated article evidence for publication.",
+      "checked_at": "2026-12-26T09:34:54Z",
+      "retry_after": "2026-12-27T09:34:54Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2142/lynnsport_serves_up_its_first_christmas_mixed_doubles_pickleball_tournament": {
+      "decision": "hold",
+      "reason": "Inspect rejected the source because its original canonical identity did not match the queued URL.",
+      "checked_at": "2026-12-26T09:34:54Z",
+      "retry_after": "2026-12-27T09:34:54Z"
     }
   }
 }
