@@ -5529,6 +5529,55 @@
       ],
       "items": [
         {
+          "id": "abecf55fbc7789257994c029",
+          "when": "26 Dec",
+          "published_at": "2026-12-26T07:35:57Z",
+          "site_published_at": "2026-12-26T07:35:57Z",
+          "collected_at": "2026-12-26T07:35:57Z",
+          "source_published_on": "2026-12-23",
+          "title": "Felixstowe toy seizures prompt Trading Standards warning",
+          "summary": "More than 320,000 squishy toys were stopped at the Port of Felixstowe between 1 April and 30 November, according to a BBC report citing Suffolk Trading Standards.",
+          "body": "The seized imports included squishy dumplings, butter squishies and products resembling NeeDoh toys. Testing found chemicals in some products, while others did not carry the correct safety labels.\n\nSuffolk Trading Standards community engagement officer Sasha Watson described the findings to BBC Radio Suffolk.",
+          "url": "https://www.bbc.co.uk/news/articles/cwjdd538gdvro",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "crime-safety",
+          "categories": [
+            "crime-safety",
+            "business"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cwjdd538gdvro"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-26T07:35:57Z",
+            "evidence_sha256": "a110e007b2e1b67052999b98dddc6a67feb3d202b1520a824177de0b627123f6",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-26T07:35:57Z"
+          }
+        },
+        {
           "id": "a1f0972df1515f057645c9cb",
           "when": "20 Dec",
           "published_at": "2026-12-20T08:35:40Z",
@@ -6995,12 +7044,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-26T02:35:58Z",
+  "collector_last_publication": "2026-12-26T07:35:57Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 146,
+  "archive_total": 147,
   "archive_limit": 300,
   "archive_dates": {
+    "abecf55fbc7789257994c029": {
+      "label": "2026-12-26",
+      "sort": 1798270557000
+    },
     "a5012e83ffa3894b9e4b05dd": {
       "label": "2026-12-26",
       "sort": 1798252558000

@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:36:30Z",
+  "generated_at": "2026-12-26T07:36:19Z",
   "posts": [
+    {
+      "key": "article:abecf55fbc7789257994c029",
+      "kind": "article",
+      "title": "Felixstowe toy seizures prompt Trading Standards warning",
+      "summary": "More than 320,000 squishy toys were stopped at the Port of Felixstowe between 1 April and 30 November, according to a BBC report citing Suffolk Trading Standards.",
+      "url": "https://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/",
+      "article_ids": [
+        "abecf55fbc7789257994c029"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/d19050d1bcdc2a25e9b7.png",
+      "variants": {
+        "facebook": {
+          "text": "Felixstowe toy seizures prompt Trading Standards warning\n\nMore than 320,000 squishy toys were stopped at the Port of Felixstowe between 1 April and 30 November, according to a BBC report citing Suffolk Trading Standards.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/",
+          "link": "https://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/"
+        },
+        "x": {
+          "text": "Felixstowe toy seizures prompt Trading Standards warning\nhttps://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/",
+          "link": "https://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/"
+        },
+        "bluesky": {
+          "text": "Felixstowe toy seizures prompt Trading Standards warning\nhttps://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/",
+          "link": "https://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/"
+        },
+        "threads": {
+          "text": "Felixstowe toy seizures prompt Trading Standards warning\n\nMore than 320,000 squishy toys were stopped at the Port of Felixstowe between 1 April…\nhttps://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/",
+          "link": "https://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/"
+        },
+        "instagram": {
+          "text": "Felixstowe toy seizures prompt Trading Standards warning\n\nMore than 320,000 squishy toys were stopped at the Port of Felixstowe between 1 April and 30 November, according to a BBC report citing Suffolk Trading Standards.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/abecf55fbc7789257994c029/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/d19050d1bcdc2a25e9b7.png",
+          "alt": "Felixstowe toy seizures prompt Trading Standards warning — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-26T07:35:57Z",
+      "content_hash": "87570dafe17eb01267041801773014ee0e0590f1ed94e7cfb2d8010c57f47dcd"
+    },
     {
       "key": "article:a5012e83ffa3894b9e4b05dd",
       "kind": "article",
@@ -196,19 +234,20 @@
       "key": "daily:2026-12-26",
       "kind": "daily",
       "title": "Daily Briefing · 26 December 2026",
-      "summary": "Norfolk and Suffolk: 5 new verified briefings. Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group · Norwich food stall offers free meals to people struggling to pay",
+      "summary": "Norfolk and Suffolk: 6 new verified briefings. Felixstowe toy seizures prompt Trading Standards warning · Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-26/",
       "article_ids": [
+        "abecf55fbc7789257994c029",
         "a5012e83ffa3894b9e4b05dd",
         "af62f0b476d564f9da39d9c4",
         "acc60db73f007630189dce0a",
         "ae1bcaa3dbca4862d057c153",
         "a491eabc074f7634c38254a6"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/a82e6373ea89116f2f5e.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/3a86a44e76aabd122dcb.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group · Norwich food stall offers free meals to people struggling to pay\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-26/",
+          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Felixstowe toy seizures prompt Trading Standards warning · Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-26/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
         },
         "x": {
@@ -220,27 +259,28 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
         },
         "threads": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Ipswich charity serves Christmas lunch at…\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
+          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Felixstowe toy seizures prompt Trading…\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
         },
         "instagram": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group · Norwich food stall offers free meals to people struggling to pay\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/a82e6373ea89116f2f5e.png",
+          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Felixstowe toy seizures prompt Trading Standards warning · Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/3a86a44e76aabd122dcb.png",
           "alt": "Daily Briefing · 26 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-26T00:36:12Z",
-      "content_hash": "35c78d9bcbafbcd4e5003e0949f4da172abcd1efe3d709dda1f98f1f0b5017d7"
+      "content_hash": "8ac9a4ef95b67816853a02952a5c1bacdc7ce5926440a2e7119694e996f407dd"
     },
     {
       "key": "weekly:week-2026-12-21",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 21 December 2026",
-      "summary": "Norfolk and Suffolk: 7 new verified briefings. Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group · Norwich food stall offers free meals to people struggling to pay",
+      "summary": "Norfolk and Suffolk: 8 new verified briefings. Felixstowe toy seizures prompt Trading Standards warning · Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
       "article_ids": [
+        "abecf55fbc7789257994c029",
         "a5012e83ffa3894b9e4b05dd",
         "af62f0b476d564f9da39d9c4",
         "acc60db73f007630189dce0a",
@@ -249,10 +289,10 @@
         "aa09eebe894151a4060a3dee",
         "aba018d11d3c23ce0a3a2d55"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/5a0271b0fd5a858410f4.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/c8138115e170dc7b0188.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group · Norwich food stall offers free meals to people struggling to pay\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 8 new verified briefings. Felixstowe toy seizures prompt Trading Standards warning · Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
         },
         "x": {
@@ -264,19 +304,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Ipswich charity serves Christmas lunch at…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 8 new verified briefings. Felixstowe toy seizures prompt Trading…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group · Norwich food stall offers free meals to people struggling to pay\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/5a0271b0fd5a858410f4.png",
+          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 8 new verified briefings. Felixstowe toy seizures prompt Trading Standards warning · Ipswich charity serves Christmas lunch at New Wolsey Theatre · Bury theatre commissions next production for regional touring group\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/c8138115e170dc7b0188.png",
           "alt": "Weekly Briefing · Week of 21 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-21T06:37:26Z",
-      "content_hash": "565981b91d6b3f39c4c30b941948542adab2152b29a2c3ff19821d8f6d0ef907"
+      "content_hash": "d10f668c29c79cf689512794f1ea882843875aebaeaa9a5aca5279ac3d2262ed"
     }
   ]
 }

@@ -497,6 +497,13 @@
       "published_at": "2026-12-26T02:35:58Z",
       "state": "published",
       "evidence_sha256": "b9a1426064c1b0c63ee771f7203328e247218e831162aeb363e8829ed5586af4"
+    },
+    "https://www.bbc.co.uk/news/articles/cwjdd538gdvro": {
+      "id": "abecf55fbc7789257994c029",
+      "town": "felixstowe",
+      "published_at": "2026-12-26T07:35:57Z",
+      "state": "published",
+      "evidence_sha256": "a110e007b2e1b67052999b98dddc6a67feb3d202b1520a824177de0b627123f6"
     }
   }
 }
