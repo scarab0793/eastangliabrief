@@ -1422,6 +1422,24 @@
       "reason": "County-wide youth homelessness feature includes sensitive personal accounts involving a minor and exploitation risks; no supported town is established as the event location.",
       "checked_at": "2026-12-26T03:35:04Z",
       "retry_after": "2026-12-27T03:35:04Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2141/christmas_tree_shredding_events_return_to_west_norfolk_in_january_2027": {
+      "decision": "hold",
+      "reason": "Inspection failed the required original canonical identity check; event details cannot be submitted without verified source identity.",
+      "checked_at": "2026-12-26T04:35:09Z",
+      "retry_after": "2026-12-27T04:35:09Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6kg5xxxv34jo": {
+      "decision": "hold",
+      "reason": "Sensitive personal bereavement and suicide-related material requires separate editorial review; the article does not establish a supported Norfolk or Suffolk town as the affected location.",
+      "checked_at": "2026-12-26T04:35:09Z",
+      "retry_after": "2026-12-27T04:35:09Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cvp88373g8xko": {
+      "decision": "hold",
+      "reason": "The required inspect command could not establish an unambiguous original publication date.",
+      "checked_at": "2026-12-26T04:35:09Z",
+      "retry_after": "2026-12-27T04:35:09Z"
     }
   }
 }
