@@ -1458,6 +1458,24 @@
       "reason": "Sensitive ongoing criminal allegations involving assisted suicide and private medical information; withheld from automatic publication.",
       "checked_at": "2026-12-26T05:36:54Z",
       "retry_after": "2026-12-27T05:36:54Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6jdd535lp9no": {
+      "decision": "hold",
+      "reason": "Ongoing party investigation and complaints about an identifiable councillor; sensitive and disputed claims require separate editorial review.",
+      "checked_at": "2026-12-26T06:34:54Z",
+      "retry_after": "2026-12-27T06:34:54Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cr788dn1zllgo": {
+      "decision": "hold",
+      "reason": "Serious collision report contains private medical condition and an ongoing police inquiry; withheld from automatic publication.",
+      "checked_at": "2026-12-26T06:34:54Z",
+      "retry_after": "2026-12-27T06:34:54Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq399ke7dxd8o": {
+      "decision": "hold",
+      "reason": "The story concerns Great Ryburgh, outside supported towns; nearby Fakenham is a location reference, not the affected settlement.",
+      "checked_at": "2026-12-26T06:34:54Z",
+      "retry_after": "2026-12-27T06:34:54Z"
     }
   }
 }
