@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cm788dppe276o",
+      "source_date": "2026-12-24T06:32:44.252Z",
+      "checked_at": "2026-12-26T02:34:56Z",
+      "evidence_sha256": "b9a1426064c1b0c63ee771f7203328e247218e831162aeb363e8829ed5586af4",
+      "town": "ipswich",
+      "categories": [
+        "community",
+        "events"
+      ],
+      "title": "Ipswich charity serves Christmas lunch at New Wolsey Theatre",
+      "summary": "Anglia Care Trust hosted a Christmas lunch for 30 people at Ipswich’s New Wolsey Theatre and delivered a further 90 dinners to supported accommodation in the town, the BBC reports.",
+      "body": "Anglia Care Trust held a festive lunch for 30 people at the New Wolsey Theatre in Ipswich, according to a BBC report published on 24 December. The charity then distributed another 90 dinners to people in supported accommodation across Ipswich.\n\nChief executive Jane Simpson cooked the turkeys for the lunch. She told the BBC the gathering was intended to give people an opportunity to share a meal, enjoy company and take a break during the festive period.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
