@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cwjdd538gdvro",
+      "source_date": "2026-12-23T05:57:20.616Z",
+      "checked_at": "2026-12-26T07:34:46Z",
+      "evidence_sha256": "a110e007b2e1b67052999b98dddc6a67feb3d202b1520a824177de0b627123f6",
+      "town": "felixstowe",
+      "categories": [
+        "crime-safety",
+        "business"
+      ],
+      "title": "Felixstowe toy seizures prompt Trading Standards warning",
+      "summary": "More than 320,000 squishy toys were stopped at the Port of Felixstowe between 1 April and 30 November, according to a BBC report citing Suffolk Trading Standards.",
+      "body": "The seized imports included squishy dumplings, butter squishies and products resembling NeeDoh toys. Testing found chemicals in some products, while others did not carry the correct safety labels.\n\nSuffolk Trading Standards community engagement officer Sasha Watson described the findings to BBC Radio Suffolk.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
