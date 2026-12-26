@@ -1440,6 +1440,24 @@
       "reason": "The required inspect command could not establish an unambiguous original publication date.",
       "checked_at": "2026-12-26T04:35:09Z",
       "retry_after": "2026-12-27T04:35:09Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cwlyy2lql6ego": {
+      "decision": "hold",
+      "reason": "The prospective managerial appointment is unconfirmed and based on expectations and supporter opinion; no verified appointment to report.",
+      "checked_at": "2026-12-26T05:36:54Z",
+      "retry_after": "2026-12-27T05:36:54Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cx4gg4qrdpzpo": {
+      "decision": "hold",
+      "reason": "Christmas Day preview describes intended attendance and arrangements; the event has passed and its outcome is not established by this source.",
+      "checked_at": "2026-12-26T05:36:54Z",
+      "retry_after": "2026-12-27T05:36:54Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmpqqzg5jnd4o": {
+      "decision": "hold",
+      "reason": "Sensitive ongoing criminal allegations involving assisted suicide and private medical information; withheld from automatic publication.",
+      "checked_at": "2026-12-26T05:36:54Z",
+      "retry_after": "2026-12-27T05:36:54Z"
     }
   }
 }
