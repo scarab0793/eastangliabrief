@@ -1374,6 +1374,18 @@
       "reason": "Year-end political message combines opinion with numerous retrospective achievement and spending claims; separate verification of current status and overlap with existing coverage is needed before a factual news submission.",
       "checked_at": "2026-12-25T23:35:34Z",
       "retry_after": "2026-12-26T23:35:34Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm3vgqg9rv39o": {
+      "decision": "skip",
+      "reason": "Regional retrospective quiz rather than a report of a current event in a supported town; no standalone local news facts to submit.",
+      "checked_at": "2026-12-26T00:35:22Z",
+      "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/cqzjrj9mmlp3o": {
+      "decision": "hold",
+      "reason": "Feature includes private medical histories and describes intended Christmas volunteering; sensitive health claims and actual attendance need separate editorial review.",
+      "checked_at": "2026-12-26T00:35:22Z",
+      "retry_after": "2026-12-27T00:35:22Z"
     }
   }
 }
