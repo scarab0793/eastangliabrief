@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "bury",
+  "date": {
+    "month": "2026-12",
+    "sort": 1798248946000,
+    "label": "2026-12-26",
+    "verified": true
+  },
+  "item": {
+    "id": "af62f0b476d564f9da39d9c4",
+    "when": "26 Dec",
+    "published_at": "2026-12-26T01:35:46Z",
+    "site_published_at": "2026-12-26T01:35:46Z",
+    "collected_at": "2026-12-26T01:35:46Z",
+    "source_published_on": "2026-12-25",
+    "title": "Bury theatre commissions next production for regional touring group",
+    "summary": "The Theatre Royal Bury St Edmunds has commissioned the East Anglian Touring Consortium’s next show, drawing on the history of wartime airbase construction in Norfolk and Suffolk.",
+    "body": "The Theatre Royal Bury St Edmunds has commissioned a new production for the East Anglian Touring Consortium, according to a BBC report published on 25 December. Its subject is the American regiment which built airbases in Norfolk and Suffolk during the war.\n\nThe consortium brings together seven theatres across Norfolk, Suffolk, Essex and Peterborough. Members share resources, including costumes, props and expertise, to make regional touring productions.\n\nThe new commission follows Caroline: A New Musical, the group’s debut show about Radio Caroline. Theatre leaders told the BBC they want to develop further productions based on East Anglian stories.",
+    "url": "https://www.bbc.co.uk/news/articles/cw8081929k1mo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "events",
+    "categories": [
+      "events",
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cw8081929k1mo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-26T01:35:46Z",
+      "evidence_sha256": "b0a51166c2e1d0fcab3a0d0c8a2565eded3e4efa85fe34ca4b641f953c6d2ca7",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-26T01:35:46Z"
+    }
+  }
+}

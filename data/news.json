@@ -75,6 +75,55 @@
       ],
       "items": [
         {
+          "id": "acc60db73f007630189dce0a",
+          "when": "26 Dec",
+          "published_at": "2026-12-26T01:35:46Z",
+          "site_published_at": "2026-12-26T01:35:46Z",
+          "collected_at": "2026-12-26T01:35:46Z",
+          "source_published_on": "2026-12-25",
+          "title": "Norwich food stall offers free meals to people struggling to pay",
+          "summary": "Wrestler Zak Bevis uses his Zaket Potato stall in Norwich to provide food and drink without charge to people in need, the BBC reports.",
+          "body": "Zak Bevis, known in wrestling as Zak Zodiak, provides free food and drink for people struggling to pay at his Zaket Potato stall in Norwich. The BBC described the initiative in a report published on 25 December.\n\nThe stall’s regular location is outside the Reindeer Pub on Dereham Road. Bevis created The People’s Cause, a Community Interest Company, to support the work. He said paying customers and donors help fund the meals.",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyyl9wyqp4o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community",
+            "business"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cmwyyl9wyqp4o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-26T01:35:46Z",
+            "evidence_sha256": "c22f993171dee54e1dce43f5736178632f5d8895a7e39a9c524e59893fce005c",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-26T01:35:46Z"
+          }
+        },
+        {
           "id": "a491eabc074f7634c38254a6",
           "when": "25 Dec",
           "published_at": "2026-12-25T23:35:59Z",
@@ -4970,6 +5019,55 @@
       ],
       "items": [
         {
+          "id": "af62f0b476d564f9da39d9c4",
+          "when": "26 Dec",
+          "published_at": "2026-12-26T01:35:46Z",
+          "site_published_at": "2026-12-26T01:35:46Z",
+          "collected_at": "2026-12-26T01:35:46Z",
+          "source_published_on": "2026-12-25",
+          "title": "Bury theatre commissions next production for regional touring group",
+          "summary": "The Theatre Royal Bury St Edmunds has commissioned the East Anglian Touring Consortium’s next show, drawing on the history of wartime airbase construction in Norfolk and Suffolk.",
+          "body": "The Theatre Royal Bury St Edmunds has commissioned a new production for the East Anglian Touring Consortium, according to a BBC report published on 25 December. Its subject is the American regiment which built airbases in Norfolk and Suffolk during the war.\n\nThe consortium brings together seven theatres across Norfolk, Suffolk, Essex and Peterborough. Members share resources, including costumes, props and expertise, to make regional touring productions.\n\nThe new commission follows Caroline: A New Musical, the group’s debut show about Radio Caroline. Theatre leaders told the BBC they want to develop further productions based on East Anglian stories.",
+          "url": "https://www.bbc.co.uk/news/articles/cw8081929k1mo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "events",
+          "categories": [
+            "events",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cw8081929k1mo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-26T01:35:46Z",
+            "evidence_sha256": "b0a51166c2e1d0fcab3a0d0c8a2565eded3e4efa85fe34ca4b641f953c6d2ca7",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-26T01:35:46Z"
+          }
+        },
+        {
           "id": "a362b84c3fec9f1742f3bb09",
           "when": "14 Dec",
           "published_at": "2026-12-14T15:38:33Z",
@@ -6848,12 +6946,20 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-26T00:35:52Z",
+  "collector_last_publication": "2026-12-26T01:35:46Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 143,
+  "archive_total": 145,
   "archive_limit": 300,
   "archive_dates": {
+    "acc60db73f007630189dce0a": {
+      "label": "2026-12-26",
+      "sort": 1798248946000
+    },
+    "af62f0b476d564f9da39d9c4": {
+      "label": "2026-12-26",
+      "sort": 1798248946000
+    },
     "ae1bcaa3dbca4862d057c153": {
       "label": "2026-12-26",
       "sort": 1798245352000

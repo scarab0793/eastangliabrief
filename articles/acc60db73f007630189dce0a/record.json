@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1798248946000,
+    "label": "2026-12-26",
+    "verified": true
+  },
+  "item": {
+    "id": "acc60db73f007630189dce0a",
+    "when": "26 Dec",
+    "published_at": "2026-12-26T01:35:46Z",
+    "site_published_at": "2026-12-26T01:35:46Z",
+    "collected_at": "2026-12-26T01:35:46Z",
+    "source_published_on": "2026-12-25",
+    "title": "Norwich food stall offers free meals to people struggling to pay",
+    "summary": "Wrestler Zak Bevis uses his Zaket Potato stall in Norwich to provide food and drink without charge to people in need, the BBC reports.",
+    "body": "Zak Bevis, known in wrestling as Zak Zodiak, provides free food and drink for people struggling to pay at his Zaket Potato stall in Norwich. The BBC described the initiative in a report published on 25 December.\n\nThe stall’s regular location is outside the Reindeer Pub on Dereham Road. Bevis created The People’s Cause, a Community Interest Company, to support the work. He said paying customers and donors help fund the meals.",
+    "url": "https://www.bbc.co.uk/news/articles/cmwyyl9wyqp4o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community",
+      "business"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyyl9wyqp4o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-26T01:35:46Z",
+      "evidence_sha256": "c22f993171dee54e1dce43f5736178632f5d8895a7e39a9c524e59893fce005c",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-26T01:35:46Z"
+    }
+  }
+}

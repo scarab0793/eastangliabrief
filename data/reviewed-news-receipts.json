@@ -476,6 +476,20 @@
       "published_at": "2026-12-26T00:35:52Z",
       "state": "published",
       "evidence_sha256": "c364e1596e141c63804c9f558c688f185c5dd97b0c595e3cbada9fb33d1b1a20"
+    },
+    "https://www.bbc.co.uk/news/articles/cmwyyl9wyqp4o": {
+      "id": "acc60db73f007630189dce0a",
+      "town": "norwich",
+      "published_at": "2026-12-26T01:35:46Z",
+      "state": "published",
+      "evidence_sha256": "c22f993171dee54e1dce43f5736178632f5d8895a7e39a9c524e59893fce005c"
+    },
+    "https://www.bbc.co.uk/news/articles/cw8081929k1mo": {
+      "id": "af62f0b476d564f9da39d9c4",
+      "town": "bury",
+      "published_at": "2026-12-26T01:35:46Z",
+      "state": "published",
+      "evidence_sha256": "b0a51166c2e1d0fcab3a0d0c8a2565eded3e4efa85fe34ca4b641f953c6d2ca7"
     }
   }
 }
