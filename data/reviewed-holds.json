@@ -1566,6 +1566,12 @@
       "reason": "The local farm is in Tattingstone, outside supported towns; the broader supermarket pricing dispute does not establish an affected supported settlement.",
       "checked_at": "2026-12-26T12:35:04Z",
       "retry_after": "2026-12-27T12:35:04Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cr1559ddwk52o": {
+      "decision": "hold",
+      "reason": "Inspect could not establish an unambiguous original publication date; no verified dated article evidence for publication.",
+      "checked_at": "2026-12-26T14:36:11Z",
+      "retry_after": "2026-12-27T14:36:11Z"
     }
   }
 }
