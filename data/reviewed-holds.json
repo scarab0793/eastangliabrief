@@ -1512,6 +1512,24 @@
       "reason": "Inspect rejected the source because its original canonical identity did not match the queued URL.",
       "checked_at": "2026-12-26T09:34:54Z",
       "retry_after": "2026-12-27T09:34:54Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2140/heritage_volunteers_celebration_evening_recognises_kings_lynns_community_champions": {
+      "decision": "hold",
+      "reason": "Inspect rejected the source because its original canonical identity did not match the queued URL.",
+      "checked_at": "2026-12-26T10:35:11Z",
+      "retry_after": "2026-12-27T10:35:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ck3rrlpnq203o": {
+      "decision": "hold",
+      "reason": "Sensitive allegations of violence and abuse with personal injury accounts; the hospital is in Norfolk while this queued provider is registered for Suffolk.",
+      "checked_at": "2026-12-26T10:35:11Z",
+      "retry_after": "2026-12-27T10:35:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c67448zxjl4no": {
+      "decision": "hold",
+      "reason": "The event occurred at a stadium in Cambridge, outside supported towns; the couple's Ipswich residence and football allegiance do not establish a local event in Ipswich.",
+      "checked_at": "2026-12-26T10:35:11Z",
+      "retry_after": "2026-12-27T10:35:11Z"
     }
   }
 }
