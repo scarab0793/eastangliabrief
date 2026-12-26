@@ -1,72 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T07:12:37Z",
+  "generated_at": "2026-12-26T14:17:43Z",
   "sources": {
     "warnings": {
       "name": "Met Office",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
       "feed_url": "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ee",
       "scope": "East of England",
-      "source_updated_at": "2026-12-25T10:17:31Z",
+      "source_updated_at": "2026-12-26T14:00:31Z",
       "items": [],
       "status": "ok",
-      "last_attempt_at": "2026-12-26T07:12:37Z",
-      "last_success_at": "2026-12-26T07:12:37Z"
+      "last_attempt_at": "2026-12-26T14:17:43Z",
+      "last_success_at": "2026-12-26T14:17:43Z"
     },
     "rail": {
       "name": "Greater Anglia / JourneyCheck",
       "url": "https://www.journeycheck.com/greateranglia/",
       "feed_url": "https://rss.journeycheck.com/greateranglia/",
       "scope": "Greater Anglia network",
-      "status": "unavailable",
-      "last_attempt_at": "2026-12-26T07:12:37Z",
-      "last_success_at": "2026-12-24T21:14:52Z",
-      "source_updated_at": "2026-12-24T21:14:26Z",
+      "source_updated_at": "2026-12-26T14:16:57Z",
       "items": [
         {
-          "id": "journeycheck-13280701751J96P36150241226",
-          "title": "20:46 Stansted Airport to Norwich due 22:42",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280701751J96P36150241226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280701751J96P36150241226",
-          "published_at": "2026-12-24T05:42:42Z"
-        },
-        {
-          "id": "journeycheck-13280701862R32P38396241226",
-          "title": "20:58 Ipswich to Felixstowe due 21:24",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280701862R32P38396241226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280701862R32P38396241226",
-          "published_at": "2026-12-24T07:42:27Z"
-        },
-        {
-          "id": "journeycheck-13280701862R33P38398241226",
-          "title": "21:28 Felixstowe to Ipswich due 21:53",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280701862R33P38398241226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280701862R33P38398241226",
-          "published_at": "2026-12-24T07:42:27Z"
-        },
-        {
-          "id": "journeycheck-13280702261P62P36621241226",
-          "title": "20:00 London Liverpool Street to Norwich due 21:49",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280702261P62P36621241226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280702261P62P36621241226",
-          "published_at": "2026-12-24T17:24:43Z"
-        },
-        {
-          "id": "journeycheck-13280702391K08G02953241226",
-          "title": "20:33 London Liverpool Street to Southend Victoria due 21:30",
+          "id": "journeycheck-13280702551B28F84969261226",
+          "title": "13:42 Tottenham Hale to Stansted Airport due 14:20",
           "status": "delayed",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280702391K08G02953241226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280702391K08G02953241226",
-          "published_at": "2026-12-24T20:55:43Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280702551B28F84969261226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280702551B28F84969261226",
+          "published_at": "2026-12-26T13:54:42Z"
         },
         {
-          "id": "journeycheck-13280702401A98P35500241226",
-          "title": "20:36 London Liverpool Street to Harwich International due 21:59",
+          "id": "journeycheck-13280702571B27F84970261226",
+          "title": "13:30 Stansted Airport to Tottenham Hale due 14:08",
           "status": "delayed",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280702401A98P35500241226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280702401A98P35500241226",
-          "published_at": "2026-12-24T20:58:18Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280702571B27F84970261226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280702571B27F84970261226",
+          "published_at": "2026-12-26T14:07:28Z"
         }
       ],
-      "error": "The source could not be checked. Last successful information may be out of date."
+      "status": "ok",
+      "last_attempt_at": "2026-12-26T14:17:43Z",
+      "last_success_at": "2026-12-26T14:17:43Z"
     }
   }
 }
