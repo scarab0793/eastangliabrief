@@ -1404,6 +1404,24 @@
       "reason": "Time-limited rail disruption report from 24 December does not establish current service conditions; do not present the expired forecast as a live travel warning. Main incident towns also fall outside this provider's county.",
       "checked_at": "2026-12-26T02:35:31Z",
       "retry_after": "2026-12-27T02:35:31Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm0jjwg35dydo": {
+      "decision": "hold",
+      "reason": "County-wide Christmas reflection rather than a distinct current event in a supported town; the Sudbury visit is background and Ipswich appears in the bishop's title.",
+      "checked_at": "2026-12-26T03:35:04Z",
+      "retry_after": "2026-12-27T03:35:04Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cx055g4zvmj7o": {
+      "decision": "hold",
+      "reason": "Disputed artefact authenticity and a treasure-inquest decision require separate editorial verification; the find is described as on a farm outside Norwich rather than clearly within a supported town.",
+      "checked_at": "2026-12-26T03:35:04Z",
+      "retry_after": "2026-12-27T03:35:04Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw80817ek0xlo": {
+      "decision": "hold",
+      "reason": "County-wide youth homelessness feature includes sensitive personal accounts involving a minor and exploitation risks; no supported town is established as the event location.",
+      "checked_at": "2026-12-26T03:35:04Z",
+      "retry_after": "2026-12-27T03:35:04Z"
     }
   }
 }
