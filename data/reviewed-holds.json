@@ -1488,6 +1488,12 @@
       "reason": "The discovery occurred at Covehithe and the finder lives in Halesworth, both outside supported towns; UEA involvement does not establish an affected supported settlement.",
       "checked_at": "2026-12-26T07:35:33Z",
       "retry_after": "2026-12-27T07:35:33Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqrkgp43ggxro": {
+      "decision": "hold",
+      "reason": "The report concerns Gressenhall Farm and Workhouse and pupils from Beetley, outside supported towns; nearby Dereham is only a location reference.",
+      "checked_at": "2026-12-26T08:35:32Z",
+      "retry_after": "2026-12-27T08:35:32Z"
     }
   }
 }
