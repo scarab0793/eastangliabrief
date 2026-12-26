@@ -1392,6 +1392,18 @@
       "reason": "The main profile concerns Cromer in Norfolk, but this URL is queued under the Suffolk provider; the required county validation would reject that town. Wider beach-hut pricing and council finance claims also need separate review.",
       "checked_at": "2026-12-26T01:35:20Z",
       "retry_after": "2026-12-27T01:35:20Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c85y1zp6lgl6o": {
+      "decision": "hold",
+      "reason": "Sensitive eviction dispute includes personal health, finances, legal proceedings and contested housing decisions; requires separate editorial review.",
+      "checked_at": "2026-12-26T02:35:31Z",
+      "retry_after": "2026-12-27T02:35:31Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3vgg5vgk0x2o": {
+      "decision": "hold",
+      "reason": "Time-limited rail disruption report from 24 December does not establish current service conditions; do not present the expired forecast as a live travel warning. Main incident towns also fall outside this provider's county.",
+      "checked_at": "2026-12-26T02:35:31Z",
+      "retry_after": "2026-12-27T02:35:31Z"
     }
   }
 }
