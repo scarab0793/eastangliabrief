@@ -1530,6 +1530,24 @@
       "reason": "The event occurred at a stadium in Cambridge, outside supported towns; the couple's Ipswich residence and football allegiance do not establish a local event in Ipswich.",
       "checked_at": "2026-12-26T10:35:11Z",
       "retry_after": "2026-12-27T10:35:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cx300l8npg95o": {
+      "decision": "hold",
+      "reason": "The roadworks and enforcement measures affect Main Road in Martlesham, outside supported towns; nearby Ipswich is only a location reference.",
+      "checked_at": "2026-12-26T11:34:53Z",
+      "retry_after": "2026-12-27T11:34:53Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo": {
+      "decision": "hold",
+      "reason": "Sensitive court analysis includes allegations, criminal proceedings and personal security details; withheld from automatic publication.",
+      "checked_at": "2026-12-26T11:34:53Z",
+      "retry_after": "2026-12-27T11:34:53Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o": {
+      "decision": "hold",
+      "reason": "Criminal court report includes disputed allegations and private mental-health circumstances; the incident location is outside supported towns.",
+      "checked_at": "2026-12-26T11:34:53Z",
+      "retry_after": "2026-12-27T11:34:53Z"
     }
   }
 }
