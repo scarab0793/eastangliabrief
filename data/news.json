@@ -1,5 +1,5 @@
 {
-  "updated": "Friday 25 December 2026",
+  "updated": "Saturday 26 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -2648,6 +2648,55 @@
         }
       ],
       "items": [
+        {
+          "id": "ae1bcaa3dbca4862d057c153",
+          "when": "26 Dec",
+          "published_at": "2026-12-26T00:35:52Z",
+          "site_published_at": "2026-12-26T00:35:52Z",
+          "collected_at": "2026-12-26T00:35:52Z",
+          "source_published_on": "2026-12-25",
+          "title": "Fancy dress swimmers mark Christmas Day at Hunstanton",
+          "summary": "People wearing festive costumes took a Christmas Day dip in the North Sea at Hunstanton, according to a BBC report published on 25 December.",
+          "body": "Fancy dress participants entered the North Sea at Hunstanton for a Christmas Day swim. The Norfolk gathering featured in the BBC’s report on festive swimming events around England, published on 25 December.\n\nThe coverage also included the Peter Pan Cup, held by the Serpentine Swimming Club in London’s Hyde Park.",
+          "url": "https://www.bbc.co.uk/news/articles/cmy00nllz017o",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "events",
+          "categories": [
+            "events",
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cmy00nllz017o"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-26T00:35:52Z",
+            "evidence_sha256": "c364e1596e141c63804c9f558c688f185c5dd97b0c595e3cbada9fb33d1b1a20",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-26T00:35:52Z"
+          }
+        },
         {
           "id": "a27dba052b64935e7d755117",
           "when": "2 Dec",
@@ -6799,12 +6848,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-25T23:35:59Z",
+  "collector_last_publication": "2026-12-26T00:35:52Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 142,
+  "archive_total": 143,
   "archive_limit": 300,
   "archive_dates": {
+    "ae1bcaa3dbca4862d057c153": {
+      "label": "2026-12-26",
+      "sort": 1798245352000
+    },
     "a491eabc074f7634c38254a6": {
       "label": "2026-12-25",
       "sort": 1798241759000
