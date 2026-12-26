@@ -1476,6 +1476,18 @@
       "reason": "The story concerns Great Ryburgh, outside supported towns; nearby Fakenham is a location reference, not the affected settlement.",
       "checked_at": "2026-12-26T06:34:54Z",
       "retry_after": "2026-12-27T06:34:54Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cmwy0gkrrdpwo": {
+      "decision": "hold",
+      "reason": "Inspect could not establish an unambiguous original publication date; no verified dated article evidence for publication.",
+      "checked_at": "2026-12-26T07:35:33Z",
+      "retry_after": "2026-12-27T07:35:33Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c9m228z88rgdo": {
+      "decision": "hold",
+      "reason": "The discovery occurred at Covehithe and the finder lives in Halesworth, both outside supported towns; UEA involvement does not establish an affected supported settlement.",
+      "checked_at": "2026-12-26T07:35:33Z",
+      "retry_after": "2026-12-27T07:35:33Z"
     }
   }
 }
