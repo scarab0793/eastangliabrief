@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00nllz017o",
+      "source_date": "2026-12-25T12:21:04.455Z",
+      "checked_at": "2026-12-26T00:34:50Z",
+      "evidence_sha256": "c364e1596e141c63804c9f558c688f185c5dd97b0c595e3cbada9fb33d1b1a20",
+      "town": "hunstanton",
+      "categories": [
+        "events",
+        "community"
+      ],
+      "title": "Fancy dress swimmers mark Christmas Day at Hunstanton",
+      "summary": "People wearing festive costumes took a Christmas Day dip in the North Sea at Hunstanton, according to a BBC report published on 25 December.",
+      "body": "Fancy dress participants entered the North Sea at Hunstanton for a Christmas Day swim. The Norfolk gathering featured in the BBC’s report on festive swimming events around England, published on 25 December.\n\nThe coverage also included the Peter Pan Cup, held by the Serpentine Swimming Club in London’s Hyde Park.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
