@@ -1596,6 +1596,12 @@
       "reason": "Regional landmarks retrospective does not establish a current news event affecting a supported Suffolk town; Lowestoft is a passing reference and King's Lynn is outside this provider's registered county.",
       "checked_at": "2026-12-27T07:34:48Z",
       "retry_after": "2026-12-28T07:34:48Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cqlyyk2p0lm3o": {
+      "decision": "hold",
+      "reason": "Inspect could not establish an unambiguous original publication date; no verified dated article evidence for publication.",
+      "checked_at": "2026-12-27T09:36:59Z",
+      "retry_after": "2026-12-28T09:36:59Z"
     }
   }
 }
