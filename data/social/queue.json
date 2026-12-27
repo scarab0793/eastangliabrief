@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T23:38:52Z",
+  "generated_at": "2026-12-27T01:35:31Z",
   "posts": [
     {
       "key": "article:afafc201a0020d93018d518b",
@@ -231,86 +231,47 @@
       "content_hash": "53fe022f2191f55233e2cc89faa48d9bfb494c5c2571eaafb312dc6078adb53e"
     },
     {
-      "key": "article:ae1bcaa3dbca4862d057c153",
-      "kind": "article",
-      "title": "Fancy dress swimmers mark Christmas Day at Hunstanton",
-      "summary": "People wearing festive costumes took a Christmas Day dip in the North Sea at Hunstanton, according to a BBC report published on 25 December.",
-      "url": "https://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/",
-      "article_ids": [
-        "ae1bcaa3dbca4862d057c153"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/06c8e09c64f93ddc8ce6.png",
-      "variants": {
-        "facebook": {
-          "text": "Fancy dress swimmers mark Christmas Day at Hunstanton\n\nPeople wearing festive costumes took a Christmas Day dip in the North Sea at Hunstanton, according to a BBC report published on 25 December.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/",
-          "link": "https://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/"
-        },
-        "x": {
-          "text": "Fancy dress swimmers mark Christmas Day at Hunstanton\nhttps://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/",
-          "link": "https://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/"
-        },
-        "bluesky": {
-          "text": "Fancy dress swimmers mark Christmas Day at Hunstanton\nhttps://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/",
-          "link": "https://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/"
-        },
-        "threads": {
-          "text": "Fancy dress swimmers mark Christmas Day at Hunstanton\n\nPeople wearing festive costumes took a Christmas Day dip in the North Sea at Hunstanton,…\nhttps://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/",
-          "link": "https://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/"
-        },
-        "instagram": {
-          "text": "Fancy dress swimmers mark Christmas Day at Hunstanton\n\nPeople wearing festive costumes took a Christmas Day dip in the North Sea at Hunstanton, according to a BBC report published on 25 December.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ae1bcaa3dbca4862d057c153/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/06c8e09c64f93ddc8ce6.png",
-          "alt": "Fancy dress swimmers mark Christmas Day at Hunstanton — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-26T00:35:52Z",
-      "content_hash": "9d2e68baf3e18b7754c8ced5a9bb5a4c567a1239024ec74ad12b73d56d7cf2cf"
-    },
-    {
-      "key": "daily:2026-12-26",
+      "key": "daily:2026-12-27",
       "kind": "daily",
-      "title": "Daily Briefing · 26 December 2026",
-      "summary": "Norfolk and Suffolk: 7 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-26/",
+      "title": "Daily Briefing · 27 December 2026",
+      "summary": "Norfolk and Suffolk: 6 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-27/",
       "article_ids": [
         "afafc201a0020d93018d518b",
         "a058617686c9357cb006d470",
         "abecf55fbc7789257994c029",
         "a5012e83ffa3894b9e4b05dd",
         "af62f0b476d564f9da39d9c4",
-        "acc60db73f007630189dce0a",
-        "ae1bcaa3dbca4862d057c153"
+        "acc60db73f007630189dce0a"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/abae16fa57a41423c468.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/79767eb3e7a2dada67c3.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-26/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
+          "text": "Daily Briefing · 27 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-27/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-27/"
         },
         "x": {
-          "text": "Daily Briefing · 26 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
+          "text": "Daily Briefing · 27 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-27/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-27/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 26 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
+          "text": "Daily Briefing · 27 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-27/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-27/"
         },
         "threads": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Stowmarket athlete selected for Special…\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-26/"
+          "text": "Daily Briefing · 27 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Stowmarket athlete selected for Special…\nhttps://eastangliabrief.co.uk/briefings/2026-12-27/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-27/"
         },
         "instagram": {
-          "text": "Daily Briefing · 26 December 2026\n\nNorfolk and Suffolk: 7 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-26/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/abae16fa57a41423c468.png",
-          "alt": "Daily Briefing · 26 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 27 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum · Felixstowe toy seizures prompt Trading Standards warning\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-27/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/79767eb3e7a2dada67c3.png",
+          "alt": "Daily Briefing · 27 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-26T00:36:12Z",
-      "content_hash": "6592d7f4e4fa83479c4f6863449c11d81e9967cbee9be27736ac1ae782ddbcf3"
+      "published_at": "2026-12-27T01:35:31Z",
+      "content_hash": "5ac145bfefdc04e5c95e5cc73cb79d1d2dd2cae0636897e44a1ad8ea56c7c382"
     },
     {
       "key": "weekly:week-2026-12-21",
