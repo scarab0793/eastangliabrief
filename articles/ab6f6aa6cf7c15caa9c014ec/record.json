@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "town": "felixstowe",
+  "date": {
+    "month": "2026-12",
+    "sort": 1798371415000,
+    "label": "2026-12-27",
+    "verified": true
+  },
+  "item": {
+    "id": "ab6f6aa6cf7c15caa9c014ec",
+    "when": "27 Dec",
+    "published_at": "2026-12-27T11:36:55Z",
+    "site_published_at": "2026-12-27T11:36:55Z",
+    "collected_at": "2026-12-27T11:36:55Z",
+    "source_published_on": "2026-12-27",
+    "title": "Coastal flood warning covers Felixstowe Ferry this afternoon",
+    "summary": "The Environment Agency expects flooding around Felixstowe Ferry and Bawdsey Quay between 12:00 and 16:00 GMT on Sunday 27 December.",
+    "body": "Water levels at Harwich were forecast to reach their peak at 14:00, at 0.61m above standard tide levels.\n\nThe agency said it was inspecting defences and shutting floodgates while monitoring conditions. It advised people to avoid coastal roads, footpaths and car parks that could flood. A further update was due by 19:00.",
+    "url": "https://www.bbc.co.uk/news/articles/c9x225n8zgj3o",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "weather",
+    "categories": [
+      "weather",
+      "travel"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/c9x225n8zgj3o"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-27T11:36:55Z",
+      "evidence_sha256": "94cf21d56141fcfd3aac85eecd74a3aacbd74ce35ede63bccfa59c0cfd1f1f27",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-27T11:36:55Z"
+    }
+  }
+}
