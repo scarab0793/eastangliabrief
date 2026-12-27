@@ -1572,6 +1572,24 @@
       "reason": "Inspect could not establish an unambiguous original publication date; no verified dated article evidence for publication.",
       "checked_at": "2026-12-26T14:36:11Z",
       "retry_after": "2026-12-27T14:36:11Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6x299xnpryjo": {
+      "decision": "hold",
+      "reason": "Sensitive criminal allegations, victim testimony and medical or forensic advice require separate editorial review; regional totals do not establish a new town-specific incident.",
+      "checked_at": "2026-12-27T06:36:29Z",
+      "retry_after": "2026-12-28T06:36:29Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6r7gl5vy8d5o": {
+      "decision": "hold",
+      "reason": "Sensitive personal medical information about a minor, diagnostic uncertainty and medical advice are unsuitable for automatic publication.",
+      "checked_at": "2026-12-27T06:36:29Z",
+      "retry_after": "2026-12-28T06:36:29Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cx5y1395rpgno": {
+      "decision": "skip",
+      "reason": "Excluded graphic animal-remains details and unverified or disputed historical allegations; no automatic publication.",
+      "checked_at": "2026-12-27T06:36:29Z",
+      "retry_after": null
     }
   }
 }
