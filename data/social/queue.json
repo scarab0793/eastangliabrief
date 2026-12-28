@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:37:14Z",
+  "generated_at": "2026-12-28T00:35:40Z",
   "posts": [
     {
       "key": "article:ab6f6aa6cf7c15caa9c014ec",
@@ -41,90 +41,42 @@
       "content_hash": "05624eac5654ad228772fcc442852715eb8ef5beb7cf9460de59fcfbc2029e02"
     },
     {
-      "key": "daily:2026-12-27",
+      "key": "daily:2026-12-28",
       "kind": "daily",
-      "title": "Daily Briefing · 27 December 2026",
+      "title": "Daily Briefing · 28 December 2026",
       "summary": "Norfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe Ferry this afternoon",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-27/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-28/",
       "article_ids": [
         "ab6f6aa6cf7c15caa9c014ec"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/ec3b472bb4625228801f.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/d6c49efb2851d0c99b8d.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 27 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-27/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-27/"
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "x": {
-          "text": "Daily Briefing · 27 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-27/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-27/"
+          "text": "Daily Briefing · 28 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 27 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-27/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-27/"
+          "text": "Daily Briefing · 28 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "threads": {
-          "text": "Daily Briefing · 27 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe…\nhttps://eastangliabrief.co.uk/briefings/2026-12-27/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-27/"
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe…\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "instagram": {
-          "text": "Daily Briefing · 27 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-27/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/ec3b472bb4625228801f.png",
-          "alt": "Daily Briefing · 27 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/d6c49efb2851d0c99b8d.png",
+          "alt": "Daily Briefing · 28 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-27T11:37:14Z",
-      "content_hash": "9bb75c3ddeec368e7277f37f693e92d7a61f4859cf222eaccc430d41aff2cc2f"
-    },
-    {
-      "key": "weekly:week-2026-12-21",
-      "kind": "weekly",
-      "title": "Weekly Briefing · Week of 21 December 2026",
-      "summary": "Norfolk and Suffolk: 11 new verified briefings. Coastal flood warning covers Felixstowe Ferry this afternoon · Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum",
-      "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
-      "article_ids": [
-        "ab6f6aa6cf7c15caa9c014ec",
-        "afafc201a0020d93018d518b",
-        "a058617686c9357cb006d470",
-        "abecf55fbc7789257994c029",
-        "a5012e83ffa3894b9e4b05dd",
-        "af62f0b476d564f9da39d9c4",
-        "acc60db73f007630189dce0a",
-        "ae1bcaa3dbca4862d057c153",
-        "a491eabc074f7634c38254a6",
-        "aa09eebe894151a4060a3dee",
-        "aba018d11d3c23ce0a3a2d55"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/c5712a25533dfa0bd5b0.png",
-      "variants": {
-        "facebook": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Coastal flood warning covers Felixstowe Ferry this afternoon · Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-21/",
-          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
-        },
-        "x": {
-          "text": "Weekly Briefing · Week of 21 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
-          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
-        },
-        "bluesky": {
-          "text": "Weekly Briefing · Week of 21 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
-          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
-        },
-        "threads": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Coastal flood warning covers Felixstowe…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
-          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-21/"
-        },
-        "instagram": {
-          "text": "Weekly Briefing · Week of 21 December 2026\n\nNorfolk and Suffolk: 11 new verified briefings. Coastal flood warning covers Felixstowe Ferry this afternoon · Stowmarket athlete selected for Special Olympics in Chile · Book explores the history of Bury St Edmunds Athenaeum\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-21/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/c5712a25533dfa0bd5b0.png",
-          "alt": "Weekly Briefing · Week of 21 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-21T06:37:26Z",
-      "content_hash": "2b43c8b4505f32177614096dfb51832065a4f34047b0df5cfae163480dd556e0"
+      "published_at": "2026-12-28T00:35:40Z",
+      "content_hash": "94d947ca0727136a04025402027404011b46ac7c666e3a5f531081d39c7b192c"
     }
   ]
 }
