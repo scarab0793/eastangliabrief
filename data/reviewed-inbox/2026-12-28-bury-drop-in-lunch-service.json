@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e098dgk2zo",
+      "source_date": "2026-12-28T06:40:43.441Z",
+      "checked_at": "2026-12-28T07:36:09Z",
+      "evidence_sha256": "f757dc4b0ddbd656ee2ff70560e4da221bba282313bf9b7a79fddbd02b3c677e",
+      "town": "bury",
+      "categories": [
+        "community"
+      ],
+      "title": "Bury Drop In reports growing demand for free lunches",
+      "summary": "Bury Drop In says demand for its meal service has risen each year since the pandemic. The charity recorded 3,504 meals and support for 406 people between April 2025 and March 2026.",
+      "body": "Volunteers prepare lunches at Trinity Methodist Church in Bury St Edmunds. The charity runs the service twice a week, offering food and help finding other support.\n\nBury Drop In says it intends to extend support to people who have recently moved into housing, while continuing its work with rough sleepers and people in temporary accommodation.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy"
+        ]
+      }
+    }
+  ]
+}
