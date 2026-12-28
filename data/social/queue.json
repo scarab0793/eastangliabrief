@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:37:29Z",
+  "generated_at": "2026-12-28T13:35:36Z",
   "posts": [
     {
       "key": "article:ab7d334fa06d86550df3ceea",
@@ -41,57 +41,18 @@
       "content_hash": "303348e87cc1b97812bc475903f27e8f52dddcdeee64fbdcb81472db7a392ce9"
     },
     {
-      "key": "article:ab6f6aa6cf7c15caa9c014ec",
-      "kind": "article",
-      "title": "Coastal flood warning covers Felixstowe Ferry this afternoon",
-      "summary": "The Environment Agency expects flooding around Felixstowe Ferry and Bawdsey Quay between 12:00 and 16:00 GMT on Sunday 27 December.",
-      "url": "https://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/",
-      "article_ids": [
-        "ab6f6aa6cf7c15caa9c014ec"
-      ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/93cfbe79c2c9dc3b24e7.png",
-      "variants": {
-        "facebook": {
-          "text": "Coastal flood warning covers Felixstowe Ferry this afternoon\n\nThe Environment Agency expects flooding around Felixstowe Ferry and Bawdsey Quay between 12:00 and 16:00 GMT on Sunday 27 December.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/",
-          "link": "https://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/"
-        },
-        "x": {
-          "text": "Coastal flood warning covers Felixstowe Ferry this afternoon\nhttps://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/",
-          "link": "https://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/"
-        },
-        "bluesky": {
-          "text": "Coastal flood warning covers Felixstowe Ferry this afternoon\nhttps://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/",
-          "link": "https://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/"
-        },
-        "threads": {
-          "text": "Coastal flood warning covers Felixstowe Ferry this afternoon\n\nThe Environment Agency expects flooding around Felixstowe Ferry and Bawdsey Quay between…\nhttps://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/",
-          "link": "https://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/"
-        },
-        "instagram": {
-          "text": "Coastal flood warning covers Felixstowe Ferry this afternoon\n\nThe Environment Agency expects flooding around Felixstowe Ferry and Bawdsey Quay between 12:00 and 16:00 GMT on Sunday 27 December.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ab6f6aa6cf7c15caa9c014ec/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/93cfbe79c2c9dc3b24e7.png",
-          "alt": "Coastal flood warning covers Felixstowe Ferry this afternoon — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
-        }
-      },
-      "review_required": false,
-      "review_reasons": [],
-      "published_at": "2026-12-27T11:36:55Z",
-      "content_hash": "05624eac5654ad228772fcc442852715eb8ef5beb7cf9460de59fcfbc2029e02"
-    },
-    {
       "key": "daily:2026-12-28",
       "kind": "daily",
       "title": "Daily Briefing · 28 December 2026",
-      "summary": "Norfolk and Suffolk: 2 new verified briefings. Bury Drop In reports growing demand for free lunches · Coastal flood warning covers Felixstowe Ferry this afternoon",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-28/",
       "article_ids": [
-        "ab7d334fa06d86550df3ceea",
-        "ab6f6aa6cf7c15caa9c014ec"
+        "ab7d334fa06d86550df3ceea"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/2eb4579edc756383b0e8.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/480c9c36755a2fbc9070.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Bury Drop In reports growing demand for free lunches · Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-28/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "x": {
@@ -103,19 +64,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "threads": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Bury Drop In reports growing demand for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "instagram": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Bury Drop In reports growing demand for free lunches · Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/2eb4579edc756383b0e8.png",
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/480c9c36755a2fbc9070.png",
           "alt": "Daily Briefing · 28 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-28T00:35:40Z",
-      "content_hash": "1d326ee863f1bdeb06390067ff0f113aaa358790d365adfa961793bfe9d98647"
+      "content_hash": "8fcea11be2c206dd2f183a4c0ef6f21cdf81d6649bee4b741f72a597f58128fc"
     },
     {
       "key": "weekly:week-2026-12-28",
