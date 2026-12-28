@@ -1,7 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T00:35:40Z",
+  "generated_at": "2026-12-28T07:37:29Z",
   "posts": [
+    {
+      "key": "article:ab7d334fa06d86550df3ceea",
+      "kind": "article",
+      "title": "Bury Drop In reports growing demand for free lunches",
+      "summary": "Bury Drop In says demand for its meal service has risen each year since the pandemic. The charity recorded 3,504 meals and support for 406 people between April 2025 and March 2026.",
+      "url": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
+      "article_ids": [
+        "ab7d334fa06d86550df3ceea"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/532b4c07eddabce78c8a.png",
+      "variants": {
+        "facebook": {
+          "text": "Bury Drop In reports growing demand for free lunches\n\nBury Drop In says demand for its meal service has risen each year since the pandemic. The charity recorded 3,504 meals and support for 406 people between April 2025 and March 2026.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
+          "link": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/"
+        },
+        "x": {
+          "text": "Bury Drop In reports growing demand for free lunches\nhttps://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
+          "link": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/"
+        },
+        "bluesky": {
+          "text": "Bury Drop In reports growing demand for free lunches\nhttps://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
+          "link": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/"
+        },
+        "threads": {
+          "text": "Bury Drop In reports growing demand for free lunches\n\nBury Drop In says demand for its meal service has risen each year since the pandemic.…\nhttps://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
+          "link": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/"
+        },
+        "instagram": {
+          "text": "Bury Drop In reports growing demand for free lunches\n\nBury Drop In says demand for its meal service has risen each year since the pandemic. The charity recorded 3,504 meals and support for 406 people between April 2025 and March 2026.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/532b4c07eddabce78c8a.png",
+          "alt": "Bury Drop In reports growing demand for free lunches — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-28T07:37:07Z",
+      "content_hash": "303348e87cc1b97812bc475903f27e8f52dddcdeee64fbdcb81472db7a392ce9"
+    },
     {
       "key": "article:ab6f6aa6cf7c15caa9c014ec",
       "kind": "article",
@@ -44,15 +82,16 @@
       "key": "daily:2026-12-28",
       "kind": "daily",
       "title": "Daily Briefing · 28 December 2026",
-      "summary": "Norfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe Ferry this afternoon",
+      "summary": "Norfolk and Suffolk: 2 new verified briefings. Bury Drop In reports growing demand for free lunches · Coastal flood warning covers Felixstowe Ferry this afternoon",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-28/",
       "article_ids": [
+        "ab7d334fa06d86550df3ceea",
         "ab6f6aa6cf7c15caa9c014ec"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/d6c49efb2851d0c99b8d.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/2eb4579edc756383b0e8.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Bury Drop In reports growing demand for free lunches · Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-28/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "x": {
@@ -64,19 +103,57 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "threads": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe…\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Bury Drop In reports growing demand for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
         },
         "instagram": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/d6c49efb2851d0c99b8d.png",
+          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Bury Drop In reports growing demand for free lunches · Coastal flood warning covers Felixstowe Ferry this afternoon\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/2eb4579edc756383b0e8.png",
           "alt": "Daily Briefing · 28 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-28T00:35:40Z",
-      "content_hash": "94d947ca0727136a04025402027404011b46ac7c666e3a5f531081d39c7b192c"
+      "content_hash": "1d326ee863f1bdeb06390067ff0f113aaa358790d365adfa961793bfe9d98647"
+    },
+    {
+      "key": "weekly:week-2026-12-28",
+      "kind": "weekly",
+      "title": "Weekly Briefing · Week of 28 December 2026",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches",
+      "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+      "article_ids": [
+        "ab7d334fa06d86550df3ceea"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/417c35b3e9104b2a91de.png",
+      "variants": {
+        "facebook": {
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
+        },
+        "x": {
+          "text": "Weekly Briefing · Week of 28 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
+        },
+        "bluesky": {
+          "text": "Weekly Briefing · Week of 28 December 2026\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
+        },
+        "threads": {
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
+        },
+        "instagram": {
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/417c35b3e9104b2a91de.png",
+          "alt": "Weekly Briefing · Week of 28 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-28T07:37:29Z",
+      "content_hash": "3d36399fdb327df2a2ccaeb5acce32d537a1c681167ad3c9f3fc6af84ed6c4da"
     }
   ]
 }

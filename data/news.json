@@ -1,5 +1,5 @@
 {
-  "updated": "Sunday 27 December 2026",
+  "updated": "Monday 28 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -5068,6 +5068,54 @@
       ],
       "items": [
         {
+          "id": "ab7d334fa06d86550df3ceea",
+          "when": "28 Dec",
+          "published_at": "2026-12-28T07:37:07Z",
+          "site_published_at": "2026-12-28T07:37:07Z",
+          "collected_at": "2026-12-28T07:37:07Z",
+          "source_published_on": "2026-12-28",
+          "title": "Bury Drop In reports growing demand for free lunches",
+          "summary": "Bury Drop In says demand for its meal service has risen each year since the pandemic. The charity recorded 3,504 meals and support for 406 people between April 2025 and March 2026.",
+          "body": "Volunteers prepare lunches at Trinity Methodist Church in Bury St Edmunds. The charity runs the service twice a week, offering food and help finding other support.\n\nBury Drop In says it intends to extend support to people who have recently moved into housing, while continuing its work with rough sleepers and people in temporary accommodation.",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e098dgk2zo",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cv8e098dgk2zo"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-28T07:37:07Z",
+            "evidence_sha256": "f757dc4b0ddbd656ee2ff70560e4da221bba282313bf9b7a79fddbd02b3c677e",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-28T07:37:07Z"
+          }
+        },
+        {
           "id": "a058617686c9357cb006d470",
           "when": "26 Dec",
           "published_at": "2026-12-26T08:36:06Z",
@@ -7191,12 +7239,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-27T11:36:55Z",
+  "collector_last_publication": "2026-12-28T07:37:07Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 150,
+  "archive_total": 151,
   "archive_limit": 300,
   "archive_dates": {
+    "ab7d334fa06d86550df3ceea": {
+      "label": "2026-12-28",
+      "sort": 1798443427000
+    },
     "ab6f6aa6cf7c15caa9c014ec": {
       "label": "2026-12-27",
       "sort": 1798371415000
