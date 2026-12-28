@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T00:01:56Z",
+  "generated_at": "2026-12-28T06:03:10Z",
   "sources": {
     "warnings": {
       "name": "Met Office",
@@ -10,23 +10,16 @@
       "source_updated_at": "2026-12-26T14:00:31Z",
       "items": [],
       "status": "ok",
-      "last_attempt_at": "2026-12-28T00:01:56Z",
-      "last_success_at": "2026-12-28T00:01:56Z"
+      "last_attempt_at": "2026-12-28T06:03:10Z",
+      "last_success_at": "2026-12-28T06:03:10Z"
     },
     "rail": {
       "name": "Greater Anglia / JourneyCheck",
       "url": "https://www.journeycheck.com/greateranglia/",
       "feed_url": "https://rss.journeycheck.com/greateranglia/",
       "scope": "Greater Anglia network",
-      "source_updated_at": "2026-12-28T00:01:05Z",
+      "source_updated_at": "2026-12-28T06:01:59Z",
       "items": [
-        {
-          "id": "journeycheck-13280703552C00P36874281226",
-          "title": "05:08 Norwich to Great Yarmouth due 05:39",
-          "status": "cancelled",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280703552C00P36874281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280703552C00P36874281226",
-          "published_at": "2026-12-27T17:52:50Z"
-        },
         {
           "id": "journeycheck-13280703552P01P38212281226",
           "title": "05:44 Great Yarmouth to Norwich due 06:16",
@@ -42,23 +35,51 @@
           "published_at": "2026-12-27T17:52:50Z"
         },
         {
-          "id": "journeycheck-13280703781K50F42042281226",
-          "title": "00:01 Cambridge to Norwich due 01:16",
+          "id": "journeycheck-13280703802S02G03703281226",
+          "title": "05:12 Norwich to Sheringham due 06:06",
           "status": "cancelled",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280703781K50F42042281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280703781K50F42042281226",
-          "published_at": "2026-12-27T22:59:09Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280703802S02G03703281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280703802S02G03703281226",
+          "published_at": "2026-12-28T03:56:09Z"
         },
         {
-          "id": "journeycheck-1328070376",
-          "title": "Cancellations to services between Brundall and Norwich",
+          "id": "journeycheck-13280703832A04G03145281226",
+          "title": "05:24 Lowestoft to Harwich International due 07:22",
           "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=1328070376&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Line Updates&formTubeUpdatePeriod=#1328070376",
-          "published_at": "2026-12-27T23:16:25Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280703832A04G03145281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280703832A04G03145281226",
+          "published_at": "2026-12-28T04:38:49Z"
+        },
+        {
+          "id": "journeycheck-13280703831K59G02997281226",
+          "title": "05:38 Lowestoft to Cambridge due 07:52",
+          "status": "service-update",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280703831K59G02997281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280703831K59G02997281226",
+          "published_at": "2026-12-28T04:38:49Z"
+        },
+        {
+          "id": "journeycheck-13280703851P13F41939281226",
+          "title": "07:00 Norwich to Shenfield due 08:35",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280703851P13F41939281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280703851P13F41939281226",
+          "published_at": "2026-12-28T05:13:54Z"
+        },
+        {
+          "id": "journeycheck-13280703851P12F41941281226",
+          "title": "08:45 Shenfield to Norwich due 10:18",
+          "status": "facilities",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280703851P12F41941281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280703851P12F41941281226",
+          "published_at": "2026-12-28T05:13:54Z"
+        },
+        {
+          "id": "journeycheck-13280703881B01F42462281226",
+          "title": "05:28 Stansted Airport to London Liverpool Street due 06:15",
+          "status": "service-update",
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280703881B01F42462281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280703881B01F42462281226",
+          "published_at": "2026-12-28T05:41:51Z"
         }
       ],
       "status": "ok",
-      "last_attempt_at": "2026-12-28T00:01:56Z",
-      "last_success_at": "2026-12-28T00:01:56Z"
+      "last_attempt_at": "2026-12-28T06:03:10Z",
+      "last_success_at": "2026-12-28T06:03:10Z"
     }
   }
 }
