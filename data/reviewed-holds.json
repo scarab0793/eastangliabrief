@@ -1602,6 +1602,18 @@
       "reason": "Inspect could not establish an unambiguous original publication date; no verified dated article evidence for publication.",
       "checked_at": "2026-12-27T09:36:59Z",
       "retry_after": "2026-12-28T09:36:59Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm62p658681zo": {
+      "decision": "hold",
+      "reason": "Award concerns a swimmer from unsupported Sproughton and a ceremony in Dublin; the Ipswich pool campaign is background, not a current event in a supported town.",
+      "checked_at": "2026-12-28T07:36:51Z",
+      "retry_after": "2026-12-29T07:36:51Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ck9qqj0gg4g4o": {
+      "decision": "hold",
+      "reason": "Report centres on disputed allegations about stadium staff and private medical treatment; the incident occurred in London, outside the supported local towns.",
+      "checked_at": "2026-12-28T07:36:51Z",
+      "retry_after": "2026-12-29T07:36:51Z"
     }
   }
 }
