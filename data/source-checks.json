@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "registry_edition": "2026-11-30-r7",
-  "generated_at": "2026-12-21T12:03:16Z",
+  "generated_at": "2026-12-28T13:28:28Z",
   "records": [
     {
       "source_id": "bbc-norfolk",
       "page": {
         "url": "https://www.bbc.co.uk/news/england/norfolk",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.bbc.co.uk/news/england/norfolk",
@@ -31,7 +31,7 @@
       "source_id": "bbc-suffolk",
       "page": {
         "url": "https://www.bbc.co.uk/news/england/suffolk",
-        "checked_at": "2026-12-21T12:01:34Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.bbc.co.uk/news/england/suffolk",
@@ -55,7 +55,7 @@
       "source_id": "itv-anglia",
       "page": {
         "url": "https://www.itv.com/news/anglia",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -70,7 +70,7 @@
       "source_id": "edp",
       "page": {
         "url": "https://www.edp24.co.uk/",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.edp24.co.uk/",
@@ -85,7 +85,7 @@
       "source_id": "eadt",
       "page": {
         "url": "https://www.eadt.co.uk/",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.eadt.co.uk/",
@@ -100,7 +100,7 @@
       "source_id": "norwich-evening-news",
       "page": {
         "url": "https://www.eveningnews24.co.uk/",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.eveningnews24.co.uk/",
@@ -115,13 +115,16 @@
       "source_id": "great-yarmouth-mercury",
       "page": {
         "url": "https://www.greatyarmouthmercury.co.uk/",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.greatyarmouthmercury.co.uk/",
         "title": "Great Yarmouth News, Sport & Things to do | Great Yarmouth Mercury",
         "discovered_rss": [],
-        "discovered_terms": []
+        "discovered_terms": [
+          "https://www.newsquest.co.uk/legal/ai-notice/",
+          "https://www.newsquest.co.uk/legal/"
+        ]
       },
       "endpoints": [],
       "automation_allowed": false
@@ -130,13 +133,16 @@
       "source_id": "lowestoft-journal",
       "page": {
         "url": "https://www.lowestoftjournal.co.uk/",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.lowestoftjournal.co.uk/",
         "title": "Lowestoft News, Sport & Things to do | Lowestoft Journal",
         "discovered_rss": [],
-        "discovered_terms": []
+        "discovered_terms": [
+          "https://www.newsquest.co.uk/legal/ai-notice/",
+          "https://www.newsquest.co.uk/legal/"
+        ]
       },
       "endpoints": [],
       "automation_allowed": false
@@ -145,7 +151,7 @@
       "source_id": "ipswich-star",
       "page": {
         "url": "https://www.ipswichstar.co.uk/",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.ipswichstar.co.uk/",
@@ -160,7 +166,7 @@
       "source_id": "bury-mercury",
       "page": {
         "url": "https://www.burymercury.co.uk/",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.burymercury.co.uk/",
@@ -175,13 +181,16 @@
       "source_id": "dereham-times",
       "page": {
         "url": "https://www.derehamtimes.co.uk/",
-        "checked_at": "2026-12-21T12:01:33Z",
+        "checked_at": "2026-12-28T13:27:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.derehamtimes.co.uk/",
         "title": "Dereham News, Sport & Things to do | Dereham Times",
         "discovered_rss": [],
-        "discovered_terms": []
+        "discovered_terms": [
+          "https://www.newsquest.co.uk/legal/ai-notice/",
+          "https://www.newsquest.co.uk/legal/"
+        ]
       },
       "endpoints": [],
       "automation_allowed": false
@@ -190,13 +199,16 @@
       "source_id": "north-norfolk-news",
       "page": {
         "url": "https://www.northnorfolknews.co.uk/",
-        "checked_at": "2026-12-21T12:01:41Z",
+        "checked_at": "2026-12-28T13:27:14Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.northnorfolknews.co.uk/",
         "title": "North Norfolk News, Sport & Things to do | North Norfolk News",
         "discovered_rss": [],
-        "discovered_terms": []
+        "discovered_terms": [
+          "https://www.newsquest.co.uk/legal/ai-notice/",
+          "https://www.newsquest.co.uk/legal/"
+        ]
       },
       "endpoints": [],
       "automation_allowed": false
@@ -205,7 +217,7 @@
       "source_id": "thetford-brandon-times",
       "page": {
         "url": "https://www.thetfordandbrandontimes.co.uk/",
-        "checked_at": "2026-12-21T12:01:42Z",
+        "checked_at": "2026-12-28T13:27:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.thetfordandbrandontimes.co.uk/",
@@ -220,7 +232,7 @@
       "source_id": "beccles-bungay-journal",
       "page": {
         "url": "https://www.becclesandbungayjournal.co.uk/",
-        "checked_at": "2026-12-21T12:01:42Z",
+        "checked_at": "2026-12-28T13:27:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.becclesandbungayjournal.co.uk/",
@@ -238,7 +250,7 @@
       "source_id": "wymondham-mercury",
       "page": {
         "url": "https://www.wymondhamandattleboroughmercury.co.uk/",
-        "checked_at": "2026-12-21T12:01:42Z",
+        "checked_at": "2026-12-28T13:27:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.wymondhamandattleboroughmercury.co.uk/",
@@ -256,7 +268,7 @@
       "source_id": "suffolk-news",
       "page": {
         "url": "https://www.suffolknews.co.uk/",
-        "checked_at": "2026-12-21T12:01:42Z",
+        "checked_at": "2026-12-28T13:27:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.suffolknews.co.uk/",
@@ -271,7 +283,7 @@
       "source_id": "bury-free-press",
       "page": {
         "url": "https://www.suffolknews.co.uk/bury-st-edmunds/",
-        "checked_at": "2026-12-21T12:01:44Z",
+        "checked_at": "2026-12-28T13:27:18Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.suffolknews.co.uk/bury-st-edmunds/",
@@ -286,7 +298,7 @@
       "source_id": "newmarket-journal",
       "page": {
         "url": "https://www.suffolknews.co.uk/newmarket/",
-        "checked_at": "2026-12-21T12:01:48Z",
+        "checked_at": "2026-12-28T13:27:23Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.suffolknews.co.uk/newmarket/",
@@ -301,7 +313,7 @@
       "source_id": "haverhill-echo",
       "page": {
         "url": "https://www.suffolknews.co.uk/haverhill/",
-        "checked_at": "2026-12-21T12:01:51Z",
+        "checked_at": "2026-12-28T13:27:28Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.suffolknews.co.uk/haverhill/",
@@ -316,7 +328,7 @@
       "source_id": "suffolk-free-press",
       "page": {
         "url": "https://www.suffolknews.co.uk/sudbury/",
-        "checked_at": "2026-12-21T12:01:56Z",
+        "checked_at": "2026-12-28T13:27:34Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.suffolknews.co.uk/sudbury/",
@@ -331,7 +343,7 @@
       "source_id": "diss-express",
       "page": {
         "url": "https://www.dissexpress.co.uk/",
-        "checked_at": "2026-12-21T12:01:42Z",
+        "checked_at": "2026-12-28T13:27:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.dissexpress.co.uk/",
@@ -346,7 +358,7 @@
       "source_id": "lynn-news",
       "page": {
         "url": "https://www.lynnnews.co.uk/",
-        "checked_at": "2026-12-21T12:01:42Z",
+        "checked_at": "2026-12-28T13:27:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.lynnnews.co.uk/",
@@ -361,7 +373,7 @@
       "source_id": "fenland-citizen",
       "page": {
         "url": "https://www.fenlandcitizen.co.uk/",
-        "checked_at": "2026-12-21T12:01:42Z",
+        "checked_at": "2026-12-28T13:27:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.fenlandcitizen.co.uk/",
@@ -376,7 +388,7 @@
       "source_id": "your-local-paper",
       "page": {
         "url": "https://www.yourlocalpaper.co.uk/",
-        "checked_at": "2026-12-21T12:01:43Z",
+        "checked_at": "2026-12-28T13:27:16Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -391,7 +403,7 @@
       "source_id": "ipswich-co-uk",
       "page": {
         "url": "https://www.ipswich.co.uk/",
-        "checked_at": "2026-12-21T12:01:43Z",
+        "checked_at": "2026-12-28T13:27:16Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.ipswich.co.uk/",
@@ -415,7 +427,7 @@
       "source_id": "norwich-radical",
       "page": {
         "url": "https://thenorwichradical.com/",
-        "checked_at": "2026-12-21T12:01:43Z",
+        "checked_at": "2026-12-28T13:27:16Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://thenorwichradical.com/",
@@ -441,11 +453,11 @@
       "source_id": "radio-west-norfolk",
       "page": {
         "url": "https://www.radiowestnorfolk.co.uk/",
-        "checked_at": "2026-12-21T12:01:43Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://www.radiowestnorfolk.co.uk/",
-        "title": "Local Radio For King’s Lynn & West Norfolk | Radio West Norfolk",
+        "checked_at": "2026-12-28T13:27:16Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
         "discovered_rss": [],
         "discovered_terms": []
       },
@@ -456,7 +468,7 @@
       "source_id": "broadland-radio",
       "page": {
         "url": "https://www.broadlandradio.co.uk/",
-        "checked_at": "2026-12-21T12:01:43Z",
+        "checked_at": "2026-12-28T13:27:17Z",
         "status": "robots_rate_limited",
         "http_status": null,
         "final_url": null,
@@ -471,7 +483,7 @@
       "source_id": "suffolk-coast-news",
       "page": {
         "url": "https://www.suffolkcoastnews.co.uk/",
-        "checked_at": "2026-12-21T12:01:44Z",
+        "checked_at": "2026-12-28T13:27:17Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.suffolkcoastnews.co.uk/",
@@ -495,7 +507,7 @@
       "source_id": "norwich-times",
       "page": {
         "url": "https://norwichtimes.co.uk/",
-        "checked_at": "2026-12-21T12:01:45Z",
+        "checked_at": "2026-12-28T13:27:19Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -510,7 +522,7 @@
       "source_id": "newsnow-norwich",
       "page": {
         "url": "https://www.newsnow.co.uk/h/UK/England/Norfolk/Norwich",
-        "checked_at": "2026-12-21T12:01:46Z",
+        "checked_at": "2026-12-28T13:27:20Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.newsnow.co.uk/h/UK/England/Norfolk/Norwich",
@@ -527,7 +539,7 @@
       "source_id": "newsnow-great-yarmouth",
       "page": {
         "url": "https://www.newsnow.co.uk/h/UK/England/Norfolk/Great+Yarmouth",
-        "checked_at": "2026-12-21T12:01:49Z",
+        "checked_at": "2026-12-28T13:27:30Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.newsnow.co.uk/h/UK/England/Norfolk/Great+Yarmouth",
@@ -544,7 +556,7 @@
       "source_id": "newsnow-lowestoft",
       "page": {
         "url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Lowestoft",
-        "checked_at": "2026-12-21T12:01:52Z",
+        "checked_at": "2026-12-28T13:27:37Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Lowestoft",
@@ -561,7 +573,7 @@
       "source_id": "newsnow-ipswich",
       "page": {
         "url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Ipswich",
-        "checked_at": "2026-12-21T12:01:56Z",
+        "checked_at": "2026-12-28T13:27:43Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Ipswich",
@@ -578,7 +590,7 @@
       "source_id": "newsnow-bury",
       "page": {
         "url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Bury+St+Edmunds",
-        "checked_at": "2026-12-21T12:02:01Z",
+        "checked_at": "2026-12-28T13:27:48Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.newsnow.co.uk/h/UK/England/Suffolk/Bury+St+Edmunds",
@@ -595,7 +607,7 @@
       "source_id": "norfolk-county",
       "page": {
         "url": "https://www.norfolk.gov.uk/news",
-        "checked_at": "2026-12-21T12:01:46Z",
+        "checked_at": "2026-12-28T13:27:20Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -610,7 +622,7 @@
       "source_id": "suffolk-county",
       "page": {
         "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news",
-        "checked_at": "2026-12-21T12:01:46Z",
+        "checked_at": "2026-12-28T13:27:20Z",
         "status": "reachable_title_missing",
         "http_status": 200,
         "final_url": "https://www.suffolk.gov.uk/council-and-democracy/council-news",
@@ -627,7 +639,7 @@
       "source_id": "norwich-council",
       "page": {
         "url": "https://www.norwich.gov.uk/news",
-        "checked_at": "2026-12-21T12:01:46Z",
+        "checked_at": "2026-12-28T13:27:20Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.norwich.gov.uk/news",
@@ -649,7 +661,7 @@
       "source_id": "gy-council",
       "page": {
         "url": "https://www.great-yarmouth.gov.uk/news",
-        "checked_at": "2026-12-21T12:01:47Z",
+        "checked_at": "2026-12-28T13:27:20Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -664,7 +676,7 @@
       "source_id": "west-norfolk-council",
       "page": {
         "url": "https://www.west-norfolk.gov.uk/newsroom",
-        "checked_at": "2026-12-21T12:01:47Z",
+        "checked_at": "2026-12-28T13:27:21Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.west-norfolk.gov.uk/newsroom",
@@ -690,7 +702,7 @@
       "source_id": "breckland-council",
       "page": {
         "url": "https://www.breckland.gov.uk/communications/news",
-        "checked_at": "2026-12-21T12:01:47Z",
+        "checked_at": "2026-12-28T13:27:22Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -705,7 +717,7 @@
       "source_id": "broadland-south-norfolk",
       "page": {
         "url": "https://www.southnorfolkandbroadland.gov.uk/news",
-        "checked_at": "2026-12-21T12:01:48Z",
+        "checked_at": "2026-12-28T13:27:22Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.southnorfolkandbroadland.gov.uk/news",
@@ -720,7 +732,7 @@
       "source_id": "north-norfolk-council",
       "page": {
         "url": "https://www.north-norfolk.gov.uk/news/",
-        "checked_at": "2026-12-21T12:01:50Z",
+        "checked_at": "2026-12-28T13:27:22Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.north-norfolk.gov.uk/news/",
@@ -737,11 +749,11 @@
       "source_id": "east-suffolk-council",
       "page": {
         "url": "https://www.eastsuffolk.gov.uk/news",
-        "checked_at": "2026-12-21T12:01:50Z",
-        "status": "robots_unavailable",
-        "http_status": null,
-        "final_url": null,
-        "title": null,
+        "checked_at": "2026-12-28T13:27:22Z",
+        "status": "reachable",
+        "http_status": 200,
+        "final_url": "https://www.eastsuffolk.gov.uk/news",
+        "title": "News | East Suffolk Council",
         "discovered_rss": [],
         "discovered_terms": []
       },
@@ -752,7 +764,7 @@
       "source_id": "ipswich-council",
       "page": {
         "url": "https://www.ipswich.gov.uk/ipswich-newsroom",
-        "checked_at": "2026-12-21T12:01:50Z",
+        "checked_at": "2026-12-28T13:27:24Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.ipswich.gov.uk/ipswich-newsroom",
@@ -776,7 +788,7 @@
       "source_id": "west-suffolk-council",
       "page": {
         "url": "https://www.westsuffolk.gov.uk/news/",
-        "checked_at": "2026-12-21T12:01:50Z",
+        "checked_at": "2026-12-28T13:27:25Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.westsuffolk.gov.uk/news/",
@@ -791,7 +803,7 @@
       "source_id": "babergh-council",
       "page": {
         "url": "https://www.babergh.gov.uk/news",
-        "checked_at": "2026-12-21T12:01:51Z",
+        "checked_at": "2026-12-28T13:27:25Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.babergh.gov.uk/news",
@@ -806,7 +818,7 @@
       "source_id": "mid-suffolk-council",
       "page": {
         "url": "https://www.midsuffolk.gov.uk/news",
-        "checked_at": "2026-12-21T12:01:51Z",
+        "checked_at": "2026-12-28T13:27:25Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.midsuffolk.gov.uk/news",
@@ -821,11 +833,11 @@
       "source_id": "lowestoft-town-council",
       "page": {
         "url": "https://lowestofttowncouncil.gov.uk/latest-news/",
-        "checked_at": "2026-12-21T12:01:52Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://lowestofttowncouncil.gov.uk/latest-news/",
-        "title": "Lowestoft Town Council | Latest News - Lowestoft Town Council",
+        "checked_at": "2026-12-28T13:27:26Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
         "discovered_rss": [],
         "discovered_terms": []
       },
@@ -836,7 +848,7 @@
       "source_id": "suffolk-town-directory",
       "page": {
         "url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils",
-        "checked_at": "2026-12-21T12:01:50Z",
+        "checked_at": "2026-12-28T13:27:24Z",
         "status": "reachable_title_missing",
         "http_status": 200,
         "final_url": "https://www.suffolk.gov.uk/council-and-democracy/borough-district-parish-and-town-councils",
@@ -853,7 +865,7 @@
       "source_id": "cromer-town",
       "page": {
         "url": "https://www.cromer-tc.gov.uk/",
-        "checked_at": "2026-12-21T12:01:53Z",
+        "checked_at": "2026-12-28T13:27:27Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.cromer-tc.gov.uk/",
@@ -870,7 +882,7 @@
       "source_id": "sheringham-town",
       "page": {
         "url": "https://sheringhamtowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:01:54Z",
+        "checked_at": "2026-12-28T13:27:27Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -885,7 +897,7 @@
       "source_id": "thetford-town",
       "page": {
         "url": "https://www.thetfordtowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:01:54Z",
+        "checked_at": "2026-12-28T13:27:28Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -900,7 +912,7 @@
       "source_id": "dereham-town",
       "page": {
         "url": "https://www.derehamtowncouncil.info/",
-        "checked_at": "2026-12-21T12:01:56Z",
+        "checked_at": "2026-12-28T13:27:30Z",
         "status": "reachable_title_missing",
         "http_status": 200,
         "final_url": "https://www.derehamtowncouncil.info/",
@@ -915,7 +927,7 @@
       "source_id": "fakenham-town",
       "page": {
         "url": "https://www.fakenhamtowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:01:56Z",
+        "checked_at": "2026-12-28T13:27:30Z",
         "status": "reachable_title_missing",
         "http_status": 200,
         "final_url": "https://www.fakenhamtowncouncil.gov.uk/",
@@ -930,7 +942,7 @@
       "source_id": "swaffham-town",
       "page": {
         "url": "https://www.swaffhamtowncouncil.gov.uk/news/",
-        "checked_at": "2026-12-21T12:01:59Z",
+        "checked_at": "2026-12-28T13:27:30Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -945,7 +957,7 @@
       "source_id": "diss-town",
       "page": {
         "url": "https://www.diss.gov.uk/",
-        "checked_at": "2026-12-21T12:02:00Z",
+        "checked_at": "2026-12-28T13:27:31Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.diss.gov.uk/",
@@ -960,15 +972,13 @@
       "source_id": "hunstanton-town",
       "page": {
         "url": "https://www.hunstantontowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:02:00Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://www.hunstantontowncouncil.gov.uk/",
-        "title": "Hunstanton Town CouncilCookie Preferences Close Icon",
+        "checked_at": "2026-12-28T13:27:31Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
         "discovered_rss": [],
-        "discovered_terms": [
-          "https://www.hunstantontowncouncil.gov.uk/terms-of-use"
-        ]
+        "discovered_terms": []
       },
       "endpoints": [],
       "automation_allowed": false
@@ -977,18 +987,13 @@
       "source_id": "wymondham-town",
       "page": {
         "url": "https://wymondhamtowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:02:00Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://wymondhamtowncouncil.gov.uk/",
-        "title": "Wymondham Town Council",
-        "discovered_rss": [
-          "https://wymondhamtowncouncil.gov.uk/feed/",
-          "https://wymondhamtowncouncil.gov.uk/comments/feed/"
-        ],
-        "discovered_terms": [
-          "https://wymondhamtowncouncil.gov.uk/terms-of-use/"
-        ]
+        "checked_at": "2026-12-28T13:27:32Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
+        "discovered_rss": [],
+        "discovered_terms": []
       },
       "endpoints": [],
       "automation_allowed": false
@@ -997,7 +1002,7 @@
       "source_id": "north-walsham-town",
       "page": {
         "url": "https://www.northwalsham-tc.gov.uk/",
-        "checked_at": "2026-12-21T12:02:00Z",
+        "checked_at": "2026-12-28T13:27:32Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.northwalsham-tc.gov.uk/",
@@ -1012,7 +1017,7 @@
       "source_id": "downham-market-town",
       "page": {
         "url": "https://www.downhammarkettowncouncil.org.uk/",
-        "checked_at": "2026-12-21T12:02:00Z",
+        "checked_at": "2026-12-28T13:27:32Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.downhammarkettowncouncil.org.uk/",
@@ -1027,7 +1032,7 @@
       "source_id": "bury-town",
       "page": {
         "url": "https://www.burystedmunds-tc.gov.uk/",
-        "checked_at": "2026-12-21T12:02:00Z",
+        "checked_at": "2026-12-28T13:27:32Z",
         "status": "reachable_title_missing",
         "http_status": 200,
         "final_url": "https://www.burystedmunds-tc.gov.uk/",
@@ -1042,7 +1047,7 @@
       "source_id": "felixstowe-town",
       "page": {
         "url": "https://felixstowe.gov.uk/",
-        "checked_at": "2026-12-21T12:02:00Z",
+        "checked_at": "2026-12-28T13:27:33Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://felixstowe.gov.uk/",
@@ -1069,11 +1074,11 @@
       "source_id": "beccles-town",
       "page": {
         "url": "https://becclestowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:02:01Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://becclestowncouncil.gov.uk/",
-        "title": "Beccles Town Council | All you need to know about your local community, from council services and events to important news and information.Accessibility ToolsIncrease TextDecrease TextGreyscaleHigh Co",
+        "checked_at": "2026-12-28T13:27:33Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
         "discovered_rss": [],
         "discovered_terms": []
       },
@@ -1084,17 +1089,13 @@
       "source_id": "bungay-town",
       "page": {
         "url": "https://www.bungaytowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:02:01Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://bungaytowncouncil.gov.uk/",
-        "title": "Home - Bungay Town Council",
-        "discovered_rss": [
-          "https://bungaytowncouncil.gov.uk/feed/",
-          "https://bungaytowncouncil.gov.uk/comments/feed/"
-        ],
-        "discovered_terms": [],
-        "redirect_target": "https://bungaytowncouncil.gov.uk/"
+        "checked_at": "2026-12-28T13:27:33Z",
+        "status": "restricted",
+        "http_status": 403,
+        "final_url": "https://www.bungaytowncouncil.gov.uk/",
+        "title": null,
+        "discovered_rss": [],
+        "discovered_terms": []
       },
       "endpoints": [
         {
@@ -1110,7 +1111,7 @@
       "source_id": "southwold-town",
       "page": {
         "url": "https://southwoldtown.com/",
-        "checked_at": "2026-12-21T12:02:02Z",
+        "checked_at": "2026-12-28T13:27:34Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://southwoldtown.com/",
@@ -1128,7 +1129,7 @@
       "source_id": "newmarket-town",
       "page": {
         "url": "https://www.newmarket.gov.uk/",
-        "checked_at": "2026-12-21T12:02:03Z",
+        "checked_at": "2026-12-28T13:27:34Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1150,7 +1151,7 @@
       "source_id": "haverhill-town",
       "page": {
         "url": "https://haverhill-tc.gov.uk/",
-        "checked_at": "2026-12-21T12:02:04Z",
+        "checked_at": "2026-12-28T13:27:35Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://haverhill-tc.gov.uk/",
@@ -1168,12 +1169,14 @@
       "source_id": "sudbury-town",
       "page": {
         "url": "https://www.sudbury-tc.gov.uk/",
-        "checked_at": "2026-12-21T12:02:05Z",
-        "status": "reachable_title_missing",
+        "checked_at": "2026-12-28T13:27:35Z",
+        "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.sudbury-tc.gov.uk/",
-        "title": null,
-        "discovered_rss": [],
+        "title": "Sudbury Suffolk UK | Sudbury Town Council",
+        "discovered_rss": [
+          "https://www.sudbury-tc.gov.uk/blog-feed.xml"
+        ],
         "discovered_terms": []
       },
       "endpoints": [],
@@ -1183,11 +1186,11 @@
       "source_id": "stowmarket-town",
       "page": {
         "url": "https://stowmarkettowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:02:05Z",
-        "status": "reachable",
-        "http_status": 200,
+        "checked_at": "2026-12-28T13:27:35Z",
+        "status": "restricted",
+        "http_status": 403,
         "final_url": "https://stowmarkettowncouncil.gov.uk/",
-        "title": "Stowmarket Town Council | Stowmarket is a thriving market town, located at the geographical heart of rural Suffolk.",
+        "title": null,
         "discovered_rss": [],
         "discovered_terms": []
       },
@@ -1198,16 +1201,13 @@
       "source_id": "woodbridge-town",
       "page": {
         "url": "https://www.woodbridge-suffolk.gov.uk/",
-        "checked_at": "2026-12-21T12:02:05Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://woodbridge-suffolk.gov.uk/",
-        "title": "Welcome to the Woodbridge Town Council | Woodbridge Town CouncilFacebookTwitter",
+        "checked_at": "2026-12-28T13:27:35Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
         "discovered_rss": [],
-        "discovered_terms": [
-          "https://woodbridge-suffolk.gov.uk/terms-conditions/"
-        ],
-        "redirect_target": "https://woodbridge-suffolk.gov.uk/"
+        "discovered_terms": []
       },
       "endpoints": [],
       "automation_allowed": false
@@ -1216,7 +1216,7 @@
       "source_id": "aldeburgh-town",
       "page": {
         "url": "https://www.aldeburghtowncouncil.co.uk/",
-        "checked_at": "2026-12-21T12:02:08Z",
+        "checked_at": "2026-12-28T13:27:37Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1231,17 +1231,13 @@
       "source_id": "leiston-town",
       "page": {
         "url": "https://www.leistontowncouncil.gov.uk/",
-        "checked_at": "2026-12-21T12:02:11Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://leistontowncouncil.gov.uk/",
-        "title": "Leiston-cum-Sizewell – Town Council",
-        "discovered_rss": [
-          "https://leistontowncouncil.gov.uk/feed/",
-          "https://leistontowncouncil.gov.uk/comments/feed/"
-        ],
-        "discovered_terms": [],
-        "redirect_target": "https://leistontowncouncil.gov.uk/"
+        "checked_at": "2026-12-28T13:27:37Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
+        "discovered_rss": [],
+        "discovered_terms": []
       },
       "endpoints": [
         {
@@ -1257,7 +1253,7 @@
       "source_id": "norfolk-police",
       "page": {
         "url": "https://www.norfolk.police.uk/news/norfolk/news/",
-        "checked_at": "2026-12-21T12:02:15Z",
+        "checked_at": "2026-12-28T13:27:39Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1272,7 +1268,7 @@
       "source_id": "suffolk-police",
       "page": {
         "url": "https://www.suffolk.police.uk/news/suffolk/news/",
-        "checked_at": "2026-12-21T12:02:17Z",
+        "checked_at": "2026-12-28T13:27:40Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1287,7 +1283,7 @@
       "source_id": "norfolk-fire",
       "page": {
         "url": "https://www.norfolk.gov.uk/safety/norfolk-fire-and-rescue-service",
-        "checked_at": "2026-12-21T12:01:48Z",
+        "checked_at": "2026-12-28T13:27:26Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1302,7 +1298,7 @@
       "source_id": "suffolk-fire",
       "page": {
         "url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents",
-        "checked_at": "2026-12-21T12:01:53Z",
+        "checked_at": "2026-12-28T13:27:29Z",
         "status": "reachable_title_missing",
         "http_status": 200,
         "final_url": "https://www.suffolk.gov.uk/suffolk-fire-and-rescue-service/fire-service-incidents",
@@ -1319,7 +1315,7 @@
       "source_id": "police-data",
       "page": {
         "url": "https://data.police.uk/docs/",
-        "checked_at": "2026-12-21T12:02:18Z",
+        "checked_at": "2026-12-28T13:27:41Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://data.police.uk/docs/",
@@ -1341,13 +1337,15 @@
       "source_id": "nnuh",
       "page": {
         "url": "https://www.nnuh.nhs.uk/news-and-events/media-centre/press-releases/",
-        "checked_at": "2026-12-21T12:02:19Z",
-        "status": "robots_unavailable",
-        "http_status": null,
-        "final_url": null,
-        "title": null,
+        "checked_at": "2026-12-28T13:27:41Z",
+        "status": "reachable",
+        "http_status": 200,
+        "final_url": "https://www.nnuh.nhs.uk/news-and-events/media-centre/press-releases/",
+        "title": "Norfolk and Norwich University Hospitals NHS Foundation Trust » Press releases",
         "discovered_rss": [],
-        "discovered_terms": []
+        "discovered_terms": [
+          "https://www.nnuh.nhs.uk/terms-and-conditions/#cookies"
+        ]
       },
       "endpoints": [],
       "automation_allowed": false
@@ -1356,11 +1354,11 @@
       "source_id": "james-paget",
       "page": {
         "url": "https://www.jpaget.nhs.uk/",
-        "checked_at": "2026-12-21T12:02:19Z",
-        "status": "robots_unavailable",
-        "http_status": null,
-        "final_url": null,
-        "title": null,
+        "checked_at": "2026-12-28T13:27:41Z",
+        "status": "reachable",
+        "http_status": 200,
+        "final_url": "https://www.jpaget.nhs.uk/",
+        "title": "Home | James Paget University Hospitals NHS Foundation TrustCare Quality Commission Logo",
         "discovered_rss": [],
         "discovered_terms": []
       },
@@ -1371,7 +1369,7 @@
       "source_id": "qeh",
       "page": {
         "url": "https://qehklmediahub.com/",
-        "checked_at": "2026-12-21T12:02:24Z",
+        "checked_at": "2026-12-28T13:27:41Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://qehklmediahub.com/",
@@ -1396,8 +1394,8 @@
       "source_id": "esneft",
       "page": {
         "url": "https://www.esneft.nhs.uk/",
-        "checked_at": "2026-12-21T12:02:25Z",
-        "status": "robots_rate_limited",
+        "checked_at": "2026-12-28T13:27:42Z",
+        "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
         "title": null,
@@ -1411,7 +1409,7 @@
       "source_id": "west-suffolk-nhs",
       "page": {
         "url": "https://www.wsh.nhs.uk/news/newsroom",
-        "checked_at": "2026-12-21T12:02:28Z",
+        "checked_at": "2026-12-28T13:27:42Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.wsh.nhs.uk/news/newsroom",
@@ -1426,7 +1424,7 @@
       "source_id": "nsft",
       "page": {
         "url": "https://www.nsft.nhs.uk/news/",
-        "checked_at": "2026-12-21T12:02:28Z",
+        "checked_at": "2026-12-28T13:27:42Z",
         "status": "robots_rate_limited",
         "http_status": null,
         "final_url": null,
@@ -1441,7 +1439,7 @@
       "source_id": "eec-nhs",
       "page": {
         "url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/",
-        "checked_at": "2026-12-21T12:02:29Z",
+        "checked_at": "2026-12-28T13:27:42Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://eastofenglandcommunityhealthandcare.nhs.uk/news/",
@@ -1456,7 +1454,7 @@
       "source_id": "east-ambulance",
       "page": {
         "url": "https://www.eastamb.nhs.uk/",
-        "checked_at": "2026-12-21T12:02:29Z",
+        "checked_at": "2026-12-28T13:27:44Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.eastamb.nhs.uk/",
@@ -1471,7 +1469,7 @@
       "source_id": "norfolk-suffolk-icb",
       "page": {
         "url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/",
-        "checked_at": "2026-12-21T12:02:37Z",
+        "checked_at": "2026-12-28T13:27:44Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.norfolkandsuffolk.icb.nhs.uk/news/",
@@ -1488,7 +1486,7 @@
       "source_id": "nhs-england-east",
       "page": {
         "url": "https://www.england.nhs.uk/east-of-england/news/",
-        "checked_at": "2026-12-21T12:02:38Z",
+        "checked_at": "2026-12-28T13:27:45Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1499,7 +1497,7 @@
       "endpoints": [
         {
           "url": "https://www.england.nhs.uk/east-of-england/feed/",
-          "checked_at": "2026-12-21T12:02:38Z",
+          "checked_at": "2026-12-28T13:27:48Z",
           "status": "robots_unavailable",
           "http_status": null,
           "final_url": null,
@@ -1515,13 +1513,17 @@
       "source_id": "uea",
       "page": {
         "url": "https://www.uea.ac.uk/about/news",
-        "checked_at": "2026-12-21T12:02:38Z",
-        "status": "robots_unavailable",
-        "http_status": null,
-        "final_url": null,
-        "title": null,
+        "checked_at": "2026-12-28T13:27:46Z",
+        "status": "reachable",
+        "http_status": 200,
+        "final_url": "https://www.uea.ac.uk/about/news",
+        "title": "University of East Anglia News | UEA",
         "discovered_rss": [],
-        "discovered_terms": []
+        "discovered_terms": [
+          "https://www.uea.ac.uk/about/university-information/statutory-and-legal/website",
+          "https://www.uea.ac.uk/about/university-information/statutory-and-legal/data-protection/cookie-policy",
+          "https://www.uea.ac.uk/about/university-information/statutory-and-legal/data-protection"
+        ]
       },
       "endpoints": [],
       "automation_allowed": false
@@ -1530,7 +1532,7 @@
       "source_id": "university-suffolk",
       "page": {
         "url": "https://www.uos.ac.uk/about/news/",
-        "checked_at": "2026-12-21T12:02:40Z",
+        "checked_at": "2026-12-28T13:27:46Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.uos.ac.uk/about/news/",
@@ -1545,7 +1547,7 @@
       "source_id": "norwich-arts",
       "page": {
         "url": "https://norwichuni.ac.uk/all-news/",
-        "checked_at": "2026-12-21T12:02:40Z",
+        "checked_at": "2026-12-28T13:27:46Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://norwichuni.ac.uk/all-news/",
@@ -1560,15 +1562,13 @@
       "source_id": "city-college",
       "page": {
         "url": "https://www.ccn.ac.uk/",
-        "checked_at": "2026-12-21T12:02:41Z",
-        "status": "reachable",
-        "http_status": 200,
+        "checked_at": "2026-12-28T13:27:47Z",
+        "status": "restricted",
+        "http_status": 403,
         "final_url": "https://www.ccn.ac.uk/",
-        "title": "Start your journey at City College Norwich",
+        "title": null,
         "discovered_rss": [],
-        "discovered_terms": [
-          "https://policies.google.com/terms"
-        ]
+        "discovered_terms": []
       },
       "endpoints": [],
       "automation_allowed": false
@@ -1577,7 +1577,7 @@
       "source_id": "east-coast-college",
       "page": {
         "url": "https://www.eastcoast.ac.uk/news/",
-        "checked_at": "2026-12-21T12:02:41Z",
+        "checked_at": "2026-12-28T13:27:47Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1592,7 +1592,7 @@
       "source_id": "west-suffolk-college",
       "page": {
         "url": "https://www.wsc.ac.uk/about-the-college/news",
-        "checked_at": "2026-12-21T12:02:42Z",
+        "checked_at": "2026-12-28T13:27:47Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.wsc.ac.uk/about-the-college/news",
@@ -1625,7 +1625,7 @@
       "source_id": "college-west-anglia",
       "page": {
         "url": "https://www.cwa.ac.uk/",
-        "checked_at": "2026-12-21T12:02:46Z",
+        "checked_at": "2026-12-28T13:27:48Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://cwa.ac.uk/",
@@ -1641,7 +1641,7 @@
       "source_id": "suffolk-new-college",
       "page": {
         "url": "https://www.suffolk.ac.uk/",
-        "checked_at": "2026-12-21T12:02:46Z",
+        "checked_at": "2026-12-28T13:27:48Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1656,7 +1656,7 @@
       "source_id": "east-norfolk-sixth",
       "page": {
         "url": "https://www.eastnorfolk.ac.uk/",
-        "checked_at": "2026-12-21T12:02:46Z",
+        "checked_at": "2026-12-28T13:27:48Z",
         "status": "robots_disallowed",
         "http_status": null,
         "final_url": null,
@@ -1671,7 +1671,7 @@
       "source_id": "norfolk-chamber",
       "page": {
         "url": "https://norfolkchamber.co.uk/news/",
-        "checked_at": "2026-12-21T12:02:46Z",
+        "checked_at": "2026-12-28T13:27:49Z",
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://norfolkchamber.co.uk/news/",
@@ -1686,7 +1686,7 @@
       "source_id": "suffolk-chamber",
       "page": {
         "url": "https://www.suffolkchamber.co.uk/",
-        "checked_at": "2026-12-21T12:02:47Z",
+        "checked_at": "2026-12-28T13:27:51Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.suffolkchamber.co.uk/",
@@ -1701,7 +1701,7 @@
       "source_id": "greater-anglia",
       "page": {
         "url": "https://www.journeycheck.com/greateranglia/",
-        "checked_at": "2026-12-21T12:02:48Z",
+        "checked_at": "2026-12-28T13:27:51Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.journeycheck.com/greateranglia/",
@@ -1712,7 +1712,7 @@
       "endpoints": [
         {
           "url": "https://rss.journeycheck.com/greateranglia/",
-          "checked_at": "2026-12-21T12:02:55Z",
+          "checked_at": "2026-12-28T13:27:59Z",
           "status": "feed_valid",
           "http_status": 200,
           "final_url": "https://rss.journeycheck.com/greateranglia/",
@@ -1728,7 +1728,7 @@
       "source_id": "national-rail",
       "page": {
         "url": "https://www.nationalrail.co.uk/status-and-disruptions/",
-        "checked_at": "2026-12-21T12:02:49Z",
+        "checked_at": "2026-12-28T13:27:52Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.nationalrail.co.uk/disruptions/",
@@ -1753,7 +1753,7 @@
       "source_id": "great-northern",
       "page": {
         "url": "https://www.greatnorthernrail.com/service-updates/service-updates",
-        "checked_at": "2026-12-21T12:02:49Z",
+        "checked_at": "2026-12-28T13:27:54Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1768,7 +1768,7 @@
       "source_id": "emr",
       "page": {
         "url": "https://www.eastmidlandsrailway.co.uk/timetables-updates/live-train-search",
-        "checked_at": "2026-12-21T12:02:50Z",
+        "checked_at": "2026-12-28T13:27:55Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1783,7 +1783,7 @@
       "source_id": "first-bus",
       "page": {
         "url": "https://www.firstbus.co.uk/norfolk-suffolk/service-updates",
-        "checked_at": "2026-12-21T12:02:51Z",
+        "checked_at": "2026-12-28T13:27:56Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.firstbus.co.uk/norfolk-suffolk/service-updates",
@@ -1798,7 +1798,7 @@
       "source_id": "lynx-bus",
       "page": {
         "url": "https://www.lynxbus.co.uk/service-updates",
-        "checked_at": "2026-12-21T12:02:51Z",
+        "checked_at": "2026-12-28T13:27:57Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1813,7 +1813,7 @@
       "source_id": "central-connect",
       "page": {
         "url": "https://www.central-connect.co.uk/services",
-        "checked_at": "2026-12-21T12:02:52Z",
+        "checked_at": "2026-12-28T13:27:57Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1828,7 +1828,7 @@
       "source_id": "sanders",
       "page": {
         "url": "https://www.sanderscoaches.com/service-updates",
-        "checked_at": "2026-12-21T12:02:52Z",
+        "checked_at": "2026-12-28T13:27:58Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -1843,7 +1843,7 @@
       "source_id": "ipswich-buses",
       "page": {
         "url": "https://ipswichbuses.co.uk/news/",
-        "checked_at": "2026-12-21T12:02:54Z",
+        "checked_at": "2026-12-28T13:27:58Z",
         "status": "robots_rate_limited",
         "http_status": null,
         "final_url": null,
@@ -1858,15 +1858,12 @@
       "source_id": "borderbus",
       "page": {
         "url": "https://www.border-bus.co.uk/",
-        "checked_at": "2026-12-21T12:02:54Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://www.border-bus.co.uk/",
-        "title": "Home -",
-        "discovered_rss": [
-          "https://www.border-bus.co.uk/feed/",
-          "https://www.border-bus.co.uk/comments/feed/"
-        ],
+        "checked_at": "2026-12-28T13:27:58Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
+        "discovered_rss": [],
         "discovered_terms": []
       },
       "endpoints": [
@@ -1883,7 +1880,7 @@
       "source_id": "stephensons",
       "page": {
         "url": "https://stephensonsofessex.com/service-updates/",
-        "checked_at": "2026-12-21T12:02:54Z",
+        "checked_at": "2026-12-28T13:27:59Z",
         "status": "robots_disallowed",
         "http_status": null,
         "final_url": null,
@@ -1898,7 +1895,7 @@
       "source_id": "national-highways",
       "page": {
         "url": "https://nationalhighways.co.uk/roads-and-travel/live-travel-updates/current-incidents-disruptions-and-delays/",
-        "checked_at": "2026-12-21T12:02:55Z",
+        "checked_at": "2026-12-28T13:27:59Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://nationalhighways.co.uk/roads-and-travel/live-travel-updates/current-incidents-disruptions-and-delays/",
@@ -1915,7 +1912,7 @@
       "source_id": "bods",
       "page": {
         "url": "https://www.gov.uk/government/collections/bus-open-data-service",
-        "checked_at": "2026-12-21T12:02:56Z",
+        "checked_at": "2026-12-28T13:28:00Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.gov.uk/government/collections/bus-open-data-service",
@@ -1940,7 +1937,7 @@
       "source_id": "waze",
       "page": {
         "url": "https://www.waze.com/live-map",
-        "checked_at": "2026-12-21T12:02:56Z",
+        "checked_at": "2026-12-28T13:28:01Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.waze.com/live-map",
@@ -1962,7 +1959,7 @@
       "source_id": "norwich-theatre",
       "page": {
         "url": "https://norwichtheatre.org/",
-        "checked_at": "2026-12-21T12:02:56Z",
+        "checked_at": "2026-12-28T13:28:01Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://norwichtheatre.org/",
@@ -1979,7 +1976,7 @@
       "source_id": "marina-theatre",
       "page": {
         "url": "https://www.marinatheatre.co.uk/",
-        "checked_at": "2026-12-21T12:02:56Z",
+        "checked_at": "2026-12-28T13:28:01Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.marinatheatre.co.uk/",
@@ -2005,19 +2002,13 @@
       "source_id": "ipswich-theatres",
       "page": {
         "url": "https://ipswichtheatres.co.uk/",
-        "checked_at": "2026-12-21T12:02:57Z",
-        "status": "reachable",
-        "http_status": 200,
+        "checked_at": "2026-12-28T13:28:02Z",
+        "status": "restricted",
+        "http_status": 403,
         "final_url": "https://ipswichtheatres.co.uk/",
-        "title": "Home",
-        "discovered_rss": [
-          "https://ipswichtheatres.co.uk/feed/",
-          "https://ipswichtheatres.co.uk/comments/feed/",
-          "https://ipswichtheatres.co.uk/home/feed/"
-        ],
-        "discovered_terms": [
-          "https://ipswichtheatres.co.uk/terms-and-conditions/"
-        ]
+        "title": null,
+        "discovered_rss": [],
+        "discovered_terms": []
       },
       "endpoints": [
         {
@@ -2033,18 +2024,13 @@
       "source_id": "theatre-royal-bury",
       "page": {
         "url": "https://theatreroyal.org/",
-        "checked_at": "2026-12-21T12:02:57Z",
-        "status": "reachable",
-        "http_status": 200,
+        "checked_at": "2026-12-28T13:28:03Z",
+        "status": "restricted",
+        "http_status": 403,
         "final_url": "https://theatreroyal.org/",
-        "title": "Theatre Royal Bury St Edmunds | Theatre, Comedy, Music",
-        "discovered_rss": [
-          "https://theatreroyal.org/feed/",
-          "https://theatreroyal.org/comments/feed/"
-        ],
-        "discovered_terms": [
-          "https://theatreroyal.org/terms-conditions/"
-        ]
+        "title": null,
+        "discovered_rss": [],
+        "discovered_terms": []
       },
       "endpoints": [
         {
@@ -2060,7 +2046,7 @@
       "source_id": "kl-corn-exchange",
       "page": {
         "url": "https://www.kingslynncornexchange.co.uk/",
-        "checked_at": "2026-12-21T12:02:57Z",
+        "checked_at": "2026-12-28T13:28:03Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.kingslynncornexchange.co.uk/",
@@ -2075,15 +2061,13 @@
       "source_id": "st-georges-theatre",
       "page": {
         "url": "https://stgeorgestheatre.com/",
-        "checked_at": "2026-12-21T12:02:57Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://stgeorgestheatre.com/",
-        "title": "St George's Theatre - Great Entertainment in Great Yarmouth - St George's Theatre",
+        "checked_at": "2026-12-28T13:28:03Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
         "discovered_rss": [],
-        "discovered_terms": [
-          "https://stgeorgestheatre.com/terms-and-conditions/"
-        ]
+        "discovered_terms": []
       },
       "endpoints": [],
       "automation_allowed": false
@@ -2092,7 +2076,7 @@
       "source_id": "norfolk-museums",
       "page": {
         "url": "https://www.museums.norfolk.gov.uk/",
-        "checked_at": "2026-12-21T12:02:57Z",
+        "checked_at": "2026-12-28T13:28:03Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -2107,17 +2091,13 @@
       "source_id": "colchester-ipswich-museums",
       "page": {
         "url": "https://www.cimuseums.org.uk/",
-        "checked_at": "2026-12-21T12:02:58Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://cimuseums.org.uk/",
-        "title": "Home - Colchester + Ipswich Museums",
-        "discovered_rss": [
-          "https://cimuseums.org.uk/feed/",
-          "https://cimuseums.org.uk/comments/feed/"
-        ],
-        "discovered_terms": [],
-        "redirect_target": "https://cimuseums.org.uk/"
+        "checked_at": "2026-12-28T13:28:04Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
+        "discovered_rss": [],
+        "discovered_terms": []
       },
       "endpoints": [
         {
@@ -2133,14 +2113,12 @@
       "source_id": "snape-maltings",
       "page": {
         "url": "https://www.brittenpearsarts.org/",
-        "checked_at": "2026-12-21T12:02:58Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://www.brittenpearsarts.org/",
-        "title": "Home | Britten Pears Arts",
-        "discovered_rss": [
-          "https://www.brittenpearsarts.org/feed.rss"
-        ],
+        "checked_at": "2026-12-28T13:28:04Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
+        "discovered_rss": [],
         "discovered_terms": []
       },
       "endpoints": [],
@@ -2150,7 +2128,7 @@
       "source_id": "apex-bury",
       "page": {
         "url": "https://www.theapex.co.uk/",
-        "checked_at": "2026-12-21T12:02:59Z",
+        "checked_at": "2026-12-28T13:28:04Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.theapex.co.uk/",
@@ -2165,7 +2143,7 @@
       "source_id": "visit-norfolk",
       "page": {
         "url": "https://visitnorfolk.co.uk/",
-        "checked_at": "2026-12-21T12:02:59Z",
+        "checked_at": "2026-12-28T13:28:04Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://visitnorfolk.co.uk/",
@@ -2180,7 +2158,7 @@
       "source_id": "visit-suffolk",
       "page": {
         "url": "https://visitsuffolk.com/",
-        "checked_at": "2026-12-21T12:02:59Z",
+        "checked_at": "2026-12-28T13:28:05Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://visitsuffolk.com/",
@@ -2195,7 +2173,7 @@
       "source_id": "norfolk-showground",
       "page": {
         "url": "https://norfolkshowground.co.uk/",
-        "checked_at": "2026-12-21T12:03:01Z",
+        "checked_at": "2026-12-28T13:28:06Z",
         "status": "reachable_title_missing",
         "http_status": 200,
         "final_url": "https://norfolkshowground.co.uk/",
@@ -2210,7 +2188,7 @@
       "source_id": "suffolk-show",
       "page": {
         "url": "https://www.suffolkshow.co.uk/",
-        "checked_at": "2026-12-21T12:03:01Z",
+        "checked_at": "2026-12-28T13:28:06Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://suffolkshow.co.uk/",
@@ -2228,7 +2206,7 @@
       "source_id": "norfolk-norwich-festival",
       "page": {
         "url": "https://nnfestival.org.uk/",
-        "checked_at": "2026-12-21T12:03:01Z",
+        "checked_at": "2026-12-28T13:28:14Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://nnfestival.org.uk/",
@@ -2253,7 +2231,7 @@
       "source_id": "latitude-festival",
       "page": {
         "url": "https://www.latitudefestival.com/",
-        "checked_at": "2026-12-21T12:03:02Z",
+        "checked_at": "2026-12-28T13:28:14Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.latitudefestival.com/",
@@ -2270,7 +2248,7 @@
       "source_id": "visit-bury",
       "page": {
         "url": "https://www.visit-burystedmunds.co.uk/",
-        "checked_at": "2026-12-21T12:03:02Z",
+        "checked_at": "2026-12-28T13:28:14Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://visit-burystedmunds.co.uk/",
@@ -2286,7 +2264,7 @@
       "source_id": "environment-agency",
       "page": {
         "url": "https://www.gov.uk/government/organisations/environment-agency",
-        "checked_at": "2026-12-21T12:02:58Z",
+        "checked_at": "2026-12-28T13:28:03Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.gov.uk/government/organisations/environment-agency",
@@ -2308,7 +2286,7 @@
         },
         {
           "url": "https://environment.data.gov.uk/flood-monitoring/id/floods",
-          "checked_at": "2026-12-21T12:03:02Z",
+          "checked_at": "2026-12-28T13:28:19Z",
           "status": "api_json_valid",
           "http_status": 200,
           "final_url": "https://environment.data.gov.uk/flood-monitoring/id/floods",
@@ -2324,7 +2302,7 @@
       "source_id": "met-office",
       "page": {
         "url": "https://weather.metoffice.gov.uk/guides/rss",
-        "checked_at": "2026-12-21T12:03:03Z",
+        "checked_at": "2026-12-28T13:28:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://weather.metoffice.gov.uk/guides/rss",
@@ -2338,7 +2316,7 @@
       "endpoints": [
         {
           "url": "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ee",
-          "checked_at": "2026-12-21T12:03:09Z",
+          "checked_at": "2026-12-28T13:28:20Z",
           "status": "robots_disallowed",
           "http_status": null,
           "final_url": null,
@@ -2354,13 +2332,15 @@
       "source_id": "open-meteo",
       "page": {
         "url": "https://open-meteo.com/en/docs",
-        "checked_at": "2026-12-21T12:03:03Z",
+        "checked_at": "2026-12-28T13:28:15Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://open-meteo.com/en/docs",
         "title": "🌦️ Docs | Open-Meteo.comGitHubX",
         "discovered_rss": [],
-        "discovered_terms": []
+        "discovered_terms": [
+          "https://open-meteo.com/en/terms"
+        ]
       },
       "endpoints": [
         {
@@ -2376,7 +2356,7 @@
       "source_id": "broads-authority",
       "page": {
         "url": "https://www.broads-authority.gov.uk/",
-        "checked_at": "2026-12-21T12:03:03Z",
+        "checked_at": "2026-12-28T13:28:16Z",
         "status": "robots_unavailable",
         "http_status": null,
         "final_url": null,
@@ -2391,7 +2371,7 @@
       "source_id": "norfolk-wildlife",
       "page": {
         "url": "https://www.norfolkwildlifetrust.org.uk/",
-        "checked_at": "2026-12-21T12:03:04Z",
+        "checked_at": "2026-12-28T13:28:16Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.norfolkwildlifetrust.org.uk/",
@@ -2406,7 +2386,7 @@
       "source_id": "suffolk-wildlife",
       "page": {
         "url": "https://www.suffolkwildlifetrust.org/",
-        "checked_at": "2026-12-21T12:03:06Z",
+        "checked_at": "2026-12-28T13:28:16Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.suffolkwildlifetrust.org/",
@@ -2423,7 +2403,7 @@
       "source_id": "natural-england",
       "page": {
         "url": "https://www.gov.uk/government/organisations/natural-england",
-        "checked_at": "2026-12-21T12:03:14Z",
+        "checked_at": "2026-12-28T13:28:26Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.gov.uk/government/organisations/natural-england",
@@ -2450,13 +2430,15 @@
       "source_id": "norwich-city-fc",
       "page": {
         "url": "https://www.canaries.co.uk/",
-        "checked_at": "2026-12-21T12:03:07Z",
-        "status": "robots_unavailable",
-        "http_status": null,
-        "final_url": null,
-        "title": null,
+        "checked_at": "2026-12-28T13:28:18Z",
+        "status": "reachable",
+        "http_status": 200,
+        "final_url": "https://www.canaries.co.uk/",
+        "title": "Norwich City Football ClubSearch IconSocial / FacebookIcon / Social / InstagramX IconSocial / YoutubeIcon / Social / TikTok",
         "discovered_rss": [],
-        "discovered_terms": []
+        "discovered_terms": [
+          "https://www.canaries.co.uk/terms-of-use"
+        ]
       },
       "endpoints": [],
       "automation_allowed": false
@@ -2465,7 +2447,7 @@
       "source_id": "ipswich-town-fc",
       "page": {
         "url": "https://www.itfc.co.uk/",
-        "checked_at": "2026-12-21T12:03:07Z",
+        "checked_at": "2026-12-28T13:28:19Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.itfc.co.uk/",
@@ -2480,7 +2462,7 @@
       "source_id": "kings-lynn-town-fc",
       "page": {
         "url": "https://www.kltown.co.uk/",
-        "checked_at": "2026-12-21T12:03:08Z",
+        "checked_at": "2026-12-28T13:28:20Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.kltown.co.uk/",
@@ -2506,7 +2488,7 @@
       "source_id": "lowestoft-town-fc",
       "page": {
         "url": "https://www.lowestofttownfc.co.uk/",
-        "checked_at": "2026-12-21T12:03:08Z",
+        "checked_at": "2026-12-28T13:28:20Z",
         "status": "robots_rate_limited",
         "http_status": null,
         "final_url": null,
@@ -2521,15 +2503,12 @@
       "source_id": "bury-town-fc",
       "page": {
         "url": "https://www.burytownfc.co.uk/",
-        "checked_at": "2026-12-21T12:03:09Z",
-        "status": "reachable",
-        "http_status": 200,
-        "final_url": "https://www.burytownfc.co.uk/",
-        "title": "Bury Town FC | Founded 1872 · Ram Meadow, Bury St Edmunds",
-        "discovered_rss": [
-          "https://www.burytownfc.co.uk/feed/",
-          "https://www.burytownfc.co.uk/comments/feed/"
-        ],
+        "checked_at": "2026-12-28T13:28:20Z",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "final_url": null,
+        "title": null,
+        "discovered_rss": [],
         "discovered_terms": []
       },
       "endpoints": [
@@ -2546,7 +2525,7 @@
       "source_id": "govuk-news",
       "page": {
         "url": "https://www.gov.uk/search/news-and-communications",
-        "checked_at": "2026-12-21T12:03:15Z",
+        "checked_at": "2026-12-28T13:28:26Z",
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.gov.uk/search/news-and-communications",
@@ -2559,7 +2538,7 @@
       "endpoints": [
         {
           "url": "https://www.gov.uk/api/search.json",
-          "checked_at": "2026-12-21T12:03:16Z",
+          "checked_at": "2026-12-28T13:28:28Z",
           "status": "api_json_valid",
           "http_status": 200,
           "final_url": "https://www.gov.uk/api/search.json",
@@ -2573,12 +2552,12 @@
     }
   ],
   "counts": {
-    "reachable": 98,
-    "robots_unavailable": 29,
-    "robots_rate_limited": 5,
-    "reachable_title_missing": 8,
-    "robots_disallowed": 2,
-    "restricted": 1
+    "reachable": 87,
+    "robots_unavailable": 37,
+    "robots_rate_limited": 4,
+    "reachable_title_missing": 7,
+    "restricted": 6,
+    "robots_disallowed": 2
   },
   "note": "Reachability and RSS discovery are technical checks only, never licence, editorial approval, article access or feed freshness."
 }
