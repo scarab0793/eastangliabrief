@@ -1614,6 +1614,12 @@
       "reason": "Report centres on disputed allegations about stadium staff and private medical treatment; the incident occurred in London, outside the supported local towns.",
       "checked_at": "2026-12-28T07:36:51Z",
       "retry_after": "2026-12-29T07:36:51Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c9x2e8683n30o": {
+      "decision": "hold",
+      "reason": "Fatal police shooting remains under investigation with an inquest pending and uncertain circumstances; sensitive death and firearms claims require separate editorial review.",
+      "checked_at": "2026-12-28T08:34:51Z",
+      "retry_after": "2026-12-29T08:34:51Z"
     }
   }
 }
