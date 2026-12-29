@@ -1632,6 +1632,12 @@
       "reason": "Publication validator rejects the word Murder in a historical book title within an otherwise benign heritage-donation report. Owner review of the overbroad content gate is needed; do not bypass validation.",
       "checked_at": "2026-12-29T08:35:08Z",
       "retry_after": "2026-12-30T08:35:08Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cm7920r5evlxo": {
+      "decision": "hold",
+      "reason": "Inspect could not establish an unambiguous original publication date; no verified dated article evidence for publication.",
+      "checked_at": "2026-12-29T09:36:47Z",
+      "retry_after": "2026-12-30T09:36:47Z"
     }
   }
 }
