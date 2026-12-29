@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T13:35:36Z",
+  "generated_at": "2026-12-29T00:35:32Z",
   "posts": [
     {
       "key": "article:ab7d334fa06d86550df3ceea",
@@ -41,42 +41,42 @@
       "content_hash": "303348e87cc1b97812bc475903f27e8f52dddcdeee64fbdcb81472db7a392ce9"
     },
     {
-      "key": "daily:2026-12-28",
+      "key": "daily:2026-12-29",
       "kind": "daily",
-      "title": "Daily Briefing · 28 December 2026",
+      "title": "Daily Briefing · 29 December 2026",
       "summary": "Norfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-28/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-29/",
       "article_ids": [
         "ab7d334fa06d86550df3ceea"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/480c9c36755a2fbc9070.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/cdaf5a95d201e8aad897.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-28/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
+          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-29/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-29/"
         },
         "x": {
-          "text": "Daily Briefing · 28 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
+          "text": "Daily Briefing · 29 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-29/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-29/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 28 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
+          "text": "Daily Briefing · 29 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-29/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-29/"
         },
         "threads": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-28/"
+          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-29/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-29/"
         },
         "instagram": {
-          "text": "Daily Briefing · 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-28/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/480c9c36755a2fbc9070.png",
-          "alt": "Daily Briefing · 28 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-29/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/cdaf5a95d201e8aad897.png",
+          "alt": "Daily Briefing · 29 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-28T00:35:40Z",
-      "content_hash": "8fcea11be2c206dd2f183a4c0ef6f21cdf81d6649bee4b741f72a597f58128fc"
+      "published_at": "2026-12-29T00:35:32Z",
+      "content_hash": "fd96a5617a524d5faceb3e262127a597b115d0c5b2e0d457790e959c9da37cce"
     },
     {
       "key": "weekly:week-2026-12-28",
