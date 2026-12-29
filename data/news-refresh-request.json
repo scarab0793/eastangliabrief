@@ -1,5 +1,5 @@
 {
   "schema_version": 1,
-  "requested_at": "2026-12-29T15:37:27Z",
-  "reason": "No source check since 12:57 UTC and no active refresh. Recover discovery without publishing articles."
+  "requested_at": "2026-12-29T17:35:08Z",
+  "reason": "No source check since 15:38 UTC. No active newsroom run or recovery in the past hour. Refresh discovery only."
 }
