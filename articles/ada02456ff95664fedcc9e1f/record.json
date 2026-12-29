@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1798529878000,
+    "label": "2026-12-29",
+    "verified": true
+  },
+  "item": {
+    "id": "ada02456ff95664fedcc9e1f",
+    "when": "29 Dec",
+    "published_at": "2026-12-29T07:37:58Z",
+    "site_published_at": "2026-12-29T07:37:58Z",
+    "collected_at": "2026-12-29T07:37:58Z",
+    "source_published_on": "2026-12-29",
+    "title": "Ipswich couple lead UK Elvis fan club into anniversary year",
+    "summary": "Candy Rose and Adrian Tedeschi run the official UK Elvis Presley fan club from Ipswich and operate a memorabilia shop at their home. The club approaches its 70th anniversary next year.",
+    "body": "Rose and Tedeschi put themselves forward to take over the club in 2024 as its previous president prepared to hand it on. They now report a membership of about 10,000.\n\nThe organisation began in August 1957. Their Ipswich shop grew from Tedeschi's collection of Presley records and memorabilia, with visitors travelling from overseas to browse and buy items.",
+    "url": "https://www.bbc.co.uk/news/articles/cxr5gj5582vno",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "community",
+    "categories": [
+      "community"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cxr5gj5582vno"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-29T07:37:58Z",
+      "evidence_sha256": "29819cbf8e4ab6c13611c68b9ebe690f71b2de05abf6dc8091de33d3e52f763f",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-29T07:37:58Z"
+    }
+  }
+}

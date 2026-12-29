@@ -1,58 +1,97 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:35:32Z",
+  "generated_at": "2026-12-29T07:38:21Z",
   "posts": [
     {
-      "key": "article:ab7d334fa06d86550df3ceea",
+      "key": "article:ae1528eaf79c5d2a5204e2a8",
       "kind": "article",
-      "title": "Bury Drop In reports growing demand for free lunches",
-      "summary": "Bury Drop In says demand for its meal service has risen each year since the pandemic. The charity recorded 3,504 meals and support for 406 people between April 2025 and March 2026.",
-      "url": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
+      "title": "Colegate tops Norfolk parking notice figures",
+      "summary": "Colegate in Norwich recorded 990 parking penalty notices in the reporting period from July 2025 to July 2026. It had the highest street total in Norfolk.",
+      "url": "https://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/",
       "article_ids": [
-        "ab7d334fa06d86550df3ceea"
+        "ae1528eaf79c5d2a5204e2a8"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/532b4c07eddabce78c8a.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/59bfd308355c1d92b212.png",
       "variants": {
         "facebook": {
-          "text": "Bury Drop In reports growing demand for free lunches\n\nBury Drop In says demand for its meal service has risen each year since the pandemic. The charity recorded 3,504 meals and support for 406 people between April 2025 and March 2026.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
-          "link": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/"
+          "text": "Colegate tops Norfolk parking notice figures\n\nColegate in Norwich recorded 990 parking penalty notices in the reporting period from July 2025 to July 2026. It had the highest street total in Norfolk.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/",
+          "link": "https://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/"
         },
         "x": {
-          "text": "Bury Drop In reports growing demand for free lunches\nhttps://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
-          "link": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/"
+          "text": "Colegate tops Norfolk parking notice figures\nhttps://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/",
+          "link": "https://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/"
         },
         "bluesky": {
-          "text": "Bury Drop In reports growing demand for free lunches\nhttps://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
-          "link": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/"
+          "text": "Colegate tops Norfolk parking notice figures\nhttps://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/",
+          "link": "https://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/"
         },
         "threads": {
-          "text": "Bury Drop In reports growing demand for free lunches\n\nBury Drop In says demand for its meal service has risen each year since the pandemic.…\nhttps://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
-          "link": "https://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/"
+          "text": "Colegate tops Norfolk parking notice figures\n\nColegate in Norwich recorded 990 parking penalty notices in the reporting period from…\nhttps://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/",
+          "link": "https://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/"
         },
         "instagram": {
-          "text": "Bury Drop In reports growing demand for free lunches\n\nBury Drop In says demand for its meal service has risen each year since the pandemic. The charity recorded 3,504 meals and support for 406 people between April 2025 and March 2026.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ab7d334fa06d86550df3ceea/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/532b4c07eddabce78c8a.png",
-          "alt": "Bury Drop In reports growing demand for free lunches — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Colegate tops Norfolk parking notice figures\n\nColegate in Norwich recorded 990 parking penalty notices in the reporting period from July 2025 to July 2026. It had the highest street total in Norfolk.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ae1528eaf79c5d2a5204e2a8/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/59bfd308355c1d92b212.png",
+          "alt": "Colegate tops Norfolk parking notice figures — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-28T07:37:07Z",
-      "content_hash": "303348e87cc1b97812bc475903f27e8f52dddcdeee64fbdcb81472db7a392ce9"
+      "published_at": "2026-12-29T07:37:58Z",
+      "content_hash": "ed36603f42af79865a5a12d31a9d33ce15ea05a39300c27d9b005de572534036"
+    },
+    {
+      "key": "article:ada02456ff95664fedcc9e1f",
+      "kind": "article",
+      "title": "Ipswich couple lead UK Elvis fan club into anniversary year",
+      "summary": "Candy Rose and Adrian Tedeschi run the official UK Elvis Presley fan club from Ipswich and operate a memorabilia shop at their home. The club approaches its 70th anniversary next year.",
+      "url": "https://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/",
+      "article_ids": [
+        "ada02456ff95664fedcc9e1f"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/3decb58703453dfad248.png",
+      "variants": {
+        "facebook": {
+          "text": "Ipswich couple lead UK Elvis fan club into anniversary year\n\nCandy Rose and Adrian Tedeschi run the official UK Elvis Presley fan club from Ipswich and operate a memorabilia shop at their home. The club approaches its 70th anniversary next year.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/",
+          "link": "https://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/"
+        },
+        "x": {
+          "text": "Ipswich couple lead UK Elvis fan club into anniversary year\nhttps://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/",
+          "link": "https://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/"
+        },
+        "bluesky": {
+          "text": "Ipswich couple lead UK Elvis fan club into anniversary year\nhttps://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/",
+          "link": "https://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/"
+        },
+        "threads": {
+          "text": "Ipswich couple lead UK Elvis fan club into anniversary year\n\nCandy Rose and Adrian Tedeschi run the official UK Elvis Presley fan club from Ipswich…\nhttps://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/",
+          "link": "https://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/"
+        },
+        "instagram": {
+          "text": "Ipswich couple lead UK Elvis fan club into anniversary year\n\nCandy Rose and Adrian Tedeschi run the official UK Elvis Presley fan club from Ipswich and operate a memorabilia shop at their home. The club approaches its 70th anniversary next year.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/ada02456ff95664fedcc9e1f/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/3decb58703453dfad248.png",
+          "alt": "Ipswich couple lead UK Elvis fan club into anniversary year — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2026-12-29T07:37:58Z",
+      "content_hash": "c798c795d3d82f84a05401246c45785eb0c3dc1f2ebef8e8ec7cc063de75df24"
     },
     {
       "key": "daily:2026-12-29",
       "kind": "daily",
       "title": "Daily Briefing · 29 December 2026",
-      "summary": "Norfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches",
+      "summary": "Norfolk and Suffolk: 2 new verified briefings. Colegate tops Norfolk parking notice figures · Ipswich couple lead UK Elvis fan club into anniversary year",
       "url": "https://eastangliabrief.co.uk/briefings/2026-12-29/",
       "article_ids": [
-        "ab7d334fa06d86550df3ceea"
+        "ae1528eaf79c5d2a5204e2a8",
+        "ada02456ff95664fedcc9e1f"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/cdaf5a95d201e8aad897.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/00f50a459f301da9c86c.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-29/",
+          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Colegate tops Norfolk parking notice figures · Ipswich couple lead UK Elvis fan club into anniversary year\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-29/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-29/"
         },
         "x": {
@@ -64,33 +103,35 @@
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-29/"
         },
         "threads": {
-          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for…\nhttps://eastangliabrief.co.uk/briefings/2026-12-29/",
+          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Colegate tops Norfolk parking notice…\nhttps://eastangliabrief.co.uk/briefings/2026-12-29/",
           "link": "https://eastangliabrief.co.uk/briefings/2026-12-29/"
         },
         "instagram": {
-          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-29/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/cdaf5a95d201e8aad897.png",
+          "text": "Daily Briefing · 29 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Colegate tops Norfolk parking notice figures · Ipswich couple lead UK Elvis fan club into anniversary year\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-29/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/00f50a459f301da9c86c.png",
           "alt": "Daily Briefing · 29 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-29T00:35:32Z",
-      "content_hash": "fd96a5617a524d5faceb3e262127a597b115d0c5b2e0d457790e959c9da37cce"
+      "content_hash": "83c42d50c77c0e1f40f149fe2420278152907d67f81496c46c44b926bc4dddb5"
     },
     {
       "key": "weekly:week-2026-12-28",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 28 December 2026",
-      "summary": "Norfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches",
+      "summary": "Norfolk and Suffolk: 3 new verified briefings. Colegate tops Norfolk parking notice figures · Ipswich couple lead UK Elvis fan club into anniversary year · Bury Drop In reports growing demand for free lunches",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/",
       "article_ids": [
+        "ae1528eaf79c5d2a5204e2a8",
+        "ada02456ff95664fedcc9e1f",
         "ab7d334fa06d86550df3ceea"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/417c35b3e9104b2a91de.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/c12ea8c5cf17871793d2.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Colegate tops Norfolk parking notice figures · Ipswich couple lead UK Elvis fan club into anniversary year · Bury Drop In reports growing demand for free lunches\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-28/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
         },
         "x": {
@@ -102,19 +143,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Colegate tops Norfolk parking notice…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 1 new verified briefing. Bury Drop In reports growing demand for free lunches\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/417c35b3e9104b2a91de.png",
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 3 new verified briefings. Colegate tops Norfolk parking notice figures · Ipswich couple lead UK Elvis fan club into anniversary year · Bury Drop In reports growing demand for free lunches\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/c12ea8c5cf17871793d2.png",
           "alt": "Weekly Briefing · Week of 28 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-28T07:37:29Z",
-      "content_hash": "3d36399fdb327df2a2ccaeb5acce32d537a1c681167ad3c9f3fc6af84ed6c4da"
+      "content_hash": "bb578dfa431b3d9d6b96a37aeb09daa38b66c88fae0ea2dee5d3b2a86734f69d"
     }
   ]
 }

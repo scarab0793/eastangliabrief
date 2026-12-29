@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "norwich",
+  "date": {
+    "month": "2026-12",
+    "sort": 1798529878000,
+    "label": "2026-12-29",
+    "verified": true
+  },
+  "item": {
+    "id": "ae1528eaf79c5d2a5204e2a8",
+    "when": "29 Dec",
+    "published_at": "2026-12-29T07:37:58Z",
+    "site_published_at": "2026-12-29T07:37:58Z",
+    "collected_at": "2026-12-29T07:37:58Z",
+    "source_published_on": "2026-12-29",
+    "title": "Colegate tops Norfolk parking notice figures",
+    "summary": "Colegate in Norwich recorded 990 parking penalty notices in the reporting period from July 2025 to July 2026. It had the highest street total in Norfolk.",
+    "body": "Norfolk Parking Partnership figures show 45,229 notices across the county during the period, an increase of 514 on the previous year. South Quay in King's Lynn recorded 775 notices. Norwich's Prince of Wales Road had 676.\n\nThe county council said most notices on Colegate concerned vehicles without an evening permit. Parking bays on the street operate under different conditions, including permit-only spaces and paid parking.",
+    "url": "https://www.bbc.co.uk/news/articles/cq9vwz9y1nnno",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "travel",
+    "categories": [
+      "travel"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cq9vwz9y1nnno"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2026-12-29T07:37:58Z",
+      "evidence_sha256": "24862f5f53e383c5c2894d084fabe4df621b11487ca282a6937b10ba253e76c8",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-norfolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2026-12-29T07:37:58Z"
+    }
+  }
+}

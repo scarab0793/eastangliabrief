@@ -1,5 +1,5 @@
 {
-  "updated": "Monday 28 December 2026",
+  "updated": "Tuesday 29 December 2026",
   "note": "Independent regional coverage across 28 towns. Local news is added only when verified; empty town pages do not imply that no local events have occurred.",
   "cities": [
     {
@@ -74,6 +74,54 @@
         }
       ],
       "items": [
+        {
+          "id": "ae1528eaf79c5d2a5204e2a8",
+          "when": "29 Dec",
+          "published_at": "2026-12-29T07:37:58Z",
+          "site_published_at": "2026-12-29T07:37:58Z",
+          "collected_at": "2026-12-29T07:37:58Z",
+          "source_published_on": "2026-12-29",
+          "title": "Colegate tops Norfolk parking notice figures",
+          "summary": "Colegate in Norwich recorded 990 parking penalty notices in the reporting period from July 2025 to July 2026. It had the highest street total in Norfolk.",
+          "body": "Norfolk Parking Partnership figures show 45,229 notices across the county during the period, an increase of 514 on the previous year. South Quay in King's Lynn recorded 775 notices. Norwich's Prince of Wales Road had 676.\n\nThe county council said most notices on Colegate concerned vehicles without an evening permit. Parking bays on the street operate under different conditions, including permit-only spaces and paid parking.",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwz9y1nnno",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "travel",
+          "categories": [
+            "travel"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cq9vwz9y1nnno"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-29T07:37:58Z",
+            "evidence_sha256": "24862f5f53e383c5c2894d084fabe4df621b11487ca282a6937b10ba253e76c8",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-norfolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-29T07:37:58Z"
+          }
+        },
         {
           "id": "acc60db73f007630189dce0a",
           "when": "26 Dec",
@@ -3658,6 +3706,54 @@
       ],
       "items": [
         {
+          "id": "ada02456ff95664fedcc9e1f",
+          "when": "29 Dec",
+          "published_at": "2026-12-29T07:37:58Z",
+          "site_published_at": "2026-12-29T07:37:58Z",
+          "collected_at": "2026-12-29T07:37:58Z",
+          "source_published_on": "2026-12-29",
+          "title": "Ipswich couple lead UK Elvis fan club into anniversary year",
+          "summary": "Candy Rose and Adrian Tedeschi run the official UK Elvis Presley fan club from Ipswich and operate a memorabilia shop at their home. The club approaches its 70th anniversary next year.",
+          "body": "Rose and Tedeschi put themselves forward to take over the club in 2024 as its previous president prepared to hand it on. They now report a membership of about 10,000.\n\nThe organisation began in August 1957. Their Ipswich shop grew from Tedeschi's collection of Presley records and memorabilia, with visitors travelling from overseas to browse and buy items.",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5gj5582vno",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cxr5gj5582vno"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-29T07:37:58Z",
+            "evidence_sha256": "29819cbf8e4ab6c13611c68b9ebe690f71b2de05abf6dc8091de33d3e52f763f",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-29T07:37:58Z"
+          }
+        },
+        {
           "id": "a5012e83ffa3894b9e4b05dd",
           "when": "26 Dec",
           "published_at": "2026-12-26T02:35:58Z",
@@ -7239,12 +7335,20 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-28T07:37:07Z",
+  "collector_last_publication": "2026-12-29T07:37:58Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 151,
+  "archive_total": 153,
   "archive_limit": 300,
   "archive_dates": {
+    "ada02456ff95664fedcc9e1f": {
+      "label": "2026-12-29",
+      "sort": 1798529878000
+    },
+    "ae1528eaf79c5d2a5204e2a8": {
+      "label": "2026-12-29",
+      "sort": 1798529878000
+    },
     "ab7d334fa06d86550df3ceea": {
       "label": "2026-12-28",
       "sort": 1798443427000

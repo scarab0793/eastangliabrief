@@ -532,6 +532,20 @@
       "published_at": "2026-12-28T07:37:07Z",
       "state": "published",
       "evidence_sha256": "f757dc4b0ddbd656ee2ff70560e4da221bba282313bf9b7a79fddbd02b3c677e"
+    },
+    "https://www.bbc.co.uk/news/articles/cq9vwz9y1nnno": {
+      "id": "ae1528eaf79c5d2a5204e2a8",
+      "town": "norwich",
+      "published_at": "2026-12-29T07:37:58Z",
+      "state": "published",
+      "evidence_sha256": "24862f5f53e383c5c2894d084fabe4df621b11487ca282a6937b10ba253e76c8"
+    },
+    "https://www.bbc.co.uk/news/articles/cxr5gj5582vno": {
+      "id": "ada02456ff95664fedcc9e1f",
+      "town": "ipswich",
+      "published_at": "2026-12-29T07:37:58Z",
+      "state": "published",
+      "evidence_sha256": "29819cbf8e4ab6c13611c68b9ebe690f71b2de05abf6dc8091de33d3e52f763f"
     }
   }
 }
