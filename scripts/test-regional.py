@@ -81,6 +81,9 @@ class Tests(unittest.TestCase):
         cfg=deepcopy(config);cfg['providers']=[cfg['providers'][-1]];p=cfg['providers'][0]
         url,html=article(p)
         pages={p['endpoint']:({'Content-Type':'text/html'},f'<a href="{url}">News</a>'.encode()),url:html}
+        snapshot,queue,report=r.run(cfg,registry,news,{'items':[]},Net(pages),now,discovery_only=True)
+        self.assertEqual(snapshot,news);self.assertEqual(report['new_count'],0)
+        self.assertEqual(queue['items'][0]['reason'],'owner_review_required')
         new,q,rep=r.run(cfg,registry,news,{'items':[]},Net(pages),now)
         self.assertEqual(rep['new_count'],1);self.assertEqual(q['items'],[])
         again,_,rep2=r.run(cfg,registry,new,q,Net(pages),now)

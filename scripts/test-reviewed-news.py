@@ -10,6 +10,31 @@ def row():
 class NoHistory:
  def lookup(self,key):return None
 class Tests(unittest.TestCase):
+ def test_only_explicit_owner_submission_push_is_eligible(self):
+  from news_cycle import approved_inbox
+  event={'ref':'refs/heads/main','head_commit':{'message':'Publish owner-approved article: local.json'}}
+  self.assertIsNone(approved_inbox('schedule',event))
+  self.assertIsNone(approved_inbox('workflow_dispatch',event))
+  self.assertEqual(approved_inbox('push',event),'local.json')
+  for message in ('Request recovery','Publish owner-approved article: ../file.json'):
+   event['head_commit']['message']=message
+   self.assertIsNone(approved_inbox('push',event))
+ def test_owner_consent_is_specific_and_limited_across_towns(self):
+  x=row();doc={'schema_version':1,'items':[x]}
+  x['review']['checks']+=['added_local_value','supplementary_source_read']
+  news={'cities':[{'items':[]},{'items':[]}]}
+  with self.assertRaises(w.ReviewError):w.approved_row(doc,news,NOW)
+  x['owner_approval']={'decision':'approved','sha256':w.approval_digest(x)}
+  self.assertEqual(w.approved_row(doc,news,NOW),x)
+  x['body']+=' Modified.'
+  with self.assertRaises(w.ReviewError):w.approved_row(doc,news,NOW)
+  x['owner_approval']['sha256']=w.approval_digest(x)
+  now=dt.datetime(2027,7,2,6,tzinfo=dt.timezone.utc)
+  stamp={'site_published_at':'2027-07-01T23:10:00Z'}
+  news['cities'][0]['items']=[stamp,stamp]
+  self.assertEqual(w.approved_row(doc,news,now),x)
+  news['cities'][1]['items']=[stamp]
+  with self.assertRaises(w.ReviewError):w.approved_row(doc,news,now)
  def test_individual_review_creates_known_editorial_record(self):
   i=w.validate(row(),source(),PROVIDER,CFG,NOW);self.assertEqual(i['editorial']['policy'],'eab-manual-1');self.assertEqual(i['editorial']['reviewer'],'assistant');self.assertEqual(i['source_published_on'],'2026-12-02')
  def test_stale_missing_review_and_changed_source_are_held(self):

@@ -2,6 +2,7 @@
 No language-model API is called here. This verifier does not replace source reading.
 """
 import argparse,datetime as dt,hashlib,json,pathlib,re,sys
+from zoneinfo import ZoneInfo
 import regional_news as r
 c=r.c
 ROOT=r.ROOT
@@ -84,15 +85,36 @@ def apply_rows(rows,providers,config,news,queue,receipts,now,fetcher=inspect_sou
  queue['items']=[q for q in queue.get('items',[]) if q['url'] not in seen]
  return out,queue,receipts,len(pending)
 
+def approval_digest(row):
+ # The operator records consent after the private review. Bind it to the
+ # precise text, provenance and evidence, without storing private messages.
+ return r.sha(json.dumps({k:v for k,v in row.items() if k not in ('owner_approval','checked_at')},
+                         sort_keys=True,ensure_ascii=False))
+
+def approved_row(document,news,now):
+ if document.get('schema_version')!=1 or len(document.get('items',[]))!=1:
+  raise ReviewError('one explicitly approved article per submission required')
+ row=document['items'][0]
+ approval=row.get('owner_approval') or {}
+ if approval.get('decision')!='approved' or approval.get('sha256')!=approval_digest(row):
+  raise ReviewError('missing owner approval or changed article')
+ if not {'added_local_value','supplementary_source_read'}<=set(row.get('review',{}).get('checks',[])):
+  raise ReviewError('local contribution and additional source review required')
+ london=ZoneInfo('Europe/London')
+ today=now.astimezone(london).date()
+ dates=(c.parse_date(item.get('site_published_at') or item.get('published_at')) for city in news['cities'] for item in city['items'])
+ if sum(1 for stamp in dates if stamp and stamp.astimezone(london).date()==today)>=3:
+  raise ReviewError('London daily publication limit reached')
+ return row
+
 def main():
- ap=argparse.ArgumentParser();sub=ap.add_subparsers(dest='command',required=True);inspect=sub.add_parser('inspect');inspect.add_argument('--provider',required=True);inspect.add_argument('--url',required=True);sub.add_parser('apply');args=ap.parse_args()
+ ap=argparse.ArgumentParser();sub=ap.add_subparsers(dest='command',required=True);inspect=sub.add_parser('inspect');inspect.add_argument('--provider',required=True);inspect.add_argument('--url',required=True);sub.add_parser('apply').add_argument('--file',required=True);args=ap.parse_args()
  cfg=r.load(ROOT/'data/regional-config.json');reg=r.load(ROOT/'data/sources.json');providers={p['id']:p for p in r.providers_checked(cfg,reg)};now=dt.datetime.now(dt.timezone.utc)
  if args.command=='inspect':print(r.dump(inspect_source(providers[args.provider],args.url,now)));return
- rows=[]
- for p in sorted((ROOT/'data/reviewed-inbox').glob('*.json')):
-  value=json.loads(p.read_text())
-  if value.get('schema_version')!=1 or not 1<=len(value.get('items',[]))<=6:raise ReviewError('invalid bounded inbox document')
-  rows.extend(value['items'])
+ if pathlib.Path(args.file).name!=args.file or not args.file.endswith('.json'):raise ReviewError('invalid inbox filename')
+ p=ROOT/'data/reviewed-inbox'/args.file
+ if p.is_symlink() or not p.is_file():raise ReviewError('invalid inbox document')
+ rows=[approved_row(r.load(p),r.load(ROOT/'data/news.json'),now)]
  news,queue,receipts,count=apply_rows(rows,providers,r.load(ROOT/'data/collector-config.json'),r.load(ROOT/'data/news.json'),r.load(ROOT/'data/editorial-queue.json',{'items':[]}),r.load(ROOT/'data/reviewed-news-receipts.json',{'schema_version':1,'items':{}}),now)
  if count:
   for path,data in [('data/news.json',news),('data/editorial-queue.json',queue),('data/reviewed-news-receipts.json',receipts)]: (ROOT/path).write_text(r.dump(data))

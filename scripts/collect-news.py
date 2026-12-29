@@ -373,7 +373,7 @@ def validate_merge(old,new,added):
         if any(existing.get(i["id"])!=i for i in original["items"]):raise CollectorError("existing article altered or removed")
     if sum(len(c["items"]) for c in new["cities"])-sum(len(c["items"]) for c in old["cities"])!=added:raise CollectorError("unexpected publication count")
 
-def collect(config,registry,old,net,now,initial=False,probe=False):
+def collect(config,registry,old,net,now,initial=False,probe=False,*,discovery_only=False):
     providers=validate_config(config,registry)
     city_names={c["id"]:c["name"] for c in old["cities"]}
     if set(city_names)!=set(config["regions"]):raise CollectorError("news routes mismatch")
@@ -437,6 +437,11 @@ def collect(config,registry,old,net,now,initial=False,probe=False):
             if any(similar(detail["title"],t) for t in known) or any(similar(facts["title"],t) for t in known):
                 reasons["possible_duplicate_title"]+=1;continue
             net.article(url)
+            if discovery_only:
+                reasons["owner_review_required"]+=1
+                if len(report["review_queue"])<100:
+                    report["review_queue"].append({"url":url,"source":p["id"],"published_at":iso(dt),"reason":"owner_review_required"})
+                continue
             item=new_item(facts,detail,p,dt,now)
             validate_new(item,dt,now,p,config)
             if item["id"] in ids or history.lookup("id:"+item["id"]):reasons["duplicate_id"]+=1;continue
@@ -499,13 +504,13 @@ def main():
         registry=json.loads((ROOT/"data/sources.json").read_text())
         net=Network()
         control_result=verify_live_control(net,next(p for p in validate_config(config,registry) if p["kind"]=="govuk_search"),config,registry,old) if args.live_control else None
-        new,report=collect(config,registry,old,net,now,args.initial,args.probe)
+        new,report=collect(config,registry,old,net,now,args.initial,args.probe,discovery_only=True)
         if control_result:report["live_control"]=control_result
         report["requests"]=net.requests
     except Exception as e:
         new=old;report={"schema_version":1,"checked_at":iso(now),"status":"failed","new_count":0,"ai_calls":0,"failure":{"reason":str(e)[:300]}}
     report["base_news_sha256"]=hashlib.sha256(old_bytes).hexdigest()
-    # Stage only: the workflow separately validates then atomically commits news.
+    # CLI collection produces review metadata and an unchanged snapshot.
     (args.out/"report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
     if report["status"]!="ok":
         print("::error title=News collection failed::"+json.dumps(report.get("failure",report.get("providers",{})),ensure_ascii=True));return 1

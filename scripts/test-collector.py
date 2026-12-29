@@ -52,6 +52,9 @@ class Tests(unittest.TestCase):
     def test_end_to_end(self):
         with patch.object(c,"govuk_candidates",return_value=[{"url":url,"title":detail["title"],"description":detail["description"]}]),patch.object(c,"govuk_detail",return_value=(detail,None)):
             new,report=c.collect(config,registry,old,Fake(),now)
+            snapshot,review=c.collect(config,registry,old,Fake(),now,discovery_only=True)
+            self.assertEqual(snapshot,old);self.assertEqual(review["new_count"],0)
+            self.assertEqual(review["review_queue"][0]["reason"],"owner_review_required")
             self.assertEqual(report["new_count"],1)
             c.validate_merge(old,new,1)
             again,report2=c.collect(config,registry,new,Fake(),now)

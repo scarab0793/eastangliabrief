@@ -214,7 +214,7 @@ def item_from(facts,page,stamp,evidence,p,now):
         'editorial':{'decision':'approved','policy':POLICY,'verified_at':c.iso(now),
           'evidence_sha256':evidence,'checks':['reviewed_endpoint','original_identity','original_publication_date','headline_and_lead','explicit_place','proposal_not_outcome','independent_prose','content_policy']}}
 
-def run(config,registry,old,previous,net,now):
+def run(config,registry,old,previous,net,now,*,discovery_only=False):
     providers=providers_checked(config,registry)
     nc=load(ROOT/'data/collector-config.json')
     since=now-timedelta(days=config['lookback_days'])
@@ -249,6 +249,8 @@ def run(config,registry,old,previous,net,now):
                             status['recent_candidates']-=1;queue.pop(url,None);continue
                 if reason=='excluded_topic':
                     status['excluded_count']+=1;queue.pop(url,None);continue
+                if facts and discovery_only:
+                    facts,reason=None,'owner_review_required'
                 if facts and len(report['published'])<config['max_new_per_run']:
                     item=item_from(facts,page,source_date,evidence,p,now)
                     c.validate_article(item)
@@ -267,8 +269,8 @@ def run(config,registry,old,previous,net,now):
                     status['review_count']+=1
         except (c.CollectorError, ValueError) as e:
             status.update(status='unavailable',reason=str(e)[:180]);report['status']='partial'
-    for city in new['cities']: city['items'].sort(key=lambda i:c.legacy_date(i,now),reverse=True)
     if report['published']:
+        for city in new['cities']: city['items'].sort(key=lambda i:c.legacy_date(i,now),reverse=True)
         new['updated']=now.strftime('%A')+f' {now.day} '+now.strftime('%B %Y')
         new['collector_last_publication']=c.iso(now)
     c.validate_merge(old,new,len(report['published']))
@@ -283,11 +285,10 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--publish',action='store_true');ap.add_argument('--out',type=Path,default=ROOT/'regional-out');args=ap.parse_args()
     cfg=load(ROOT/'data/regional-config.json');reg=load(ROOT/'data/sources.json');old=load(ROOT/'data/news.json');previous=load(ROOT/'data/editorial-queue.json',{'items':[]})
     providers=providers_checked(cfg,reg)
-    now=datetime.now(UTC);new,queue,report=run(cfg,reg,old,previous,Network(providers),now)
+    now=datetime.now(UTC);new,queue,report=run(cfg,reg,old,previous,Network(providers),now,discovery_only=True)
     args.out.mkdir(parents=True,exist_ok=True)
     for name,value in [('news.json',new),('queue.json',queue),('report.json',report)]: (args.out/name).write_text(dump(value))
     if args.publish:
-        (ROOT/'data/news.json').write_text(dump(new))
         (ROOT/'data/editorial-queue.json').write_text(dump(queue))
         (ROOT/'data/news-health.json').write_text(dump(report))
     if report['high_priority_reviews']: print('::warning title=Local news requires review::'+str(report['high_priority_reviews'])+' high-priority local stories await editorial review; see data/editorial-queue.json.')

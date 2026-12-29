@@ -1,5 +1,5 @@
 """One serial collection/review/publication cycle, independent of UI rebuilds."""
-import datetime as dt,json,pathlib,subprocess,sys
+import datetime as dt,json,os,pathlib,subprocess,sys
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def load(path,default=None):
  p=ROOT/path
@@ -10,6 +10,16 @@ def operation_status(now,before,after,health,errors,old):
  available=any(p.get('status')=='ok' for p in health.get('providers',{}).values()) or bool(new);stamp=now.isoformat(timespec='seconds').replace('+00:00','Z')
  return {'schema_version':1,'checked_at':stamp,'last_successful_cycle':stamp if available else old.get('last_successful_cycle'),'cycle_status':'partial' if available and errors else 'ok' if available else 'failed','new_count':len(new),'published_ids':[i['id'] for i in new],'awaiting_review':health.get('review_count',0),'high_priority_reviews':health.get('high_priority_reviews',0),'errors':errors,'last_publication_at':stamp if new else old.get('last_publication_at') or after.get('collector_last_publication'),'recovery':'GitHub schedule plus an independent hourly supervisor; no guaranteed exact delivery interval'}
 
+def approved_inbox(event_name,event):
+ # Recovery requests, timers and generic pushes cannot ingest pending submissions.
+ if event_name!='push' or event.get('ref')!='refs/heads/main':return None
+ message=(event.get('head_commit') or {}).get('message','')
+ prefix='Publish owner-approved article: '
+ if not message.startswith(prefix):return None
+ name=message[len(prefix):].strip()
+ if pathlib.Path(name).name!=name or not name.endswith('.json'):return None
+ return name
+
 def main():
  before=load('data/news.json');errors={};old=load('data/news-operations.json',{})
  def run(stage,args,required=False):
@@ -18,10 +28,12 @@ def main():
    errors[stage]='Stage returned exit status '+str(result.returncode)
    if required:raise SystemExit(result.returncode)
   return result.returncode==0
- # Reviewed submissions are ingested through their own source-evidence gate.
- run('individual_reviews',[sys.executable,'scripts/reviewed_news.py','apply'])
+ event_path=os.environ.get('GITHUB_EVENT_PATH')
+ inbox=approved_inbox(os.environ.get('GITHUB_EVENT_NAME'),load(event_path) if event_path else {})
+ if inbox:
+  run('individual_reviews',[sys.executable,'scripts/reviewed_news.py','apply','--file',inbox])
  if run('national_collection',[sys.executable,'scripts/collect-news.py','--probe']):
-  if run('national_editorial',[sys.executable,'scripts/editorial_gate.py']):run('national_publication',[sys.executable,'scripts/editorial_gate.py','--publish-ready'])
+  run('national_editorial',[sys.executable,'scripts/editorial_gate.py'])
  run('regional_collection',[sys.executable,'scripts/regional_news.py','--publish'])
  # Any invalid archive identity or publication record prevents the entire commit.
  run('archive',['node','scripts/archive-news.cjs'],True);run('archive_check',['node','scripts/archive-news.cjs','--check'],True)
