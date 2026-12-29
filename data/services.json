@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:22:45Z",
+  "generated_at": "2026-12-29T00:46:48Z",
   "sources": {
     "warnings": {
       "name": "Met Office",
@@ -10,202 +10,27 @@
       "source_updated_at": "2026-12-26T14:00:31Z",
       "items": [],
       "status": "ok",
-      "last_attempt_at": "2026-12-28T16:22:45Z",
-      "last_success_at": "2026-12-28T16:22:45Z"
+      "last_attempt_at": "2026-12-29T00:46:48Z",
+      "last_success_at": "2026-12-29T00:46:48Z"
     },
     "rail": {
       "name": "Greater Anglia / JourneyCheck",
       "url": "https://www.journeycheck.com/greateranglia/",
       "feed_url": "https://rss.journeycheck.com/greateranglia/",
       "scope": "Greater Anglia network",
-      "source_updated_at": "2026-12-28T16:22:31Z",
+      "source_updated_at": "2026-12-29T00:46:32Z",
       "items": [
         {
-          "id": "journeycheck-13280704022P43P38268281226",
-          "title": "16:14 Great Yarmouth to Norwich due 16:46",
+          "id": "journeycheck-13280704321P72F41857281226",
+          "title": "23:45 Shenfield to Norwich due 01:20",
           "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704022P43P38268281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704022P43P38268281226",
-          "published_at": "2026-12-28T12:53:45Z"
-        },
-        {
-          "id": "journeycheck-13280704022J84P37654281226",
-          "title": "16:54 Norwich to Lowestoft due 17:38",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704022J84P37654281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704022J84P37654281226",
-          "published_at": "2026-12-28T12:53:45Z"
-        },
-        {
-          "id": "journeycheck-13280704022D91P36979281226",
-          "title": "18:06 Lowestoft to Ipswich due 19:35",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704022D91P36979281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704022D91P36979281226",
-          "published_at": "2026-12-28T12:53:45Z"
-        },
-        {
-          "id": "journeycheck-13280704022E84P37025281226",
-          "title": "20:01 Ipswich to Peterborough due 21:40",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704022E84P37025281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704022E84P37025281226",
-          "published_at": "2026-12-28T12:53:45Z"
-        },
-        {
-          "id": "journeycheck-13280704022L85P37931281226",
-          "title": "21:46 Peterborough to Colchester due 23:40",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704022L85P37931281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704022L85P37931281226",
-          "published_at": "2026-12-28T12:53:45Z"
-        },
-        {
-          "id": "journeycheck-13280704032E80P37019281226",
-          "title": "16:00 Ipswich to Peterborough due 17:40",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704032E80P37019281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704032E80P37019281226",
-          "published_at": "2026-12-28T12:54:30Z"
-        },
-        {
-          "id": "journeycheck-13280704032L81P37925281226",
-          "title": "17:52 Peterborough to Colchester due 19:53",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704032L81P37925281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704032L81P37925281226",
-          "published_at": "2026-12-28T12:54:30Z"
-        },
-        {
-          "id": "journeycheck-13280704042W25P38817281226",
-          "title": "16:48 Cambridge to Ipswich due 18:03",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704042W25P38817281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704042W25P38817281226",
-          "published_at": "2026-12-28T12:55:41Z"
-        },
-        {
-          "id": "journeycheck-13280704042W26G03805281226",
-          "title": "18:23 Ipswich to Cambridge due 19:43",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704042W26G03805281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704042W26G03805281226",
-          "published_at": "2026-12-28T12:55:41Z"
-        },
-        {
-          "id": "journeycheck-13280704042A48G03188281226",
-          "title": "19:48 Cambridge to Harwich International due 21:27",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704042A48G03188281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704042A48G03188281226",
-          "published_at": "2026-12-28T12:55:41Z"
-        },
-        {
-          "id": "journeycheck-13280704042D98G03209281226",
-          "title": "21:47 Harwich International to Lowestoft due 23:41",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704042D98G03209281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704042D98G03209281226",
-          "published_at": "2026-12-28T12:55:41Z"
-        },
-        {
-          "id": "journeycheck-13280704091B90F42178281226",
-          "title": "15:51 London Liverpool Street to Stansted Airport due 16:37",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704091B90F42178281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704091B90F42178281226",
-          "published_at": "2026-12-28T13:41:11Z"
-        },
-        {
-          "id": "journeycheck-13280704091B91F85165281226",
-          "title": "16:58 Stansted Airport to London Liverpool Street due 17:44",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704091B91F85165281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704091B91F85165281226",
-          "published_at": "2026-12-28T13:41:11Z"
-        },
-        {
-          "id": "journeycheck-13280704091B08F85222281226",
-          "title": "18:06 London Liverpool Street to Stansted Airport due 18:55",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704091B08F85222281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704091B08F85222281226",
-          "published_at": "2026-12-28T13:41:11Z"
-        },
-        {
-          "id": "journeycheck-13280704091B09F42425281226",
-          "title": "19:11 Stansted Airport to London Liverpool Street due 19:59",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704091B09F42425281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704091B09F42425281226",
-          "published_at": "2026-12-28T13:41:11Z"
-        },
-        {
-          "id": "journeycheck-13280704141P47F41890281226",
-          "title": "15:00 Norwich to Shenfield due 16:35",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704141P47F41890281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704141P47F41890281226",
-          "published_at": "2026-12-28T14:05:26Z"
-        },
-        {
-          "id": "journeycheck-13280704141P44F41894281226",
-          "title": "16:45 Shenfield to Norwich due 18:20",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704141P44F41894281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704141P44F41894281226",
-          "published_at": "2026-12-28T14:05:26Z"
-        },
-        {
-          "id": "journeycheck-13280704141P63F41869281226",
-          "title": "19:00 Norwich to Shenfield due 20:35",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704141P63F41869281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704141P63F41869281226",
-          "published_at": "2026-12-28T14:05:26Z"
-        },
-        {
-          "id": "journeycheck-13280704141P64F41867281226",
-          "title": "20:45 Shenfield to Norwich due 22:18",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704141P64F41867281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704141P64F41867281226",
-          "published_at": "2026-12-28T14:05:26Z"
-        },
-        {
-          "id": "journeycheck-13280704171K47F42047281226",
-          "title": "15:35 Norwich to Cambridge due 16:51",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704171K47F42047281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704171K47F42047281226",
-          "published_at": "2026-12-28T14:51:36Z"
-        },
-        {
-          "id": "journeycheck-13280704171K90P36338281226",
-          "title": "17:10 Cambridge to Norwich due 18:26",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704171K90P36338281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704171K90P36338281226",
-          "published_at": "2026-12-28T14:51:36Z"
-        },
-        {
-          "id": "journeycheck-13280704212L79P37922281226",
-          "title": "15:52 Peterborough to Ipswich due 17:28",
-          "status": "delayed",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704212L79P37922281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704212L79P37922281226",
-          "published_at": "2026-12-28T16:08:32Z"
-        },
-        {
-          "id": "journeycheck-13280704222R22P38366281226",
-          "title": "15:58 Ipswich to Felixstowe due 16:24",
-          "status": "delayed",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704222R22P38366281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704222R22P38366281226",
-          "published_at": "2026-12-28T16:12:18Z"
-        },
-        {
-          "id": "journeycheck-13280704222R23P38369281226",
-          "title": "16:28 Felixstowe to Ipswich due 16:53",
-          "status": "service-update",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704222R23P38369281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704222R23P38369281226",
-          "published_at": "2026-12-28T16:12:18Z"
-        },
-        {
-          "id": "journeycheck-13280704242R24P38372281226",
-          "title": "16:58 Ipswich to Felixstowe due 17:24",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704242R24P38372281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704242R24P38372281226",
-          "published_at": "2026-12-28T16:20:47Z"
-        },
-        {
-          "id": "journeycheck-13280704242R25P38375281226",
-          "title": "17:28 Felixstowe to Ipswich due 17:53",
-          "status": "facilities",
-          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704242R25P38375281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704242R25P38375281226",
-          "published_at": "2026-12-28T16:20:47Z"
+          "url": "https://www.journeycheck.com/greateranglia/route?id=13280704321P72F41857281226&action=search&from=&to=&savedRoute=&formTubeUpdateType=&formTubeUpdateLocation=Service Updates&formTubeUpdatePeriod=#13280704321P72F41857281226",
+          "published_at": "2026-12-28T17:47:33Z"
         }
       ],
       "status": "ok",
-      "last_attempt_at": "2026-12-28T16:22:45Z",
-      "last_success_at": "2026-12-28T16:22:45Z"
+      "last_attempt_at": "2026-12-29T00:46:48Z",
+      "last_success_at": "2026-12-29T00:46:48Z"
     }
   }
 }
