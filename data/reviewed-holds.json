@@ -1626,6 +1626,12 @@
       "reason": "Safeguarding report concerns sensitive elder-abuse claims and advice across the UK; Sudbury is the charity's headquarters rather than an established location of a new local incident. Requires separate editorial review.",
       "checked_at": "2026-12-29T07:37:14Z",
       "retry_after": "2026-12-30T07:37:14Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cqy80l3er9gro": {
+      "decision": "hold",
+      "reason": "Publication validator rejects the word Murder in a historical book title within an otherwise benign heritage-donation report. Owner review of the overbroad content gate is needed; do not bypass validation.",
+      "checked_at": "2026-12-29T08:35:08Z",
+      "retry_after": "2026-12-30T08:35:08Z"
     }
   }
 }
