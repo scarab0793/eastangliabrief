@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-norfolk",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwz9y1nnno",
+      "source_date": "2026-12-29T06:56:58.526Z",
+      "checked_at": "2026-12-29T07:36:25Z",
+      "evidence_sha256": "24862f5f53e383c5c2894d084fabe4df621b11487ca282a6937b10ba253e76c8",
+      "town": "norwich",
+      "categories": [
+        "travel"
+      ],
+      "title": "Colegate tops Norfolk parking notice figures",
+      "summary": "Colegate in Norwich recorded 990 parking penalty notices in the reporting period from July 2025 to July 2026. It had the highest street total in Norfolk.",
+      "body": "Norfolk Parking Partnership figures show 45,229 notices across the county during the period, an increase of 514 on the previous year. South Quay in King's Lynn recorded 775 notices. Norwich's Prince of Wales Road had 676.\n\nThe county council said most notices on Colegate concerned vehicles without an evening permit. Parking bays on the street operate under different conditions, including permit-only spaces and paid parking.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    },
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5gj5582vno",
+      "source_date": "2026-12-29T07:06:19.075Z",
+      "checked_at": "2026-12-29T07:36:24Z",
+      "evidence_sha256": "29819cbf8e4ab6c13611c68b9ebe690f71b2de05abf6dc8091de33d3e52f763f",
+      "town": "ipswich",
+      "categories": [
+        "community"
+      ],
+      "title": "Ipswich couple lead UK Elvis fan club into anniversary year",
+      "summary": "Candy Rose and Adrian Tedeschi run the official UK Elvis Presley fan club from Ipswich and operate a memorabilia shop at their home. The club approaches its 70th anniversary next year.",
+      "body": "Rose and Tedeschi put themselves forward to take over the club in 2024 as its previous president prepared to hand it on. They now report a membership of about 10,000.\n\nThe organisation began in August 1957. Their Ipswich shop grew from Tedeschi's collection of Presley records and memorabilia, with visitors travelling from overseas to browse and buy items.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date"
+        ]
+      }
+    }
+  ]
+}
