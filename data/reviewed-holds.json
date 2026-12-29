@@ -1620,6 +1620,12 @@
       "reason": "Fatal police shooting remains under investigation with an inquest pending and uncertain circumstances; sensitive death and firearms claims require separate editorial review.",
       "checked_at": "2026-12-28T08:34:51Z",
       "retry_after": "2026-12-29T08:34:51Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cvzeegye5397o": {
+      "decision": "hold",
+      "reason": "Safeguarding report concerns sensitive elder-abuse claims and advice across the UK; Sudbury is the charity's headquarters rather than an established location of a new local incident. Requires separate editorial review.",
+      "checked_at": "2026-12-29T07:37:14Z",
+      "retry_after": "2026-12-30T07:37:14Z"
     }
   }
 }
