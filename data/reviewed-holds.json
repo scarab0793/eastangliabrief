@@ -1662,6 +1662,18 @@
       "reason": "Original canonical URL mismatch in inspect. Publisher identity and date could not be verified.",
       "checked_at": "2026-12-30T00:36:18Z",
       "retry_after": "2026-12-31T01:36:18Z"
+    },
+    "https://www.bbc.co.uk/news/articles/ck7998v7yxedo": {
+      "decision": "hold",
+      "reason": "Sensitive police misconduct case requiring separate editorial review. No supported town identified in the original report.",
+      "checked_at": "2026-12-30T05:47:21Z",
+      "retry_after": "2026-12-31T06:47:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cr1ewxx1qg04o": {
+      "decision": "hold",
+      "reason": "County-wide retrospective quiz without a specific local event or supported town. No independent news development to report.",
+      "checked_at": "2026-12-30T05:47:21Z",
+      "retry_after": "2026-12-31T06:47:21Z"
     }
   }
 }
