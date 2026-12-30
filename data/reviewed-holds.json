@@ -1674,6 +1674,12 @@
       "reason": "County-wide retrospective quiz without a specific local event or supported town. No independent news development to report.",
       "checked_at": "2026-12-30T05:47:21Z",
       "retry_after": "2026-12-31T06:47:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmx281yl5pxlo": {
+      "decision": "hold",
+      "reason": "Northampton-based initiative. The Norwich connection is expert commentary only, with no local development or impact established.",
+      "checked_at": "2026-12-30T06:35:43Z",
+      "retry_after": "2026-12-31T07:35:43Z"
     }
   }
 }
