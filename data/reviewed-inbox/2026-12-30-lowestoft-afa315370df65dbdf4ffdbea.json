@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do",
+      "source_date": "2026-12-30T05:22:45.116Z",
+      "checked_at": "2026-12-30T13:20:50Z",
+      "evidence_sha256": "e54d7aaad343a29bb8e6c422a8168e0d32c0f87389cd0f171ccbe09d3f7139f2",
+      "town": "lowestoft",
+      "categories": [
+        "community"
+      ],
+      "title": "Banksy’s Oulton Broad mural remains five years after coastal art tour",
+      "summary": "Banksy’s painting of three children remains in Nicholas Everitt Park, five years after his visit to the East Anglian coast. The original installation also had a metal boat, which was removed because it obstructed a drainage channel.",
+      "body": "Lowestoft mayor Nasima Begum has confirmed to the BBC that Banksy’s Oulton Broad mural remains in place, while two other works from the artist’s 2021 coastal tour have been removed from Lowestoft.\n\nVisitors can find the painting near the Bridge Road entrance to Nicholas Everitt Park, on a wall above the Land Spring Drain.\n\nA sheet of corrugated metal formed a boat beneath the three painted figures when the artwork appeared in August 2021. Oulton Broad Parish Council subsequently explained that the metal was preventing water from flowing freely through the drain.\n\nThe channel has continued to require attention. In a later newsletter, the parish council reported that park trustees had approached contractors about clearing accumulated leaves and litter to improve conditions near the entrance.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy",
+          "added_local_value",
+          "supplementary_source_read"
+        ]
+      },
+      "owner_approval": {
+        "decision": "approved",
+        "sha256": "b2a8d656fa253326635c115e9d228ce90ea911be226ee77ea79e85226860fd62"
+      }
+    }
+  ]
+}
