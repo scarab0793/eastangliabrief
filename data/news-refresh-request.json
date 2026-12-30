@@ -1,5 +1,5 @@
 {
   "schema_version": 1,
-  "requested_at": "2026-12-30T20:36:53Z",
-  "reason": "Source check overdue since last run at 19:36 UTC. No active Newsroom refresh."
+  "requested_at": "2026-12-30T21:37:48Z",
+  "reason": "Last source check at 20:37 UTC is overdue. No active Newsroom refresh."
 }
