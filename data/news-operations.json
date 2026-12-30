@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-30T04:43:13Z",
-  "last_successful_cycle": "2026-12-30T04:43:13Z",
+  "checked_at": "2026-12-30T05:44:05Z",
+  "last_successful_cycle": "2026-12-30T05:44:05Z",
   "cycle_status": "ok",
   "new_count": 0,
   "published_ids": [],
-  "awaiting_review": 67,
-  "high_priority_reviews": 4,
+  "awaiting_review": 71,
+  "high_priority_reviews": 5,
   "errors": {},
   "last_publication_at": "2026-12-29T07:38:21Z",
   "recovery": "GitHub schedule plus an independent hourly supervisor; no guaranteed exact delivery interval"
