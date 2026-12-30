@@ -1,5 +1,5 @@
 {
   "schema_version": 1,
-  "requested_at": "2026-12-30T05:43:24Z",
-  "reason": "Last check at 04:43 UTC is overdue. No active Newsroom refresh or recovery request within the past hour."
+  "requested_at": "2026-12-30T06:44:21Z",
+  "reason": "No source check since 05:44 UTC and no active Newsroom refresh. Request discovery only."
 }
