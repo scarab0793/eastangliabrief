@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "ipswich-council",
+      "url": "https://www.ipswich.gov.uk/ipswich-newsroom/2026/temporary-access-meeting-agendas",
+      "source_date": "2026-12-29",
+      "checked_at": "2026-12-30T12:52:29Z",
+      "evidence_sha256": "4e1f0d66154ccd265af1a2f73e90921444d093ae72b8daf91086053a924c1981",
+      "town": "ipswich",
+      "categories": [
+        "politics",
+        "business",
+        "property"
+      ],
+      "title": "Ipswich council steps up efforts to bring empty town centre shops back into use",
+      "summary": "Ipswich Borough Council has contacted owners of long-vacant commercial premises as it prepares to use new rental auction powers. Councillors will review progress on 7 January.",
+      "body": "Council officers have identified empty commercial properties that could qualify for High Street Rental Auctions and written to their owners to explain the scheme.\n\nPapers prepared for the January scrutiny meeting reveal that officers are monitoring how priority properties are being marketed and extending discussions to another group of owners.\n\nThe designated area includes Tavern Street, Carr Street and Lloyds Avenue. The scheme could give local businesses and community groups opportunities to rent premises that have remained empty for extended periods.\n\nThe council says rental auctions will be a last resort, with property owners encouraged to secure tenants voluntarily.\n\nThe report also confirms that half of the six projects supported by the Town Centre Regeneration Fund have been completed, with the remainder still underway.\n\nThe Strategic Overview and Scrutiny Committee will meet at 6pm on Thursday 7 January 2027 in the Gipping Room at Grafton House.\n\nMeeting documents have been made available through the council’s newsroom following a technical problem affecting its usual publication system.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "original_source_read",
+          "canonical_identity",
+          "publication_date",
+          "explicit_geography",
+          "each_claim_supported",
+          "independent_english",
+          "content_policy",
+          "added_local_value",
+          "supplementary_source_read"
+        ]
+      },
+      "owner_approval": {
+        "decision": "approved",
+        "sha256": "a21d7434b157cefb8d7ec087e8574d53bcf95c580849cb340c0798d50fed384c"
+      }
+    }
+  ]
+}
