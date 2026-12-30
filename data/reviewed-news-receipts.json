@@ -546,6 +546,13 @@
       "published_at": "2026-12-29T07:37:58Z",
       "state": "published",
       "evidence_sha256": "29819cbf8e4ab6c13611c68b9ebe690f71b2de05abf6dc8091de33d3e52f763f"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/temporary-access-meeting-agendas": {
+      "id": "a61075a52856df2c34cb20b3",
+      "town": "ipswich",
+      "published_at": "2026-12-30T12:55:31Z",
+      "state": "published",
+      "evidence_sha256": "4e1f0d66154ccd265af1a2f73e90921444d093ae72b8daf91086053a924c1981"
     }
   }
 }
