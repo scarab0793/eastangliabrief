@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T20:37:28Z",
+  "checked_at": "2026-12-30T21:38:21Z",
   "items": [
     {
       "url": "https://www.bbc.co.uk/news/articles/ck7998v7yxedo",
@@ -10,7 +10,7 @@
       "feed_timestamp": "2026-12-30T05:19:48Z",
       "topic": "council_leadership",
       "first_seen_at": "2026-12-30T05:43:58Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "high",
       "reason": "editorial_review"
     },
@@ -79,7 +79,7 @@
       "feed_timestamp": "2026-12-29T06:55:45Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-29T07:35:28Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -94,7 +94,7 @@
       "feed_timestamp": "2026-12-29T07:27:45Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-29T07:35:28Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -107,7 +107,7 @@
       "feed_timestamp": "2026-12-29T07:43:01Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-29T09:35:36Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -120,7 +120,7 @@
       "feed_timestamp": "2026-12-29T14:38:38Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-29T15:38:11Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -133,7 +133,7 @@
       "feed_timestamp": "2026-12-29T14:01:47Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-29T15:38:11Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -148,7 +148,7 @@
       "feed_timestamp": "2026-12-29T13:18:05Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-29T15:38:11Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -161,7 +161,7 @@
       "feed_timestamp": "2026-12-29T16:51:44Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-29T17:35:43Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -174,7 +174,7 @@
       "feed_timestamp": "2026-12-29T14:35:00Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-29T17:35:43Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -187,7 +187,7 @@
       "feed_timestamp": "2026-12-30T05:20:13Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-30T05:43:58Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -200,7 +200,7 @@
       "feed_timestamp": "2026-12-30T05:22:05Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-30T05:43:58Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -213,7 +213,7 @@
       "feed_timestamp": "2026-12-30T12:28:49Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-30T11:38:22Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -226,7 +226,7 @@
       "feed_timestamp": "2026-12-30T12:26:01Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-30T12:39:21Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
@@ -239,7 +239,7 @@
       "feed_timestamp": "2026-12-30T20:18:10Z",
       "topic": "local_news",
       "first_seen_at": "2026-12-30T20:37:28Z",
-      "last_seen_at": "2026-12-30T20:37:28Z",
+      "last_seen_at": "2026-12-30T21:38:21Z",
       "priority": "normal",
       "reason": "editorial_review"
     },
