@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-30T12:55:50Z",
-  "last_successful_cycle": "2026-12-30T12:55:50Z",
+  "checked_at": "2026-12-30T13:22:12Z",
+  "last_successful_cycle": "2026-12-30T13:22:12Z",
   "cycle_status": "ok",
   "new_count": 1,
   "published_ids": [
-    "a61075a52856df2c34cb20b3"
+    "afa315370df65dbdf4ffdbea"
   ],
-  "awaiting_review": 69,
+  "awaiting_review": 68,
   "high_priority_reviews": 5,
   "errors": {},
-  "last_publication_at": "2026-12-30T12:55:50Z",
+  "last_publication_at": "2026-12-30T13:22:12Z",
   "recovery": "GitHub schedule plus an independent hourly supervisor; no guaranteed exact delivery interval"
 }

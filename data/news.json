@@ -3289,6 +3289,54 @@
       ],
       "items": [
         {
+          "id": "afa315370df65dbdf4ffdbea",
+          "when": "30 Dec",
+          "published_at": "2026-12-30T13:21:44Z",
+          "site_published_at": "2026-12-30T13:21:44Z",
+          "collected_at": "2026-12-30T13:21:44Z",
+          "source_published_on": "2026-12-30",
+          "title": "Banksy’s Oulton Broad mural remains five years after coastal art tour",
+          "summary": "Banksy’s painting of three children remains in Nicholas Everitt Park, five years after his visit to the East Anglian coast. The original installation also had a metal boat, which was removed because it obstructed a drainage channel.",
+          "body": "Lowestoft mayor Nasima Begum has confirmed to the BBC that Banksy’s Oulton Broad mural remains in place, while two other works from the artist’s 2021 coastal tour have been removed from Lowestoft.\n\nVisitors can find the painting near the Bridge Road entrance to Nicholas Everitt Park, on a wall above the Land Spring Drain.\n\nA sheet of corrugated metal formed a boat beneath the three painted figures when the artwork appeared in August 2021. Oulton Broad Parish Council subsequently explained that the metal was preventing water from flowing freely through the drain.\n\nThe channel has continued to require attention. In a later newsletter, the parish council reported that park trustees had approached contractors about clearing accumulated leaves and litter to improve conditions near the entrance.",
+          "url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do",
+          "source": "BBC News",
+          "official": false,
+          "paywall": false,
+          "category": "community",
+          "categories": [
+            "community"
+          ],
+          "category_classification": "individual_source_review_v1",
+          "sources": [
+            {
+              "label": "BBC News — original report",
+              "url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do"
+            }
+          ],
+          "editorial": {
+            "decision": "approved",
+            "policy": "eab-manual-1",
+            "reviewer": "assistant",
+            "method": "individual_original_source_review",
+            "verified_at": "2026-12-30T13:21:44Z",
+            "evidence_sha256": "e54d7aaad343a29bb8e6c422a8168e0d32c0f87389cd0f171ccbe09d3f7139f2",
+            "checks": [
+              "canonical_identity",
+              "content_policy",
+              "each_claim_supported",
+              "explicit_geography",
+              "independent_english",
+              "original_source_read",
+              "publication_date"
+            ]
+          },
+          "collector": {
+            "provider_id": "bbc-suffolk",
+            "method": "assisted_original_review_v1",
+            "source_checked_at": "2026-12-30T13:21:44Z"
+          }
+        },
+        {
           "id": "a73ed4e828d108266d0b023f",
           "when": "18 Dec",
           "published_at": "2026-12-18T14:37:09Z",
@@ -7385,12 +7433,16 @@
       ]
     }
   ],
-  "collector_last_publication": "2026-12-30T12:55:31Z",
+  "collector_last_publication": "2026-12-30T13:21:44Z",
   "category_schema_version": 1,
   "archive_version": 1,
-  "archive_total": 154,
+  "archive_total": 155,
   "archive_limit": 300,
   "archive_dates": {
+    "afa315370df65dbdf4ffdbea": {
+      "label": "2026-12-30",
+      "sort": 1798636904000
+    },
     "a61075a52856df2c34cb20b3": {
       "label": "2026-12-30",
       "sort": 1798635331000
