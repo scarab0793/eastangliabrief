@@ -1650,6 +1650,18 @@
       "reason": "Sensitive inquest with provisional findings and unresolved allegations. The incident occurred in Brancaster, not the town of the hospital.",
       "checked_at": "2026-12-29T15:39:38Z",
       "retry_after": "2026-12-30T15:40:38Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cmjrry0lqjjlo": {
+      "decision": "hold",
+      "reason": "Sensitive bereavement and ongoing inquest. Requires separate editorial review.",
+      "checked_at": "2026-12-30T00:36:18Z",
+      "retry_after": "2026-12-31T01:36:18Z"
+    },
+    "https://www.west-norfolk.gov.uk/news/article/2144/tributes_to_the_late_cllr_jim_moriarty": {
+      "decision": "hold",
+      "reason": "Original canonical URL mismatch in inspect. Publisher identity and date could not be verified.",
+      "checked_at": "2026-12-30T00:36:18Z",
+      "retry_after": "2026-12-31T01:36:18Z"
     }
   }
 }
