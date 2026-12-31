@@ -1686,6 +1686,18 @@
       "reason": "Original evidence changed and the full police notice could not be reverified. Recheck timing and local scope before further review.",
       "checked_at": "2026-12-30T12:57:35Z",
       "retry_after": "2026-12-31T12:58:35Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cxnvv5362vz1o": {
+      "decision": "hold",
+      "reason": "Kessingland is outside the supported town list. The closure estimate has elapsed and current road status is unverified.",
+      "checked_at": "2026-12-31T00:38:58Z",
+      "retry_after": "2027-01-01T01:38:58Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq4ggdn3ey7no": {
+      "decision": "hold",
+      "reason": "Sensitive bereavement report. The earlier career profile provides no new public event or independently verified update.",
+      "checked_at": "2026-12-31T00:38:58Z",
+      "retry_after": "2027-01-01T01:38:58Z"
     }
   }
 }
