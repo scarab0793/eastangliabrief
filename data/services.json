@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:59:35Z",
+  "generated_at": "2026-12-31T03:38:25Z",
   "sources": {
     "warnings": {
       "name": "Met Office",
       "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
       "feed_url": "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ee",
       "scope": "East of England",
-      "source_updated_at": "2026-12-30T11:49:31Z",
+      "source_updated_at": "2026-12-31T00:00:31Z",
       "items": [
         {
           "id": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss&region=East of England",
@@ -17,14 +17,17 @@
         }
       ],
       "status": "ok",
-      "last_attempt_at": "2026-12-30T22:59:35Z",
-      "last_success_at": "2026-12-30T22:59:35Z"
+      "last_attempt_at": "2026-12-31T03:38:25Z",
+      "last_success_at": "2026-12-31T03:38:25Z"
     },
     "rail": {
       "name": "Greater Anglia / JourneyCheck",
       "url": "https://www.journeycheck.com/greateranglia/",
       "feed_url": "https://rss.journeycheck.com/greateranglia/",
       "scope": "Greater Anglia network",
+      "status": "unavailable",
+      "last_attempt_at": "2026-12-31T03:38:25Z",
+      "last_success_at": "2026-12-30T22:59:35Z",
       "source_updated_at": "2026-12-30T22:59:32Z",
       "items": [
         {
@@ -77,9 +80,7 @@
           "published_at": "2026-12-30T22:36:36Z"
         }
       ],
-      "status": "ok",
-      "last_attempt_at": "2026-12-30T22:59:35Z",
-      "last_success_at": "2026-12-30T22:59:35Z"
+      "error": "The source could not be checked. Last successful information may be out of date."
     }
   }
 }
