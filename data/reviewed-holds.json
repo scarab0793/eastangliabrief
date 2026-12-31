@@ -1704,6 +1704,18 @@
       "reason": "Same New Year Honours announcement already reviewed. No separate local service change or confirmed next step established.",
       "checked_at": "2026-12-31T06:40:32Z",
       "retry_after": "2027-01-07T06:40:32Z"
+    },
+    "https://www.bbc.co.uk/news/videos/c32llne5de27o": {
+      "decision": "hold",
+      "reason": "Inspect could not verify a unique publication date for the original video.",
+      "checked_at": "2026-12-31T07:41:02Z",
+      "retry_after": "2027-01-01T08:41:02Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cm62p2lwxn94o": {
+      "decision": "hold",
+      "reason": "Regional year-end quiz with no specific local development or supported town established.",
+      "checked_at": "2026-12-31T07:41:02Z",
+      "retry_after": "2027-01-07T07:41:02Z"
     }
   }
 }
