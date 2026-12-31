@@ -1698,6 +1698,12 @@
       "reason": "Sensitive bereavement report. The earlier career profile provides no new public event or independently verified update.",
       "checked_at": "2026-12-31T00:38:58Z",
       "retry_after": "2027-01-01T01:38:58Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cr899y9vvx8zo": {
+      "decision": "hold",
+      "reason": "Same New Year Honours announcement already reviewed. No separate local service change or confirmed next step established.",
+      "checked_at": "2026-12-31T06:40:32Z",
+      "retry_after": "2027-01-07T06:40:32Z"
     }
   }
 }
