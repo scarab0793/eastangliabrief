@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T13:22:12Z",
+  "generated_at": "2026-12-31T00:36:41Z",
   "posts": [
     {
       "key": "article:afa315370df65dbdf4ffdbea",
@@ -79,43 +79,43 @@
       "content_hash": "2fd700411b5c922c514953b9778645c5ac7e2a8d559e95258b4c113a17fa393d"
     },
     {
-      "key": "daily:2026-12-30",
+      "key": "daily:2026-12-31",
       "kind": "daily",
-      "title": "Daily Briefing · 30 December 2026",
+      "title": "Daily Briefing · 31 December 2026",
       "summary": "Norfolk and Suffolk: 2 new verified briefings. Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use",
-      "url": "https://eastangliabrief.co.uk/briefings/2026-12-30/",
+      "url": "https://eastangliabrief.co.uk/briefings/2026-12-31/",
       "article_ids": [
         "afa315370df65dbdf4ffdbea",
         "a61075a52856df2c34cb20b3"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/9237b10b8f3e86167803.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/aa820833447c7337fab8.png",
       "variants": {
         "facebook": {
-          "text": "Daily Briefing · 30 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-30/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-30/"
+          "text": "Daily Briefing · 31 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2026-12-31/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-31/"
         },
         "x": {
-          "text": "Daily Briefing · 30 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-30/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-30/"
+          "text": "Daily Briefing · 31 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-31/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-31/"
         },
         "bluesky": {
-          "text": "Daily Briefing · 30 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-30/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-30/"
+          "text": "Daily Briefing · 31 December 2026\nhttps://eastangliabrief.co.uk/briefings/2026-12-31/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-31/"
         },
         "threads": {
-          "text": "Daily Briefing · 30 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Banksy’s Oulton Broad mural remains five…\nhttps://eastangliabrief.co.uk/briefings/2026-12-30/",
-          "link": "https://eastangliabrief.co.uk/briefings/2026-12-30/"
+          "text": "Daily Briefing · 31 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Banksy’s Oulton Broad mural remains five…\nhttps://eastangliabrief.co.uk/briefings/2026-12-31/",
+          "link": "https://eastangliabrief.co.uk/briefings/2026-12-31/"
         },
         "instagram": {
-          "text": "Daily Briefing · 30 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-30/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/9237b10b8f3e86167803.png",
-          "alt": "Daily Briefing · 30 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+          "text": "Daily Briefing · 31 December 2026\n\nNorfolk and Suffolk: 2 new verified briefings. Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2026-12-31/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/aa820833447c7337fab8.png",
+          "alt": "Daily Briefing · 31 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
-      "published_at": "2026-12-30T12:55:50Z",
-      "content_hash": "a8e1a83d8992bb65eb86a6434c09bbddaa1f17042487c3f7178bb0772800c197"
+      "published_at": "2026-12-31T00:36:41Z",
+      "content_hash": "c3200e59fc4afa4f1fb61cca95e23573a25da732e14315aaae321af8e350b26c"
     },
     {
       "key": "weekly:week-2026-12-28",
