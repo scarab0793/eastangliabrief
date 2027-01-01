@@ -1728,6 +1728,12 @@
       "reason": "Excluded topic involving a crime against a minor. Do not retry.",
       "checked_at": "2027-01-01T00:39:21Z",
       "retry_after": null
+    },
+    "https://www.bbc.co.uk/news/articles/c615ejvg8251o": {
+      "decision": "hold",
+      "reason": "Sensitive personal health accounts and medical guidance require separate editorial review.",
+      "checked_at": "2027-01-01T06:38:12Z",
+      "retry_after": "2027-01-08T06:38:12Z"
     }
   }
 }
