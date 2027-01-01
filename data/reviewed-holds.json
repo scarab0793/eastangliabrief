@@ -1734,6 +1734,12 @@
       "reason": "Sensitive personal health accounts and medical guidance require separate editorial review.",
       "checked_at": "2027-01-01T06:38:12Z",
       "retry_after": "2027-01-08T06:38:12Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c63rgjr8008ro": {
+      "decision": "hold",
+      "reason": "Election coverage requires separate interactive editorial review under the newsroom validation rules.",
+      "checked_at": "2027-01-01T06:39:04Z",
+      "retry_after": "2027-01-08T06:39:04Z"
     }
   }
 }
