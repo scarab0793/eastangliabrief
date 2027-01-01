@@ -1716,6 +1716,18 @@
       "reason": "Regional year-end quiz with no specific local development or supported town established.",
       "checked_at": "2026-12-31T07:41:02Z",
       "retry_after": "2027-01-07T07:41:02Z"
+    },
+    "https://www.ipswich.gov.uk/ipswich-newsroom/2026/new-planning-applications-49": {
+      "decision": "hold",
+      "reason": "The original notice names no supported town in its text. Only the linked register identifies the location.",
+      "checked_at": "2027-01-01T00:39:21Z",
+      "retry_after": "2027-01-08T00:39:21Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c60qj141gnk5o": {
+      "decision": "exclude",
+      "reason": "Excluded topic involving a crime against a minor. Do not retry.",
+      "checked_at": "2027-01-01T00:39:21Z",
+      "retry_after": null
     }
   }
 }
