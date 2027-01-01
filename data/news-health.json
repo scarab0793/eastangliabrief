@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T06:36:14Z",
+  "checked_at": "2027-01-01T07:36:57Z",
   "status": "ok",
   "providers": {
     "bbc-norfolk": {
@@ -14,7 +14,7 @@
     "bbc-suffolk": {
       "status": "ok",
       "mode": "discovery",
-      "discovered": 25,
+      "discovered": 26,
       "recent_candidates": 16,
       "review_count": 13,
       "new_count": 0,
