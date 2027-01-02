@@ -1758,6 +1758,18 @@
       "reason": "Source inspection could not verify an article publication date from the video page.",
       "checked_at": "2027-01-02T00:38:36Z",
       "retry_after": "2027-01-09T00:38:36Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cwkggnrvjxmeo": {
+      "decision": "hold",
+      "reason": "Sensitive personal accounts of childhood bereavement require separate editorial review.",
+      "checked_at": "2027-01-02T07:04:32Z",
+      "retry_after": "2027-01-09T07:04:32Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cr5yy3p6lv56o": {
+      "decision": "hold",
+      "reason": "No supported town in the original report. The publication timeline conflicts with the primary source.",
+      "checked_at": "2027-01-02T07:04:32Z",
+      "retry_after": "2027-01-09T07:04:32Z"
     }
   }
 }
