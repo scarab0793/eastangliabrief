@@ -1776,6 +1776,12 @@
       "reason": "The only explicit Suffolk training location is Lavenham, outside the supported town list.",
       "checked_at": "2027-01-02T07:08:15Z",
       "retry_after": "2027-01-09T07:08:15Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3x22e1210dlo": {
+      "decision": "hold",
+      "reason": "Regional weather warning. The original report names no supported Norfolk town.",
+      "checked_at": "2027-01-02T13:39:42Z",
+      "retry_after": "2027-01-09T13:39:42Z"
     }
   }
 }
