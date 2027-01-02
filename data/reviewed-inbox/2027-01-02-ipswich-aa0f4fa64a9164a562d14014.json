@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "provider_id": "bbc-suffolk",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7714431lzo",
+      "source_date": "2027-01-02T16:15:10.571Z",
+      "checked_at": "2027-01-02T18:48:56Z",
+      "evidence_sha256": "10fc0b325522945512421f24bb11856ab253269961c075f20f57c7640f32eecd",
+      "town": "ipswich",
+      "categories": [
+        "sport"
+      ],
+      "title": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road",
+      "summary": "Rafael Benítez has been appointed Ipswich Town manager until summer 2029, with his first match in charge scheduled for Wednesday evening against Coventry City.",
+      "body": "Ipswich Town have turned to Rafael Benítez as they battle to retain their Premier League status. The former Liverpool and Real Madrid manager succeeds Gary O’Neil, who was dismissed in December following a ten-game winless run.\n\nThe appointment has divided supporters. Some welcome the Spaniard’s experience at the highest level, while others question whether he is the right choice for a team facing relegation.\n\nBenítez watched Saturday’s match against Arsenal from the stands, with interim manager Sone Aluko remaining in charge for the fixture.\n\nHis first opportunity to influence results from the dugout will come at Portman Road on Wednesday 6 January. The Premier League match against Coventry City kicks off at 7.30pm and will be shown live on Sky Sports.\n\nFor supporters unable to attend, the club has set a deadline of 6pm on matchday for season ticket holders to list their seats through its official resale platform. Supporters buying tickets should use the club’s official ticketing website or the Planet Blue store.",
+      "review": {
+        "decision": "approved",
+        "checks": [
+          "added_local_value",
+          "canonical_identity",
+          "content_policy",
+          "each_claim_supported",
+          "explicit_geography",
+          "independent_english",
+          "original_source_read",
+          "publication_date",
+          "supplementary_source_read"
+        ]
+      },
+      "owner_approval": {
+        "decision": "approved",
+        "sha256": "7ce16480904dbfba848f04e71ca249d413deb115478ea82ddcd93bb67916a2f8"
+      }
+    }
+  ]
+}
