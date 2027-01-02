@@ -1770,6 +1770,12 @@
       "reason": "No supported town in the original report. The publication timeline conflicts with the primary source.",
       "checked_at": "2027-01-02T07:04:32Z",
       "retry_after": "2027-01-09T07:04:32Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c862pyyy23e0o": {
+      "decision": "hold",
+      "reason": "The only explicit Suffolk training location is Lavenham, outside the supported town list.",
+      "checked_at": "2027-01-02T07:08:15Z",
+      "retry_after": "2027-01-09T07:08:15Z"
     }
   }
 }
