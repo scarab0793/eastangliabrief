@@ -1740,6 +1740,24 @@
       "reason": "Election coverage requires separate interactive editorial review under the newsroom validation rules.",
       "checked_at": "2027-01-01T06:39:04Z",
       "retry_after": "2027-01-08T06:39:04Z"
+    },
+    "https://www.bbc.co.uk/news/videos/c9m22yyn4e07o": {
+      "decision": "hold",
+      "reason": "Source inspection could not verify an article publication date from the video page.",
+      "checked_at": "2027-01-02T00:38:36Z",
+      "retry_after": "2027-01-09T00:38:36Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c5zjj4ek9xmko": {
+      "decision": "hold",
+      "reason": "The original report covers Norfolk without identifying a supported local town.",
+      "checked_at": "2027-01-02T00:38:36Z",
+      "retry_after": "2027-01-09T00:38:36Z"
+    },
+    "https://www.bbc.co.uk/news/videos/cmgjjve93d39o": {
+      "decision": "hold",
+      "reason": "Source inspection could not verify an article publication date from the video page.",
+      "checked_at": "2027-01-02T00:38:36Z",
+      "retry_after": "2027-01-09T00:38:36Z"
     }
   }
 }
