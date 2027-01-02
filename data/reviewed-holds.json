@@ -1782,6 +1782,12 @@
       "reason": "Regional weather warning. The original report names no supported Norfolk town.",
       "checked_at": "2027-01-02T13:39:42Z",
       "retry_after": "2027-01-09T13:39:42Z"
+    },
+    "https://www.bbc.co.uk/news/videos/c6x227z48dz4o": {
+      "decision": "hold",
+      "reason": "Video lacks a verifiable original article date and duplicates the written report on the same appointment.",
+      "checked_at": "2027-01-02T17:38:35Z",
+      "retry_after": "2027-01-09T17:38:35Z"
     }
   }
 }
