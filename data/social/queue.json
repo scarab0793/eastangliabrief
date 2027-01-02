@@ -1,24 +1,101 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:38:14Z",
+  "generated_at": "2027-01-02T18:51:35Z",
   "posts": [
+    {
+      "key": "article:aa0f4fa64a9164a562d14014",
+      "kind": "article",
+      "title": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road",
+      "summary": "Rafael Benítez has been appointed Ipswich Town manager until summer 2029, with his first match in charge scheduled for Wednesday evening against Coventry City.",
+      "url": "https://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/",
+      "article_ids": [
+        "aa0f4fa64a9164a562d14014"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/f8659e879abc1ec84409.png",
+      "variants": {
+        "facebook": {
+          "text": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road\n\nRafael Benítez has been appointed Ipswich Town manager until summer 2029, with his first match in charge scheduled for Wednesday evening against Coventry City.\n\nRead our briefing: https://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/",
+          "link": "https://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/"
+        },
+        "x": {
+          "text": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road\nhttps://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/",
+          "link": "https://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/"
+        },
+        "bluesky": {
+          "text": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road\nhttps://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/",
+          "link": "https://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/"
+        },
+        "threads": {
+          "text": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road\n\nRafael Benítez has been appointed Ipswich Town manager until summer 2029, with his first…\nhttps://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/",
+          "link": "https://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/"
+        },
+        "instagram": {
+          "text": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road\n\nRafael Benítez has been appointed Ipswich Town manager until summer 2029, with his first match in charge scheduled for Wednesday evening against Coventry City.\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/articles/aa0f4fa64a9164a562d14014/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/f8659e879abc1ec84409.png",
+          "alt": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2027-01-02T18:51:15Z",
+      "content_hash": "9b7be4a59ba62023feb7d0d09b36ed7c2ded82837181f41eb7c3789c54dcd3cd"
+    },
+    {
+      "key": "daily:2027-01-02",
+      "kind": "daily",
+      "title": "Daily Briefing · 02 January 2027",
+      "summary": "Norfolk and Suffolk: 1 new verified briefing. Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road",
+      "url": "https://eastangliabrief.co.uk/briefings/2027-01-02/",
+      "article_ids": [
+        "aa0f4fa64a9164a562d14014"
+      ],
+      "image_url": "https://eastangliabrief.co.uk/social/cards/f9c5e81a387057d2139a.png",
+      "variants": {
+        "facebook": {
+          "text": "Daily Briefing · 02 January 2027\n\nNorfolk and Suffolk: 1 new verified briefing. Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/2027-01-02/",
+          "link": "https://eastangliabrief.co.uk/briefings/2027-01-02/"
+        },
+        "x": {
+          "text": "Daily Briefing · 02 January 2027\nhttps://eastangliabrief.co.uk/briefings/2027-01-02/",
+          "link": "https://eastangliabrief.co.uk/briefings/2027-01-02/"
+        },
+        "bluesky": {
+          "text": "Daily Briefing · 02 January 2027\nhttps://eastangliabrief.co.uk/briefings/2027-01-02/",
+          "link": "https://eastangliabrief.co.uk/briefings/2027-01-02/"
+        },
+        "threads": {
+          "text": "Daily Briefing · 02 January 2027\n\nNorfolk and Suffolk: 1 new verified briefing. Rafael Benítez to make Ipswich Town debut…\nhttps://eastangliabrief.co.uk/briefings/2027-01-02/",
+          "link": "https://eastangliabrief.co.uk/briefings/2027-01-02/"
+        },
+        "instagram": {
+          "text": "Daily Briefing · 02 January 2027\n\nNorfolk and Suffolk: 1 new verified briefing. Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/2027-01-02/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/f9c5e81a387057d2139a.png",
+          "alt": "Daily Briefing · 02 January 2027 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
+        }
+      },
+      "review_required": false,
+      "review_reasons": [],
+      "published_at": "2027-01-02T18:51:35Z",
+      "content_hash": "3094beef369602a7983ae00a455f325c1fdd1f06f6b8182ee15a2a4c7fd8e259"
+    },
     {
       "key": "weekly:week-2026-12-28",
       "kind": "weekly",
       "title": "Weekly Briefing · Week of 28 December 2026",
-      "summary": "Norfolk and Suffolk: 5 new verified briefings. Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use · Colegate tops Norfolk parking notice figures",
+      "summary": "Norfolk and Suffolk: 6 new verified briefings. Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road · Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use",
       "url": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/",
       "article_ids": [
+        "aa0f4fa64a9164a562d14014",
         "afa315370df65dbdf4ffdbea",
         "a61075a52856df2c34cb20b3",
         "ae1528eaf79c5d2a5204e2a8",
         "ada02456ff95664fedcc9e1f",
         "ab7d334fa06d86550df3ceea"
       ],
-      "image_url": "https://eastangliabrief.co.uk/social/cards/edbd70fd04e2fbb0a214.png",
+      "image_url": "https://eastangliabrief.co.uk/social/cards/ceb2384e2bb9652b3362.png",
       "variants": {
         "facebook": {
-          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use · Colegate tops Norfolk parking notice figures\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road · Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use\n\nRead our briefing: https://eastangliabrief.co.uk/briefings/week-2026-12-28/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
         },
         "x": {
@@ -30,19 +107,19 @@
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
         },
         "threads": {
-          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Banksy’s Oulton Broad mural remains five…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Rafael Benítez to make Ipswich Town debut…\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
           "link": "https://eastangliabrief.co.uk/briefings/week-2026-12-28/"
         },
         "instagram": {
-          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 5 new verified briefings. Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use · Colegate tops Norfolk parking notice figures\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
-          "image_url": "https://eastangliabrief.co.uk/social/cards/edbd70fd04e2fbb0a214.png",
+          "text": "Weekly Briefing · Week of 28 December 2026\n\nNorfolk and Suffolk: 6 new verified briefings. Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road · Banksy’s Oulton Broad mural remains five years after coastal art tour · Ipswich council steps up efforts to bring empty town centre shops back into use\n\nRead the full briefing at eastangliabrief.co.uk (link in bio).\nhttps://eastangliabrief.co.uk/briefings/week-2026-12-28/",
+          "image_url": "https://eastangliabrief.co.uk/social/cards/ceb2384e2bb9652b3362.png",
           "alt": "Weekly Briefing · Week of 28 December 2026 — East Anglia Brief text summary card. Decorative layout, not a photograph of the event."
         }
       },
       "review_required": false,
       "review_reasons": [],
       "published_at": "2026-12-28T07:37:29Z",
-      "content_hash": "df1d567b146453a48ce6207efbf49416fb33215b0ca157d3ab8e2a49e90faa42"
+      "content_hash": "34695318b44acb4bae5de1acf597a1ab46ca44db03cc1d472534db18c2348f7a"
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "town": "ipswich",
+  "date": {
+    "month": "2027-01",
+    "sort": 1798915875000,
+    "label": "2027-01-02",
+    "verified": true
+  },
+  "item": {
+    "id": "aa0f4fa64a9164a562d14014",
+    "when": "2 Jan",
+    "published_at": "2027-01-02T18:51:15Z",
+    "site_published_at": "2027-01-02T18:51:15Z",
+    "collected_at": "2027-01-02T18:51:15Z",
+    "source_published_on": "2027-01-02",
+    "title": "Rafael Benítez to make Ipswich Town debut against Coventry at Portman Road",
+    "summary": "Rafael Benítez has been appointed Ipswich Town manager until summer 2029, with his first match in charge scheduled for Wednesday evening against Coventry City.",
+    "body": "Ipswich Town have turned to Rafael Benítez as they battle to retain their Premier League status. The former Liverpool and Real Madrid manager succeeds Gary O’Neil, who was dismissed in December following a ten-game winless run.\n\nThe appointment has divided supporters. Some welcome the Spaniard’s experience at the highest level, while others question whether he is the right choice for a team facing relegation.\n\nBenítez watched Saturday’s match against Arsenal from the stands, with interim manager Sone Aluko remaining in charge for the fixture.\n\nHis first opportunity to influence results from the dugout will come at Portman Road on Wednesday 6 January. The Premier League match against Coventry City kicks off at 7.30pm and will be shown live on Sky Sports.\n\nFor supporters unable to attend, the club has set a deadline of 6pm on matchday for season ticket holders to list their seats through its official resale platform. Supporters buying tickets should use the club’s official ticketing website or the Planet Blue store.",
+    "url": "https://www.bbc.co.uk/news/articles/cqg7714431lzo",
+    "source": "BBC News",
+    "official": false,
+    "paywall": false,
+    "category": "sport",
+    "categories": [
+      "sport"
+    ],
+    "category_classification": "individual_source_review_v1",
+    "sources": [
+      {
+        "label": "BBC News — original report",
+        "url": "https://www.bbc.co.uk/news/articles/cqg7714431lzo"
+      }
+    ],
+    "editorial": {
+      "decision": "approved",
+      "policy": "eab-manual-1",
+      "reviewer": "assistant",
+      "method": "individual_original_source_review",
+      "verified_at": "2027-01-02T18:51:15Z",
+      "evidence_sha256": "10fc0b325522945512421f24bb11856ab253269961c075f20f57c7640f32eecd",
+      "checks": [
+        "canonical_identity",
+        "content_policy",
+        "each_claim_supported",
+        "explicit_geography",
+        "independent_english",
+        "original_source_read",
+        "publication_date"
+      ]
+    },
+    "collector": {
+      "provider_id": "bbc-suffolk",
+      "method": "assisted_original_review_v1",
+      "source_checked_at": "2027-01-02T18:51:15Z"
+    }
+  }
+}

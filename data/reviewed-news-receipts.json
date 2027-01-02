@@ -560,6 +560,13 @@
       "published_at": "2026-12-30T13:21:44Z",
       "state": "published",
       "evidence_sha256": "e54d7aaad343a29bb8e6c422a8168e0d32c0f87389cd0f171ccbe09d3f7139f2"
+    },
+    "https://www.bbc.co.uk/news/articles/cqg7714431lzo": {
+      "id": "aa0f4fa64a9164a562d14014",
+      "town": "ipswich",
+      "published_at": "2027-01-02T18:51:15Z",
+      "state": "published",
+      "evidence_sha256": "10fc0b325522945512421f24bb11856ab253269961c075f20f57c7640f32eecd"
     }
   }
 }
